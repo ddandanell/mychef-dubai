@@ -94,12 +94,9 @@ const routes = [
 ]
 
 const clientBrief = [
-  'Date',
   'Location',
   'Number of guests',
   'Type of service',
-  'Dietary requirements',
-  'Anything unusual about the event or household',
 ]
 
 const partnerExamples = [
@@ -231,7 +228,7 @@ export default function Contact() {
               <SectionLabel>For clients</SectionLabel>
               <DisplayHeading size="h2" className="text-black mb-4">Planning a private chef or event?</DisplayHeading>
               <BodyCopy muted className="mb-8">
-                Send the details below and the first reply is useful, not a request for more information.
+                Share the details below. We will confirm the date and any additional requirements when we reply.
               </BodyCopy>
               <ul className="grid sm:grid-cols-2 gap-3 mb-8">
                 {clientBrief.map((item) => (
