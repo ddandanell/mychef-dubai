@@ -71,7 +71,7 @@ export default function FloatingChefChat() {
     // service choices and menus; other pages greet only once per tab.
     if (householdPage || greeted || dismissed || readFlag(DISMISSED_KEY) || readFlag(SHOWN_KEY) || ['/inquiry', '/thank-you'].includes(path)) return
     const timer = window.setTimeout(() => {
-      if (interacted.current || document.hidden || document.querySelector('[role="dialog"]') || document.activeElement?.matches('input, textarea, select, [contenteditable="true"]')) return
+      if (window.matchMedia('(max-width: 767px)').matches || interacted.current || document.hidden || document.querySelector('[role="dialog"]') || document.activeElement?.matches('input, textarea, select, [contenteditable="true"]')) return
       greeted = true
       saveFlag(SHOWN_KEY)
       setBubbleOpen(true)
