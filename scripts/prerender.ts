@@ -19,7 +19,7 @@ const SITEMAP_PATH = path.resolve(__dirname, "../dist/sitemap.xml")
 const SHELL_PATH = path.resolve(__dirname, "../dist/.spa-shell.html")
 const FALLBACK_SITEMAP_PATH = path.resolve(__dirname, "../public/sitemap.xml")
 
-const CONCURRENCY = Number(process.env.PRERENDER_CONCURRENCY || 4)
+const CONCURRENCY = Number(process.env.PRERENDER_CONCURRENCY || 2)
 const RENDER_TIMEOUT_MS = 45000
 const NAVIGATION_TIMEOUT_MS = 45000
 
