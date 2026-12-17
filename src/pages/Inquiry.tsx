@@ -201,7 +201,7 @@ export default function Inquiry() {
                   ? birthdayPrivateInquirySubtitle(birthdayPrivateBrief)
                   : birthdayPrefill
                     ? birthdayInquirySubtitle(birthdayExtraIds)
-                    : "A private chef for your home or catering for your event. Share your date or preferred schedule, number of people and Dubai area. We will confirm the details before preparing a written proposal."}
+                    : "A private chef for your home or catering for your event. Share the number of people and your Dubai area. We will confirm scheduling and other details before preparing a written proposal."}
           </p>
         </div>
       </section>
@@ -219,7 +219,7 @@ export default function Inquiry() {
               ) : null}
               <h2 className="font-playfair text-fluid-h3 text-black mb-4">{household.active ? 'Let’s find the right arrangement.' : 'Send a short brief'}</h2>
               <p className="font-inter text-body text-gray-500 mb-8">
-                {household.active ? 'Full-time service from AED 15,000/month before VAT. Your schedule and responsibilities are agreed in the proposal; daily visits have separate prices.' : `Tell us when, how many people and where in Dubai. ${RESPONSE_PROOF}. ${PRICING_PROOF}. There is no need to decide the menu before you contact us.`}
+                {household.active ? 'Full-time service from AED 15,000/month before VAT. Your schedule and responsibilities are agreed in the proposal; daily visits have separate prices.' : `Tell us how many people and where in Dubai. We can confirm the date when we reply. ${RESPONSE_PROOF}. ${PRICING_PROOF}. There is no need to decide the menu before you contact us.`}
               </p>
               <QuoteRequestForm key={params.toString()} />
               <p className="font-inter text-body-sm text-gray-500 mt-6">
