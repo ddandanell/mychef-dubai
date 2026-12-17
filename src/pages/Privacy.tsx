@@ -121,7 +121,7 @@ const policySections = [
     id: 'cookies',
     title: 'Cookies',
     content: [
-      'This website uses analytics and similar technologies to understand visits, enquiry activity and site performance. The site integrates Google Analytics, Microsoft Clarity, Vercel Analytics and Speed Insights, Web Grower and Ryze. Booking forms and WhatsApp links may include the page or campaign that led to your enquiry.',
+      'This website uses analytics and similar technologies to understand visits, enquiry activity and site performance. The site integrates Google Analytics, Microsoft Clarity, Vercel Analytics and Speed Insights, and Ryze. Booking forms and WhatsApp links may include the page or campaign that led to your enquiry.',
       'You can choose to disable cookies through your browser settings. Please note that disabling cookies may affect the functionality of our website.',
     ],
     bullets: [],

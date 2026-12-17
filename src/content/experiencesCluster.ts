@@ -65,12 +65,6 @@ const EXPERIENCES_NAV_RAW = [
     owns: 'Romantic dinner Dubai',
   },
   {
-    href: EXPERIENCES_PATHS.tasting,
-    label: 'Tasting Menu',
-    description: 'Multi-course private dining',
-    owns: 'Private tasting menu Dubai',
-  },
-  {
     href: EXPERIENCES_PATHS.cookingClasses,
     label: 'Private Cooking Classes',
     description: 'Cook and learn with a professional chef',
@@ -81,12 +75,6 @@ const EXPERIENCES_NAV_RAW = [
     label: 'Desert Dining',
     description: 'Private dining in an extraordinary setting',
     owns: 'Desert dining Dubai',
-  },
-  {
-    href: EXPERIENCES_PATHS.giftCards,
-    label: 'Book an evening in their name',
-    description: 'We book the evening in their name. No stored-value card.',
-    owns: null,
   },
 ] as const
 
@@ -161,15 +149,15 @@ export const EXPERIENCE_KEYWORD_LOCKS = {
 
 /** Hub SEO. Keeps the existing "Luxury Dining Experiences" positioning, widens the semantics. */
 export const experiencesHubSeo = {
-  title: 'Private Dining Experience Dubai | myCHEF',
+  title: 'Private Dining Experience Dubai | From AED 2,400 | myCHEF',
   description:
-    'A private dining experience in Dubai: romantic dinners, tasting menus, cooking classes and desert tables, planned around the moment not a restaurant slot.',
+    'Private dining experience Dubai from AED 2,400 for two. Full experience AED 5,500 for 6–10. Signature menus AED 600–1,950 per person, before 5% VAT.',
   h1: 'Private dining experience Dubai, designed around the moment',
   canonical: EXPERIENCES_PATHS.hub,
 } as const
 
 export const EXPERIENCES_INQUIRY_HREF =
-  '/inquiry'
+  '/inquiry?from=/luxury-dining-experiences'
 
 export const EXPERIENCES_WHATSAPP_MESSAGE =
   "Hi myCHEF, I'd like to plan a private dining experience"
@@ -199,11 +187,9 @@ export const EXPERIENCES_WHATSAPP_LINK = `https://wa.me/${EXPERIENCES_WHATSAPP_N
 const EXPERIENCES_FOOTER_LINKS_RAW = [
   { label: 'Dining Experiences', href: EXPERIENCES_PATHS.hub },
   { label: 'Romantic Dinner', href: EXPERIENCES_PATHS.romantic },
-  { label: 'Tasting Menu', href: EXPERIENCES_PATHS.tasting },
   { label: 'Private Cooking Classes', href: EXPERIENCES_PATHS.cookingClasses },
   { label: 'Desert Dining', href: EXPERIENCES_PATHS.desert },
   { label: 'Halal Private Dining', href: EXPERIENCES_PATHS.halal },
-  { label: 'Book an evening in their name', href: EXPERIENCES_PATHS.giftCards },
 ] as const
 
 const SITE = 'https://www.mychef.ae'

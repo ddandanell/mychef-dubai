@@ -1,7 +1,7 @@
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /about
 //     primary:     "private chef company dubai"
-//     subkeywords: "about mychef dubai" · "luxury catering company dubai" · "private chef agency dubai" · "chef recruitment agencies in dubai" · "personal chef services availability in dubai" · "personal chef services on offer in dubai" · "top personal chef services provider in dubai"
+//     subkeywords: "about mychef dubai" · "luxury catering company dubai" · "private chef agency dubai" · "personal chef services availability in dubai" · "personal chef services on offer in dubai" · "top personal chef services provider in dubai"
 //   Rule: primary in title, H1, first 100 words and one H2. Subkeywords inside sentences only. Never target another page's primary.
 // END KEYWORD LOCK
 import { Link } from 'react-router'

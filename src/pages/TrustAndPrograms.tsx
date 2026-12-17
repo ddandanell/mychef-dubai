@@ -81,7 +81,7 @@ export default function TrustAndPrograms() {
               Everything That Sits Behind the Booking
             </DisplayHeading>
             <BodyCopy tone="muted">
-              Learn how chef selection, quality reviews and booking protection work, then explore membership, rewards and partnership opportunities. Each programme has its own scope and terms.
+              Learn how chef selection, quality reviews and the written booking terms work, then explore membership, rewards and partnership opportunities. Each programme has its own scope and terms.
             </BodyCopy>
           </div>
 

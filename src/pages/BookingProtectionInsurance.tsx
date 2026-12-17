@@ -28,7 +28,7 @@ import { SectionLabel } from '../components/system'
 import { CANCELLATION_FAQ_ANSWER, DEPOSIT_FAQ_ANSWER } from '@/content/bookingTerms'
 
 const WHATSAPP_NUMBER = '971551744849'
-const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I\'d like to understand your booking protection and insurance policies (via mychef.ae/booking-protection-insurance)')
+const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I would like the written cancellation and deposit terms (via mychef.ae/booking-protection-insurance)')
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`
 
 const CANONICAL_PATH = '/booking-protection-insurance'
@@ -141,15 +141,15 @@ const schema = {
   '@context': 'https://schema.org',
   '@graph': [
     serviceSchema(
-      'Booking Protection & Insurance',
-      'myCHEF Dubai booking protection: backup chefs, public liability insurance, deposit structure, cancellation policy, and complaint handling for private chef and catering bookings.',
-      'Insurance & Booking Policy Service',
+      'If plans change',
+      'myCHEF Dubai cancellation and deposit terms: replacement chefs, the 50% deposit, the balance seven days before service, and how a change of date is handled.',
+      'Booking terms',
       'Dubai',
     ),
     faqPageSchema(faqs.map((f) => ({ question: f.q, answer: f.a }))),
     breadcrumbSchema([
       { name: 'Home', path: '/' },
-      { name: 'Booking Protection & Insurance', path: CANONICAL_PATH },
+      { name: 'If plans change', path: CANONICAL_PATH },
     ]),
   ],
 }
@@ -220,7 +220,7 @@ export default function BookingProtectionInsurance() {
             <ol className="flex items-center justify-center gap-2 font-inter text-body-sm">
               <li><Link to="/" className="text-gray-400 hover:text-gold transition-colors">Home</Link></li>
               <li className="text-gray-400">/</li>
-              <li><span className="text-gold">Booking Protection & Insurance</span></li>
+              <li><span className="text-gold">If plans change</span></li>
             </ol>
           </nav>
 

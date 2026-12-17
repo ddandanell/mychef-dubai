@@ -31,8 +31,8 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
     "description": "Live-in private chef in Dubai from AED 15,000/month. Personal matching, a Learning Month and ongoing management. Activation and extras separate."
   },
   "/events": {
-    "title": "Event Catering Dubai | Menus, Chefs & Service | myCHEF",
-    "description": "Plan event catering in Dubai for birthdays, weddings and private parties. Compare buffets, canapés and plated dinners, with chefs, staffing and setup quoted."
+    "title": "Event Catering Dubai | Buffets From AED 120 | myCHEF",
+    "description": "Event catering Dubai from AED 120 per person for a staffed buffet, before 5% VAT. Birthdays, weddings and private parties, with chefs and setup quoted."
   },
   "/wedding-catering-menu-planning-dubai": {
     "title": "Wedding Menu Planning Dubai | Tastings | myCHEF",
@@ -72,8 +72,8 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
     "title": "Wedding Catering Checklist Dubai | myCHEF"
   },
   "/new-year-catering-dubai": {
-    "title": "New Year Catering Dubai | NYE Dinners & Party Menus | myCHEF",
-    "description": "New Year catering in Dubai for villa dinners, private parties and yacht celebrations. Plan canapés, dinner and service around your New Year’s Eve schedule."
+    "title": "New Year Catering Dubai | From AED 90 | myCHEF",
+    "description": "New Year catering Dubai from AED 90 per person drop-off and AED 700 plated, before 5% VAT. New Year's Eve can add a 50% peak surcharge, confirmed in the quote."
   },
   "/italian-catering-dubai": {
     "title": "Italian Catering Dubai | Pasta & Antipasti | myCHEF",
@@ -236,12 +236,12 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
     "description": "myCHEF membership locks a household rate for 12 months. The chef is still quoted separately. Silver, Gold and Platinum sit on the founding offer page."
   },
   "/corporate": {
-    "title": "Corporate Catering Dubai | Menus for Work & Events | myCHEF",
-    "description": "Corporate catering in Dubai for office lunches, meetings and company events. Compare menus, service and itemised quotes. Drop-off from AED 90pp before VAT."
+    "title": "Corporate Catering Dubai | From AED 90 | myCHEF",
+    "description": "Corporate catering Dubai from AED 90 per person for drop-off, before 5% VAT. Office lunches, boardrooms and company events, with staffing itemised in the quote."
   },
   "/full-time-private-chef-dubai": {
-    "title": "Full Time Private Chef Dubai | Live-In & Live-Out | myCHEF",
-    "description": "Hire a full-time private chef for your Dubai household. Compare live-in and live-out plans, chef matching and a Learning Month. From AED 15,000/month."
+    "title": "Full Time Private Chef Dubai | Managed Household | myCHEF",
+    "description": "Full time private chef Dubai on Managed Household from AED 15,000/month, before VAT. Personal matching, a Learning Month and one myCHEF contact. Premium is separate."
   },
   "/catering-packages-dubai": {
     "title": "Catering Packages Dubai | Prices & Menus | myCHEF",
@@ -347,8 +347,8 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
     "description": "Understand your private chef plan in Dubai: scheduling, payments, changes, absences, kitchen access and the responsibilities agreed before service."
   },
   "/private-chef-dubai": {
-    "title": "Private Chef Dubai | Chef Visits & Household Plans | myCHEF",
-    "description": "Hire a private chef in Dubai for a cooking visit, weekly meal prep or a household plan. Compare schedules, menus and what is included before you book."
+    "title": "Private Chef Dubai | From AED 1,350 | myCHEF",
+    "description": "Private chef Dubai from AED 1,350 a visit, or AED 900 with 4+ prepaid visits a month. Before 5% VAT. Compare a chef at home, weekly prep and a household plan."
   },
   "/private-chef-dubai/pricing": {
     "title": "Private Chef Dubai Price | Visit & Member Rates | myCHEF",
@@ -371,8 +371,8 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
     "description": "Part time private chef in Dubai from AED 900 member rate with 4+ prepaid visits per month. Single visits also welcome. Compare cooking options and prices."
   },
   "/catering-dubai": {
-    "description": "Catering in Dubai for home parties, offices and events. Choose delivery, buffets, canapés or a chef and service team. Compare menus and request a clear quote.",
-    "title": "Catering Dubai | Menus for Homes, Offices & Events | myCHEF"
+    "description": "Catering Dubai from AED 90 per person for drop-off and AED 120 for a staffed buffet, before 5% VAT. Homes, offices and private parties, with waiters only when needed.",
+    "title": "Catering Dubai | Drop-Off From AED 90 | myCHEF"
   },
   "/wedding-catering-dubai": {
     "description": "Wedding catering in Dubai for villa, garden and venue receptions. Plan plated menus, buffets, canapés and tastings, with service and equipment clearly quoted.",

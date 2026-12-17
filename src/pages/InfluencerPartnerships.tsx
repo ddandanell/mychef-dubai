@@ -1,7 +1,7 @@
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /influencer-partnerships
 //     primary:     "food influencer partnerships dubai"
-//     subkeywords: "food influencer collaboration dubai" · "food blogger collaboration dubai" · "independent food company dubai" · "cat food price in dubai" · "dubai food price list" · "veg food in dubai price" · "baby shower food catering near me" · "catering food cost calculator" · "how to calculate food cost for catering" · "checklist for food preparation" · "dubai food for lunch" · "food prep dubai"
+//     subkeywords: "food influencer collaboration dubai" · "food blogger collaboration dubai" · "independent food company dubai" · "dubai food price list" · "veg food in dubai price" · "baby shower food catering near me" · "catering food cost calculator" · "how to calculate food cost for catering" · "checklist for food preparation" · "dubai food for lunch" · "food prep dubai"
 //   Rule: primary in title, H1, first 100 words and one H2. Subkeywords inside sentences only. Never target another page's primary.
 // END KEYWORD LOCK
 import { useRef } from 'react'

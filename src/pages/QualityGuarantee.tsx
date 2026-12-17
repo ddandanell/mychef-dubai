@@ -104,7 +104,7 @@ const faqs = [
 
 const relatedServices = [
   {
-    title: 'Booking Protection',
+    title: 'If plans change',
     description: 'Backup chefs, liability cover, deposits, cancellation terms, and complaint handling.',
     image: '/images/private-chef-2026/craft-1200.webp',
     link: '/booking-protection-insurance',

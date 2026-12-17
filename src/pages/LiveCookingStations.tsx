@@ -97,7 +97,7 @@ const stationFormats = [
 ]
 
 const includedItems = [
-  { title: 'Chefs at the counter', description: 'Independent licensed partners cook at the station for the window in the quote.' },
+  { title: 'Chefs at the counter', description: 'Licensed culinary partner chefs cook at the station for the window in the quote.' },
   { title: 'Finished to order', description: 'Guests choose components. The plate is cooked when they are in front of it.' },
   { title: 'Station mix', description: 'Carving, pasta, grill, shawarma, oyster or dessert: named on the proposal, not guessed on the night.' },
   { title: 'Power, fuel and ventilation', description: 'What the venue will allow is checked before we promise an open flame.' },
@@ -387,7 +387,7 @@ export default function LiveCookingStations() {
             Choose stations that complement the occasion, from carved shawarma and freshly finished pasta to a dessert cart. The team assesses the menu, equipment and service space so the stations work together and guests can move comfortably between them.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Independent licensed partners cook. Power, fuel and ventilation are checked before we promise flame. See <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering in Dubai</Link> when you want a buffet or plated service instead.
+            Licensed culinary partner chefs cook. Power, fuel and ventilation are checked before we promise flame. See <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering in Dubai</Link> when you want a buffet or plated service instead.
           </p>
         </div>
       </section>

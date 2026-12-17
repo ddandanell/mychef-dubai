@@ -8,7 +8,7 @@ interface TrustSignalStripProps {
 const signals = [
   {
     icon: Shield,
-    label: 'Booking Protection',
+    label: 'Written booking terms',
   },
   {
     icon: CheckCircle,

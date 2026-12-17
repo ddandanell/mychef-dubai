@@ -96,7 +96,7 @@ export const TRUST_PROGRAM_CARDS: HubCard[] = [
     description: 'Vetted chefs, backup cover, written briefings and how a booking is resolved fairly if it falls short.',
   },
   {
-    title: 'Booking Protection',
+    title: 'If plans change',
     href: '/booking-protection-insurance',
     description: 'How a booking is protected: backup chefs, liability insurance, cancellation terms, deposits and complaint handling.',
   },
@@ -164,7 +164,7 @@ export const PARTNER_CARDS: HubCard[] = [
 export const trustAndProgramsSeo = {
   title: 'Trust & Programs | Standards, Protection and Membership | myCHEF',
   description:
-    'How myCHEF works behind the booking: chef certification, quality guarantee, booking protection, membership, loyalty and referral programmes, and how to join us.',
+    'How myCHEF works behind the booking: chef certification, quality guarantee, written booking terms, membership, loyalty and referral programmes, and how to join us.',
   h1: 'Trust and Programs',
   canonical: '/trust-and-programs',
 } as const

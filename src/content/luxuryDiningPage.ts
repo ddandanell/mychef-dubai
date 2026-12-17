@@ -10,7 +10,7 @@
  * "unforgettable culinary journey" register; every claim either verifiable or absent.
  */
 
-import { EXPERIENCES_PATHS, CROSS_CATEGORY_PATHS } from './experiencesCluster'
+import { EXPERIENCES_PATHS, CROSS_CATEGORY_PATHS, EXPERIENCES_INQUIRY_HREF } from './experiencesCluster'
 
 export interface ProseSection {
   id: string
@@ -25,7 +25,7 @@ export const hero = {
   eyebrow: 'Dining Experiences',
   h1: 'Private dining experience Dubai, designed around the moment',
   subtitle:
-    "Private dining at your home, villa or another agreed setting in Dubai — not a restaurant room reservation. Plan a one-off dinner for two, a tasting menu or a cooking class with a chef, menu and service shaped around your occasion.",
+    "Private dining at your home, villa or another agreed setting in Dubai — not a restaurant room reservation. Date Night is AED 2,400 for two. A full experience for 6–10 guests is AED 5,500. Signature menus run from AED 600 to AED 1,950 per person, before 5% VAT.",
   primaryCta: 'See the experiences',
   secondaryCta: 'Plan something custom',
   utility: 'Dubai-wide · Private homes · Villas · Selected venues · Special locations',
@@ -37,7 +37,7 @@ export const whatItIs: ProseSection = {
   h2: 'What a private dining experience Dubai actually is',
   paragraphs: [
     "Private dining gives you the freedom to choose the setting, pace and style of your meal. We begin with the occasion and the people joining you, then develop a menu and service plan that feel right for the evening.",
-    "Host at home, in a villa, on a chartered yacht or at an agreed private venue. Choose discreet table service, a chef who introduces each course, or a hands-on session cooking together. Venue access and facilities are confirmed during planning.",
+    "Host at home, in a villa, on a yacht you have already booked, or at an agreed private venue. myCHEF cooks the meal and does not supply the boat. Choose discreet table service, a chef who introduces each course, or a hands-on session cooking together. Venue access and facilities are confirmed during planning.",
     "Every experience is tailored to your preferences, with the menu, service and practical details agreed before you book.",
   ],
 }
@@ -74,8 +74,8 @@ export const experienceFinder = [
     id: 'gift',
     title: 'We book the evening in their name',
     text: "Give someone a private dining experience in their name, with the menu chosen together. This is an arranged booking rather than a stored-value gift card.",
-    href: EXPERIENCES_PATHS.giftCards,
-    cta: 'How gifting actually works',
+    href: EXPERIENCES_INQUIRY_HREF,
+    cta: 'Plan the evening',
     image: '/images/gift-cards-hero.webp',
     alt: 'Guests enjoying a chef-led dinner together at home. Experience concept shown.',
   },
@@ -226,7 +226,7 @@ export const prose: ProseSection[] = [
       'myCHEF does not issue stored-value gift cards. There is no voucher, no 12-month balance, no SKU to buy and forward.',
       'What we can do is take the booking in their name, hold a date range, and let them choose the menu. That is the whole product until we actually issue stored value.',
     ],
-    link: { href: EXPERIENCES_PATHS.giftCards, label: 'How gifting actually works' },
+    link: { href: EXPERIENCES_INQUIRY_HREF, label: 'Plan the evening' },
   },
   {
     id: 'vip-club',
@@ -285,10 +285,10 @@ export const otherCategories = [
 /** Section 23 — final directory. */
 export const finalDirectory = [
   { title: 'Romantic Dinner', text: 'For two, proposals and anniversaries', href: EXPERIENCES_PATHS.romantic },
-  { title: 'Tasting Menu', text: 'Multi-course private dining', href: EXPERIENCES_PATHS.tasting },
+  { title: 'Tasting Menu', text: 'Multi-course private dining', href: EXPERIENCES_PATHS.menusPrices },
   { title: 'Cooking Class', text: 'Learn with your chef', href: EXPERIENCES_PATHS.cookingClasses },
   { title: 'Desert Dining', text: 'Take dinner somewhere different', href: EXPERIENCES_PATHS.desert },
-  { title: 'Book an evening in their name', text: 'We hold the date. They choose the menu.', href: EXPERIENCES_PATHS.giftCards },
+  { title: 'Book an evening in their name', text: 'We hold the date. They choose the menu.', href: EXPERIENCES_INQUIRY_HREF },
   { title: 'Something Custom', text: 'Build it with us', href: '#custom' },
 ] as const
 

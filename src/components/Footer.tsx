@@ -18,7 +18,7 @@ const serviceLinks = [
   { label: 'Corporate Events', href: '/corporate-event-catering-dubai' },
   { label: 'Institutional Catering', href: '/institutional-catering-dubai' },
   { label: 'Birthdays & Celebrations', href: '/birthday-catering-dubai' },
-  { label: 'Private Events', href: '/private-party-catering-dubai' },
+  { label: 'Areas we serve', href: '/locations' },
   { label: 'Villa Dining', href: '/villas-private-residences' },
   { label: 'Yacht Catering', href: '/yachts' },
   { label: 'Food Only & Drop-Off', href: '/drop-off-catering-dubai' },
@@ -28,7 +28,6 @@ const serviceLinks = [
   { label: 'Private Cooking Classes', href: '/private-cooking-classes-dubai' },
   { label: 'Desert Dining', href: '/desert-dining-dubai' },
   { label: 'Halal Private Dining', href: '/halal-private-dining-dubai' },
-  { label: 'Book an evening in their name', href: '/gift-cards' },
   { label: 'World Cuisines', href: '/cuisines-dubai' },
 ]
 
@@ -216,7 +215,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link to="/booking-protection-insurance" className="font-inter text-body-sm text-gray-400 hover:text-gold transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-black rounded-sm">
-                  Booking Protection
+                  If plans change
                 </Link>
               </li>
               <li>

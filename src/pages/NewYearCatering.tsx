@@ -312,10 +312,10 @@ export default function NewYearCatering() {
             New Year Catering Dubai
           </h1>
           <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 nye-hero-sub">
-            New Year catering in Dubai, from villa dinners to yacht celebrations and rooftop receptions. Plan canapés, live stations, dinner and an agreed midnight drinks service around the countdown.
+            New Year catering in Dubai, from villa dinners to a yacht you have already booked and rooftop receptions. Drop-off food starts from AED 90 per person and chef-led plated dining from AED 700 per person, before 5% VAT. New Year's Eve can carry a 50% peak surcharge, confirmed in the quotation.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 nye-hero-cta">Get a New Year Quote</Link>
+            <Link to="/inquiry?from=/new-year-catering-dubai" className="btn-primary opacity-0 translate-y-4 nye-hero-cta">Get a New Year Quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -583,7 +583,7 @@ export default function NewYearCatering() {
             Tell us the venue, guest count and how you want midnight to run. We will send a menu and service plan, including the toast and the clear-down.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Get a New Year Quote</Link>
+            <Link to="/inquiry?from=/new-year-catering-dubai" className="btn-primary">Get a New Year Quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

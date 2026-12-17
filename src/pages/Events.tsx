@@ -22,7 +22,7 @@ import {
   CTAGroup,
 } from '../components/system'
 import { useWhatsAppMessage } from '@/context/WhatsAppMessageContext'
-import { CATERING_INQUIRY_HREF, CATERING_PATHS } from '@/content/cateringCluster'
+import { CATERING_PATHS } from '@/content/cateringCluster'
 import {
   EVENTS_KEYWORD_LOCK,
   EVENTS_ROOT,
@@ -113,7 +113,7 @@ export default function Events() {
         imageWidth={eventsHero.width}
         imageHeight={eventsHero.height}
         align="left"
-        cta={{ label: 'Get an itemised event-catering quote', href: CATERING_INQUIRY_HREF }}
+        cta={{ label: 'Get an itemised event-catering quote', href: '/inquiry?from=/events' }}
         secondaryCta={{ label: 'Chat on WhatsApp', href: EVENTS_WHATSAPP_LINK, external: true }}
         breadcrumb={[{ label: 'Home', href: '/' }, { label: 'Events' }]}
         minHeight="full"
@@ -303,7 +303,7 @@ export default function Events() {
               Compare catering formats <ArrowRight size={14} aria-hidden />
             </Link>
             <Link
-              to={CATERING_INQUIRY_HREF}
+              to="/inquiry?from=/events"
               data-track="price_table"
               className="inline-flex items-center gap-2 font-inter text-caption uppercase tracking-[0.12em] text-gold hover:text-gold-light"
             >
@@ -487,7 +487,7 @@ export default function Events() {
             Event buffets start from AED 120 per person. You do not need to build the event before contacting us. We typically reply within 15 minutes during business hours.
           </p>
           <CTAGroup>
-            <Link to={CATERING_INQUIRY_HREF} className="btn-primary">
+            <Link to="/inquiry?from=/events" className="btn-primary">
               Get an itemised event-catering quote
             </Link>
             <a

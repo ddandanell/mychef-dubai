@@ -56,7 +56,7 @@ export default function Layout({ children }: LayoutProps) {
         <main key={pathname} className="relative flex min-h-[calc(100dvh-4rem)] flex-1 flex-col overflow-x-clip">
           {pathname !== '/gallery' && !isChefDesignPage(pathname) && !isCateringDesignPage(pathname) && <SiloTrail />}
           <div className="contents" data-mychef-route-content={pathname}>{children}</div>
-          {pathname !== '/' && <ClientReviews key={pathname} />}
+          {pathname !== '/' && pathname !== '/yachts' && <ClientReviews key={pathname} />}
           {pathname !== '/gallery' && <MenuCatalogueLinks key={pathname} />}
           {pathname !== '/gallery' && <SupportServiceLink />}
           {!hasOwnPlanningLinks && <BlogPlanningLinks />}

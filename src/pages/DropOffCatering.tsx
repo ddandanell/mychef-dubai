@@ -72,7 +72,7 @@ const includedItems = [
   },
   {
     title: 'Cooking in a licensed kitchen',
-    body: 'Independent licensed culinary partners cook to Dubai Municipality food-safety practice. myCHEF coordinates the brief, the packing and the delivery window.',
+    body: 'Licensed culinary partner chefs cook to Dubai Municipality food-safety practice. myCHEF coordinates the brief, the packing and the delivery window.',
   },
   {
     title: 'Labelling',

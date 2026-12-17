@@ -1,7 +1,7 @@
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /uae-national-day-catering-dubai
 //     primary:     "uae national day catering dubai"
-//     subkeywords: "uae national day catering dubai price" · "uae national day catering cost per person dubai" · "best uae national day catering dubai" · "uae national day catering packages dubai" · "uae national day catering menu dubai" · "national day catering dubai" · "new years day catering" · "mothers day brunch dubai catering" · "new years day brunch dubai" · "mothers day lunch at home dubai" · "valentines day dinner at home dubai" · "valentines day special dinner"
+//     subkeywords: "uae national day catering dubai price" · "uae national day catering cost per person dubai" · "best uae national day catering dubai" · "uae national day catering packages dubai" · "uae national day catering menu dubai" · "national day catering dubai" · "mothers day brunch dubai catering" · "new years day brunch dubai" · "mothers day lunch at home dubai" · "valentines day dinner at home dubai" · "valentines day special dinner"
 //   Rule: primary in title, H1, first 100 words and one H2. Subkeywords inside sentences only. Never target another page's primary.
 // END KEYWORD LOCK
 import { Link } from 'react-router'

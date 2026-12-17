@@ -25,7 +25,7 @@ export const birthdayHero = {
 
 export const birthdayHeroCopy = {
   eyebrow: 'Villa and home parties',
-  title: 'Private Birthday Catering in Dubai',
+  title: 'Birthday Catering Dubai',
   subtitle:
     "Thoughtful birthday catering for your home or villa, with menus, service and clear-down planned around your guests.",
   pageLine:

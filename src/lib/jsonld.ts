@@ -43,6 +43,7 @@ const FAQ_JSONLD_PATHS = new Set([
   '/events',
   '/wedding-catering-dubai',
   '/about',
+  '/catering-packages-dubai',
 ])
 
 function typeList(node: Record<string, unknown>): string[] {

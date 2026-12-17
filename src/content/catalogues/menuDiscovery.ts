@@ -41,9 +41,9 @@ const bothPages = new Set([
   '/', '/menus', '/catering-dubai', '/catering-packages-dubai', '/catering-cost-calculator-dubai',
   '/dubai-catering-prices-guide', '/dubai-event-catering-price-guide-2026', '/cuisines-dubai',
   '/events', '/yachts', '/villas-private-residences', '/villa-catering-ideas-dubai',
-  '/private-party-catering-dubai', '/birthday-catering-dubai', '/birthday-catering-package-dubai',
-  '/engagement-catering-dubai', '/family-feast-package-dubai', '/buffet-vs-plated-dubai',
-  '/italian-catering-dubai', '/mediterranean-catering-dubai', '/asian-catering-dubai',
+  '/private-party-catering-dubai', '/birthday-catering-dubai',
+  '/engagement-catering-dubai', '/buffet-vs-plated-dubai',
+  '/italian-catering-dubai', '/mediterranean-catering-dubai',
   '/blog/topic/menus-dietary',
 ])
 const dinnerPages = new Set(['/private-chef-dubai', '/private-chef-dubai/pricing'])

@@ -364,18 +364,6 @@ export const cuisinesLine = [
 /** Residual objections. Cost figures already published on this URL — not new claims. */
 export const cateringFaqs = [
   {
-    q: 'Do I need to know the format before I contact you?',
-    a: 'No. Date, location, guest count and what you are organising is enough to begin. We start with the event and build the catering around it: food only, food plus service, or optional extra coordination if you ask for it.',
-  },
-  {
-    q: 'Can you do food only, without staff or setup?',
-    a: 'Yes. If your venue, household or team already has everything else covered, we can prepare the food and deliver it. See [drop-off catering](/drop-off-catering-dubai).',
-  },
-  {
-    q: 'How is myCHEF different from a traditional catering company?',
-    a: 'Many Dubai caterers present a package of menus, buffets and staff. myCHEF starts with the event you are actually planning. You add only the layers that make it work: food, kitchen, service, then table hire or extra suppliers if you choose them. Licensed culinary partners employ the cooks and do the cooking; we take the brief, match the event, score the work and carry the booking. You do not have to buy a complete event package, or a planner, to get the food right.',
-  },
-  {
     q: 'What is the minimum number of guests?',
     a: "Drop-off catering starts from 10 guests, and a standard event buffet from 20. For a smaller seated occasion, we can arrange chef-led private dining in your kitchen. Regular cooking for your household is available through our [private chef plans](/private-chef-dubai).",
   },
@@ -400,35 +388,11 @@ export const cateringFaqs = [
     a: "For events under 50 guests, aim to enquire at least a week ahead; larger events typically need 2–4 weeks. Allow more time in peak season and around holidays. We typically reply within 15 minutes between 9am and 9pm Dubai time. Short-notice availability is confirmed individually.",
   },
   {
-    q: 'Do you cater small parties of 10 to 20 guests at home?',
-    a: "Yes. We plan birthdays, family lunches and private dinners for groups of 10 to 20, with the menu and service matched to your home. For a seated dinner, a chef can prepare the meal in your kitchen; buffets and passed canapés offer a more informal format. Planning a birthday specifically? We build those on [birthday catering in Dubai](/birthday-catering-dubai).",
-  },
-  {
-    q: 'Do you provide grazing tables, live stations, gala dinners and waiters?',
-    a: 'All four, as layers on the same booking. [Grazing tables](/grazing-table-dubai) and [live cooking stations](/live-cooking-stations-dubai) suit standing events; a gala dinner is plated with a full service team; waiters, hosts and bartenders are added by guest count. Tell us the format and we size the team. You never pay for staff the format does not need.',
-  },
-  {
-    q: 'How do I compare catering companies in Dubai?',
-    a: "Compare the published menus, minimum orders, service inclusions and notice periods before requesting like-for-like proposals. Our [Dubai catering comparison](/best-catering-companies-dubai) brings these points together and explains the differences between formats.",
-  },
-  {
     q: 'What is the cancellation window?',
     a: `${CANCELLATION_FAQ_ANSWER} Recurring household chef plans follow their own written service agreement.`,
   },
   {
-    q: 'What happens if the party runs late?',
-    a: "Additional time is charged at the applicable hourly rate plus 50%, agreed before the team stays beyond the booked hours. Your proposal and booking terms set out how overtime is handled.",
-  },
-  {
-    q: 'Is there a tasting?',
-    a: "Tastings can be arranged for weddings and larger events before the menu is confirmed. Any tasting fee appears separately in the proposal. For smaller bookings, we can discuss whether a tasting would be useful for your menu.",
-  },
-  {
     q: 'Who is on the invoice, and when is the deposit due?',
     a: 'myCHEF invoices you, and myCHEF pays the partner house that employs the cooks and the service team. No guest, host or venue pays a chef directly. A 50% deposit holds the date and the team; the balance is due as agreed in writing before the event, with 5% VAT shown on its own line throughout.',
-  },
-  {
-    q: 'I already have a planner, florist or rental company. Can you still help?',
-    a: "Yes. We coordinate the catering with your existing planner and suppliers, agreeing access, setup and service timings so everyone understands their responsibilities.",
   },
 ] as const
