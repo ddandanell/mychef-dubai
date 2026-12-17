@@ -78,6 +78,14 @@ const schema = {
         { '@type': 'ListItem', position: 2, name: 'Events', item: 'https://www.mychef.ae/events' },
       ],
     },
+    {
+      '@type': 'FAQPage',
+      mainEntity: eventFaqs.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: { '@type': 'Answer', text: item.a },
+      })),
+    },
   ],
 }
 

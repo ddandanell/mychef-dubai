@@ -326,30 +326,6 @@ export const experienceFaqs = [
     a: 'Yes, and it is one of the most common bookings. The menu, pacing and setup are planned around the two of you and the occasion behind the evening.',
   },
   {
-    q: 'Can you help with proposals?',
-    a: 'Yes. Proposals are planned backwards from the moment itself, including timing, the setup your partner walks into, and who needs to know what beforehand.',
-  },
-  {
-    q: 'Can I book a tasting menu at home?',
-    a: 'Yes. A multi-course tasting menu is designed for your table and served in a planned progression, at home or in another private setting.',
-  },
-  {
-    q: 'Do you offer private cooking classes?',
-    a: 'Yes. Hands-on private sessions where your group cooks alongside a professional chef, rather than watching a demonstration.',
-  },
-  {
-    q: 'Can children join a cooking class?',
-    a: 'Family sessions are possible and are planned differently from an adult class: simpler dishes, more supervision and realistic timing. Tell us the ages when you enquire so the session is designed properly.',
-  },
-  {
-    q: 'Can you arrange a private dinner in the desert?',
-    a: 'Yes. Desert dining needs earlier planning than a dinner at home because food, equipment, lighting and service all have to travel and function without a kitchen on site.',
-  },
-  {
-    q: 'Can you cater on a yacht?',
-    a: 'Yes. A small chef-led yacht dinner is a dining experience; larger yacht parties and full-day yacht catering are handled as catering, with different logistics.',
-  },
-  {
     q: 'Do you provide halal private dining?',
     a: 'Yes. Where halal is required it shapes sourcing, menu planning and kitchen handling, and it is agreed before the menu is written.',
   },
@@ -358,48 +334,8 @@ export const experienceFaqs = [
     a: 'Yes. Allergies are built into the menu design rather than substituted around at the end. Tell us which guest each requirement applies to, because that changes how the menu is planned.',
   },
   {
-    q: 'Can I choose the cuisine?',
-    a: 'Yes. Cuisine is a starting point for the menu conversation. What is genuinely available on a given date depends on which chefs are free and what they cook well, and we would rather tell you that than promise everything.',
-  },
-  {
-    q: 'Can we speak with the chef beforehand?',
-    a: 'You see the chef’s verified profile and approve them before anything is confirmed. Where an experience depends on detailed menu discussion, that conversation is arranged as part of planning.',
-  },
-  {
-    q: 'Can you provide waiters?',
-    a: 'Yes, as a layer you can add. Serving staff are sized to the guest count and service style, and are only included when the plan says so.',
-  },
-  {
-    q: 'Can you arrange flowers and table styling?',
-    a: 'Yes. Tableware, linen, candles, flowers and styling are optional layers. An experience does not need them to be complete.',
-  },
-  {
-    q: 'Can you arrange photography?',
-    a: 'Yes, where it is wanted. It is most often requested for proposals and milestone occasions.',
-  },
-  {
-    q: 'Is alcohol included?',
-    a: 'Alcohol is licence dependent. Soft drinks, mocktails, juices, tea and coffee can be planned through myCHEF. Wine and spirit service is coordinated with the venue or a licensed partner rather than supplied by us directly.',
-  },
-  {
-    q: 'How many guests can a private dining experience accommodate?',
-    a: 'It depends on the format. Tasting menus and romantic dinners are built for small groups, cooking classes are limited by kitchen space and how many people one chef can teach well, and desert and yacht dining are limited by the site or the vessel. Tell us your number and we will tell you which formats work.',
-  },
-  {
-    q: 'Do you have gift cards?',
-    a: 'Not as stored value. We can book the evening in their name and hold a date; they still choose the menu. There is no voucher to buy until we actually issue one.',
-  },
-  {
-    q: 'Do you offer Valentine’s Day experiences?',
-    a: 'Yes, and Valentine’s Day books out earlier than almost any other date in the year, so it is worth planning well ahead.',
-  },
-  {
-    q: 'Can you create something that is not listed on this page?',
-    a: 'Yes. Tell us what you are imagining, how many people, where and when. We will tell you what is realistic, including when something would work better a different way.',
-  },
-  {
     q: 'Who actually cooks the food?',
-    a: 'Culinary work is performed by independent, licensed culinary partners working to Dubai Municipality food-safety standards. myCHEF designs and coordinates the experience and matches you with the right chef for it.',
+    a: 'Culinary work is performed by licensed culinary partner chefs working to Dubai Municipality food-safety standards. myCHEF designs and coordinates the experience and matches you with the right chef for it.',
   },
 ] as const
 

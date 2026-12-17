@@ -20,8 +20,8 @@ const URL = 'https://www.mychef.ae' + PATH
 const IMAGE_PATH = '/images/christmas-2026'
 const HERO = '3561'
 const WHATSAPP = 'https://wa.me/971551744849'
-const EMAIL = 'mailto:info@mychef.ae'
-const CALL = 'tel:+971526559062'
+const CALL = 'tel:+971551744849'
+const INQUIRY = '/inquiry?from=/christmas-catering-dubai'
 const PHOTO_SIZES = '(min-width: 1080px) 498px, (min-width: 768px) 46vw, calc(100vw - 40px)'
 const GALLERY_SIZES = '(min-width: 1080px) 330px, (min-width: 768px) 30vw, calc(50vw - 26px)'
 const number = new Intl.NumberFormat('en-AE')
@@ -73,7 +73,7 @@ function ChristmasPhoto({ id, sizes = PHOTO_SIZES, eager = false }: {
     <picture className="christmas-picture">
       <source type="image/webp" srcSet={variants.map(w => `${IMAGE_PATH}/${id}-${w}.webp ${w}w`).join(', ')} sizes={sizes} />
       <img
-        src={`${IMAGE_PATH}/${id}.jpg`}
+        src={`${IMAGE_PATH}/${id}-${variants[variants.length - 1]}.webp`}
         alt={alt}
         width={width}
         height={height}
@@ -88,9 +88,9 @@ function ChristmasPhoto({ id, sizes = PHOTO_SIZES, eager = false }: {
 function ContactButtons({ topic, placement, dark = false }: { topic: string; placement: string; dark?: boolean }) {
   return (
     <div className={`christmas-actions${dark ? ' christmas-actions-dark' : ''}`}>
-      <a href={EMAIL} data-exact-contact data-cta-location={placement} className="christmas-button">
-        <Mail size={19} aria-hidden /> Email myCHEF <span className="sr-only"> about {topic}</span>
-      </a>
+      <Link to={INQUIRY} data-cta-location={placement} className="christmas-button">
+        <Mail size={19} aria-hidden /> Request a quote <span className="sr-only"> about {topic}</span>
+      </Link>
       <a href={WHATSAPP} data-exact-contact data-cta-location={placement} className="christmas-button christmas-button-outline">
         <MessageCircle size={19} aria-hidden /> WhatsApp myCHEF <span className="sr-only"> about {topic}</span>
       </a>
@@ -189,7 +189,7 @@ export default function ChristmasCatering() {
   return (
     <article className="christmas-page">
       <SEO
-        title="Christmas Catering Dubai | Christmas Dinner & Turkey | myCHEF"
+        title="Christmas Catering Dubai | Dinner & Turkey | myCHEF"
         description="Compare four Christmas menus in Dubai, book a staffed buffet, request a private-chef quote or order roast turkey delivery. See prices, minimums and extras."
         canonicalPath={PATH}
         ogImage={`${IMAGE_PATH}/${HERO}-960.webp`}
@@ -247,7 +247,7 @@ export default function ChristmasCatering() {
         <div className="christmas-container christmas-narrow">
           <h2>Private chef for Christmas dinner</h2>
           <p>Choose Classic, Deluxe, Premium or Traditional as the starting menu for your private-chef Christmas dinner. We’ll confirm availability and prepare a custom quotation for the chef, assistant, waiters, hours, equipment, setup and ingredients your location and service require.</p>
-          <a className="christmas-text-link christmas-phone" href={CALL} data-cta-location="christmas_private_chef"><Phone size={19} aria-hidden /> Call myCHEF on +971 52 655 9062 for a custom quotation</a>
+          <a className="christmas-text-link christmas-phone" href={CALL} data-cta-location="christmas_private_chef"><Phone size={19} aria-hidden /> Call myCHEF on +971 55 174 4849 for a custom quotation</a>
           <ContactButtons topic="a private-chef Christmas quotation" placement="christmas_private_chef" dark />
         </div>
       </section>
@@ -291,18 +291,19 @@ export default function ChristmasCatering() {
           <div className="christmas-terms">
             <h3>Event and guest count</h3>
             <p>We cater events in Dubai. The event schedule is up to four hours. Please consume food within three hours of display. Last-minute extensions are subject to agreement at AED 340 per server per hour.</p>
-            <p>Classic, Deluxe and Premium have a 15-guest minimum charge. Traditional Christmas has a 10-guest minimum. Confirm your final guest count two days before the event. A decrease in guests can change the price tier. myCHEF reserves the right to increase prices at its discretion.</p>
-            <p>You can request additions, removals or substitutions. Higher-cost substitutions and additions beyond the menu structure affect the price.</p>
+            <p>Classic, Deluxe and Premium have a 15-guest minimum charge. Traditional Christmas has a 10-guest minimum. Confirm your final guest count in writing. A decrease in guests can change the price tier. The price on your quotation is the price you accept when you pay the deposit.</p>
+            <p>You can request additions, removals or substitutions. Higher-cost substitutions and additions beyond the menu structure affect the price and are confirmed before you pay.</p>
             <h3>Confirmation and payment</h3>
-            <p>Please send a signed and stamped copy of each proposal page or confirm by email, together with an LPO or proof of full payment. We confirm catering once full payment is received. If payment is outstanding before the event date, catering is cancelled without further obligation or liability on our part.</p>
-            <p>Payment links carry no additional charge. Credit card machine payments carry a 2.5% charge. Contact myCHEF for bank transfer or account-payee cheque instructions. Quotes are valid for one month from receipt.</p>
+            <p>A 50% deposit confirms the booking and is acceptance of the quotation and the booking terms. The remaining 50% is due seven days before the event. A booking made inside seven days is payable in full on confirmation. Payment is by bank transfer or a secure card link. There is no card surcharge.</p>
+            <p>The full wording is on the <Link to="/private-client-booking-terms">private client booking terms</Link>. Send the brief through the <Link to={INQUIRY}>quote form</Link> and we will reply with a written proposal.</p>
             <h3>Cancellation</h3>
             <ul>
-              <li>From signing through two days before the event · 50% of the cancelled booking value</li>
-              <li>One day before the event · 75% of the cancelled booking value</li>
-              <li>Same day or no-show · 100% of the cancelled booking value</li>
+              <li>15 days or more before the event · the deposit is refunded less committed costs; we may retain 5% of the booking value for administration</li>
+              <li>8 to 14 days before · half the deposit is refunded, less committed costs</li>
+              <li>48 hours to 7 days before · the deposit is retained in full, together with committed costs</li>
+              <li>Less than 48 hours · up to 100% of the booking value may be payable</li>
             </ul>
-            <p>If you cancel one day before the event because of a documented COVID-19 case, 50% of the booking value paid in advance can be applied to a postponed event. Same-day cancellation requires payment of 100% of the agreed charges.</p>
+            <p>Cancel in writing to info@mychef.ae or the WhatsApp thread used for the booking. Days are calendar dates in Dubai time.</p>
           </div>
         </div>
       </section>

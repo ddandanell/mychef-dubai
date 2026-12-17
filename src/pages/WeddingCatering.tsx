@@ -82,6 +82,14 @@ const schema = {
         { '@type': 'ListItem', position: 3, name: 'Wedding catering', item: `https://www.mychef.ae${WEDDING_PATH}` },
       ],
     },
+    {
+      '@type': 'FAQPage',
+      mainEntity: weddingFaqs.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: { '@type': 'Answer', text: item.a },
+      })),
+    },
   ],
 }
 

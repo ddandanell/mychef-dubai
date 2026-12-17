@@ -249,7 +249,7 @@ export const proofItems = [
   {
     title: 'Food safety and who cooks',
     claim: 'Food safety and licensed-partner operating standards.',
-    body: 'Culinary preparation is performed by independent, licensed culinary partners working to Dubai Municipality food-safety standards. myCHEF designs and coordinates the event catering. The client engages those professionals.',
+    body: 'Culinary preparation is performed by licensed culinary partner chefs working to Dubai Municipality food-safety standards. myCHEF designs and coordinates the event catering. The client engages those professionals.',
     href: '/how-it-works',
     linkLabel: 'How booking works',
   },

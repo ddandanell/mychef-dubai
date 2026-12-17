@@ -92,7 +92,7 @@
     {
       "id": "ant-italian-classic-3",
       "name": "Italian Classic — 3 Course",
-      "chef": "Chef Antonino",
+      "chef": "myCHEF chef",
       "cuisine": "Italian",
       "coursesCount": 3,
       "courses": [
@@ -117,7 +117,7 @@
     {
       "id": "ant-italian-feast-4",
       "name": "Italian Feast — 4 Course",
-      "chef": "Chef Antonino",
+      "chef": "myCHEF chef",
       "cuisine": "Italian",
       "coursesCount": 4,
       "courses": [
@@ -146,7 +146,7 @@
     {
       "id": "ant-sea-front-5",
       "name": "Sea Front Side — 5 Course",
-      "chef": "Chef Antonino",
+      "chef": "myCHEF chef",
       "cuisine": "Italian — Seafood",
       "coursesCount": 5,
       "courses": [
@@ -177,7 +177,7 @@
     {
       "id": "ant-spring-sea",
       "name": "Spring from the Sea — 4 Course",
-      "chef": "Chef Antonino",
+      "chef": "myCHEF chef",
       "cuisine": "Italian — Seafood",
       "coursesCount": 4,
       "courses": [
@@ -204,7 +204,7 @@
     {
       "id": "ant-wild-heart",
       "name": "Wild from the Heart — 4 Course",
-      "chef": "Chef Antonino",
+      "chef": "myCHEF chef",
       "cuisine": "Italian — Game & Spring",
       "coursesCount": 4,
       "courses": [
@@ -231,7 +231,7 @@
     {
       "id": "ant-truffle-5",
       "name": "Truffle Lovers — 5 Course",
-      "chef": "Chef Antonino",
+      "chef": "myCHEF chef",
       "cuisine": "Italian — Truffle",
       "coursesCount": 5,
       "courses": [
@@ -265,7 +265,7 @@
     {
       "id": "ant-meat-fish-7",
       "name": "Meat & Fish Journey — 7 Course",
-      "chef": "Chef Antonino",
+      "chef": "myCHEF chef",
       "cuisine": "Italian",
       "coursesCount": 7,
       "courses": [
@@ -304,7 +304,7 @@
     {
       "id": "nar-italian-7",
       "name": "Italian Tasting — 7 Course",
-      "chef": "Chef Naresh Mohan",
+      "chef": "myCHEF chef",
       "cuisine": "Italian",
       "coursesCount": 7,
       "courses": [
@@ -345,7 +345,7 @@
     {
       "id": "nar-french-7",
       "name": "French Tasting — 7 Course",
-      "chef": "Chef Naresh Mohan",
+      "chef": "myCHEF chef",
       "cuisine": "French",
       "coursesCount": 7,
       "courses": [
@@ -386,7 +386,7 @@
     {
       "id": "nar-asian-7",
       "name": "Asian Tasting — 7 Course",
-      "chef": "Chef Naresh Mohan",
+      "chef": "myCHEF chef",
       "cuisine": "Asian",
       "coursesCount": 7,
       "courses": [
@@ -427,7 +427,7 @@
     {
       "id": "nar-mediterranean-7",
       "name": "Mediterranean Tasting — 7 Course",
-      "chef": "Chef Naresh Mohan",
+      "chef": "myCHEF chef",
       "cuisine": "Mediterranean",
       "coursesCount": 7,
       "courses": [
@@ -468,7 +468,7 @@
     {
       "id": "nar-european-7",
       "name": "European Tasting — 7 Course",
-      "chef": "Chef Naresh Mohan",
+      "chef": "myCHEF chef",
       "cuisine": "European",
       "coursesCount": 7,
       "courses": [
@@ -509,7 +509,7 @@
     {
       "id": "nar-global-fusion-7",
       "name": "Global Fusion Tasting — 7 Course",
-      "chef": "Chef Naresh Mohan",
+      "chef": "myCHEF chef",
       "cuisine": "Global Fusion",
       "coursesCount": 7,
       "courses": [
