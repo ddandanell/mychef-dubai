@@ -162,7 +162,7 @@ export default function Contact() {
         imageWidth={1910}
         imageHeight={823}
         cta={{ label: 'Chat on WhatsApp', href: WHATSAPP_LINK, external: true }}
-        secondaryCta={{ label: 'Send an Email', href: GENERAL_MAIL, external: true }}
+        secondaryCta={{ label: 'Request a quote', href: '#contact-quote-form' }}
         breadcrumb={[{ label: 'Home', href: '/' }, { label: 'Contact' }]}
         minHeight="tall"
         overlay="left"
@@ -242,7 +242,7 @@ export default function Contact() {
                 ))}
               </ul>
               <p className="font-inter text-body text-gray-600 mb-6">WhatsApp is usually the fastest way to start. The form emails the same brief to us, with this page attached.</p>
-              <div className="mb-8">
+              <div id="contact-quote-form" className="mb-8 scroll-mt-24">
                 <QuoteRequestForm sourcePage="/contact" />
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
