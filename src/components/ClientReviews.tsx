@@ -56,11 +56,13 @@ function loadWidget(target: HTMLDivElement): Promise<void> {
   return bundle
 }
 function ReviewsSection() {
+  const { pathname } = useLocation()
+  const linkOnly = pathname === '/contact' || pathname === '/inquiry'
   const host = useRef<HTMLDivElement>(null)
   const section = useRef<HTMLElement>(null)
   const [unavailable, setUnavailable] = useState(false)
   useEffect(() => {
-    if (window.__MYCHEF_PRERENDER__ || !host.current || !section.current) return
+    if (linkOnly || window.__MYCHEF_PRERENDER__ || !host.current || !section.current) return
     const wrapper = host.current
     const target = reviewHost()
     // The official loader owns one instance for this browser session. Move
@@ -98,9 +100,9 @@ function ReviewsSection() {
       cancelled = true; observer.disconnect(); hostObserver.disconnect(); shadowObserver.disconnect()
       if (target.parentElement === wrapper) target.remove()
     }
-  }, [])
+}, [linkOnly])
   return <><section ref={section} className="mychef-client-reviews" data-mychef-reviews aria-labelledby="mychef-reviews-heading">
-    <div className="mychef-client-reviews-inner"><p className="mychef-reviews-eyebrow">Client reviews</p><h2 id="mychef-reviews-heading" className="sr-only">Client reviews</h2><p className="mychef-reviews-intro">Read our clients’ experiences before you plan your booking.</p><div ref={host} data-mychef-review-host />{unavailable && <p className="mychef-reviews-unavailable" role="status">Reviews are temporarily unavailable. Please try again shortly.</p>}</div>
+    <div className="mychef-client-reviews-inner"><p className="mychef-reviews-eyebrow">Client reviews</p><h2 id="mychef-reviews-heading" className="sr-only">Client reviews</h2><p className="mychef-reviews-intro">Read our clients’ experiences before you plan your booking.</p>{linkOnly ? <p><a href="https://maps.google.com/maps?cid=1811002070363050555" target="_blank" rel="noopener noreferrer" className="underline">Read myCHEF Dubai reviews on Google</a></p> : <><div ref={host} data-mychef-review-host />{unavailable && <p className="mychef-reviews-unavailable" role="status">Reviews are temporarily unavailable. Please try again shortly.</p>}</>}</div>
   </section><PreviousWorkPreview /></>
 }
 const utility = new Set(['/thank-you','/review','/privacy-policy','/terms','/private-client-booking-terms','/corporate-booking-terms','/site-map'])
