@@ -183,10 +183,12 @@ function StandardQuoteRequestForm({ sourcePage }: Props) {
           </label>
         </div>
       </fieldset>
-      <label className="block">
-        <span className="block font-inter text-caption uppercase tracking-[0.1em] text-gray-500 mb-2">{household.active ? 'Preferred start date' : 'Date or flexible'}</span>
-        <input name="eventDate" className={field} value={fields.date} onChange={update('date')} placeholder="e.g. 3 Oct or flexible" />
-      </label>
+      {!['/inquiry', '/contact'].includes(sourcePath) && (
+        <label className="block">
+          <span className="block font-inter text-caption uppercase tracking-[0.1em] text-gray-500 mb-2">{household.active ? 'Preferred start date' : 'Date or flexible'}</span>
+          <input name="eventDate" className={field} value={fields.date} onChange={update('date')} placeholder="e.g. 3 Oct or flexible" />
+        </label>
+      )}
       <label className="block">
         <span className="block font-inter text-caption uppercase tracking-[0.1em] text-gray-500 mb-2">{household.active ? 'Adults & children (ages if useful)' : 'Guests or household size'}</span>
         <input name="guests" required className={field} inputMode={household.active ? 'text' : 'numeric'} value={fields.guests} onChange={update('guests')} placeholder={household.active ? 'e.g. 4 adults and 2 children' : 'e.g. 12'} />
@@ -195,7 +197,7 @@ function StandardQuoteRequestForm({ sourcePage }: Props) {
         <span className="block font-inter text-caption uppercase tracking-[0.1em] text-gray-500 mb-2">Area in Dubai</span>
         <input name="location" required className={field} value={fields.area} onChange={update('area')} placeholder="e.g. Palm Jumeirah" />
       </label>
-      {!household.active && (
+      {!household.active && !['/inquiry', '/contact'].includes(sourcePath) && (
         <label className="block sm:col-span-2">
           <span className="block font-inter text-caption uppercase tracking-[0.1em] text-gray-500 mb-2">Anything else we should know? (optional)</span>
           <textarea
