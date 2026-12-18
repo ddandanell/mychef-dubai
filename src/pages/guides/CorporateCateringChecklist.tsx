@@ -157,7 +157,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'Corporate Catering Checklist for Dubai Businesses',
   description: 'A corporate catering checklist for Dubai: pre-event planning, menu formats, service flow, post-event follow-up, and office event tips.',
-  author: { '@id': 'https://www.mychef.ae/#organization' },
+  author: { '@type': 'Organization', name: 'myCHEF Dubai', '@id': 'https://www.mychef.ae/#organization' },
   publisher: { '@id': 'https://www.mychef.ae/#organization' },
   datePublished: '2026-07-01',
   dateModified: '2026-07-22',

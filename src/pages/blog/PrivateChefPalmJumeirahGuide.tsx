@@ -54,7 +54,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: "Planning a Dinner in Palm Jumeirah: Kitchen and Access Checklist",
   description: 'A practical guide to hiring a private chef in Palm Jumeirah, covering menus, service styles, indicative pricing, and how to book a curated dining experience at home.',
-  author: { '@id': 'https://www.mychef.ae/#organization' },
+  author: { '@type': 'Organization', name: 'myCHEF Dubai', '@id': 'https://www.mychef.ae/#organization' },
   publisher: { '@id': 'https://www.mychef.ae/#organization' },
   datePublished: '2026-07-01',
   dateModified: '2026-07-22',

@@ -152,7 +152,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'Villa Catering Ideas for Dubai Homes and Residences',
   description: 'Villa catering ideas for Dubai homes: BBQ, mezze, brunch, canapé parties, seated dinners, live cooking stations, dessert tables, setup tips, and staffing.',
-  author: { '@id': 'https://www.mychef.ae/#organization' },
+  author: { '@type': 'Organization', name: 'myCHEF Dubai', '@id': 'https://www.mychef.ae/#organization' },
   publisher: { '@id': 'https://www.mychef.ae/#organization' },
   datePublished: '2026-07-01',
   dateModified: '2026-07-22',

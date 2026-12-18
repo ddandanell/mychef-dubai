@@ -136,7 +136,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'Ramadan Catering Guide for Dubai: Iftar, Suhoor & Eid',
   description: 'A guide to Ramadan catering in Dubai: etiquette, iftar, suhoor and Eid menus, timing around sunset and Fajr, halal requirements, and booking timelines.',
-  author: { '@id': 'https://www.mychef.ae/#organization' },
+  author: { '@type': 'Organization', name: 'myCHEF Dubai', '@id': 'https://www.mychef.ae/#organization' },
   publisher: { '@id': 'https://www.mychef.ae/#organization' },
   datePublished: '2026-07-01',
   dateModified: '2026-07-22',

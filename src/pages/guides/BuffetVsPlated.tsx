@@ -126,7 +126,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'Buffet vs Plated Service: Choosing the Right Format in Dubai',
   description: 'Compare buffet and plated catering in Dubai: pros and cons, guest count fit, venue fit, staffing differences, and how to combine both formats.',
-  author: { '@id': 'https://www.mychef.ae/#organization' },
+  author: { '@type': 'Organization', name: 'myCHEF Dubai', '@id': 'https://www.mychef.ae/#organization' },
   publisher: { '@id': 'https://www.mychef.ae/#organization' },
   datePublished: '2026-07-01',
   dateModified: '2026-07-22',

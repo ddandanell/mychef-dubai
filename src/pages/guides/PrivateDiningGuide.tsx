@@ -192,7 +192,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'The Complete Guide to Private Dining in Dubai',
   description: 'A practical guide to private dining in Dubai: what it is, where it happens, how to choose a private chef, menu planning, pricing, and the best occasions to book.',
-  author: { '@id': 'https://www.mychef.ae/#organization' },
+  author: { '@type': 'Organization', name: 'myCHEF Dubai', '@id': 'https://www.mychef.ae/#organization' },
   publisher: { '@id': 'https://www.mychef.ae/#organization' },
   datePublished: '2026-07-01',
   dateModified: '2026-07-22',

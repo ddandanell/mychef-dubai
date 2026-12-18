@@ -27,7 +27,7 @@ const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}
 // Page-2+ descriptions carry the page number so every archive page has a unique
 // meta description (audit: duplicate-description on /blog/page/2–10).
 const pageDescription = (page: number) =>
-  `Page ${page} of the myCHEF Dubai blog: private chef visits, event catering guides, published AED prices, and how a dinner or office lunch in Dubai is planned.`
+  `Page ${page} of the myCHEF Dubai blog: private chef visits, catering guides, published AED prices, and how a dinner or office lunch in Dubai is planned.`
 
 const collectionSchema = {
   '@type': 'CollectionPage',

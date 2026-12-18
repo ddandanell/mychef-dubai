@@ -55,7 +55,7 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
   },
   "/locations/jlt": {
     "title": "JLT Meal Planning: Kitchens & Building Access | myCHEF",
-    "description": "Prepare a useful JLT meal brief with kitchen photos, building access details and the serving schedule."
+    "description": "Prepare a useful JLT meal brief with kitchen photos, building access details and the serving schedule. Confirm the menu, staffing and price in writing."
   },
   "/mediterranean-catering-dubai": {
     "title": "Mediterranean Catering Dubai | Sharing Menus | myCHEF",
@@ -115,7 +115,8 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
     "title": "Iftar Catering Dubai | Ramadan Menus | myCHEF"
   },
   "/ramadan-catering-dubai": {
-    "title": "Ramadan Catering Dubai | Iftar & Suhoor | myCHEF"
+    "title": "Ramadan Catering Dubai 2027 | Iftar & Suhoor | myCHEF",
+    "description": "Ramadan catering Dubai for 2027: halal iftar and suhoor at home, majlis or the office. Buffets from AED 120 per person, before 5% VAT. Book the date early."
   },
   "/blog/corporate-catering-full-service-vs-drop-off": {
     "title": "Full Service vs Drop Off Catering Dubai | myCHEF"
@@ -156,7 +157,7 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
     "description": "Book a business lunch for clients, meetings or boardrooms in Dubai. Compare delivered platters and chef-served meals, with service timed to your agenda."
   },
   "/chefs/marco-italian-chef": {
-    "description": "Italian private chef Marco Rossi cooks Italian and Mediterranean menus in Dubai villas, yachts and homes."
+    "description": "Italian private chef Marco Rossi cooks Italian and Mediterranean menus in Dubai villas, yachts and homes. Confirm the menu, staffing and price in writing."
   },
   "/contact": {
     "description": "Contact myCHEF Dubai for private chefs, catering and partnerships. Initial replies are typically within 15 minutes, 9am–9pm Dubai time."
@@ -181,7 +182,7 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
   },
   "/locations/jbr": {
     "title": "JBR Dinner Planning: Apartment Access & Setup | myCHEF",
-    "description": "Prepare a useful JBR meal brief with kitchen photos, building access details and the serving schedule."
+    "description": "Prepare a useful JBR meal brief with kitchen photos, building access details and the serving schedule. Confirm the menu, staffing and price in writing."
   },
   "/desert-dining-dubai": {
     "title": "Desert Dining Dubai | A Private Chef Table | myCHEF",
@@ -197,7 +198,7 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
   },
   "/locations/difc": {
     "title": "DIFC Meal Planning: Access & Service Logistics | myCHEF",
-    "description": "Prepare a useful DIFC meal brief with kitchen photos, building access details and the serving schedule."
+    "description": "Prepare a useful DIFC meal brief with kitchen photos, building access details and the serving schedule. Confirm the menu, staffing and price in writing."
   },
   "/eid-catering-dubai": {
     "title": "Eid Catering Dubai | Home, Majlis and Table | myCHEF",
@@ -241,7 +242,7 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
   },
   "/full-time-private-chef-dubai": {
     "title": "Full Time Private Chef Dubai | Managed Household | myCHEF",
-    "description": "Full time private chef Dubai on Managed Household from AED 15,000/month, before VAT. Personal matching, a Learning Month and one myCHEF contact. Premium is separate."
+    "description": "Full time private chef Dubai from AED 15,000 a month on Managed Household, before VAT. Personal matching, a Learning Month and one myCHEF contact."
   },
   "/catering-packages-dubai": {
     "title": "Catering Packages Dubai | Prices & Menus | myCHEF",
@@ -273,7 +274,7 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
   },
   "/blog/how-much-does-private-chef-cost-dubai": {
     "title": "What Affects a Private Chef Quote in Dubai? | myCHEF",
-    "description": "A chef quote combines time, ingredients, travel and any service support."
+    "description": "A chef quote combines time, ingredients, travel and any service support. Confirm the menu, staffing and price in writing."
   },
   "/arabic-catering-dubai": {
     "title": "Arabic Catering Dubai | Mezze, Grills & Majlis Menus | myCHEF",
@@ -347,8 +348,8 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
     "description": "Understand your private chef plan in Dubai: scheduling, payments, changes, absences, kitchen access and the responsibilities agreed before service."
   },
   "/private-chef-dubai": {
-    "title": "Private Chef Dubai | From AED 1,350 | myCHEF",
-    "description": "Private chef Dubai from AED 1,350 a visit, or AED 900 with 4+ prepaid visits a month. Before 5% VAT. Compare a chef at home, weekly prep and a household plan."
+    "title": "Private Chef Dubai | From AED 1,350 a Visit | myCHEF",
+    "description": "Private chef Dubai from AED 1,350 a visit, or AED 900 with four prepaid visits a month. A licensed chef cooks in your kitchen. Before 5% VAT."
   },
   "/private-chef-dubai/pricing": {
     "title": "Private Chef Dubai Price | Visit & Member Rates | myCHEF",
@@ -436,15 +437,15 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
   },
   "/blog/best-private-chef-birthday-dinner-dubai": {
     "title": "Birthday Dinner at Home: Menus & Timing | myCHEF",
-    "description": "Plan the menu around the guest of honour, then work backwards from the cake moment."
+    "description": "Plan the menu around the guest of honour, then work backwards from the cake moment. Confirm the menu, staffing and price in writing."
   },
   "/blog/private-chef-palm-jumeirah-guide": {
     "title": "Palm Jumeirah Dinner Planning: Kitchen & Access | myCHEF",
-    "description": "A Palm Jumeirah dinner brief should explain property access, the kitchen and where guests will eat."
+    "description": "A Palm Jumeirah dinner brief should explain property access, the kitchen and where guests will eat. Confirm the menu, staffing and price in writing."
   },
   "/guide/private-dining-dubai": {
     "title": "How to Plan a Private Dinner at Home in Dubai | myCHEF",
-    "description": "Start a private dinner plan with the people at the table, the space available and the pace of the evening."
+    "description": "Start a private dinner plan with the people at the table, the space available and the pace of the evening. Confirm the menu, staffing and price in writing."
   },
   "/blog/best-yacht-catering-services-in-dubai": {
     "title": "Comparing Yacht Catering Proposals in Dubai | myCHEF",
@@ -456,7 +457,7 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
   },
   "/blog/best-corporate-event-catering-companies-in-dubai": {
     "title": "Corporate Event Proposals: What to Check | myCHEF",
-    "description": "Assess a corporate event proposal against the agenda, venue and approval process."
+    "description": "Assess a corporate event proposal against the agenda, venue and approval process. Confirm the menu, staffing and price in writing."
   },
   "/blog/best-corporate-lunch-catering-companies-in-dubai": {
     "title": "Office Lunch Delivery & Billing Checklist | myCHEF",
@@ -468,11 +469,11 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
   },
   "/blog/best-private-chefs-for-villas-in-dubai": {
     "title": "Villa Chef Brief: Kitchen, Access & Schedule | myCHEF",
-    "description": "A useful villa chef brief describes the kitchen, access and cooking schedule."
+    "description": "A useful villa chef brief describes the kitchen, access and cooking schedule. Confirm the menu, staffing and price in writing."
   },
   "/locations/al-barsha": {
     "title": "Al Barsha Home Dinner Planning Checklist | myCHEF",
-    "description": "Prepare a useful Al Barsha meal brief with kitchen photos, building access details and the serving schedule."
+    "description": "Prepare a useful Al Barsha meal brief with kitchen photos, building access details and the serving schedule. Confirm the menu, staffing and price in writing."
   },
   "/blog/best-arabic-catering-companies-in-dubai": {
     "title": "Arabic Menu Planning in Dubai: Mezze & Grills | myCHEF",
@@ -480,7 +481,7 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
   },
   "/blog/best-bbq-catering-companies-in-dubai": {
     "title": "BBQ Party Planning: Space, Smoke & Service | myCHEF",
-    "description": "A BBQ plan starts with where cooking can happen safely and with permission."
+    "description": "A BBQ plan starts with where cooking can happen safely and with permission. Confirm the menu, staffing and price in writing."
   },
   "/blog/best-brunch-catering-services-in-dubai": {
     "title": "Comparing Brunch Menus for a Home Gathering | myCHEF",
@@ -488,7 +489,7 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
   },
   "/blog/best-cocktail-party-catering-companies-in-dubai": {
     "title": "Standing Reception Planning: Bites & Flow | myCHEF",
-    "description": "Food at a standing reception must fit the room and the pace of the gathering."
+    "description": "Food at a standing reception must fit the room and the pace of the gathering. Confirm the menu, staffing and price in writing."
   },
   "/blog/best-desert-dining-catering-companies-in-dubai": {
     "title": "Desert Dinner Proposals: Logistics Checklist | myCHEF",
@@ -496,7 +497,7 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
   },
   "/blog/best-gluten-free-catering-companies-in-dubai": {
     "title": "Gluten-Free Event Menus: Questions to Ask | myCHEF",
-    "description": "A gluten-free event menu requires clear ingredient and preparation questions."
+    "description": "A gluten-free event menu requires clear ingredient and preparation questions. Confirm the menu, staffing and price in writing."
   },
   "/blog/best-grazing-table-catering-companies-in-dubai": {
     "title": "Grazing Table Planning: Portions & Setup | myCHEF",
@@ -504,23 +505,23 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
   },
   "/blog/best-halal-catering-companies-in-dubai": {
     "title": "Halal Event Menus: Supplier Questions | myCHEF",
-    "description": "Start halal menu planning by stating the ingredients and sourcing requirements your guests expect."
+    "description": "Start halal menu planning by stating the ingredients and sourcing requirements your guests expect. Confirm the menu, staffing and price in writing."
   },
   "/blog/best-kids-birthday-party-caterers-in-dubai": {
     "title": "Children’s Party Food: Portions & Serving Plan | myCHEF",
-    "description": "Children’s party food should fit their ages, activity schedule and serving arrangements."
+    "description": "Children’s party food should fit their ages, activity schedule and serving arrangements. Confirm the menu, staffing and price in writing."
   },
   "/blog/best-luxury-private-dining-experiences-in-dubai": {
     "title": "Comparing Private Dinner Formats in Dubai | myCHEF",
-    "description": "Choose a private dinner format around the guests, the setting and the pace you want."
+    "description": "Choose a private dinner format around the guests, the setting and the pace you want. Confirm the menu, staffing and price in writing."
   },
   "/blog/best-private-cooking-class-experiences-in-dubai": {
     "title": "Home Cooking Class Planning Checklist | myCHEF",
-    "description": "A home cooking class needs a clear learning goal and enough usable kitchen space."
+    "description": "A home cooking class needs a clear learning goal and enough usable kitchen space. Confirm the menu, staffing and price in writing."
   },
   "/blog/best-ramadan-iftar-catering-companies-in-dubai": {
     "title": "Iftar Menu Planning: Timing & Service | myCHEF",
-    "description": "An iftar menu plan should make the first service ready at the agreed time."
+    "description": "An iftar menu plan should make the first service ready at the agreed time. Confirm the menu, staffing and price in writing."
   },
   "/blog/best-vegan-catering-services-in-dubai": {
     "title": "Plant-Based Event Menus: What to Compare | myCHEF",
