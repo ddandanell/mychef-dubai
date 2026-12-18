@@ -849,7 +849,7 @@ export const RYZE_BLOG_POSTS = [
   {
     "slug": "/blog/how-long-does-meal-prep-stay-fresh-in-the-fridge",
     "title": "How long does meal prep stay fresh in the fridge?",
-    "excerpt": "Plan fridge and freezer portions for cooked meal prep. Check official leftovers guidance, shorter rice storage advice and dish-specific handling instructions.",
+    "excerpt": "Cooked meal prep keeps 3–4 days in the fridge at 4°C. Cooked rice keeps just 24 hours. What to freeze, when to freeze it and how to label each portion.",
     "category": "Household cooking",
     "image": "/images/previous-work/mychef-outdoor-pasta-buffet-with-pasta-varieties-sauces-and-herbs-125-large.webp",
     "hub": "private-chef",
