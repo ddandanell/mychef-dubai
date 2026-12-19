@@ -5,5 +5,6 @@
 @media(prefers-reduced-motion:reduce){.pw-photo-button img,.pw-button{transition:none}.pw-photo-button:hover img{transform:none}}
 
 .pw-card-service{display:inline-flex;align-items:center;min-height:36px;font-size:11px;line-height:1.5;color:#715323;text-decoration:underline;text-underline-offset:4px;margin-top:9px}
+button.pw-text-link{background:none;border:0;padding:0;cursor:pointer;font:inherit}
 
 @media(max-width:700px){.previous-work-page .mc-contact-launcher{width:48px;min-width:48px;padding:0}.previous-work-page .mc-contact-launcher span{display:none}}

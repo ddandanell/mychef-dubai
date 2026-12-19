@@ -11,6 +11,7 @@ import BlogPlanningLinks from './BlogPlanningLinks'
 import SupportServiceLink from './SupportServiceLink'
 import MenuCatalogueLinks from './catalogues/MenuCatalogueLinks'
 import ClientReviews from './ClientReviews'
+import PreviousWorkPreview from './previous-work/PreviousWorkPreview'
 import FloatingChefChat from './FloatingChefChat'
 import SeoHead from './SeoHead'
 import { WhatsAppMessageProvider } from '@/context/WhatsAppMessageContext'
@@ -63,6 +64,7 @@ export default function Layout({ children }: LayoutProps) {
           {!hasOwnPlanningLinks && !isChefDesignPage(pathname) && <SiloChildren />}
         </main>
         {!hasOwnPlanningLinks && !isChefDesignPage(pathname) && <SiloSection />}
+        <PreviousWorkPreview />
         <Footer />
       </WhatsAppMessageProvider>
       <FloatingChefChat />

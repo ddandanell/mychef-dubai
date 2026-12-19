@@ -39,7 +39,7 @@
 .christmas-hero { padding-block: clamp(2.75rem, 6.5vw, 6.5rem); }
 .christmas-hero p { font-size: clamp(1.06rem, 1.7vw, 1.28rem); margin-top: 1rem; }
 .christmas-breadcrumb { display: flex; flex-wrap: wrap; gap: .55rem; margin-bottom: 1.35rem; color: var(--christmas-gold); font-size: .875rem; }
-.christmas-breadcrumb a, .christmas-related a { text-decoration: underline; text-underline-offset: 3px; }
+.christmas-breadcrumb a, .christmas-related a, .christmas-overview p a, .christmas-terms p a { text-decoration: underline; text-underline-offset: 3px; }
 .christmas-split { display: grid; align-items: center; gap: clamp(1.8rem, 5vw, 4.5rem); }
 
 .christmas-picture, .christmas-picture img { display: block; width: 100%; height: auto; }

@@ -189,10 +189,21 @@ export default function Corporate() {
           <SectionLabel>CHOOSING A SERVICE</SectionLabel>
           <DisplayHeading className="text-black mb-6">{routing.h2}</DisplayHeading>
           {routing.paragraphs.map((p) => (
-            <BodyCopy key={p.slice(0, 40)} className="mb-4 last:mb-8">
+            <BodyCopy key={p.slice(0, 40)} className="mb-4">
               {p}
             </BodyCopy>
           ))}
+          <BodyCopy className="mb-4">
+            Workplace meals sit within our wider{' '}
+            <Link to="/catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-black">
+              full-service catering in Dubai
+            </Link>
+            . For schools, nurseries, hospitals and staff canteens, see{' '}
+            <Link to="/institutional-catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-black">
+              institutional and school catering in Dubai
+            </Link>
+            .
+          </BodyCopy>
           <div className="grid md:grid-cols-2 gap-6">
             {boundaries.map((item) => (
               <Link

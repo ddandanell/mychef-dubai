@@ -370,7 +370,7 @@ export default function EventCateringPriceGuide2026() {
             Package totals are separate: Date Night from AED 2,400, Family from AED 4,800, Birthday from AED 6,000, Corporate Dinner AED 4,500. Those are not multiplied by headcount. 5% VAT is a separate line. Regular household chef visits are priced separately.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            The wider per-person list, including indicative market bands, lives on <Link to="/dubai-catering-prices-guide" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering prices</Link>. Use the format prices as a starting point for your 2026 event budget.
+            The wider per-person list, including indicative market bands, lives on <Link to="/dubai-catering-prices-guide" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering prices</Link>. Use the format prices as a starting point for your 2026 event budget. When you are ready to brief a hosted occasion, start with <Link to="/events" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">event catering in Dubai</Link>.
           </p>
         </div>
       </section>

@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useLocation } from 'react-router'
-import PreviousWorkPreview from './previous-work/PreviousWorkPreview'
 import '@/styles/client-reviews.css'
 
 const WIDGET_ID = 'GxRGAhebMrf6'
@@ -103,7 +102,7 @@ function ReviewsSection() {
 }, [linkOnly])
   return <><section ref={section} className="mychef-client-reviews" data-mychef-reviews aria-labelledby="mychef-reviews-heading">
     <div className="mychef-client-reviews-inner"><p className="mychef-reviews-eyebrow">Client reviews</p><h2 id="mychef-reviews-heading" className="sr-only">Client reviews</h2><p className="mychef-reviews-intro">Read our clients’ experiences before you plan your booking.</p>{linkOnly ? <p><a href="https://maps.google.com/maps?cid=1811002070363050555" target="_blank" rel="noopener noreferrer" className="underline">Read myCHEF Dubai reviews on Google</a></p> : <><div ref={host} data-mychef-review-host />{unavailable && <p className="mychef-reviews-unavailable" role="status">Reviews are temporarily unavailable. Please try again shortly.</p>}</>}</div>
-  </section><PreviousWorkPreview /></>
+  </section></>
 }
 const utility = new Set(['/thank-you','/review','/privacy-policy','/terms','/private-client-booking-terms','/corporate-booking-terms','/site-map'])
 function primaryContentAnchor(pathname: string): HTMLElement | undefined {
@@ -145,7 +144,7 @@ export default function ClientReviews({ inline = false }: { inline?: boolean }) 
     return () => {observer.disconnect();mount?.remove()}
   }, [disabled,editorial,inline,pathname])
   if (disabled) return null
-  if (editorial) return <PreviousWorkPreview />
+  if (editorial) return null
   // Do not initialise a second fallback widget while the route is still loading.
   if (inline || typeof window === 'undefined') return <ReviewsSection/>
   return target ? createPortal(<ReviewsSection/>,target) : window.__MYCHEF_PRERENDER__ ? <ReviewsSection/> : null
