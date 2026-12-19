@@ -1,82 +1,36 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef } from 'react'
 import { Link } from 'react-router'
 import gsap from 'gsap'
 import { deferNonCritical } from '../lib/deferNonCritical'
 import { buildWhatsAppLink } from '../lib/whatsapp'
-import { pageWorkHero, workPhotoSrcSet } from '@/content/previousWork'
 
 const WHATSAPP_LINK = buildWhatsAppLink(
   "Hi myCHEF, I'd like a quote. My date, guest count and area are:",
   { source: 'mychef.ae', medium: 'cta_button', campaign: 'home_whatsapp' }
 )
 
+const HERO_ALT =
+  "Luxury private chef plating a festive Christmas and New Year's Eve dinner on a candlelit Dubai terrace"
+
 const prefersReducedMotion = () =>
   typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
 export default function HeroSection() {
-  const workPhoto = pageWorkHero('/')!
   const sectionRef = useRef<HTMLDivElement>(null)
-  const lineRef = useRef<HTMLDivElement>(null)
+  const eyebrowRef = useRef<HTMLParagraphElement>(null)
   const headlineRef = useRef<HTMLHeadingElement>(null)
   const subtextRef = useRef<HTMLParagraphElement>(null)
   const ctaRef = useRef<HTMLDivElement>(null)
   const statsRef = useRef<HTMLDivElement>(null)
   const imageRef = useRef<HTMLImageElement>(null)
   const rafRef = useRef<number | null>(null)
-  const videoRef = useRef<HTMLVideoElement>(null)
-  const playCountRef = useRef(0)
-  const [loadVideo, setLoadVideo] = useState(false)
-  const [videoVisible, setVideoVisible] = useState(false)
-  const [videoDone, setVideoDone] = useState(false)
-
-  // Mount the intro video only AFTER the window 'load' event, then on idle — so it
-  // never slows the initial page start. It plays twice, then fades to the poster.
-  //
-  // Waiting for idle is not enough on its own. The file is ~1.2 MB, and on a
-  // throttled mobile connection it became the LCP element at 13.8s while the
-  // 72 KB poster it sits on top of was still queued behind it. On anything slow
-  // or metered the video arrives long after the visitor has scrolled past, so
-  // it costs the whole page start and delivers nothing. Skip it there.
-  useEffect(() => {
-    let done = false
-    const skipVideo = () => {
-      const nav = navigator as Navigator & {
-        connection?: { saveData?: boolean; effectiveType?: string }
-      }
-      const c = nav.connection
-      if (c?.saveData) return true
-      if (c?.effectiveType && ['slow-2g', '2g', '3g'].includes(c.effectiveType)) return true
-      return window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
-    }
-    const mount = () => {
-      if (done) return
-      done = true
-      if (skipVideo()) return
-      const w = window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number }
-      if (w.requestIdleCallback) w.requestIdleCallback(() => setLoadVideo(true), { timeout: 2000 })
-      else window.setTimeout(() => setLoadVideo(true), 600)
-    }
-    if (document.readyState === 'complete') mount()
-    else window.addEventListener('load', mount, { once: true })
-    return () => window.removeEventListener('load', mount)
-  }, [])
-
-  const handleVideoEnded = () => {
-    playCountRef.current += 1
-    if (playCountRef.current < 2) {
-      videoRef.current?.play().catch(() => {})
-    } else {
-      setVideoDone(true) // fade video out → the poster image settles in
-    }
-  }
 
   useEffect(() => {
     const reduced = prefersReducedMotion()
     if (reduced) {
-      gsap.set([headlineRef.current, subtextRef.current, ctaRef.current, statsRef.current], {
+      gsap.set([eyebrowRef.current, headlineRef.current, subtextRef.current, ctaRef.current, statsRef.current], {
         opacity: 1, y: 0,
       })
-      gsap.set(lineRef.current, { opacity: 1, width: 60 })
       return
     }
 
@@ -85,9 +39,9 @@ export default function HeroSection() {
       ctx = gsap.context(() => {
         const tl = gsap.timeline({ defaults: { ease: 'power3.out' } })
 
-        tl.fromTo(lineRef.current,
-          { width: 0, opacity: 0 },
-          { width: 60, opacity: 1, duration: 0.5 }
+        tl.fromTo(eyebrowRef.current,
+          { opacity: 0, y: 12 },
+          { opacity: 1, y: 0, duration: 0.45 }
         )
         .fromTo(headlineRef.current,
           { opacity: 0, y: 30 },
@@ -110,7 +64,6 @@ export default function HeroSection() {
           '-=0.2'
         )
 
-        // Counter animation
         const statNumbers = statsRef.current?.querySelectorAll('.stat-number')
         if (statNumbers) {
           statNumbers.forEach((el) => {
@@ -139,7 +92,6 @@ export default function HeroSection() {
     }
   }, [])
 
-  // RAF-throttled parallax — registered after the first paint to keep the main thread free during LCP.
   useEffect(() => {
     if (prefersReducedMotion() || !imageRef.current) return
 
@@ -181,87 +133,63 @@ export default function HeroSection() {
       ref={sectionRef}
       className="relative min-h-[85dvh] md:min-h-[80dvh] flex items-center justify-center overflow-hidden -mt-16"
     >
-      {/* Background Image */}
       <div className="absolute inset-0 overflow-hidden">
         <picture>
-          {/*
-            We use a responsive srcset here. The image files are currently the single hero
-            image; as future work we can add dedicated small/medium/large WebP files.
-          */}
-          <source
-            type="image/webp"
-            srcSet={workPhotoSrcSet(workPhoto)}
-            sizes="100vw"
-          />
+          <source media="(max-width: 767px)" type="image/webp" srcSet="/images/home-festive-hero-2026-mobile.webp" />
+          <source media="(max-width: 767px)" srcSet="/images/home-festive-hero-2026-mobile.jpg" />
+          <source type="image/webp" srcSet="/images/home-festive-hero-2026.webp" />
           <img
             ref={imageRef}
-            src={workPhoto.src}
-            alt={workPhoto.alt}
-            width={workPhoto.width}
-            height={workPhoto.height}
+            src="/images/home-festive-hero-2026.jpg"
+            alt={HERO_ALT}
+            width={1280}
+            height={720}
             loading="eager"
             fetchPriority="high"
             decoding="async"
-            className="absolute inset-0 w-full h-full object-cover scale-105 will-change-transform"
+            className="absolute inset-0 w-full h-full object-cover object-[28%_34%] md:object-[68%_46%] scale-105 will-change-transform"
           />
         </picture>
-        {/* Intro video — plays twice, then fades to the poster image above. Lazy-mounted. */}
-        {loadVideo && !workPhoto && (
-          <video
-            ref={videoRef}
-            autoPlay
-            muted
-            playsInline
-            preload="metadata"
-            poster="/images/home-hero.webp"
-            aria-hidden="true"
-            onCanPlay={() => { setVideoVisible(true); videoRef.current?.play().catch(() => {}) }}
-            onEnded={handleVideoEnded}
-            className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-[1200ms] ease-out ${videoVisible && !videoDone ? 'opacity-100' : 'opacity-0'}`}
-          >
-            <source src="/videos/home-hero.webm" type="video/webm" />
-            <source src="/videos/home-hero.mp4" type="video/mp4" />
-          </video>
-        )}
-        {/* Standard hero scrim — identical to every other hero (see PageHero HERO_SCRIM) */}
-        <div className="absolute inset-0 bg-black/45" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/45" />
+        {/* Left-weighted scrim, with extra bottom cover so stats stay readable on the table. */}
+        <div className="absolute inset-0 bg-gradient-to-r from-black/82 via-black/52 to-black/34 md:from-black/90 md:via-black/68 md:to-black/42" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/86 via-black/28 to-black/42" />
+        <div className="absolute inset-0 bg-black/10" />
       </div>
 
-      {/* Content */}
       <div className="relative z-10 container-custom" style={{ paddingTop: 'calc(4.25rem + env(safe-area-inset-top))', paddingBottom: '3.5rem' }}>
-        {/* Gold accent line */}
-        <div ref={lineRef} className="gold-line mb-4 md:mb-5 opacity-0" />
+        <p
+          ref={eyebrowRef}
+          className="mb-4 md:mb-5 inline-flex items-center border border-gold/45 bg-black/25 px-3 py-1.5 font-inter text-[11px] md:text-caption font-medium uppercase tracking-[0.16em] text-gold opacity-0"
+        >
+          Now booking · Christmas &amp; New Year&apos;s Eve 2026
+        </p>
 
-        {/* Headline */}
         <h1
           ref={headlineRef}
-          className="hero-title text-white opacity-0 max-w-[38rem] lg:max-w-[46rem] mx-auto md:mx-0 text-center md:text-left"
+          className="hero-title text-white opacity-0 max-w-[38rem] lg:max-w-[46rem] text-left"
         >
           Catering and chefs at home in Dubai, designed around you.
         </h1>
 
-        {/* Subtext */}
         <p
           ref={subtextRef}
-          className="hero-copy mt-4 md:mt-5 text-white/90 max-w-[34rem] mx-auto md:mx-0 opacity-0 text-center md:text-left"
+          className="hero-copy mt-4 md:mt-5 text-white/95 max-w-[36rem] opacity-0 text-left"
         >
-          A standing chef for your home, or catering for a night with guests. The food is designed around you. Every chef is vetted before they cook.
+          Private chef dining and full-service catering in Dubai, with Christmas &amp; New Year&apos;s Eve menus for festive tables. Every chef is vetted before they cook.
         </p>
 
-        {/* CTA Row */}
-        <div ref={ctaRef} className="mt-6 md:mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3 sm:gap-4 items-center md:items-start justify-center md:justify-start">
+        <div ref={ctaRef} className="mt-6 md:mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3 sm:gap-4 items-start justify-start">
           <Link to="/inquiry" className="btn-primary text-center">
             Get a tailored quote
           </Link>
-          <Link to="/private-chef-dubai" className="btn-secondary text-center">
+          <Link to="/private-chef-dubai" className="btn-secondary bg-black/45 text-center">
             Private chef Dubai
           </Link>
-          <Link to="/catering-dubai" className="btn-secondary text-center">
+          <Link to="/catering-dubai" className="btn-secondary bg-black/45 text-center">
             Request catering
           </Link>
         </div>
-        <p className="mt-3 font-inter text-body-sm text-white/75 text-center md:text-left">
+        <p className="mt-3 font-inter text-body-sm text-white/80 text-left">
           Or{' '}
           <a
             href={WHATSAPP_LINK}
@@ -272,28 +200,26 @@ export default function HeroSection() {
             WhatsApp
           </a>
         </p>
-        <p className="mt-4 font-inter text-body-sm text-white/70 flex items-center gap-2 justify-center md:justify-start">
+        <p className="mt-4 font-inter text-body-sm text-white/75 flex items-center gap-2 justify-start">
           <span className="inline-block w-1.5 h-1.5 rounded-full bg-gold" aria-hidden="true" />
           Typical reply within 15 min during business hours, 9am to 9pm · No obligation
         </p>
 
-        {/* Stats Row */}
         <div
           ref={statsRef}
           className="mt-8 md:mt-10 opacity-0"
         >
-          {/* Three facts from this page, not three adjectives styled as counters */}
-          <dl className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-0 max-w-2xl mx-auto md:mx-0 sm:divide-x sm:divide-white/15">
-            <div className="text-center md:text-left sm:px-6 sm:first:pl-0">
-              <dt className="font-inter text-caption text-white/60 uppercase tracking-wider">Where we cook</dt>
+          <dl className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-0 max-w-[36rem] sm:divide-x sm:divide-white/15">
+            <div className="text-left sm:px-6 sm:first:pl-0">
+              <dt className="font-inter text-caption text-white/65 uppercase tracking-wider">Where we cook</dt>
               <dd className="stat-number font-playfair text-2xl md:text-3xl text-white mt-1 leading-tight">Villas, yachts &amp; homes</dd>
             </div>
-            <div className="text-center md:text-left sm:px-6">
-              <dt className="font-inter text-caption text-white/60 uppercase tracking-wider">Guests per booking</dt>
+            <div className="text-left sm:px-6">
+              <dt className="font-inter text-caption text-white/65 uppercase tracking-wider">Guests per booking</dt>
               <dd className="stat-number font-playfair text-2xl md:text-3xl text-white mt-1 leading-tight">2 to 500+</dd>
             </div>
-            <div className="text-center md:text-left sm:px-6">
-              <dt className="font-inter text-caption text-white/60 uppercase tracking-wider">Kitchen standard</dt>
+            <div className="text-left sm:px-6">
+              <dt className="font-inter text-caption text-white/65 uppercase tracking-wider">Kitchen standard</dt>
               <dd className="stat-number font-playfair text-2xl md:text-3xl text-white mt-1 leading-tight">Halal-first</dd>
             </div>
           </dl>
