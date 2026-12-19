@@ -43,7 +43,7 @@ const config: ServicePageConfig = {
         <Link to="/brunch-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">
           brunch catering Dubai
         </Link>
-        . For breakfast cooked at home on a regular schedule, explore a <Link to="/private-chef-dubai" className="text-gold-ink underline underline-offset-4">private chef for your family</Link> and agree the cooking days and meals you need.
+        . For breakfast cooked at home on a regular schedule, explore a <Link to="/private-chef-dubai" className="text-gold-ink underline underline-offset-4">private chef Dubai</Link> plan and agree the cooking days and meals you need. Offices that need food before the first meeting can read <Link to="/blog/can-breakfast-catering-be-delivered-before-office-hours-in-dubai" className="text-gold-ink underline underline-offset-4">breakfast delivery before office hours</Link>.
       </p>
     </>
   ),

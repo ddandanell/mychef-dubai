@@ -65,6 +65,10 @@ export const institutionalHubPage: InstitutionalPageContent = {
       <Link to="/catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">
         catering Dubai
       </Link>
+      . Campus dining notes sit in{' '}
+      <Link to="/blog/corporate-catering-for-universities-complete-guide" className="text-gold-ink underline underline-offset-4 hover:text-gold">
+        university catering
+      </Link>
       .
     </>
   ),

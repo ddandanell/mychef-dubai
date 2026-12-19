@@ -352,7 +352,7 @@ export default function BarServices() {
             Bar service is quoted around the drinks menu, guest count, service hours and venue requirements. Your proposal identifies the bartending team, equipment and any additional arrangements, with 5% VAT shown separately. When booked with food, the bar forms part of one coordinated catering quote.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Pair the bar with <Link to="/cocktail-party-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">cocktail party catering</Link> when the food is passed canapés. A dedicated mocktail bar can provide a considered alcohol-free drinks service.
+            Pair the bar with <Link to="/cocktail-party-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">cocktail party catering</Link> when the food is passed canapés. A dedicated mocktail bar can provide a considered alcohol-free drinks service. For what a caterer can add beside the food, read <Link to="/blog/can-a-dubai-caterer-add-a-mocktail-or-drinks-station" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">mocktail and drinks stations</Link>.
           </p>
         </div>
       </section>

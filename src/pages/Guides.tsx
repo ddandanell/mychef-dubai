@@ -247,6 +247,13 @@ export default function Guides() {
             <h2 className="font-playfair text-h2 text-black">
               Everything You Need to Plan Catering in Dubai
             </h2>
+            <p className="font-inter text-body text-gray-500 max-w-[640px] mx-auto mt-4">
+              These checklists stay on planning. When you are ready to choose a format, start with{' '}
+              <Link to="/catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">
+                catering Dubai
+              </Link>
+              .
+            </p>
           </div>
 
           <div className="guides-grid grid md:grid-cols-2 gap-6">

@@ -358,7 +358,7 @@ async function renderHtml(page: Page, baseUrl: string, route: string): Promise<s
   // (fade/slide) may still be at initial visibility states.
   await new Promise((resolve) => setTimeout(resolve, 500))
 
-  let html = await page.content()
+  let html = nofollowInquiryQueryLinks(await page.content())
 
   // Puppeteer fires the fonts stylesheet's onload during prerender, flipping
   // media="print" -> media="all" and re-serializing it as render-blocking.
@@ -409,6 +409,19 @@ async function renderHtml(page: Page, baseUrl: string, route: string): Promise<s
   }
 
   return html
+}
+
+/** Keep enquiry CTAs usable while asking Google not to crawl 150+ query-string variants. */
+function nofollowInquiryQueryLinks(html: string): string {
+  return html.replace(/<a\b([^>]*?)>/gi, (full, attrs: string) => {
+    const href = attrs.match(/\bhref=(["'])(.*?)\1/i)?.[2]
+    if (!href || !/\/inquiry\?/i.test(href)) return full
+    if (/\brel=/i.test(attrs)) {
+      if (/\bnofollow\b/i.test(attrs)) return full
+      return full.replace(/\brel=(["'])(.*?)\1/i, (_match, quote: string, rel: string) => `rel=${quote}${rel} nofollow${quote}`)
+    }
+    return `<a${attrs} rel="nofollow">`
+  })
 }
 
 async function renderRoute(

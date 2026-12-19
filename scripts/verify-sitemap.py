@@ -28,6 +28,7 @@ def validate(file):
         assert url not in seen, f'Duplicate URL: {url}'
         assert parsed.path not in redirects | parked, f'Redirected or parked URL: {url}'
         assert parsed.path not in {'/inquiry', '/thank-you'} and not parsed.path.startswith('/blog/topic/'), f'Noindex URL: {url}'
+        assert not parsed.path.startswith('/blog/page/'), f'Pagination URL in sitemap: {url}'
         assert not any(child.tag == NS + 'url' for child in entry), 'Nested URL element'
         seen.add(url)
     assert 'https://www.mychef.ae/' in seen, 'Homepage missing'

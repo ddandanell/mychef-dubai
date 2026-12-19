@@ -255,7 +255,7 @@ export default function HeroSection() {
             Get a tailored quote
           </Link>
           <Link to="/private-chef-dubai" className="btn-secondary text-center">
-            Plan a household chef
+            Private chef Dubai
           </Link>
           <Link to="/catering-dubai" className="btn-secondary text-center">
             Request catering

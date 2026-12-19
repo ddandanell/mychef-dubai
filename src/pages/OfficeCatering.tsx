@@ -350,7 +350,7 @@ export default function OfficeCatering() {
           <SectionLabel>IF THE BRIEF IS SLIGHTLY DIFFERENT</SectionLabel>
           <DisplayHeading className="text-black mb-4">If the brief is slightly different</DisplayHeading>
           <BodyCopy className="mb-12">
-            Breakfast, drop-off mechanics, a client lunch and workforce canteen meals have their own pages. Use those when that is the actual job.
+            Breakfast, drop-off mechanics, a client lunch and workforce canteen meals have their own pages. Use those when that is the actual job. For specialist workplace briefs, read our notes on <Link to="/blog/best-catering-companies-for-law-firms-in-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">law-firm catering</Link>, <Link to="/blog/can-breakfast-catering-be-delivered-before-office-hours-in-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">breakfast before office hours</Link> and <Link to="/blog/corporate-catering-for-tech-startups-complete-guide" className="text-gold-ink underline underline-offset-4 hover:text-gold">startup team catering</Link>.
           </BodyCopy>
           <div className="grid md:grid-cols-2 gap-8">
             {siblingCards.map((item) => (

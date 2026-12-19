@@ -12,7 +12,6 @@ import path from 'path'
 import { fileURLToPath } from 'url'
 import { BLOG_TOPIC_HUB_PATHS } from '../src/content/blogTaxonomy'
 import { RYZE_BLOG_PATHS } from '../src/content/ryzeBlogPaths'
-import { BLOG_ARCHIVE_PATHS } from '../src/content/blogArchive'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROUTES_TSX = path.resolve(__dirname, '../src/routes.tsx')
@@ -148,7 +147,9 @@ const PRIORITY_RULES: { pattern: RegExp; priority: number; changefreq: string; s
 ]
 
 function parseRoutes(source: string): string[] {
-  const routes: string[] = [...RYZE_BLOG_PATHS, ...BLOG_ARCHIVE_PATHS]
+  // Pagination stays crawlable from /blog, but /blog/page/N is omitted from the
+  // sitemap so Google spends crawl budget on the articles rather than archive slices.
+  const routes: string[] = [...RYZE_BLOG_PATHS]
   // Match route declarations in src/routes.tsx: { path: "/...", ... }
   const routeRegex = /\{\s*path:\s*["']([^"']+)["']/g
   let match: RegExpExecArray | null
@@ -185,7 +186,13 @@ if (fs.existsSync(SITEMAP_OUT)) {
   }
 }
 
+const LASTMOD_OVERRIDES: Record<string, string> = {
+  // GA4 converting catalogue; sitemap date was stale at 2026-10-12 while Google still listed it as Discovered.
+  '/corporate/menus-prices': '2026-12-20',
+}
+
 function lastModified(route: string): string {
+  if (LASTMOD_OVERRIDES[route]) return LASTMOD_OVERRIDES[route]
   const articleFile = path.resolve(__dirname, '../blog/data', `${route.replace(/^\/blog\//, '')}.json`)
   if (route.startsWith('/blog/') && fs.existsSync(articleFile)) {
     const article = JSON.parse(fs.readFileSync(articleFile, 'utf8'))
@@ -295,6 +302,11 @@ function main() {
   const leakedHubs = routes.filter((p) => p.startsWith('/blog/topic/'))
   if (leakedHubs.length > 0) {
     console.error(`ERROR: thin blog topic hubs must not appear in the sitemap: ${leakedHubs.join(', ')}`)
+    process.exit(1)
+  }
+  const leakedPagination = routes.filter((p) => /^\/blog\/page\/\d+$/.test(p))
+  if (leakedPagination.length > 0) {
+    console.error(`ERROR: blog pagination must stay crawlable but out of the sitemap: ${leakedPagination.join(', ')}`)
     process.exit(1)
   }
 }

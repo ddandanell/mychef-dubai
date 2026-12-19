@@ -190,6 +190,17 @@ export default function CorporateEventCatering() {
             </Link>
             .
           </p>
+          <p className="mt-5 max-w-[760px] font-inter text-body text-gray-600 leading-relaxed">
+            Launch days and viewing events have their own planning notes:{' '}
+            <Link to="/blog/best-catering-companies-for-retail-launches-in-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">
+              retail launch catering
+            </Link>
+            {' '}and{' '}
+            <Link to="/blog/best-catering-companies-for-real-estate-open-houses-in-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">
+              open-house catering
+            </Link>
+            .
+          </p>
         </Container>
       </Section>
 
