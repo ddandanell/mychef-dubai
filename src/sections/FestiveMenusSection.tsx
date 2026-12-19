@@ -39,15 +39,15 @@ const cards = [
 
 export default function FestiveMenusSection() {
   return (
-    <section className="bg-cream section-padding" aria-labelledby="festive-menus-title">
+    <section className="bg-cream section-padding border-t border-gold/25" aria-labelledby="festive-menus-title">
       <div className="container-custom">
         <div className="max-w-[720px] mb-10 md:mb-12">
-          <SectionLabel>Festive season 2026</SectionLabel>
+          <SectionLabel>Festive season 2026 · 24–25 Dec &amp; 31 Dec</SectionLabel>
           <h2 id="festive-menus-title" className="font-playfair text-fluid-h2 text-black mb-4">
             Christmas &amp; New Year&apos;s Eve Menus
           </h2>
           <p className="font-inter text-body text-gray-600 leading-relaxed max-w-[62ch]">
-            Two dated menus for private chef dinners and full-service catering in Dubai. Explore the format that fits your table, then share the date, guest count and venue.
+            Two dated menus for private chef dinners and full-service catering in Dubai. Open the Christmas or New Year&apos;s Eve menu, then share the date, guest count and venue.
           </p>
         </div>
 

@@ -1,15 +1,20 @@
 import { useEffect, useRef, useState } from 'react'
-import { useLocation } from 'react-router'
-import { ArrowUpRight, Clock3, Mail, MessageCircle, X } from 'lucide-react'
+import { Link, useLocation } from 'react-router'
+import { ArrowUpRight, Clock3, Mail, MessageCircle, Sparkles, X } from 'lucide-react'
 import { isChefServiceSource } from '@/lib/householdInquiry'
 import { chefEnquiryCopy } from '@/content/chefEnquiryCopy'
 import { buildWhatsAppLink } from '@/lib/whatsapp'
 import '@/styles/contact-chat.css'
+import '@/styles/festive-concierge.css'
 
 const DISMISSED_KEY = 'mychef-chat-dismissed'
 const SHOWN_KEY = 'mychef-chat-shown'
+const FESTIVE_DISMISSED_KEY = 'mychef-festive-concierge-dismissed'
+const FESTIVE_SHOWN_KEY = 'mychef-festive-concierge-shown'
 let greeted = false
 let dismissed = false
+let festiveDismissed = false
+
 function readFlag(key: string) {
   try { return sessionStorage.getItem(key) === '1' } catch { return false }
 }
@@ -51,6 +56,11 @@ function getTopic(pathname: string): string {
   return 'our private chef and catering services'
 }
 
+const FESTIVE_WHATSAPP = buildWhatsAppLink(
+  "Hi myCHEF Dubai, I'd like to check availability for your Christmas or New Year's Eve menu.",
+  { source: 'mychef.ae', medium: 'contact_chat', campaign: 'home_festive_concierge' }
+)
+
 export default function FloatingChefChat() {
   const { pathname } = useLocation()
   const [bubbleOpen, setBubbleOpen] = useState(false)
@@ -59,10 +69,21 @@ export default function FloatingChefChat() {
   const interacted = useRef(false)
   const path = pathname.replace(/\/$/, '') || '/'
   const householdPage = isChefServiceSource(path)
+  const festiveHome = path === '/'
   const raised = path === '/private-chef-dubai/pricing' ? 'mc-contact--pricing' : path === '/yachts' ? 'mc-contact--yacht' : ''
 
   useEffect(() => {
     setBubbleOpen(false)
+    if (festiveHome) {
+      if (festiveDismissed || readFlag(FESTIVE_DISMISSED_KEY) || readFlag(FESTIVE_SHOWN_KEY)) return
+      const timer = window.setTimeout(() => {
+        if (interacted.current || document.hidden || document.querySelector('[role="dialog"]') || document.activeElement?.matches('input, textarea, select, [contenteditable="true"]')) return
+        saveFlag(FESTIVE_SHOWN_KEY)
+        setBubbleOpen(true)
+      }, 2500)
+      return () => window.clearTimeout(timer)
+    }
+
     // Keep the launcher on every public page. Do not interrupt an enquiry form
     // or confirmation page. Household pages keep help available without covering
     // service choices and menus; other pages greet only once per tab.
@@ -74,12 +95,17 @@ export default function FloatingChefChat() {
       setBubbleOpen(true)
     }, 4500)
     return () => window.clearTimeout(timer)
-  }, [path, householdPage])
+  }, [path, householdPage, festiveHome])
 
   const close = () => {
     interacted.current = true
-    dismissed = true
-    saveFlag(DISMISSED_KEY)
+    if (festiveHome) {
+      festiveDismissed = true
+      saveFlag(FESTIVE_DISMISSED_KEY)
+    } else {
+      dismissed = true
+      saveFlag(DISMISSED_KEY)
+    }
     setBubbleOpen(false)
     launcher.current?.focus({ preventScroll: true })
   }
@@ -88,17 +114,89 @@ export default function FloatingChefChat() {
     if (!bubbleOpen) return
     const onKey = (event: KeyboardEvent) => {
       if (event.key !== 'Escape') return
-      dismissed = true
+      if (festiveHome) {
+        festiveDismissed = true
+        saveFlag(FESTIVE_DISMISSED_KEY)
+      } else {
+        dismissed = true
+        saveFlag(DISMISSED_KEY)
+      }
       interacted.current = true
-      saveFlag(DISMISSED_KEY)
       if (panel.current?.contains(document.activeElement)) launcher.current?.focus({ preventScroll: true })
       setBubbleOpen(false)
     }
     document.addEventListener('keydown', onKey)
     return () => document.removeEventListener('keydown', onKey)
-  }, [bubbleOpen])
+  }, [bubbleOpen, festiveHome])
 
   const whatsapp = buildWhatsAppLink(`Hi myCHEF Dubai, can you tell me more about ${getTopic(path)}?`, { medium: 'contact_chat', campaign: path })
+
+  if (festiveHome) {
+    return (
+      <aside data-floating-chef-chat data-festive-concierge className="mc-festive" aria-label="myCHEF Festive Concierge">
+        {bubbleOpen && (
+          <section ref={panel} id="mychef-festive-concierge-panel" className="mc-festive-panel" aria-labelledby="mychef-festive-concierge-heading">
+            <header className="mc-festive-header">
+              <span className="mc-festive-mark"><Sparkles size={18} aria-hidden="true" /></span>
+              <div>
+                <p className="mc-festive-kicker">Festive season</p>
+                <h2 id="mychef-festive-concierge-heading">myCHEF Festive Concierge</h2>
+                <p className="mc-festive-status">
+                  <span className="mc-festive-dot" aria-hidden="true" />
+                  Fast reply · Dec 24–25 &amp; Dec 31
+                </p>
+              </div>
+              <button type="button" onClick={close} className="mc-festive-close" aria-label="Minimize festive concierge">
+                <X size={20} aria-hidden="true" />
+              </button>
+            </header>
+            <div className="mc-festive-body">
+              <p className="mc-festive-message">
+                Need a Christmas or New Year&apos;s Eve menu in Dubai? Pick an occasion below or message our chef concierge directly on WhatsApp for quick availability.
+              </p>
+              <div className="mc-festive-actions">
+                <Link to="/christmas-catering-dubai" className="mc-festive-action" onClick={close}>
+                  View Christmas Menu (Dec 24–25)
+                </Link>
+                <Link to="/new-year-catering-dubai" className="mc-festive-action" onClick={close}>
+                  View New Year&apos;s Eve Menu (Dec 31)
+                </Link>
+                <a
+                  className="mc-festive-whatsapp"
+                  data-placement="sticky"
+                  data-cta-location="festive_concierge"
+                  href={FESTIVE_WHATSAPP}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Chat on WhatsApp Now
+                </a>
+              </div>
+            </div>
+          </section>
+        )}
+        <button
+          ref={launcher}
+          type="button"
+          className="mc-festive-launcher"
+          aria-label={bubbleOpen ? 'Minimize festive concierge' : 'Open festive menu concierge'}
+          aria-expanded={bubbleOpen}
+          aria-controls="mychef-festive-concierge-panel"
+          onClick={() => {
+            if (bubbleOpen) close()
+            else {
+              interacted.current = true
+              saveFlag(FESTIVE_SHOWN_KEY)
+              setBubbleOpen(true)
+            }
+          }}
+        >
+          {bubbleOpen ? <X size={20} aria-hidden="true" /> : <Sparkles size={18} aria-hidden="true" />}
+          <span>{bubbleOpen ? 'Minimize' : 'Festive Menu Concierge'}</span>
+        </button>
+      </aside>
+    )
+  }
 
   return <aside data-floating-chef-chat className={`mc-contact ${raised}`} aria-label="Contact myCHEF">
     {bubbleOpen && <section ref={panel} id="mychef-contact-panel" className="mc-contact-panel" aria-labelledby="mychef-contact-heading">
