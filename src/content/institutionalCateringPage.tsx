@@ -9,7 +9,7 @@ export const institutionalHubPage: InstitutionalPageContent = {
   eyebrow: 'Institutions',
   lock: {
     primary: 'institutional catering dubai',
-    title: 'Institutional Catering Dubai | Nurseries to Hospitals | myCHEF',
+    title: 'Institutional Catering Dubai | Schools & Hospitals | myCHEF',
     description:
       'Institutional catering Dubai for nurseries, schools, hospitals and canteens. Documented kitchens, a quote after we see the site.',
     h1: 'Institutional Catering Dubai',
@@ -71,7 +71,7 @@ export const institutionalHubPage: InstitutionalPageContent = {
   problem: {
     "h2": "Institutional catering Dubai, planned around your organisation",
     "paragraphs": [
-      "A successful institutional meal service brings together food, people and dependable daily routines. Nursery children, school pupils, hospital teams and employees use dining spaces differently. Their menus, portions, service windows and approval processes should reflect those differences from the first conversation.",
+      "A successful institutional meal service brings together food, people and dependable daily routines. Education catering, healthcare catering, a staff canteen, early years catering and patient meal services are planned as separate briefs. Nursery children, school pupils, hospital teams and employees use dining spaces differently. Nut-free institutional meals and a documented catering kitchen are confirmed with the site before a corporate canteen catering programme is quoted.",
       "myCHEF helps define the brief and assess a suitable culinary arrangement around your site. Start with the number of meals, operating days and available facilities. Explain who receives the food, who approves menus and whether the requirement is delivery, a staffed service counter or a managed kitchen.",
       "The next step is a practical review of the proposed provider, documentation and responsibilities. Specialist dietary requirements, site policies and any necessary permissions are considered before a commitment is made. An itemised proposal then connects the menu and service plan to a clear commercial scope."
     ]

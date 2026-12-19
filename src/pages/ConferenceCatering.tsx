@@ -163,6 +163,10 @@ const faqs = [
     a: 'Yes. We regularly cater conferences at hotels, dedicated venues, and corporate spaces across Dubai. We coordinate logistics, timing, and access with your venue ahead of the event so service runs smoothly on the day.',
   },
   {
+    q: 'What does conference catering cost?',
+    a: 'Drop-off food starts from AED 90 per person. A staffed buffet, including a half-day or full-day conference plan, starts from AED 120 per person. Live stations and canapés start from AED 150 per person. All of those floors are before 5% VAT. The quote lists the trays, hours and team. The venue keeps room hire and presentation equipment.',
+  },
+  {
     q: 'How far in advance should we book conference catering?',
     a: 'For multi-day conferences we recommend booking two to four weeks ahead, and earlier during the peak season from November to March. For organisers running events regularly, a standing arrangement makes planning each conference faster and keeps standards consistent.',
   },
@@ -317,7 +321,7 @@ export default function ConferenceCatering() {
             Conference catering planned around your programme, from coffee breaks to half-day and full-day menus. Drop-off starts from AED 90 per person and staffed buffets from AED 120, with setup and clearance timed between sessions.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry?from=corporate" className="btn-primary opacity-0 translate-y-4 conf-hero-cta">Request a corporate catering quote</Link>
+            <Link to="/inquiry?from=/conference-catering-dubai" className="btn-primary opacity-0 translate-y-4 conf-hero-cta">Request a corporate catering quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

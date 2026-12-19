@@ -9,9 +9,9 @@ import {
 } from './yachtCateringQuote'
 
 export const YACHT_SEO = {
-  title: 'Yacht Catering Dubai | Menus & Onboard Service | myCHEF',
+  title: 'Yacht Catering Dubai | From AED 280 | myCHEF',
   description:
-    'Yacht catering in Dubai for a yacht you own or charter. Compare canapés, buffets and onboard chefs. Request a quote with your date, marina and guest count.',
+    'Yacht catering Dubai from AED 280 per person, before 5% VAT. Canapés, buffets and an onboard chef for a boat you have already booked. Share the marina and guest count.',
   h1: 'Yacht Catering Dubai',
   ogTitle: 'Yacht Catering Dubai | Menus & Onboard Service',
 } as const
@@ -25,7 +25,7 @@ export const YACHT_HERO = {
   eyebrow: 'Chefs, menus and onboard service',
   h1: YACHT_SEO.h1,
   support:
-    "Canapés, buffets or a private chef on a yacht you own or charter. We plan preparation, marina loading and onboard service around your captain’s requirements.",
+    "Canapés, buffets or a private chef on a yacht you already have booked. Boat catering, yacht party catering and yacht catering packages start from AED 280 per person, before 5% VAT. A small yacht and a Dubai Harbour loading window are planned with the captain. Food to bring on a yacht party is finished onboard when the galley allows. Mediterranean menus are a common brief. myCHEF does not supply the boat.",
   priceLine: `Example menus from ${formatYachtAed(YACHT_MENU_FORMATS[1].perGuestAed)} per guest*`,
   priceNote:
     '*113-guest example, before 5% VAT. Your proposal confirms the full service and price.',

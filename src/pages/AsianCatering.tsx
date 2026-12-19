@@ -2,7 +2,7 @@ import { NonCateringVisual } from '@/components/catering/CateringEditorial'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /asian-catering-dubai
 //     primary:     "asian catering dubai"
-//     subkeywords: "asian catering dubai price" · "asian catering cost per person dubai" · "best asian catering dubai" · "asian catering packages dubai" · "asian catering menu dubai" · "halal asian catering dubai" · "pan asian catering dubai" · "chinese catering dubai" · "catering in dubai" · "bbq catering in dubai" · "best indian catering in dubai" · "birthday catering in dubai"
+//     subkeywords: "asian catering dubai price" · "asian catering cost per person dubai" · "best asian catering dubai" · "asian catering packages dubai" · "asian catering menu dubai" · "halal asian catering dubai" · "pan asian catering dubai" · "chinese catering dubai"
 //   Rule: primary in title, H1, first 100 words and one H2. Subkeywords inside sentences only. Never target another page's primary.
 // END KEYWORD LOCK
 import { useRef } from 'react'

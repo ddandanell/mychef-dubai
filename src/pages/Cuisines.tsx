@@ -295,7 +295,7 @@ export default function Cuisines() {
             International catering in Dubai usually means that guest list — not a buffet of every flag. We write the menus around who is eating, then match chefs who actually cook those kitchens.
           </BodyCopy>
           <BodyCopy>
-            Chefs are independent licensed partners. Identity, right-to-work, a cooking assessment and references are checked before anyone is sent into a home. Read{' '}
+            Chefs are licensed culinary partners employed on a proper visa. Identity, right-to-work, a cooking assessment and references are checked before anyone is sent into a home. Read{' '}
             <Link to="/how-we-vet-our-chefs" className="text-gold-ink underline underline-offset-4 hover:text-gold">
               how we vet our chefs
             </Link>

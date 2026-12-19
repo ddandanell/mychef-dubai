@@ -22,6 +22,8 @@
 .mh-profile-side > p:not(.pc-eyebrow) { font-size:.95rem; line-height:1.7; color:#4e5e4c; }
 .mh-profile-side h3 { font-size:2.1rem; }
 .mh-profile-tabs { display:flex; flex-direction:column; margin-top:2rem; }
+.mh-price-grid article, .mh-pillars article { position: relative; }
+.mh-price-grid article a.pc-link::after, .mh-pillars article a.pc-link::after { content: ""; position: absolute; inset: 0; }
 .mh-profile-tabs button { display:flex; justify-content:space-between; align-items:center; gap:1rem; text-align:left; padding:1rem .5rem; border-top:1px solid #b5c1a9; font:inherit; font-size:.92rem; background:transparent; color:#344232; cursor:pointer; }
 .mh-profile-tabs button[aria-pressed=true] { color:#203c29; font-weight:600; background:#d9e1cb; }
 .mh-profile-tabs button:focus-visible { outline:2px solid #4f663d; outline-offset:2px; }

@@ -209,7 +209,7 @@ export default function HandoffPage({ initialData }: { initialData?: SeoPage } =
       headline: seoTitle,
       description: head.meta_description,
       image: heroImage ? [`${SITE}${heroImage.src}`] : undefined,
-      author: { '@id': 'https://www.mychef.ae/#organization' },
+      author: { '@type': 'Organization', name: 'myCHEF Dubai', '@id': 'https://www.mychef.ae/#organization' },
       publisher: { '@id': 'https://www.mychef.ae/#organization' },
       mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
       datePublished: '2026-08-01',

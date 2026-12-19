@@ -3,7 +3,7 @@ import PageHero from '@/components/PageHero'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /chefs-table-dubai
 //     primary:     "chefs table dubai"
-//     subkeywords: "private chefs table dubai price" · "private chefs table price per person dubai" · "chefs table packages dubai" · "halal chefs table dubai" · "chef table experience dubai" · "famous private chefs" · "dessert table catering near me" · "grazing table prices"
+//     subkeywords: "private chefs table dubai price" · "private chefs table price per person dubai" · "chefs table packages dubai" · "halal chefs table dubai" · "chef table experience dubai" · "famous private chefs" · "grazing table prices"
 //   Rule: primary in title, H1, first 100 words and one H2. Subkeywords inside sentences only. Never target another page's primary.
 // END KEYWORD LOCK
 import { useRef } from 'react'

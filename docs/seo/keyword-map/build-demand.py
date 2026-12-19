@@ -38,8 +38,13 @@ comp = load("competitors_ranked_keywords.json", {})
 
 OFF = re.compile(r"\b(show|shows|places?|deals?|restaurants?|hotel|hotels|cafe|jobs?|salary|vacancy|careers?|recipe|recipes|near me open|buffet in|brunch in|dinner in|lunch in|breakfast in|iftar in|menu prices?|ladies night|happy hour)\b")
 BRAND = re.compile(r"\b(emirates catering|emirates flight|king chef|le petit chef|petit chef|chef burak|burak|chef eyad|calicut chef|trendy chef|big ticket|salt bae|nusret|gordon ramsay|jamie oliver|kerala restaurant|dream dinner|dinner show|cozymeal|takeachef|metropolitan catering|brunch and cake|food view|pure delight|foodie brands|lifestyle diets|cedar tree|green forest|national catering|ahs catering|chefmaison|monchef|instachef|miummium|talabat|deliveroo|careem|noon|zomato)\b")
-STOPW = {"dubai", "in", "the", "a", "an", "for", "of", "uae", "and", "to", "at", "near", "me", "with", "on", "is", "your"}
-def tokset(k): return frozenset(t for t in k.split() if t not in STOPW)
+# "in", "to", "near" and "me" stay. Stripping them collapsed distinct queries into
+# one token ("catering", "chef") and assigned that token to the wrong page.
+STOPW = {"dubai", "the", "a", "an", "for", "of", "uae", "and", "at", "with", "on", "is", "your"}
+def tokset(k):
+    tokens = frozenset(t for t in k.split() if t not in STOPW)
+    # A one-word remainder is not a variant key. Exact ownership still matches.
+    return tokens if len(tokens) >= 2 else frozenset()
 SERVICE = re.compile(r"\b(chef|chefs|cook|cooks|catering|caterer|caterers|cater|meal prep|meal plan|private dining|dinner at home|home dining|personal chef|bartender|grazing|canap|buffet catering|bbq catering)\b")
 
 # ---- ownership --------------------------------------------------------------
@@ -107,7 +112,17 @@ for r in ranked:
     addp(kwd["keyword"], ki.get("search_volume"), "we-rank")
 
 owned_sets = {}
-for k, (u, role) in owner.items(): owned_sets.setdefault(tokset(k), (u, role, k))
+ambiguous = set()
+for k, (u, role) in owner.items():
+    key = tokset(k)
+    if not key: continue
+    previous = owned_sets.get(key)
+    if previous and previous[0] != u:
+        ambiguous.add(key)
+    else:
+        owned_sets.setdefault(key, (u, role, k))
+for key in ambiguous:
+    owned_sets.pop(key, None)
 rows = []
 for k, e in pool.items():
     if e["volume"] < 10: continue
@@ -115,8 +130,9 @@ for k, e in pool.items():
     relevant = bool(SERVICE.search(k)) and not OFF.search(k)
     own = owner.get(k)
     variant_of = None
-    if not own and tokset(k) in owned_sets:
-        u, role, ok = owned_sets[tokset(k)]; own = (u, f"variant of “{ok}” ({role})"); variant_of = ok
+    key = tokset(k)
+    if not own and key and key in owned_sets:
+        u, role, ok = owned_sets[key]; own = (u, f"variant of “{ok}” ({role})"); variant_of = ok
     rows.append({"kw": k, "volume": e["volume"], "kd": e["kd"], "cpc": e["cpc"], "intent": e["intent"], "sources": sorted(e["sources"]), "competitors": e["competitors"],
                  "owner": own[0] if own else None, "role": own[1] if own else None, "relevant": relevant, "off_intent": bool(OFF.search(k)), "variant_of": variant_of})
 rows.sort(key=lambda r: -r["volume"])

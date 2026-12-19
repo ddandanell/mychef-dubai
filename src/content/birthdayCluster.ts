@@ -47,15 +47,15 @@ export const BIRTHDAY_SUPPORT = {
 /** pages["/birthday-catering-dubai"].intent_owner + on_page */
 export const BIRTHDAY_KEYWORD_LOCK = {
   primary: 'birthday catering dubai',
-  title: 'Private Birthday Catering Dubai | Villa & Home Parties',
+  title: 'Birthday Catering Dubai | From AED 90 | myCHEF',
   description:
-    'Private birthday catering Dubai for villa and home parties. Food, staff and clear-down. Published floors or a private brief. You stay with your guests.',
-  h1: 'Private Birthday Catering in Dubai',
+    'Birthday catering Dubai from AED 90 per person for food delivery, before 5% VAT. Villa and home parties, with staff and clear-down quoted separately.',
+  h1: 'Birthday Catering Dubai',
 } as const
 
 /** pages["/birthday-catering-dubai"].internal_linking.siblings — render exactly. Parked URLs are filtered at render. */
 export const BIRTHDAY_SIBLING_LINKS = [
-  { href: '/birthday-catering-package-dubai', label: 'Birthday catering packages' },
+  { href: '/catering-packages-dubai', label: 'Birthday catering packages' },
   { href: '/blog/best-private-chef-birthday-dinner-dubai', label: 'Private chef for birthday dinner' },
   { href: '/private-party-catering-dubai', label: 'Private party catering' },
 ] as const

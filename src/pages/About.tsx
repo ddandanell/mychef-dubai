@@ -1,7 +1,7 @@
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /about
 //     primary:     "private chef company dubai"
-//     subkeywords: "about mychef dubai" · "luxury catering company dubai" · "private chef agency dubai" · "chef recruitment agencies in dubai" · "personal chef services availability in dubai" · "personal chef services on offer in dubai" · "top personal chef services provider in dubai"
+//     subkeywords: "about mychef dubai" · "luxury catering company dubai" · "private chef agency dubai" · "personal chef services availability in dubai" · "personal chef services on offer in dubai" · "top personal chef services provider in dubai"
 //   Rule: primary in title, H1, first 100 words and one H2. Subkeywords inside sentences only. Never target another page's primary.
 // END KEYWORD LOCK
 import { Link } from 'react-router'
@@ -36,7 +36,7 @@ const destinations = [
   { name: 'Hawaii', region: 'United States', href: 'https://mychef-hawaii.com', link: 'Visit myCHEF Hawaii', text: 'Hawaii is part of our international footprint, bringing another setting and perspective to the group. Across destinations, we value thoughtful preparation, generous hospitality and a meal that belongs to its occasion.' },
 ]
 const roles = [
-  { title: 'Culinary talent', body: 'Chefs turn your preferences into a menu that works for the occasion. Cuisine, ingredients, dietary requirements and the available kitchen all matter. We match the culinary approach to your brief, with independent, licensed chefs and catering partners carrying out the cooking.' },
+  { title: 'Culinary talent', body: 'Chefs turn your preferences into a menu that works for the occasion. Cuisine, ingredients, dietary requirements and the available kitchen all matter. We match the culinary approach to your brief, with licensed culinary partner chefs carrying out the cooking.' },
   { title: 'Event coordination', body: 'Your coordinator brings the moving parts together: the menu, guest numbers, service style, arrival arrangements and agreed timings. You have a clear point of contact who understands the whole brief and can take a question to the right person.' },
   { title: 'Service and hospitality', body: 'Service professionals look after the experience around the food. For staffed bookings, we agree the support your occasion needs, from welcoming guests and offering canapés to serving courses and clearing the table. The right presence is attentive, warm and appropriate to the room.' },
   { title: 'Operations and support', body: 'Behind the guest-facing team are the people checking schedules, access, equipment and the practical details of delivery. Their work connects the plan with the venue, so the chef and service team arrive with a shared understanding of what has been agreed.' },
@@ -74,7 +74,20 @@ export default function About() {
     <SEO title="Private Chef Company Dubai | Our Story | myCHEF"
       description="Meet myCHEF, a private chef company Dubai hosts can turn to. Opened here in February, backed by a global catering team with over 10 years of experience."
       canonicalPath="/about" ogImage={IMAGE_ROOT + '/hospitality-team-1536.webp'}
-      schema={aboutGraph(breadcrumbSchema)} />
+      schema={{
+        '@context': 'https://schema.org',
+        '@graph': [
+          ...aboutGraph(breadcrumbSchema)['@graph'],
+          {
+            '@type': 'FAQPage',
+            mainEntity: questions.map((item) => ({
+              '@type': 'Question',
+              name: item.question,
+              acceptedAnswer: { '@type': 'Answer', text: item.answer },
+            })),
+          },
+        ],
+      }} />
 
     <header className="ab-hero">
       <div className="ab-container">

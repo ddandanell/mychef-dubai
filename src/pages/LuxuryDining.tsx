@@ -2,7 +2,7 @@ import ServiceImage from '@/components/private-chef/ServiceImage'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /luxury-dining-experiences
 //     primary:     "private dining experience dubai"
-//     subkeywords: "luxury dining in dubai" · "luxury dining experiences dubai" · "luxury dining experiences dubai price" · "luxury dining experience cost per person dubai" · "best luxury dining experiences dubai" · "luxury dining experiences packages dubai" · "luxury dining menu dubai" · "unique dining experiences dubai" · "luxury dining experience dubai" · "dining offers in dubai" · "dubai fine dining offers" · "best fine dining experience dubai"
+//     subkeywords: "luxury dining in dubai" · "luxury dining experiences dubai" · "luxury dining experiences dubai price" · "luxury dining experience cost per person dubai" · "best luxury dining experiences dubai" · "luxury dining experiences packages dubai" · "luxury dining menu dubai" · "unique dining experiences dubai" · "luxury dining experience dubai" · "private dinner in dubai" · "dubai fine dining offers" · "best fine dining experience dubai"
 //   Rule: primary in title, H1, first 100 words and one H2. Subkeywords inside sentences only. Never target another page's primary.
 // END KEYWORD LOCK
 import { Link } from 'react-router'

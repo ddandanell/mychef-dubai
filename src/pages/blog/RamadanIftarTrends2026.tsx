@@ -33,7 +33,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'Ramadan Iftar Catering Trends for 2026',
   description: 'Discover the Ramadan Iftar catering trends shaping Dubai in 2026, from grazing-style tables and modern Emirati dishes to sustainable sourcing and mocktail menus.',
-  author: { '@id': 'https://www.mychef.ae/#organization' },
+  author: { '@type': 'Organization', name: 'myCHEF Dubai', '@id': 'https://www.mychef.ae/#organization' },
   publisher: { '@id': 'https://www.mychef.ae/#organization' },
   datePublished: '2026-07-01',
   dateModified: '2026-07-22',
@@ -151,7 +151,7 @@ export default function RamadanIftarTrends2026() {
 
           <section className="article-section opacity-0 translate-y-8 mb-12">
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
-              Ramadan in Dubai is more than a month of fasting; it is a season of gathering, generosity, and carefully planned hospitality. In 2026, Iftar catering is moving away from predictable buffet lines toward curated, visually striking tables that honour tradition while embracing modern dining habits. Hosts want menus that feel abundant without being wasteful, and service that lets guests focus on prayer, family, and conversation.
+              Ramadan in Dubai is more than a month of fasting; it is a season of gathering, generosity, and carefully planned hospitality. In 2026, Iftar catering is moving away from predictable buffet lines toward curated, visually striking tables that honour tradition while embracing modern dining habits. Hosts want menus that feel abundant without being wasteful, and service that lets guests focus on prayer, family, and conversation. Ramadan 2027 is expected to begin around 8 February 2027, so corporate Iftar briefs for that month should be started while this season’s menus and staffing are still the reference.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
               Iftar is timed to Maghrib, not to a restaurant slot. What to check: the named chef, the itemised quote, who buys the ingredients, and whether alcohol is excluded in writing.

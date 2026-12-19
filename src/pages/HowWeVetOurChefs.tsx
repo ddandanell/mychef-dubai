@@ -131,7 +131,7 @@ const relatedServices = [
     link: '/become-a-mychef',
   },
   {
-    title: 'Booking Protection',
+    title: 'If plans change',
     description: 'Learn how we protect your booking with backup chefs and clear policies.',
     image: '/images/private-chef-2026/craft-1200.webp',
     link: '/booking-protection-insurance',

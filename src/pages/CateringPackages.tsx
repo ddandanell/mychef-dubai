@@ -28,6 +28,7 @@ import {
   PACKAGE_UPLINK,
   PRIMARY_PACKAGES,
 } from '@/content/hubPages'
+import FaqAccordion from '@/components/FaqAccordion'
 import { CATERING_INQUIRY_HREF, CATERING_WHATSAPP_NUMBER } from '@/content/cateringCluster'
 import StarterPackagesSection from '@/sections/StarterPackagesSection'
 
@@ -45,6 +46,15 @@ const includedItems = [
   'Ingredients for that menu',
   'Setup, service and clear-down',
   'Dietary needs confirmed before the night, including halal',
+]
+
+const packageFaqs = [
+  { q: 'What do the published package prices include?', a: 'Date Night is AED 2,400 for two. Family Feast is AED 4,800 for 6–8 guests. Birthday is AED 6,000 for 8–12 guests. Corporate Dinner is AED 4,500 for 10–15 guests. Each price is before 5% VAT and covers the published menu, the chef, and the service named on that package.' },
+  { q: 'Can I change the menu?', a: 'Yes. The package is a starting brief. Cuisine, dietary needs and the kitchen are confirmed in the written proposal before you pay the deposit.' },
+  { q: 'Is VAT included?', a: 'No. The package floors are before 5% VAT. VAT is shown as its own line on the quotation.' },
+  { q: 'What is the deposit?', a: 'A 50% deposit confirms the date. The balance is due seven days before the dinner. A booking made inside seven days is payable in full on confirmation.' },
+  { q: 'Do you cook in the home?', a: 'Yes. These packages are cooked in your kitchen or an agreed private setting in Dubai, with setup and clear-down included where the package says so.' },
+  { q: 'What if I need a larger event?', a: 'Above these guest ranges, use the catering formats: drop-off from AED 90 per person, a staffed buffet from AED 120, and plated dining from AED 700 per person, before 5% VAT.' },
 ]
 
 const schema = {
@@ -77,6 +87,14 @@ const schema = {
         { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.mychef.ae/' },
         { '@type': 'ListItem', position: 2, name: 'Catering packages', item: `https://www.mychef.ae${PATH}` },
       ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: packageFaqs.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: { '@type': 'Answer', text: item.a },
+      })),
     },
   ],
 }
@@ -261,6 +279,14 @@ export default function CateringPackages() {
               </li>
             ))}
           </ul>
+        </Container>
+      </Section>
+
+      <Section tone="white" rhythm="standard">
+        <Container className="max-w-3xl">
+          <SectionLabel>Before you book</SectionLabel>
+          <DisplayHeading className="text-black mb-6">Catering package questions</DisplayHeading>
+          <FaqAccordion items={packageFaqs} />
         </Container>
       </Section>
 

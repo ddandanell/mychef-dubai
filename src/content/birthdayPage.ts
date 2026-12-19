@@ -25,7 +25,7 @@ export const birthdayHero = {
 
 export const birthdayHeroCopy = {
   eyebrow: 'Villa and home parties',
-  title: 'Private Birthday Catering in Dubai',
+  title: 'Birthday Catering Dubai',
   subtitle:
     "Thoughtful birthday catering for your home or villa, with menus, service and clear-down planned around your guests.",
   pageLine:
@@ -395,7 +395,7 @@ export const proofItems = [
   },
   {
     title: 'Food safety and who cooks',
-    body: 'Culinary preparation is performed by independent, licensed culinary partners working to Dubai Municipality food-safety standards. myCHEF designs and coordinates the catering. The client engages those professionals.',
+    body: 'Culinary preparation is performed by licensed culinary partner chefs working to Dubai Municipality food-safety standards. myCHEF designs and coordinates the catering. The client engages those professionals.',
     href: '/how-it-works',
     linkLabel: 'How booking works',
   },

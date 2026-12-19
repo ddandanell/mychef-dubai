@@ -27,12 +27,6 @@ export default function YachtHero({
                 </Link>
               </li>
               <li aria-hidden>/</li>
-              <li>
-                <Link to="/private-chef-dubai" className="hover:text-gold-ink underline-offset-4 hover:underline">
-                  Private chef
-                </Link>
-              </li>
-              <li aria-hidden>/</li>
               <li className="text-gray-800" aria-current="page">
                 Yacht catering
               </li>

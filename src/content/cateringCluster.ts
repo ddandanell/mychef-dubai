@@ -102,9 +102,9 @@ export const CATERING_WHATSAPP_LINK = `https://wa.me/${CATERING_WHATSAPP_NUMBER}
 
 export const CATERING_KEYWORD_LOCK = {
   primary: 'catering dubai',
-  title: 'Catering Dubai | Menus for Homes, Offices & Events | myCHEF',
+  title: 'Catering Dubai | Drop-Off From AED 90 | myCHEF',
   description:
-    'Catering in Dubai for home parties, offices and events. Choose delivery, buffets, canapés or a chef and service team. Compare menus and request a clear quote.',
+    'Catering Dubai from AED 90 per person for drop-off and AED 120 for a staffed buffet, before 5% VAT. Homes, offices and private parties, with waiters only when you need them.',
 } as const
 
 /** Rendered exactly as STANDARD siblings on /catering-dubai. */

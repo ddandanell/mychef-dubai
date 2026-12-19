@@ -184,7 +184,7 @@ const faqs = [
   },
   {
     q: 'Are your kitchens and chefs licensed and food-safe?',
-    a: 'Independent licensed culinary partners cook. Kitchens follow Dubai Municipality food-safety rules. Passed food is timed so it does not sit out as a guess. See [how it works](/how-it-works).',
+    a: 'Licensed culinary partner chefs cook. Kitchens follow Dubai Municipality food-safety rules. Passed food is timed so it does not sit out as a guess. See [how it works](/how-it-works).',
   },
   {
     q: 'Is the food halal?',

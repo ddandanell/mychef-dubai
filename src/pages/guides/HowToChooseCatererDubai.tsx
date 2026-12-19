@@ -150,7 +150,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'How to Choose the Right Caterer in Dubai',
   description: 'A 10-point checklist for choosing a caterer in Dubai: tastings, licenses, staffing, dietary handling, transparent quoting, venue familiarity, and red flags to avoid.',
-  author: { '@id': 'https://www.mychef.ae/#organization' },
+  author: { '@type': 'Organization', name: 'myCHEF Dubai', '@id': 'https://www.mychef.ae/#organization' },
   publisher: { '@id': 'https://www.mychef.ae/#organization' },
   datePublished: '2026-07-01',
   dateModified: '2026-07-22',

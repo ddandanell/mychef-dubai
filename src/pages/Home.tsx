@@ -28,7 +28,7 @@ export default function Home() {
   return (
     <>
       <SEO
-        title="myCHEF Dubai | Private Chefs & Event Catering"
+        title="myCHEF Dubai | Catering and Chefs at Home"
         description="Explore myCHEF Dubai for chef visits, household cooking and event catering. Compare services, menus and prices, then plan your home meals or celebration."
         canonicalPath="/"
         ogImage={pageWorkHero('/')!.src}
@@ -58,8 +58,10 @@ export default function Home() {
         <div className="container-custom max-w-[900px] text-center">
           <p className="font-inter text-body text-gray-500 leading-relaxed">
             Book a{' '}
-            <Link to="/private-chef-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private chef in Dubai</Link>
-            {' for cooking visits or a long-term household arrangement. Explore '}
+            <Link to="/private-chef-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private chef Dubai</Link>
+            {' services for cooking visits or a long-term household arrangement. For the full offer, see '}
+            <Link to="/private-chef-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private chef services in Dubai</Link>
+            {'. Explore '}
             <Link to="/our-chefs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">our chefs and cooking styles</Link>
             {' to see who could cook for you, or choose '}
             <Link to="/weekly-meal-prep-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">weekly meal prep</Link>

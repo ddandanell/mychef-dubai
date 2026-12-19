@@ -1,7 +1,7 @@
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /catering-dubai
 //     primary:     "catering dubai"
-//     subkeywords: "catering services dubai" · "food catering dubai" · "home catering dubai" · "catering dubai party" · "catering service in dubai" · "catering services in dubai" · "small catering dubai party" · "full service catering dubai" · "private catering dubai" · "bespoke catering dubai" · "outdoor catering dubai" · "party food catering dubai"
+//     subkeywords: "catering services dubai" · "food catering dubai" · "home catering dubai" · "catering dubai party" · "catering in dubai" · "dubai catering" · "small catering dubai party" · "full service catering dubai" · "private catering dubai" · "bespoke catering dubai" · "outdoor catering dubai" · "catering near me"
 //   Rule: primary in title, H1, first 100 words and one H2. Subkeywords inside sentences only. Never target another page's primary.
 // END KEYWORD LOCK
 import SEO from '@/components/SEO'

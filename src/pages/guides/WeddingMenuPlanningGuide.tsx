@@ -54,7 +54,7 @@ const schema = {
       '@type': 'Article',
       headline: 'Wedding Catering Menu Planning Guide for Dubai',
       description: MENU_KEYWORD_LOCK.description,
-      author: { '@id': 'https://www.mychef.ae/#organization' },
+      author: { '@type': 'Organization', name: 'myCHEF Dubai', '@id': 'https://www.mychef.ae/#organization' },
       publisher: { '@id': 'https://www.mychef.ae/#organization' },
       datePublished: '2026-07-01',
       dateModified: '2026-08-25',

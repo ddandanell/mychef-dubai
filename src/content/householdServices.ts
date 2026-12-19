@@ -1,45 +1,4 @@
 export const householdServices = {
-  "FullTimePrivateChef": {
-    "path": "/full-time-private-chef-dubai",
-    "primary": "Full Time Private Chef Dubai",
-    "h1": "Full Time Private Chef Dubai. Your everyday kitchen, taken care of.",
-    "intro": "A regular chef arrangement for households that want cooking woven into the week. Plan breakfast, lunch, dinner and kitchen support around the hours you actually need.",
-    "image": "breakfast",
-    "heading": "A full time private chef in Dubai, shaped around home.",
-    "body": "Start with the day you want to have. School mornings, working lunches, family dinners and occasional guests all influence the brief. We discuss a suitable chef, a workable schedule and the kitchen responsibilities before confirming your plan.",
-    "details": [
-      [
-        "A rhythm for the week",
-        "Agree cooking days, arrival times, meal times and the balance between freshly served dishes and prepared food."
-      ],
-      [
-        "Food that feels familiar",
-        "Build a menu around favourite cuisines, household preferences and the variety you want through the week."
-      ],
-      [
-        "A clear kitchen brief",
-        "Confirm grocery management, fridge space, equipment, access and what cleanup is included."
-      ],
-      [
-        "Continuity and coordination",
-        "Your myCHEF contact coordinates the arrangement and discusses cover if the assigned chef is unavailable."
-      ]
-    ],
-    "faq": [
-      [
-        "Is the chef live-in?",
-        "This is a managed household service based on agreed visits and hours. Any live-in or employment arrangement would need separate discussion and explicit written agreement."
-      ],
-      [
-        "How many hours are in a full day?",
-        "Chef by the Day is ten hours. It is AED 2,000 single or AED 1,450 at the member rate, before 5% VAT, groceries and zone transport. Member plans require four or more prepaid visits per month."
-      ],
-      [
-        "Can menus change each week?",
-        "Yes. Agree how menu planning and feedback will work so the chef can prepare for new preferences, guests or ingredients."
-      ]
-    ]
-  },
   "PartTimePrivateChef": {
     "path": "/part-time-private-chef-dubai",
     "primary": "Part Time Private Chef Dubai",

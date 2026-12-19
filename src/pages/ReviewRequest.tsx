@@ -44,7 +44,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'Leave a Review',
   description: 'Share your myCHEF Dubai experience. Honest reviews help the next host decide.',
-  author: { '@id': 'https://www.mychef.ae/#organization' },
+  author: { '@type': 'Organization', name: 'myCHEF Dubai', '@id': 'https://www.mychef.ae/#organization' },
   publisher: { '@id': 'https://www.mychef.ae/#organization' },
   datePublished: '2026-07-01',
   dateModified: '2026-08-31',

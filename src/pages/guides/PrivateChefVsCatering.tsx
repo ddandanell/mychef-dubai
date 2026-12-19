@@ -116,7 +116,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'Private Chef vs Catering: What Works Best in Dubai?',
   description: 'Compare private chef and catering services in Dubai: guest count, service style, cost, when to choose each, and hybrid options.',
-  author: { '@id': 'https://www.mychef.ae/#organization' },
+  author: { '@type': 'Organization', name: 'myCHEF Dubai', '@id': 'https://www.mychef.ae/#organization' },
   publisher: { '@id': 'https://www.mychef.ae/#organization' },
   datePublished: '2026-07-01',
   dateModified: '2026-07-22',

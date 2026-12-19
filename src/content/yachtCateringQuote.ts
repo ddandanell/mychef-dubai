@@ -138,23 +138,11 @@ export const YACHT_BOOKING_TERMS = [
 export const YACHT_FAQS = [
   {
     q: 'How much does yacht catering in Dubai cost?',
-    a: "The published 113-guest charter example uses menu rates of AED 162, AED 170 and AED 258 per person before 5% VAT. The buffet example lists four waiters and the canapé example five to six. The live-station option adds AED 720 for two chefs. Different headcounts, bar service and extra hours are quoted separately.",
+    a: 'The published 113-guest Harbour example uses menu rates of AED 162, AED 170 and AED 258 per person before 5% VAT. The buffet example lists four waiters and the canapé example five to six. The live-station option adds AED 720 for two chefs. Different headcounts, bar service and extra hours are quoted separately.',
   },
   {
     q: 'Do you provide the yacht?',
-    a: "You or your charter operator arrange the yacht. We coordinate the menu, chefs, waiters, loading, service and clear-down around the vessel and itinerary.",
-  },
-  {
-    q: 'Can you cook onboard?',
-    a: 'Cooking onboard happens where the yacht facilities and operator permit it. Some work is finished on land and loaded in the captain’s window so the galley is not asked to do a restaurant’s job.',
-  },
-  {
-    q: 'Can you provide a private chef?',
-    a: 'A chef can handle the meal while you stay with your guests. That is a party on the water for a day or evening — not a standing household plan.',
-  },
-  {
-    q: 'Can you provide waiters?',
-    a: 'Waiters can run welcome service, canapés, buffet, table service, drinks where booked, clearing and guest support. The 113-guest examples name the waiters in those quotes. Your written proposal sets the team for your headcount.',
+    a: 'You or your charter operator arrange the yacht. We coordinate the menu, chefs, waiters, loading, service and clear-down around the vessel and itinerary. myCHEF does not hire or supply the boat.',
   },
   {
     q: 'Can you provide a bartender?',
@@ -165,24 +153,8 @@ export const YACHT_FAQS = [
     a: 'A grill is lit only when the vessel and the captain permit a safe patch of deck. If they do not, we do not light it.',
   },
   {
-    q: 'Can you cater a yacht birthday?',
-    a: 'Birthdays, corporate days, proposals, family gatherings and client entertaining use the same product: food, chefs, waiters and service on the yacht.',
-  },
-  {
     q: 'Which Dubai marinas do you serve?',
-    a: 'Most charters we cook for board at Dubai Marina, Dubai Harbour, Palm Jumeirah or JBR. We also load at Bluewaters or Dubai Creek when the vessel is there and the captain gives a window.',
-  },
-  {
-    q: 'How far in advance should we book?',
-    a: 'Two to four weeks is comfortable. Peak season from November to March, a large charter, or a New Year yacht catering Dubai night is safer at six to eight weeks. Send the date even if the menu is not finished.',
-  },
-  {
-    q: 'Can you handle dietary requirements?',
-    a: 'Halal is the default. Allergies and other diets belong in the brief before we write the menu.',
-  },
-  {
-    q: 'What information do you need for a quote?',
-    a: 'Date, marina, guest count and the kind of day. How you want to eat helps — delivery, chef, canapés, buffet, grill or seated dinner. Yacht name or size helps. You do not need a finished menu.',
+    a: 'Most yacht days we cook for board at Dubai Marina, Dubai Harbour, Palm Jumeirah or JBR. We also load at Bluewaters or Dubai Creek when the vessel is there and the captain gives a window.',
   },
   {
     q: 'What happens if the yacht galley is small?',
@@ -190,35 +162,11 @@ export const YACHT_FAQS = [
   },
   {
     q: 'Is there a minimum number of guests?',
-    a: 'Quotes carry a minimum headcount. The final number is locked 2 days before the event.',
+    a: 'Quotes carry a minimum headcount. The published floor for yacht catering is AED 280 per person before VAT, and the final number is locked before the event.',
   },
   {
     q: 'What happens if the sea is rough?',
-    a: 'Buffet setups are adjusted or elevated displays removed for safety. The captain’s call beats the table plan.',
-  },
-  {
-    q: 'Do you provide plates, glasses and cutlery?',
-    a: 'Glassware, plates, cutlery and napkins are included where the proposal names them. Setup is part of the service plan, not a separate hunt for suppliers.',
-  },
-  {
-    q: 'Do you clear everything after service?',
-    a: 'Galley and service areas are cleared according to the agreed plan and the captain’s timing.',
-  },
-  {
-    q: 'Do you provide an event manager?',
-    a: 'Larger days can include an event or service manager who briefs the team, coordinates boarding, times food around a speech and owns the floor plan. Smaller days may not need a separate manager. The written proposal says who is onboard.',
-  },
-  {
-    q: 'Which live stations can you run on a yacht?',
-    a: 'The 113-guest Harbour quote offered chicken shawarma, Mexican, pasta or burger, with two station chefs as a separate AED 720 line. Carving, dessert, coffee, noodle and robata stations are written when the vessel and captain allow it. Open flame is a captain’s call.',
-  },
-  {
-    q: 'Can you handle vegetarian, vegan or gluten-free guests?',
-    a: 'Vegetarian, vegan and gluten-free guests are planned when they are in the brief before we write the menu. Halal is the default. Live stations and canapés can be adapted. Corporate days often need labelling and a dietary collection in advance.',
-  },
-  {
-    q: 'Do you provide a DJ or sound?',
-    a: 'DJ and sound can sit in a full event-management brief where the yacht operator allows it. It is priced separately. If the yacht already has sound, we coordinate rather than duplicate.',
+    a: 'Buffet setups are adjusted or elevated displays removed for safety. The captain’s call beats the table plan. With 24 hours’ notice we can reschedule the food service when the operator moves the day.',
   },
 ]
 

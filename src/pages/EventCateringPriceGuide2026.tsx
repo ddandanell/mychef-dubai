@@ -199,7 +199,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'Event Catering Price Guide Dubai 2026',
   description: 'myCHEF starting prices for 2026 event catering: drop-off, buffet, canapés, BBQ, wedding, yacht and plated dining, plus package totals.',
-  author: { '@id': 'https://www.mychef.ae/#organization' },
+  author: { '@type': 'Organization', name: 'myCHEF Dubai', '@id': 'https://www.mychef.ae/#organization' },
   publisher: { '@id': 'https://www.mychef.ae/#organization' },
 }
 

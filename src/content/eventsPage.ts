@@ -5,9 +5,9 @@ export const EVENTS_ROOT = '/events' as const
 
 export const EVENTS_KEYWORD_LOCK = {
   primary: 'event catering dubai',
-  title: 'Event Catering Dubai | Menus, Chefs & Service | myCHEF',
+  title: 'Event Catering Dubai | Buffets From AED 120 | myCHEF',
   description:
-    'Plan event catering in Dubai for birthdays, weddings and private parties. Compare buffets, canapés and plated dinners, with chefs, staffing and setup quoted.',
+    'Event catering Dubai from AED 120 per person for a staffed buffet, before 5% VAT. Birthdays, weddings and private parties, with chefs and setup quoted.',
 } as const
 
 export const EVENTS_WHATSAPP_NUMBER = '971551744849'
@@ -34,7 +34,7 @@ export const eventsHeroCopy = {
   eyebrow: 'Event Catering Dubai',
   title: 'Event Catering Dubai for Weddings and Parties',
   subtitle:
-    "Event catering in Dubai for weddings, birthdays and company celebrations, with food and service tailored to your occasion. Choose delivered menus, buffets from AED 120 per person, canapés, live stations or a private plated dinner.",
+    "Event catering in Dubai for weddings, birthdays and company celebrations. Private event catering, event caterers and event catering packages cover a small event, an outdoor event, a wedding, a birthday, a brand event or a business event. Delivery, a live station or a seated dinner is chosen with the brief. Buffets from AED 120 per person, before 5% VAT.",
   priceLine: 'Event buffets from AED 120 per person.',
   replyLine: 'Share your date, venue and guest count. We typically reply within 15 minutes during business hours.',
 } as const
@@ -249,7 +249,7 @@ export const proofItems = [
   {
     title: 'Food safety and who cooks',
     claim: 'Food safety and licensed-partner operating standards.',
-    body: 'Culinary preparation is performed by independent, licensed culinary partners working to Dubai Municipality food-safety standards. myCHEF designs and coordinates the event catering. The client engages those professionals.',
+    body: 'Culinary preparation is performed by licensed culinary partner chefs working to Dubai Municipality food-safety standards. myCHEF designs and coordinates the event catering. The client engages those professionals.',
     href: '/how-it-works',
     linkLabel: 'How booking works',
   },

@@ -292,8 +292,8 @@ export default function RamadanCatering() {
   return (
     <div ref={containerRef}>
       <SEO
-        title="Ramadan Catering Dubai | myCHEF"
-        description="Ramadan catering Dubai for iftar and suhoor at home, majlis or office. Halal menus, timed to prayer. Buffet from AED 120. Itemised quote."
+        title="Ramadan Catering Dubai 2027 | Iftar & Suhoor | myCHEF"
+        description="Ramadan catering Dubai for 2027: halal iftar and suhoor at home, majlis or the office. Buffets from AED 120 per person, before 5% VAT. Book the date early."
         canonicalPath="/ramadan-catering-dubai"
         ogImage="/service-events.webp"
         hideSiteName
@@ -321,10 +321,10 @@ export default function RamadanCatering() {
             Ramadan Catering Dubai
           </h1>
           <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 ram-hero-sub">
-            Ramadan catering in Dubai, with halal iftar and suhoor menus for homes, majlis gatherings and offices. Food and service are planned around prayer times, your guests and the setting.
+            Ramadan catering in Dubai for 2027, with halal iftar and suhoor for homes, majlis gatherings and offices. Ramadan 2027 is expected around 8 February. Buffets start from AED 120 per person, before 5% VAT. Food and service follow prayer times.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 ram-hero-cta">Secure My Ramadan Date</Link>
+            <Link to="/inquiry?from=/ramadan-catering-dubai" className="btn-primary opacity-0 translate-y-4 ram-hero-cta">Secure My Ramadan Date</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -363,7 +363,7 @@ export default function RamadanCatering() {
             A staffed buffet starts from AED 120 per person. Live stations from AED 150. Drop-off from AED 90. All before 5% VAT. No chef is guaranteed by name. Dietary notes go into the first draft.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Explore menus and service for the sunset meal with <Link to="/iftar-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">iftar catering</Link>. Suhoor can be included in your Ramadan proposal. Eid after the month sits on <Link to="/eid-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Eid feasts</Link>. The season sits on the <Link to="/festive-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">festive catering Dubai</Link> calendar. Book six to eight weeks ahead.
+            Explore menus and service for the sunset meal with <Link to="/iftar-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">iftar catering</Link>. Suhoor can be included in your Ramadan proposal. The planning guide is the <Link to="/ramadan-catering-guide-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Ramadan catering guide</Link>. Eid after the month sits on <Link to="/eid-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Eid feasts</Link>. Book six to eight weeks ahead of Ramadan 2027.
           </p>
         </div>
       </section>

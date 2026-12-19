@@ -31,6 +31,8 @@ export const GLOBAL_CLUSTER_NAV = [
   { href: '/our-chefs', label: 'Our Chefs & Styles', description: 'Explore 25 styles across five culinary levels', owns: 'Private chefs Dubai' },
   { href: CLUSTER_PATHS.howItWorks, label: 'How It Works', description: 'Your brief, your match and your routine', owns: 'Managed private chef service' },
   { href: CLUSTER_PATHS.pricing, label: 'Pricing & Plans', description: 'Visit prices and monthly household budgets', owns: 'Private Chef Dubai prices' },
+  { href: '/weekly-meal-prep-dubai', label: 'Meal prep', description: 'Weekly cooking in your kitchen, packed for later', owns: 'Meal prep Dubai' },
+  { href: '/locations', label: 'Areas', description: 'Dubai neighbourhoods we cook in', owns: 'Areas we serve' },
   { href: '/luxury-dining-experiences/menus-prices', label: 'Dinner Menus & Prices', description: 'Signature dinners for one evening, with every course', owns: 'Private dinner menus and prices Dubai' },
 ] as const
 export const CLUSTER_NAV = [
@@ -93,7 +95,7 @@ export const parentSeo = {
   eyebrow: 'Household chef',
   title: `Private Chef Dubai | From ${fmt(pricingPreview[0].monthly)} a Month | myCHEF`,
   description: `A standing private chef for your home in Dubai. Prep, dinner or full-day plans from ${fmt(pricingPreview[0].monthly)} a month. Matched, managed, and replaced if the fit is wrong.`,
-  h1: 'Private Chef Dubai: a chef who comes back',
+  h1: 'Private Chef Dubai. Cooked around you.',
   subtitle:
     "Our private chef service in Dubai brings regular cooking into your household routine. We aim to match you with the same chef each week, record your preferences in a Food Profile and coordinate menus, scheduling and cover. One-off dinners are arranged through our catering and private dining services.",
 }

@@ -70,7 +70,7 @@ export const routing = {
     "Workplace catering covers recurring office lunches, meetings and staff meals, with consistent menus and delivery windows agreed around your schedule.",
     "Company events include launches, awards, receptions and staff celebrations, with catering and service quoted for each occasion.",
     "Production catering supports film, photography and event crews, with meal breaks and delivery adapted to the call sheet.",
-    "Tell us how the day will run, and we will recommend a suitable menu and service format.",
+    "Tell us how the day will run, and we will recommend a suitable menu and service format. Company lunch catering, boardroom catering and a corporate catering price per head are quoted before 5% VAT. Corporate catering companies often hide the staff line; our corporate catering services show it. Small corporate catering, VIP corporate catering, Diwali corporate catering and recurring corporate catering use the same brief. Corporate catering is halal by default, and corporate lunch packages start from the published floors.",
   ],
 }
 
@@ -153,7 +153,7 @@ export const CORPORATE_ROOT = '/corporate' as const
 
 export const CORPORATE_KEYWORD_LOCK = {
   primary: 'corporate catering dubai',
-  title: 'Corporate Catering Dubai | Offices and Events | myCHEF',
+  title: 'Corporate Catering Dubai | From AED 90 | myCHEF',
   description:
     'Corporate catering Dubai for offices, boardrooms and company events. Drop-off from AED 90 per person. Compare office, lunch, conference and event packages.',
 } as const
@@ -320,20 +320,8 @@ export const corporateFaqs = [
     a: 'Yes, but they are different operations. Recurring workplace catering is [office catering](/office-catering-dubai). One-off parties, launches and award nights are [corporate event catering](/corporate-event-catering-dubai).',
   },
   {
-    q: 'Do you offer a standing corporate arrangement?',
-    a: "Yes. Regular clients can arrange a written catering agreement covering the service, billing and any applicable fees or credits. Explore [corporate catering contracts](/corporate-retainer-dubai).",
-  },
-  {
-    q: 'Is this the page for business lunch or a business meeting?',
-    a: 'For a client meeting or boardroom meal, explore [business lunch catering](/business-lunch-catering-dubai). A repeating team lunch is [office catering](/office-catering-dubai). A party or launch is [corporate event catering](/corporate-event-catering-dubai).',
-  },
-  {
     q: 'What does myCHEF coordinate for a corporate booking?',
     a: 'Menus, food preparation or supply, chefs, service staff, beverages, food-service equipment, setup, service and clearance. Not AV, staging, entertainment or venue hire. Halal ingredients are the default.',
-  },
-  {
-    q: 'How do corporate lunch packages in Dubai work for a small team?',
-    a: 'Small corporate catering still uses the same starting prices. Below ten guests, drop-off hits the AED 900 minimum order. A chef cooking on site has no headcount minimum. Recurring weeks are billed on actual service days.',
   },
   {
     q: 'Is invoicing available for corporate accounts?',

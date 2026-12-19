@@ -10,7 +10,7 @@
  * "unforgettable culinary journey" register; every claim either verifiable or absent.
  */
 
-import { EXPERIENCES_PATHS, CROSS_CATEGORY_PATHS } from './experiencesCluster'
+import { EXPERIENCES_PATHS, CROSS_CATEGORY_PATHS, EXPERIENCES_INQUIRY_HREF } from './experiencesCluster'
 
 export interface ProseSection {
   id: string
@@ -25,7 +25,7 @@ export const hero = {
   eyebrow: 'Dining Experiences',
   h1: 'Private dining experience Dubai, designed around the moment',
   subtitle:
-    "Private dining at your home, villa or another agreed setting in Dubai — not a restaurant room reservation. Plan a one-off dinner for two, a tasting menu or a cooking class with a chef, menu and service shaped around your occasion.",
+    "Private dining at your home, villa or another agreed setting in Dubai — not a restaurant room reservation. Date Night is AED 2,400 for two. A full experience for 6–10 guests is AED 5,500. Signature menus run from AED 600 to AED 1,950 per person, before 5% VAT.",
   primaryCta: 'See the experiences',
   secondaryCta: 'Plan something custom',
   utility: 'Dubai-wide · Private homes · Villas · Selected venues · Special locations',
@@ -37,7 +37,7 @@ export const whatItIs: ProseSection = {
   h2: 'What a private dining experience Dubai actually is',
   paragraphs: [
     "Private dining gives you the freedom to choose the setting, pace and style of your meal. We begin with the occasion and the people joining you, then develop a menu and service plan that feel right for the evening.",
-    "Host at home, in a villa, on a chartered yacht or at an agreed private venue. Choose discreet table service, a chef who introduces each course, or a hands-on session cooking together. Venue access and facilities are confirmed during planning.",
+    "Host at home, in a villa, on a yacht you have already booked, or at an agreed private venue. myCHEF cooks the meal and does not supply the boat. Choose discreet table service, a chef who introduces each course, or a hands-on session cooking together. Venue access and facilities are confirmed during planning.",
     "Every experience is tailored to your preferences, with the menu, service and practical details agreed before you book.",
   ],
 }
@@ -74,8 +74,8 @@ export const experienceFinder = [
     id: 'gift',
     title: 'We book the evening in their name',
     text: "Give someone a private dining experience in their name, with the menu chosen together. This is an arranged booking rather than a stored-value gift card.",
-    href: EXPERIENCES_PATHS.giftCards,
-    cta: 'How gifting actually works',
+    href: EXPERIENCES_INQUIRY_HREF,
+    cta: 'Plan the evening',
     image: '/images/gift-cards-hero.webp',
     alt: 'Guests enjoying a chef-led dinner together at home. Experience concept shown.',
   },
@@ -226,7 +226,7 @@ export const prose: ProseSection[] = [
       'myCHEF does not issue stored-value gift cards. There is no voucher, no 12-month balance, no SKU to buy and forward.',
       'What we can do is take the booking in their name, hold a date range, and let them choose the menu. That is the whole product until we actually issue stored value.',
     ],
-    link: { href: EXPERIENCES_PATHS.giftCards, label: 'How gifting actually works' },
+    link: { href: EXPERIENCES_INQUIRY_HREF, label: 'Plan the evening' },
   },
   {
     id: 'vip-club',
@@ -285,10 +285,10 @@ export const otherCategories = [
 /** Section 23 — final directory. */
 export const finalDirectory = [
   { title: 'Romantic Dinner', text: 'For two, proposals and anniversaries', href: EXPERIENCES_PATHS.romantic },
-  { title: 'Tasting Menu', text: 'Multi-course private dining', href: EXPERIENCES_PATHS.tasting },
+  { title: 'Tasting Menu', text: 'Multi-course private dining', href: EXPERIENCES_PATHS.menusPrices },
   { title: 'Cooking Class', text: 'Learn with your chef', href: EXPERIENCES_PATHS.cookingClasses },
   { title: 'Desert Dining', text: 'Take dinner somewhere different', href: EXPERIENCES_PATHS.desert },
-  { title: 'Book an evening in their name', text: 'We hold the date. They choose the menu.', href: EXPERIENCES_PATHS.giftCards },
+  { title: 'Book an evening in their name', text: 'We hold the date. They choose the menu.', href: EXPERIENCES_INQUIRY_HREF },
   { title: 'Something Custom', text: 'Build it with us', href: '#custom' },
 ] as const
 
@@ -326,30 +326,6 @@ export const experienceFaqs = [
     a: 'Yes, and it is one of the most common bookings. The menu, pacing and setup are planned around the two of you and the occasion behind the evening.',
   },
   {
-    q: 'Can you help with proposals?',
-    a: 'Yes. Proposals are planned backwards from the moment itself, including timing, the setup your partner walks into, and who needs to know what beforehand.',
-  },
-  {
-    q: 'Can I book a tasting menu at home?',
-    a: 'Yes. A multi-course tasting menu is designed for your table and served in a planned progression, at home or in another private setting.',
-  },
-  {
-    q: 'Do you offer private cooking classes?',
-    a: 'Yes. Hands-on private sessions where your group cooks alongside a professional chef, rather than watching a demonstration.',
-  },
-  {
-    q: 'Can children join a cooking class?',
-    a: 'Family sessions are possible and are planned differently from an adult class: simpler dishes, more supervision and realistic timing. Tell us the ages when you enquire so the session is designed properly.',
-  },
-  {
-    q: 'Can you arrange a private dinner in the desert?',
-    a: 'Yes. Desert dining needs earlier planning than a dinner at home because food, equipment, lighting and service all have to travel and function without a kitchen on site.',
-  },
-  {
-    q: 'Can you cater on a yacht?',
-    a: 'Yes. A small chef-led yacht dinner is a dining experience; larger yacht parties and full-day yacht catering are handled as catering, with different logistics.',
-  },
-  {
     q: 'Do you provide halal private dining?',
     a: 'Yes. Where halal is required it shapes sourcing, menu planning and kitchen handling, and it is agreed before the menu is written.',
   },
@@ -358,48 +334,8 @@ export const experienceFaqs = [
     a: 'Yes. Allergies are built into the menu design rather than substituted around at the end. Tell us which guest each requirement applies to, because that changes how the menu is planned.',
   },
   {
-    q: 'Can I choose the cuisine?',
-    a: 'Yes. Cuisine is a starting point for the menu conversation. What is genuinely available on a given date depends on which chefs are free and what they cook well, and we would rather tell you that than promise everything.',
-  },
-  {
-    q: 'Can we speak with the chef beforehand?',
-    a: 'You see the chef’s verified profile and approve them before anything is confirmed. Where an experience depends on detailed menu discussion, that conversation is arranged as part of planning.',
-  },
-  {
-    q: 'Can you provide waiters?',
-    a: 'Yes, as a layer you can add. Serving staff are sized to the guest count and service style, and are only included when the plan says so.',
-  },
-  {
-    q: 'Can you arrange flowers and table styling?',
-    a: 'Yes. Tableware, linen, candles, flowers and styling are optional layers. An experience does not need them to be complete.',
-  },
-  {
-    q: 'Can you arrange photography?',
-    a: 'Yes, where it is wanted. It is most often requested for proposals and milestone occasions.',
-  },
-  {
-    q: 'Is alcohol included?',
-    a: 'Alcohol is licence dependent. Soft drinks, mocktails, juices, tea and coffee can be planned through myCHEF. Wine and spirit service is coordinated with the venue or a licensed partner rather than supplied by us directly.',
-  },
-  {
-    q: 'How many guests can a private dining experience accommodate?',
-    a: 'It depends on the format. Tasting menus and romantic dinners are built for small groups, cooking classes are limited by kitchen space and how many people one chef can teach well, and desert and yacht dining are limited by the site or the vessel. Tell us your number and we will tell you which formats work.',
-  },
-  {
-    q: 'Do you have gift cards?',
-    a: 'Not as stored value. We can book the evening in their name and hold a date; they still choose the menu. There is no voucher to buy until we actually issue one.',
-  },
-  {
-    q: 'Do you offer Valentine’s Day experiences?',
-    a: 'Yes, and Valentine’s Day books out earlier than almost any other date in the year, so it is worth planning well ahead.',
-  },
-  {
-    q: 'Can you create something that is not listed on this page?',
-    a: 'Yes. Tell us what you are imagining, how many people, where and when. We will tell you what is realistic, including when something would work better a different way.',
-  },
-  {
     q: 'Who actually cooks the food?',
-    a: 'Culinary work is performed by independent, licensed culinary partners working to Dubai Municipality food-safety standards. myCHEF designs and coordinates the experience and matches you with the right chef for it.',
+    a: 'Culinary work is performed by licensed culinary partner chefs working to Dubai Municipality food-safety standards. myCHEF designs and coordinates the experience and matches you with the right chef for it.',
   },
 ] as const
 

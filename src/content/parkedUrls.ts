@@ -13,11 +13,8 @@ export const PARKED: readonly string[] = [
  "/birthday-catering-package-dubai",
  "/blog/dinner-party-menu-ideas-dubai",
  "/blog/halal-private-dining-dubai-what-to-ask",
- "/blog/iftar-at-home-dubai",
- "/blog/nye-party-catering-dubai",
  "/blog/private-chef-date-night-dubai",
  "/blog/private-chef-vs-restaurant-dubai",
- "/blog/ramadan-iftar-catering-trends-2026",
  "/blog/vegan-catering-dubai-guide",
  "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
  "/date-night-package-dubai",
@@ -40,18 +37,11 @@ export const PARKED: readonly string[] = [
  "/mystery-dining-dubai",
  "/postpartum-meal-prep-dubai",
  "/private-jet-catering-dubai",
- "/ramadan-catering-guide-dubai",
- "/tasting-menu-dubai",
- "/tourist-villa-chef-dubai"
+ "/tasting-menu-dubai"
 ] as const
 
 /** Seasonal pages, measured out of season — the date each should come back. */
-export const REVIVE_ON: Record<string, string> = {
- "/blog/iftar-at-home-dubai": "2026-12-01",
- "/blog/nye-party-catering-dubai": "2026-10-15",
- "/blog/ramadan-iftar-catering-trends-2026": "2026-12-01",
- "/ramadan-catering-guide-dubai": "2026-12-01"
-}
+export const REVIVE_ON: Record<string, string> = {}
 
 const clean = (path: string) => (path.length > 1 ? path.replace(/\/+$/, "") : path)
 

@@ -40,6 +40,12 @@ const FAQ_JSONLD_PATHS = new Set([
   // Paid birthday landing: FaqAccordion renders birthdayFaqs on-page and the contract's
   // schema[] for /birthday-catering-dubai lists FAQPage.
   '/birthday-catering-dubai',
+  '/events',
+  '/wedding-catering-dubai',
+  '/about',
+  '/catering-packages-dubai',
+  '/conference-catering-dubai',
+  '/wellness-meal-prep-dubai',
 ])
 
 function typeList(node: Record<string, unknown>): string[] {

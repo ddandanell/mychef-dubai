@@ -146,7 +146,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'Luxury Dinner Planning Guide for Dubai',
   description: 'A guide to planning a luxury dinner in Dubai: menu design, tasting menus, tablescape, chef and service staff, lighting, music, ambience, and hosting tips.',
-  author: { '@id': 'https://www.mychef.ae/#organization' },
+  author: { '@type': 'Organization', name: 'myCHEF Dubai', '@id': 'https://www.mychef.ae/#organization' },
   publisher: { '@id': 'https://www.mychef.ae/#organization' },
   datePublished: '2026-07-01',
   dateModified: '2026-07-22',

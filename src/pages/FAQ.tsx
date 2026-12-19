@@ -121,7 +121,7 @@ const relatedLinks = [
   ]},
   { title: 'Trust & Info', links: [
     { label: 'How We Vet Chefs', href: '/how-we-vet-our-chefs' },
-    { label: 'Booking Protection', href: '/booking-protection-insurance' },
+    { label: 'If plans change', href: '/booking-protection-insurance' },
     { label: 'Become a myCHEF', href: '/become-a-mychef' },
     { label: 'The Chefs We Choose', href: '/our-chefs' },
     { label: 'Leave a Review', href: '/review' },

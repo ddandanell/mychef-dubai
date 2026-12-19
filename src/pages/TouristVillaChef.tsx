@@ -1,7 +1,7 @@
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /tourist-villa-chef-dubai
 //     primary:     "holiday villa chef dubai"
-//     subkeywords: "private chef holiday villa dubai" · "private chef for a week dubai" · "chef for holiday home dubai" · "private chef for tourists dubai" · "private chef airbnb dubai" · "top chef offering home in dubai" · "vacation villa with chef" · "villa with private chef jamaica" · "villa with private chef thailand" · "chef villa vanderpump" · "chef villa zaira" · "exclusive villa chef & heated pool"
+//     subkeywords: "private chef holiday villa dubai" · "private chef for a week dubai" · "chef for holiday home dubai" · "private chef for tourists dubai" · "private chef airbnb dubai" · "top chef offering home in dubai" · "vacation villa with chef" · "chef for a rental villa in dubai"
 //   Rule: primary in title, H1, first 100 words and one H2. Subkeywords inside sentences only. Never target another page's primary.
 // END KEYWORD LOCK
 import { useRef } from 'react'

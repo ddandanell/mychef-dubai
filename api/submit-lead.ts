@@ -1,4 +1,5 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node'
+import { neon } from '@neondatabase/serverless'
 import nodemailer from 'nodemailer'
 
 const NAVY = '#1B2A4A'
@@ -239,6 +240,30 @@ function buildLeadEmail(body: LeadFields, formId: string) {
   return { subject, text, html }
 }
 
+/** Keep the enquiry if email is down. Payload is the form body the guest already submitted. */
+async function storeLead(formId: string, body: LeadFields): Promise<boolean> {
+  const dsn = process.env.DATABASE_URL
+  if (!dsn) return false
+  const sql = neon(dsn)
+  const payload = JSON.stringify(body)
+  const insert = async () => {
+    await sql`INSERT INTO website_leads (form_id, payload) VALUES (${formId}, ${payload})`
+  }
+  try {
+    await insert()
+    return true
+  } catch {
+    await sql`CREATE TABLE IF NOT EXISTS website_leads (
+      id bigserial PRIMARY KEY,
+      received_at timestamptz NOT NULL DEFAULT now(),
+      form_id text,
+      payload text NOT NULL
+    )`
+    await insert()
+    return true
+  }
+}
+
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST')
@@ -297,34 +322,42 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     const recipients = leadRecipients(teamTo, guest)
 
     let emailSent = false
-
     if (host && user && pass) {
-      const transporter = nodemailer.createTransport({
-        host,
-        port,
-        secure: port === 465,
-        auth: { user, pass },
-      })
-
-      const { subject, text, html } = buildLeadEmail(body, formId)
-
-      await transporter.sendMail({
-        from,
-        to: recipients,
-        replyTo: guest || teamTo,
-        subject,
-        text,
-        html,
-      })
-      emailSent = true
+      try {
+        const transporter = nodemailer.createTransport({
+          host,
+          port,
+          secure: port === 465,
+          auth: { user, pass },
+        })
+        const { subject, text, html } = buildLeadEmail(body, formId)
+        await transporter.sendMail({
+          from,
+          to: recipients,
+          replyTo: guest || teamTo,
+          subject,
+          text,
+          html,
+        })
+        emailSent = true
+      } catch {
+        console.error('submit-lead: email delivery failed')
+      }
     }
 
-    if (!emailSent) {
+    let stored = false
+    try {
+      stored = await storeLead(formId, body)
+    } catch {
+      console.error('submit-lead: database save failed')
+    }
+
+    if (!emailSent && !stored) {
       console.error('submit-lead: email delivery is not configured')
-      return res.status(503).json({ success: false, emailSent: false, error: 'Email delivery unavailable; please use WhatsApp instead.' })
+      return res.status(503).json({ success: false, emailSent: false, stored: false, error: 'Email delivery unavailable; please use WhatsApp instead.' })
     }
 
-    return res.status(200).json({ success: true, emailSent: true, message: 'Lead submitted successfully' })
+    return res.status(200).json({ success: true, emailSent, stored, message: 'Lead submitted successfully' })
   } catch (err) {
     console.error('submit-lead error:', err)
     return res.status(500).json({ error: 'Internal server error' })

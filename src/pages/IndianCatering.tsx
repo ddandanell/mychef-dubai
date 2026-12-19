@@ -2,7 +2,7 @@ import { NonCateringVisual } from '@/components/catering/CateringEditorial'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /indian-catering-dubai
 //     primary:     "indian catering dubai"
-//     subkeywords: "indian catering dubai price" · "indian catering cost per person dubai" · "best indian catering dubai" · "indian catering packages dubai" · "indian catering menu dubai" · "halal indian catering dubai" · "north indian catering dubai" · "indian wedding catering dubai" · "south indian catering dubai" · "indian catering cost per head" · "how much indian food cost in dubai" · "how much does indian catering usually cost"
+//     subkeywords: "indian catering dubai price" · "indian catering cost per person dubai" · "best indian catering dubai" · "indian catering packages dubai" · "indian catering menu dubai" · "halal indian catering dubai" · "north indian catering dubai" · "indian wedding catering dubai" · "south indian catering dubai" · "indian catering cost per head" · "best indian catering in dubai" · "how much does indian catering usually cost"
 //   Rule: primary in title, H1, first 100 words and one H2. Subkeywords inside sentences only. Never target another page's primary.
 // END KEYWORD LOCK
 import { useRef } from 'react'
