@@ -53,7 +53,8 @@
   ],
   "/corporate": [
     "corporate catering",
-    "company catering"
+    "company catering",
+    "corporate catering checklist"
   ],
   "/office-catering-dubai": [
     "office catering",
@@ -87,9 +88,7 @@
   ],
   "/wedding-catering-dubai": [
     "wedding catering",
-    "wedding reception"
-  ],
-  "/wedding-catering-menu-planning-dubai": [
+    "wedding reception",
     "wedding menu planning",
     "wedding menu"
   ],
@@ -210,7 +209,9 @@
   "/christmas-catering-dubai": [
     "Christmas catering",
     "Christmas lunch",
-    "Christmas dinner"
+    "Christmas dinner",
+    "festive catering",
+    "seasonal celebrations"
   ],
   "/diwali-catering-dubai": [
     "Diwali catering",
@@ -223,19 +224,13 @@
   ],
   "/ramadan-catering-dubai": [
     "Ramadan catering",
-    "Ramadan menus"
-  ],
-  "/iftar-catering-dubai": [
+    "Ramadan menus",
     "iftar catering",
     "iftar menu"
   ],
   "/eid-catering-dubai": [
     "Eid catering",
     "Eid celebration"
-  ],
-  "/festive-catering-dubai": [
-    "festive catering",
-    "seasonal celebrations"
   ],
   "/yachts": [
     "yacht catering",
@@ -259,10 +254,7 @@
     "romantic dinner",
     "dinner for two"
   ],
-  "/corporate-catering-checklist-dubai": [
-    "corporate catering checklist"
-  ],
-  "/how-to-choose-caterer-dubai": [
+  "/best-catering-companies-dubai": [
     "how to choose a caterer",
     "compare caterers"
   ],

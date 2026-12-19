@@ -41,11 +41,9 @@ routed = set(re.findall(r'\{\s*path:\s*"([^"]+)"', routes_src))
 
 
 def dest_is_routed(dst: str) -> bool:
-    """Static route, home, or a sitemap URL served by a parametric route (/locations/:slug)."""
-    if dst in routed or dst == "/":
+    """Static route, home, a sitemap URL, or a parametric route (/locations/:slug)."""
+    if dst in routed or dst == "/" or dst in sitemap_paths:
         return True
-    if dst not in sitemap_paths:
-        return False
     for p in routed:
         if ":" not in p or "*" in p:
             continue

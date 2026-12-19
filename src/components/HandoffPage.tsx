@@ -255,6 +255,15 @@ export default function HandoffPage({ initialData }: { initialData?: SeoPage } =
               {opening}
             </p>
           )}
+          {normalizedPath === '/best-catering-companies-dubai' && (
+            <p className="mt-4 font-inter text-body text-gray-300 leading-relaxed max-w-[760px]">
+              When you are ready to book a format rather than compare providers, start with{' '}
+              <Link to="/catering-dubai" className="text-gold underline underline-offset-4 hover:text-gold-light">
+                catering Dubai
+              </Link>
+              .
+            </p>
+          )}
         </div>
       </section></NonCateringVisual>)}
 

@@ -23,7 +23,7 @@ export const CORPORATE_PATHS = {
   conference: '/conference-catering-dubai',
   staffMeals: '/staff-meals-catering-dubai',
   mealPrep: '/staff-meals-catering-dubai',
-  retainer: '/corporate-retainer-dubai',
+  retainer: '/corporate',
   // Event specialities
   productLaunch: '/product-launch-catering-dubai',
   brandActivation: '/brand-activation-catering-dubai',
@@ -33,7 +33,7 @@ export const CORPORATE_PATHS = {
   // Production
   production: '/production-catering-dubai',
   // Informational
-  checklist: '/corporate-catering-checklist-dubai',
+  checklist: '/corporate',
   fullServiceVsDropOff: '/blog/corporate-catering-full-service-vs-drop-off',
   eventIdeas: '/blog/corporate-event-catering-ideas-dubai',
   // Cross-category

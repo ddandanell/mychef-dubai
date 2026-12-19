@@ -18,7 +18,7 @@ export const WEDDING_PATHS = {
   hub: '/wedding-catering-dubai',
   cost: '/blog/wedding-catering-cost-dubai',
   checklist: '/wedding-catering-checklist-dubai',
-  menu: '/wedding-catering-menu-planning-dubai',
+  menu: '/wedding-catering-dubai',
 } as const
 
 export const WEDDING_INQUIRY =

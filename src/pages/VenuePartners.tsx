@@ -1,7 +1,7 @@
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /venue-partners
 //     primary:     "preferred caterer dubai"
-//     subkeywords: "venue catering partnership dubai" · "approved caterer list dubai" · "venues that allow outside catering dubai" · "preferred caterer agreement" · "preferred caterer program" · "what does preferred caterer mean" · "preferred caterers"
+//     subkeywords: "venue catering partnership dubai" · "approved caterer list dubai" · "venues that allow outside catering dubai" · "preferred caterer agreement" · "preferred caterer program" · "what does preferred caterer mean" · "preferred caterers" · "venue partner catering dubai"
 //   Rule: primary in title, H1, first 100 words and one H2. Subkeywords inside sentences only. Never target another page's primary.
 // END KEYWORD LOCK
 import { useEffect, useRef } from 'react'

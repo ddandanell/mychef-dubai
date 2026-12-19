@@ -5,6 +5,8 @@ guards those edits, and what you look at. Written for someone picking this up co
 
 Last verified: 26 August 2026.
 
+Owner-approved pruning wave (20 December 2026): David authorised 48 single-hop 301s and 31 keep-and-de-cannibalise pages. `/blog/best-private-chefs-in-dubai-for-home-dining` stays live.
+
 ---
 
 ## 1. What it is
@@ -161,7 +163,7 @@ Run on every loop and inside the Vercel build. A failure stops the release.
 |---|---|
 | `verify-seo-contract.py` | The contract is internally consistent: unique primaries, no collisions. |
 | `verify-keyword-locks.py` | Every page file's lock header matches the contract. |
-| `verify-url-stability.py` | Frozen URLs are never deleted or renamed. Parking is allowed; new 301s of live URLs are not. |
+| `verify-url-stability.py` | Frozen URLs stay in the contract. Parking is allowed. Owner-approved 301s from a reviewed pruning wave are allowed when the source is recorded in the contract `redirects[]` and marked `redirect_to`. |
 | `verify-retirements.py` | Every retired URL redirects, is out of the sitemap, and has no internal links. `--live` checks production. |
 | `audit-onpage.py` | Titles ≤ 65 chars, descriptions in range, one H1, canonical present, primary in title and H1. |
 | `tsc -b` | The app compiles. |

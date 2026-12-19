@@ -91,7 +91,7 @@ export default function CorporateDinnerPackage() {
           title: 'Corporate catering contract',
           description: 'A written account if you book dinners and lunches often. Not this package’s H1.',
           image: '/service-corporate.webp',
-          link: '/corporate-retainer-dubai',
+          link: '/corporate',
         },
       ]}
       heroImage="/images/corporate-dinner-package-dubai-hero.webp"

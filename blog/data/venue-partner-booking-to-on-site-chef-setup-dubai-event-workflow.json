@@ -67,9 +67,10 @@
   },
   "published_at": "2026-12-04T21:21:11.187Z",
   "updated_at": "2026-12-04T21:21:11.187Z",
-  "status": "published",
+  "status": "retired",
   "hub": "celebrations",
   "supporting_pages": [
     "/events"
-  ]
+  ],
+  "retired_to": "/venue-partners"
 }

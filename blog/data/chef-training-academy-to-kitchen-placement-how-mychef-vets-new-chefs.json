@@ -66,9 +66,10 @@
   },
   "published_at": "2026-12-07T20:47:02.793Z",
   "updated_at": "2026-12-07T20:47:02.793Z",
-  "status": "published",
+  "status": "retired",
   "hub": "private-chef",
   "supporting_pages": [
     "/private-chef-dubai"
-  ]
+  ],
+  "retired_to": "/how-we-vet-our-chefs"
 }

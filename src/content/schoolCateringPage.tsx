@@ -74,7 +74,7 @@ export const schoolPage: InstitutionalPageContent = {
         nursery catering
       </Link>
       . Selection questions for school providers are collected in{' '}
-      <Link to="/blog/best-catering-companies-for-schools-in-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">
+      <Link to="/school-catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">
         school catering companies in Dubai
       </Link>
       .

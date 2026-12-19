@@ -170,7 +170,7 @@ const relatedServices = [
     title: 'Iftar Catering',
     description: 'The Maghrib sitting, if that is the brief instead.',
     image: '/menu-meat.webp',
-    link: '/iftar-catering-dubai',
+    link: '/ramadan-catering-dubai',
   },
   {
     title: 'Arabic Catering',
@@ -344,7 +344,7 @@ export default function SuhoorCatering() {
             Suhoor catering Dubai is the pre-dawn meal at your home, majlis or office. Halal menus. Pastries and labneh, or foul, shakshuka and grills. We cook there. Service stays quiet. This URL redirects into Ramadan catering, which owns the month.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            A staffed buffet starts from AED 120 per person. Drop-off from AED 90. All before 5% VAT. Book through <Link to="/ramadan-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Ramadan catering in Dubai</Link>. Iftar is a different sitting on <Link to="/iftar-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">iftar catering</Link>. Year-round dishes sit on <Link to="/arabic-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Arabic catering</Link> and <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">luxury catering in Dubai</Link>. Book six to eight weeks ahead.
+            A staffed buffet starts from AED 120 per person. Drop-off from AED 90. All before 5% VAT. Book through <Link to="/ramadan-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Ramadan catering in Dubai</Link>. Iftar is a different sitting on <Link to="/ramadan-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">iftar catering</Link>. Year-round dishes sit on <Link to="/arabic-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Arabic catering</Link> and <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">luxury catering in Dubai</Link>. Book six to eight weeks ahead.
           </p>
         </div>
       </section>

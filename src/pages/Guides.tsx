@@ -10,7 +10,7 @@ import { isParked } from '@/content/parkedUrls'
 import { useGSAP } from '@gsap/react'
 import gsap from 'gsap'
 import { useScrollTrigger } from '@/hooks/useScrollTrigger'
-import { BookOpen, ArrowRight, Phone, DollarSign, ClipboardCheck, Home, Heart, Briefcase, Users, UtensilsCrossed, Ship, Moon, Sparkles, FileText, ClipboardList, ChefHat, TrendingUp } from 'lucide-react'
+import { BookOpen, ArrowRight, Phone, DollarSign, ClipboardCheck, Home, Heart, Users, UtensilsCrossed, Ship, Sparkles, FileText, TrendingUp } from 'lucide-react'
 import SEO from '../components/SEO'
 import PageHero from '../components/PageHero'
 import FaqAccordion from '../components/FaqAccordion'
@@ -35,19 +35,13 @@ const guides = [
     icon: FileText,
   },
   {
-    slug: '/wedding-catering-menu-planning-dubai',
-    title: 'Wedding Menu Planning Guide',
-    description: 'Wedding food menu ideas for Dubai: plated, buffet, Indian, Arabic, tastings and late-night food. Not a price list.',
-    icon: ClipboardList,
-  },
-  {
     slug: '/blog/wedding-catering-cost-dubai',
     title: 'Wedding Catering Cost Dubai',
     description: 'Planning estimates for food-led buffets, hotel packages and chef-led villa dinners. VAT and extras. Figures reviewed 2026.',
     icon: DollarSign,
   },
   {
-    slug: '/how-to-choose-caterer-dubai',
+    slug: '/best-catering-companies-dubai',
     title: 'How to Choose a Caterer in Dubai',
     description: 'A 10-point checklist for comparing caterers, spotting red flags, and asking the right questions before you book.',
     icon: ClipboardCheck,
@@ -63,12 +57,6 @@ const guides = [
     title: 'Wedding Catering Checklist',
     description: 'When to book a wedding caterer in Dubai, tasting window, community gates, hotel rules and day-of service. Printable. No prices.',
     icon: Heart,
-  },
-  {
-    slug: '/corporate-catering-checklist-dubai',
-    title: 'Corporate Catering Checklist',
-    description: 'Headcount, dietary requirements, formats and service flow for office lunches, conferences and company events.',
-    icon: Briefcase,
   },
   {
     slug: '/private-chef-vs-catering-dubai',
@@ -87,18 +75,6 @@ const guides = [
     title: 'Yacht Catering & Planning',
     description: 'Menus, logistics and serving tips for Dubai Marina and Palm Jumeirah yacht parties and sunset cruises.',
     icon: Ship,
-  },
-  {
-    slug: '/guide/private-dining-dubai',
-    title: 'Private Dining Guide',
-    description: 'The complete guide to hiring a private chef in Dubai: formats, tastings, pricing and best occasions.',
-    icon: ChefHat,
-  },
-  {
-    slug: '/ramadan-catering-guide-dubai',
-    title: 'Ramadan Catering Guide',
-    description: 'Planning Iftar, Suhoor and Eid gatherings with halal menus, cultural timing and large-group service.',
-    icon: Moon,
   },
   {
     slug: '/luxury-dinner-planning-guide-dubai',

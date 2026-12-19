@@ -703,6 +703,246 @@
       "source": "/blog/wellness-event-catering-dubai",
       "destination": "/blog",
       "statusCode": 301
+    },
+    {
+      "source": "/apartment-private-dining-dubai",
+      "destination": "/private-chef-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
+      "destination": "/blog/catering-for-real-estate-open-houses-in-dubai-complete-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/best-catering-companies-for-schools-in-dubai",
+      "destination": "/school-catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/best-catering-companies-in-abu-dhabi",
+      "destination": "/catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/best-private-chefs-in-abu-dhabi",
+      "destination": "/private-chef-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
+      "destination": "/booking-protection-insurance",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
+      "destination": "/blog/can-you-book-bachelor-party-catering-in-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/catering-for-facilities-management-firms-complete-guide",
+      "destination": "/blog/how-to-connect-office-facilities-management-to-lunch-catering",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/catering-for-international-schools-in-dubai-complete-guide",
+      "destination": "/school-catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cateringdubai-ae-alternatives-in",
+      "destination": "/catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cateringindubai-alternatives-in",
+      "destination": "/catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cedar-tree-catering-alternatives-in",
+      "destination": "/catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/chef-maison-alternatives-in",
+      "destination": "/catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
+      "destination": "/how-we-vet-our-chefs",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
+      "destination": "/private-chef-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/dinner-party-menu-ideas-dubai",
+      "destination": "/private-party-catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/dish-ae-alternatives-in",
+      "destination": "/catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
+      "destination": "/partners/event-planners-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
+      "destination": "/blog/how-to-choose-indoor-or-outdoor-catering-in-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
+      "destination": "/staff-meals-catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
+      "destination": "/blog/how-far-in-advance-book-corporate-catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-to-choose-school-meals-catering-dubai",
+      "destination": "/school-catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
+      "destination": "/influencer-partnerships",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/monchef-alternatives-in",
+      "destination": "/catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/mychef-vs-cateringindubai-which-is-better-in",
+      "destination": "/catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/mychef-vs-chef-maison-which-is-better-in",
+      "destination": "/catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/mychef-vs-dish-ae-which-is-better-in",
+      "destination": "/catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/mychef-vs-monchef-which-is-better-in",
+      "destination": "/catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
+      "destination": "/catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/mychef-vs-taste-studio-which-is-better-in",
+      "destination": "/catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
+      "destination": "/private-chef-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/pinch-gourmet-alternatives-in",
+      "destination": "/catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
+      "destination": "/blog/can-a-private-chef-prepare-meals-for-home-recovery-in-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
+      "destination": "/private-chef-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/smart-catering-alternatives-in",
+      "destination": "/catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/take-a-chef-alternatives-in",
+      "destination": "/private-chef-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/taste-studio-alternatives-in",
+      "destination": "/catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
+      "destination": "/venue-partners",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
+      "destination": "/weekly-meal-prep-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/corporate-catering-checklist-dubai",
+      "destination": "/corporate",
+      "statusCode": 301
+    },
+    {
+      "source": "/corporate-retainer-dubai",
+      "destination": "/corporate",
+      "statusCode": 301
+    },
+    {
+      "source": "/festive-catering-dubai",
+      "destination": "/christmas-catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/guide/private-dining-dubai",
+      "destination": "/luxury-dining-experiences",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-to-choose-caterer-dubai",
+      "destination": "/best-catering-companies-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/iftar-catering-dubai",
+      "destination": "/ramadan-catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/ramadan-catering-guide-dubai",
+      "destination": "/ramadan-catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/wedding-catering-menu-planning-dubai",
+      "destination": "/wedding-catering-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in",
+      "destination": "/blog/how-much-does-weekly-meal-prep-cost-in-dubai",
+      "statusCode": 301
     }
   ],
   "rewrites": [

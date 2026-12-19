@@ -208,7 +208,7 @@ const faqs = [
   },
   {
     q: 'Do you cater cocktail parties in apartments and smaller venues, not just villas?',
-    a: 'Yes. A smaller bar and a focused canapé list. See [apartment private dining](/apartment-private-dining-dubai) when the night is seated instead of standing.',
+    a: 'Yes. A smaller bar and a focused canapé list. See [apartment private dining](/private-chef-dubai) when the night is seated instead of standing.',
   },
   {
     q: 'Can you match the cocktails and canapés to a specific theme or colour palette?',

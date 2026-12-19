@@ -118,15 +118,6 @@
       "indexable": true
     },
     {
-      "url": "/blog/dinner-party-menu-ideas-dubai",
-      "title": "Dinner Party Menu Ideas Dubai",
-      "primary": "dinner party menu ideas dubai",
-      "owner": "/events",
-      "hub": null,
-      "in_archive": false,
-      "indexable": false
-    },
-    {
       "url": "/blog/grazing-table-vs-buffet-dubai",
       "title": "Grazing Table vs Buffet Dubai: How to Choose",
       "primary": "grazing table vs buffet dubai",
@@ -242,15 +233,6 @@
       "hub": "celebrations",
       "in_archive": true,
       "indexable": true
-    },
-    {
-      "url": "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
-      "title": "Meal Prep vs Private Chef Dubai",
-      "primary": "meal prep vs private chef dubai",
-      "owner": "/full-time-private-chef-dubai",
-      "hub": null,
-      "in_archive": false,
-      "indexable": false
     },
     {
       "url": "/blog/yacht-party-menu-ideas-dubai",
@@ -673,137 +655,11 @@
       "indexable": true
     },
     {
-      "url": "/blog/cateringdubai-ae-alternatives-in",
-      "title": "CateringDubai.ae alternatives in 2026",
-      "primary": null,
-      "owner": "/catering-dubai",
-      "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true
-    },
-    {
-      "url": "/blog/cateringindubai-alternatives-in",
-      "title": "CateringInDubai alternatives in 2026",
-      "primary": null,
-      "owner": "/catering-dubai",
-      "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true
-    },
-    {
-      "url": "/blog/cedar-tree-catering-alternatives-in",
-      "title": "Cedar Tree Catering alternatives in 2026",
-      "primary": null,
-      "owner": "/catering-dubai",
-      "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true
-    },
-    {
-      "url": "/blog/chef-maison-alternatives-in",
-      "title": "Chef Maison alternatives in 2026",
-      "primary": null,
-      "owner": "/private-chef-dubai",
-      "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true
-    },
-    {
-      "url": "/blog/dish-ae-alternatives-in",
-      "title": "Dish.ae alternatives in 2026",
-      "primary": null,
-      "owner": "/catering-dubai",
-      "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true
-    },
-    {
       "url": "/blog/meal-prep-for-busy-executives-in-dubai-complete-guide",
       "title": "Meal prep for busy executives: how to plan the cooking week",
       "primary": null,
       "owner": "/private-chef-dubai",
       "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true
-    },
-    {
-      "url": "/blog/monchef-alternatives-in",
-      "title": "MonChef alternatives in 2026",
-      "primary": null,
-      "owner": "/private-chef-dubai",
-      "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true
-    },
-    {
-      "url": "/blog/mychef-vs-cateringindubai-which-is-better-in",
-      "title": "myCHEF vs CateringInDubai: which is better in 2026",
-      "primary": null,
-      "owner": "/catering-dubai",
-      "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true
-    },
-    {
-      "url": "/blog/mychef-vs-chef-maison-which-is-better-in",
-      "title": "myCHEF vs Chef Maison: which is better in 2026",
-      "primary": null,
-      "owner": "/private-chef-dubai",
-      "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true
-    },
-    {
-      "url": "/blog/mychef-vs-dish-ae-which-is-better-in",
-      "title": "myCHEF vs Dish.ae: what to check in an event proposal",
-      "primary": null,
-      "owner": "/catering-dubai",
-      "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true
-    },
-    {
-      "url": "/blog/mychef-vs-monchef-which-is-better-in",
-      "title": "myCHEF vs MonChef: questions to compare a Dubai booking",
-      "primary": null,
-      "owner": "/private-chef-dubai",
-      "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true
-    },
-    {
-      "url": "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
-      "title": "myCHEF vs Pinch Gourmet: which is better in 2026",
-      "primary": null,
-      "owner": "/catering-dubai",
-      "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true
-    },
-    {
-      "url": "/blog/mychef-vs-taste-studio-which-is-better-in",
-      "title": "myCHEF vs Taste Studio: comparing event service scope",
-      "primary": null,
-      "owner": "/catering-dubai",
-      "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true
-    },
-    {
-      "url": "/blog/pinch-gourmet-alternatives-in",
-      "title": "Pinch Gourmet alternatives in 2026",
-      "primary": null,
-      "owner": "/catering-dubai",
-      "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true
-    },
-    {
-      "url": "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
-      "title": "Cooking for older adults: what should a chef brief cover?",
-      "primary": null,
-      "owner": "/full-time-private-chef-dubai",
-      "hub": "private-chef",
       "in_archive": true,
       "indexable": true
     },
@@ -826,33 +682,6 @@
       "indexable": true
     },
     {
-      "url": "/blog/smart-catering-alternatives-in",
-      "title": "Smart Catering alternatives in 2026",
-      "primary": null,
-      "owner": "/catering-dubai",
-      "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true
-    },
-    {
-      "url": "/blog/take-a-chef-alternatives-in",
-      "title": "Take A Chef alternatives in 2026",
-      "primary": null,
-      "owner": "/private-chef-dubai",
-      "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true
-    },
-    {
-      "url": "/blog/taste-studio-alternatives-in",
-      "title": "Taste Studio alternatives in 2026",
-      "primary": null,
-      "owner": "/catering-dubai",
-      "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true
-    },
-    {
       "url": "/blog/automatically-restock-weekly-meal-prep-when-your-kitchen-runs-low",
       "title": "How do you manage groceries between weekly chef visits?",
       "primary": "grocery planning between weekly chef visits",
@@ -871,16 +700,6 @@
       "in_archive": true,
       "indexable": true,
       "source": "blog/data/can-i-hire-a-private-chef-for-just-one-dinner-in-dubai.json"
-    },
-    {
-      "url": "/blog/catering-for-international-schools-in-dubai-complete-guide",
-      "title": "School event catering briefs: access, timing and dietary needs",
-      "primary": "school event catering brief dubai",
-      "owner": "/institutional-catering-dubai",
-      "hub": "corporate",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/catering-for-international-schools-in-dubai-complete-guide.json"
     },
     {
       "url": "/blog/guest-list-to-plated-dinner-private-chef-event-workflow",
@@ -1051,16 +870,6 @@
       "in_archive": true,
       "indexable": true,
       "source": "blog/data/can-i-book-a-private-chef-in-dubai-on-a-monthly-basis.json"
-    },
-    {
-      "url": "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in",
-      "title": "What should a weekly meal-prep quote include?",
-      "primary": "weekly meal prep quote inclusions",
-      "owner": "/private-chef-dubai",
-      "hub": "private-chef",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/how-much-does-weekly-meal-prep-cost-in-dubai-in.json"
     },
     {
       "url": "/blog/family-dinner-staggered-arrivals",
@@ -1453,16 +1262,6 @@
       "source": "blog/data/private-dining-at-home-vs-restaurant-dubai.json"
     },
     {
-      "url": "/blog/how-to-choose-school-meals-catering-dubai",
-      "title": "How to choose a school meals catering service in Dubai",
-      "primary": "choosing a school meals catering service dubai",
-      "owner": "/institutional-catering-dubai",
-      "hub": "institutional",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/how-to-choose-school-meals-catering-dubai.json"
-    },
-    {
       "url": "/blog/best-catering-companies-for-law-firms-in-dubai",
       "title": "Best catering companies for law firms in Dubai 2026",
       "primary": "law firm catering dubai",
@@ -1473,16 +1272,6 @@
       "source": "blog/data/best-catering-companies-for-law-firms-in-dubai.json"
     },
     {
-      "url": "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
-      "title": "Best catering companies for real estate open houses in Dubai 2026",
-      "primary": "real estate open house catering dubai",
-      "owner": "/corporate",
-      "hub": "corporate",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/best-catering-companies-for-real-estate-open-houses-in-dubai.json"
-    },
-    {
       "url": "/blog/best-catering-companies-for-retail-launches-in-dubai",
       "title": "Best catering companies for retail launches in Dubai 2026",
       "primary": "catering for a retail launch in dubai",
@@ -1491,46 +1280,6 @@
       "in_archive": true,
       "indexable": true,
       "source": "blog/data/best-catering-companies-for-retail-launches-in-dubai.json"
-    },
-    {
-      "url": "/blog/best-catering-companies-for-schools-in-dubai",
-      "title": "Best catering companies for schools in Dubai 2026",
-      "primary": "how dubai schools brief a caterer",
-      "owner": "/institutional-catering-dubai",
-      "hub": "institutional",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/best-catering-companies-for-schools-in-dubai.json"
-    },
-    {
-      "url": "/blog/best-catering-companies-in-abu-dhabi",
-      "title": "myCHEF caters in Dubai and does not cover Abu Dhabi",
-      "primary": "does mychef cater outside dubai",
-      "owner": "/catering-dubai",
-      "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/best-catering-companies-in-abu-dhabi.json"
-    },
-    {
-      "url": "/blog/best-private-chefs-in-abu-dhabi",
-      "title": "Private chef bookings with myCHEF are for Dubai",
-      "primary": "private chef coverage is dubai only",
-      "owner": "/private-chef-dubai",
-      "hub": "private-chef",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/best-private-chefs-in-abu-dhabi.json"
-    },
-    {
-      "url": "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
-      "title": "How to move a catering date in Dubai",
-      "primary": "how to reschedule catering in dubai",
-      "owner": "/catering-dubai",
-      "hub": "menus-dietary",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/booking-protection-insurance-claim-to-rescheduled-event-how-it-works.json"
     },
     {
       "url": "/blog/can-a-dessert-table-be-added-to-a-catering-package-in-dubai",
@@ -1573,16 +1322,6 @@
       "source": "blog/data/can-caterers-set-up-a-live-fire-cooking-station-in-dubai.json"
     },
     {
-      "url": "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
-      "title": "Can you book bachelor or bachelorette party catering in Dubai?",
-      "primary": "how to plan can you book bachelor or bachelorette party catering in dubai",
-      "owner": "/events",
-      "hub": "celebrations",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai.json"
-    },
-    {
       "url": "/blog/can-you-host-a-private-dining-experience-in-a-dubai-apartment",
       "title": "Can you host a private dining experience in a Dubai apartment?",
       "primary": "private dining in a dubai apartment",
@@ -1593,16 +1332,6 @@
       "source": "blog/data/can-you-host-a-private-dining-experience-in-a-dubai-apartment.json"
     },
     {
-      "url": "/blog/catering-for-facilities-management-firms-complete-guide",
-      "title": "Catering for facilities management firms: complete 2026 guide",
-      "primary": "catering for facilities management companies dubai",
-      "owner": "/corporate",
-      "hub": "corporate",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/catering-for-facilities-management-firms-complete-guide.json"
-    },
-    {
       "url": "/blog/catering-services-for-wedding-planners-complete-guide",
       "title": "Catering services for wedding planners: complete 2026 guide",
       "primary": "catering services for wedding planners dubai",
@@ -1611,16 +1340,6 @@
       "in_archive": true,
       "indexable": true,
       "source": "blog/data/catering-services-for-wedding-planners-complete-guide.json"
-    },
-    {
-      "url": "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
-      "title": "Chef training academy to kitchen placement: how myCHEF vets new chefs",
-      "primary": "chef courses in dubai",
-      "owner": "/private-chef-dubai",
-      "hub": "private-chef",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs.json"
     },
     {
       "url": "/blog/corporate-catering-for-tech-startups-complete-guide",
@@ -1643,26 +1362,6 @@
       "source": "blog/data/corporate-catering-for-universities-complete-guide.json"
     },
     {
-      "url": "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
-      "title": "Cuisine preference form to confirmed menu: how myCHEF matches chefs",
-      "primary": "cuisine preference chef dubai",
-      "owner": "/private-chef-dubai",
-      "hub": "private-chef",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs.json"
-    },
-    {
-      "url": "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
-      "title": "Event planner partnership to signed proposal: how it works",
-      "primary": "event planner catering partnership dubai",
-      "owner": "/events",
-      "hub": "celebrations",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/event-planner-partnership-to-signed-proposal-how-it-works.json"
-    },
-    {
       "url": "/blog/how-do-caterers-manage-gluten-free-cross-contact-at-events",
       "title": "How do caterers manage gluten-free cross-contact at events?",
       "primary": "gluten-free catering cross-contact dubai",
@@ -1673,26 +1372,6 @@
       "source": "blog/data/how-do-caterers-manage-gluten-free-cross-contact-at-events.json"
     },
     {
-      "url": "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
-      "title": "How do you choose indoor or outdoor catering in Dubai?",
-      "primary": "how to plan how do you choose indoor or outdoor catering in dubai",
-      "owner": "/catering-dubai",
-      "hub": "outdoor",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/how-do-you-choose-indoor-or-outdoor-catering-in-dubai.json"
-    },
-    {
-      "url": "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
-      "title": "How do you set up daily staff meal catering in Dubai?",
-      "primary": "staff meal catering dubai",
-      "owner": "/corporate",
-      "hub": "corporate",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/how-do-you-set-up-daily-staff-meal-catering-in-dubai.json"
-    },
-    {
       "url": "/blog/how-far-in-advance-should-you-book-birthday-catering-in-dubai",
       "title": "How far in advance should you book birthday catering in Dubai?",
       "primary": "birthday catering booking lead time dubai",
@@ -1701,16 +1380,6 @@
       "in_archive": true,
       "indexable": true,
       "source": "blog/data/how-far-in-advance-should-you-book-birthday-catering-in-dubai.json"
-    },
-    {
-      "url": "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
-      "title": "How far in advance should you book corporate catering in Dubai?",
-      "primary": "how to plan how far in advance should you book corporate catering in dubai",
-      "owner": "/corporate",
-      "hub": "corporate",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/how-far-in-advance-should-you-book-corporate-catering-in-dubai.json"
     },
     {
       "url": "/blog/how-much-does-a-birthday-dinner-chef-cost-in-dubai",
@@ -1923,26 +1592,6 @@
       "source": "blog/data/how-much-does-yacht-catering-cost-in-dubai.json"
     },
     {
-      "url": "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
-      "title": "Influencer request to styled shoot: how myCHEF collaborations work",
-      "primary": "influencer collaboration catering dubai",
-      "owner": "/events",
-      "hub": "celebrations",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/influencer-request-to-styled-shoot-how-mychef-collaborations-work.json"
-    },
-    {
-      "url": "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
-      "title": "Neighbourhood enquiry to matched chef: how location bookings work",
-      "primary": "private chef near me dubai",
-      "owner": "/private-chef-dubai",
-      "hub": "private-chef",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work.json"
-    },
-    {
       "url": "/blog/private-chef-services-for-diplomatic-households-complete-guide",
       "title": "Private chef services for diplomatic households: complete 2026 guide",
       "primary": "private chef for diplomatic households dubai",
@@ -1981,26 +1630,6 @@
       "in_archive": true,
       "indexable": true,
       "source": "blog/data/private-chef-services-for-influencers-complete-guide.json"
-    },
-    {
-      "url": "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
-      "title": "Property handover to first chef visit: household onboarding workflow",
-      "primary": "new home chef setup dubai",
-      "owner": "/full-time-private-chef-dubai",
-      "hub": "private-chef",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/property-handover-to-first-chef-visit-household-onboarding-workflow.json"
-    },
-    {
-      "url": "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
-      "title": "Venue partner booking to on-site chef setup: Dubai event workflow",
-      "primary": "venue partner catering dubai",
-      "owner": "/events",
-      "hub": "celebrations",
-      "in_archive": true,
-      "indexable": true,
-      "source": "blog/data/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow.json"
     }
   ],
   "held_imports": [
@@ -2027,6 +1656,24 @@
       "title": "Passed or displayed canapés: which suits your reception?",
       "status": "pending_review",
       "source": "blog/data/best-canape-catering-companies-in-dubai.json"
+    },
+    {
+      "slug": "best-catering-companies-for-real-estate-open-houses-in-dubai",
+      "title": "Best catering companies for real estate open houses in Dubai 2026",
+      "status": "retired",
+      "source": "blog/data/best-catering-companies-for-real-estate-open-houses-in-dubai.json"
+    },
+    {
+      "slug": "best-catering-companies-for-schools-in-dubai",
+      "title": "Best catering companies for schools in Dubai 2026",
+      "status": "retired",
+      "source": "blog/data/best-catering-companies-for-schools-in-dubai.json"
+    },
+    {
+      "slug": "best-catering-companies-in-abu-dhabi",
+      "title": "myCHEF caters in Dubai and does not cover Abu Dhabi",
+      "status": "retired",
+      "source": "blog/data/best-catering-companies-in-abu-dhabi.json"
     },
     {
       "slug": "best-christmas-catering-companies-in-dubai",
@@ -2089,6 +1736,12 @@
       "source": "blog/data/best-office-catering-companies-in-dubai.json"
     },
     {
+      "slug": "best-private-chefs-in-abu-dhabi",
+      "title": "Private chef bookings with myCHEF are for Dubai",
+      "status": "retired",
+      "source": "blog/data/best-private-chefs-in-abu-dhabi.json"
+    },
+    {
       "slug": "best-romantic-dinner-catering-services-in-dubai",
       "title": "How do you brief a chef for a romantic dinner at home?",
       "status": "pending_review",
@@ -2099,6 +1752,12 @@
       "title": "Best small party catering companies in Dubai 2026",
       "status": "pending_review",
       "source": "blog/data/best-small-party-catering-companies-in-dubai.json"
+    },
+    {
+      "slug": "booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
+      "title": "How to move a catering date in Dubai",
+      "status": "retired",
+      "source": "blog/data/booking-protection-insurance-claim-to-rescheduled-event-how-it-works.json"
     },
     {
       "slug": "buffestra-alternatives-in",
@@ -2167,6 +1826,24 @@
       "source": "blog/data/can-you-book-a-sushi-chef-for-a-dinner-party-in-dubai.json"
     },
     {
+      "slug": "can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
+      "title": "Can you book bachelor or bachelorette party catering in Dubai?",
+      "status": "retired",
+      "source": "blog/data/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai.json"
+    },
+    {
+      "slug": "catering-for-facilities-management-firms-complete-guide",
+      "title": "Catering for facilities management firms: complete 2026 guide",
+      "status": "retired",
+      "source": "blog/data/catering-for-facilities-management-firms-complete-guide.json"
+    },
+    {
+      "slug": "catering-for-international-schools-in-dubai-complete-guide",
+      "title": "School event catering briefs: access, timing and dietary needs",
+      "status": "retired",
+      "source": "blog/data/catering-for-international-schools-in-dubai-complete-guide.json"
+    },
+    {
       "slug": "catering-for-law-firms-in-dubai-complete-guide",
       "title": "Law-firm catering briefs: meetings, access and dietary notes",
       "status": "pending_review",
@@ -2179,10 +1856,40 @@
       "source": "blog/data/catering-for-retail-and-showroom-launches-a-complete-guide.json"
     },
     {
+      "slug": "cateringdubai-ae-alternatives-in",
+      "title": "CateringDubai.ae alternatives in 2026",
+      "status": "retired",
+      "source": "blog/data/cateringdubai-ae-alternatives-in.json"
+    },
+    {
+      "slug": "cateringindubai-alternatives-in",
+      "title": "CateringInDubai alternatives in 2026",
+      "status": "retired",
+      "source": "blog/data/cateringindubai-alternatives-in.json"
+    },
+    {
       "slug": "cateringservicedubai-alternatives-in",
       "title": "CateringServiceDubai alternatives: event proposal checklist",
       "status": "pending_review",
       "source": "blog/data/cateringservicedubai-alternatives-in.json"
+    },
+    {
+      "slug": "cedar-tree-catering-alternatives-in",
+      "title": "Cedar Tree Catering alternatives in 2026",
+      "status": "retired",
+      "source": "blog/data/cedar-tree-catering-alternatives-in.json"
+    },
+    {
+      "slug": "chef-maison-alternatives-in",
+      "title": "Chef Maison alternatives in 2026",
+      "status": "retired",
+      "source": "blog/data/chef-maison-alternatives-in.json"
+    },
+    {
+      "slug": "chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
+      "title": "Chef training academy to kitchen placement: how myCHEF vets new chefs",
+      "status": "retired",
+      "source": "blog/data/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs.json"
     },
     {
       "slug": "corporate-catering-for-banks-and-finance-firms-a-complete-guide",
@@ -2209,6 +1916,12 @@
       "source": "blog/data/corporate-wellness-meal-programs-for-hr-teams-a-complete-guide.json"
     },
     {
+      "slug": "cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
+      "title": "Cuisine preference form to confirmed menu: how myCHEF matches chefs",
+      "status": "retired",
+      "source": "blog/data/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs.json"
+    },
+    {
       "slug": "customizable-weekly-meal-plans-dubai-chef-prepared-vs-packaged",
       "title": "Customizable weekly meal plans in Dubai: chef-prepared vs packaged",
       "status": "pending_review",
@@ -2219,6 +1932,12 @@
       "title": "Deposit to departure: how yacht catering bookings are confirmed",
       "status": "pending_review",
       "source": "blog/data/deposit-to-departure-how-yacht-catering-bookings-are-confirmed.json"
+    },
+    {
+      "slug": "dish-ae-alternatives-in",
+      "title": "Dish.ae alternatives in 2026",
+      "status": "retired",
+      "source": "blog/data/dish-ae-alternatives-in.json"
     },
     {
       "slug": "do-corporate-caterers-in-dubai-provide-invoices-for-expenses",
@@ -2239,6 +1958,12 @@
       "source": "blog/data/enquiry-to-confirmed-chef-how-mychef-booking-works.json"
     },
     {
+      "slug": "event-planner-partnership-to-signed-proposal-how-it-works",
+      "title": "Event planner partnership to signed proposal: how it works",
+      "status": "retired",
+      "source": "blog/data/event-planner-partnership-to-signed-proposal-how-it-works.json"
+    },
+    {
       "slug": "hotel-guest-to-in-suite-private-chef-dinner-complete-workflow",
       "title": "Can you arrange a chef-led dinner in a Dubai hotel suite?",
       "status": "pending_review",
@@ -2249,6 +1974,24 @@
       "title": "How do schools set up recurring meal catering in Dubai?",
       "status": "pending_review",
       "source": "blog/data/how-do-schools-set-up-recurring-meal-catering-in-dubai.json"
+    },
+    {
+      "slug": "how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
+      "title": "How do you choose indoor or outdoor catering in Dubai?",
+      "status": "retired",
+      "source": "blog/data/how-do-you-choose-indoor-or-outdoor-catering-in-dubai.json"
+    },
+    {
+      "slug": "how-do-you-set-up-daily-staff-meal-catering-in-dubai",
+      "title": "How do you set up daily staff meal catering in Dubai?",
+      "status": "retired",
+      "source": "blog/data/how-do-you-set-up-daily-staff-meal-catering-in-dubai.json"
+    },
+    {
+      "slug": "how-far-in-advance-should-you-book-corporate-catering-in-dubai",
+      "title": "How far in advance should you book corporate catering in Dubai?",
+      "status": "retired",
+      "source": "blog/data/how-far-in-advance-should-you-book-corporate-catering-in-dubai.json"
     },
     {
       "slug": "how-many-chefs-are-needed-to-cater-a-50-guest-dinner-party",
@@ -2281,6 +2024,12 @@
       "source": "blog/data/how-much-does-it-cost-to-hire-a-cook-by-the-hour-in-dubai.json"
     },
     {
+      "slug": "how-much-does-weekly-meal-prep-cost-in-dubai-in",
+      "title": "What should a weekly meal-prep quote include?",
+      "status": "retired",
+      "source": "blog/data/how-much-does-weekly-meal-prep-cost-in-dubai-in.json"
+    },
+    {
       "slug": "how-much-notice-do-i-need-to-book-a-same-day-private-chef",
       "title": "What should you confirm for a short-notice chef booking?",
       "status": "pending_review",
@@ -2293,10 +2042,22 @@
       "source": "blog/data/how-to-choose-a-catering-company-in-dubai.json"
     },
     {
+      "slug": "how-to-choose-school-meals-catering-dubai",
+      "title": "How to choose a school meals catering service in Dubai",
+      "status": "retired",
+      "source": "blog/data/how-to-choose-school-meals-catering-dubai.json"
+    },
+    {
       "slug": "how-to-connect-your-personal-assistant-to-recurring-private-chef-bookings",
       "title": "How should a personal assistant brief a household chef?",
       "status": "pending_review",
       "source": "blog/data/how-to-connect-your-personal-assistant-to-recurring-private-chef-bookings.json"
+    },
+    {
+      "slug": "influencer-request-to-styled-shoot-how-mychef-collaborations-work",
+      "title": "Influencer request to styled shoot: how myCHEF collaborations work",
+      "status": "retired",
+      "source": "blog/data/influencer-request-to-styled-shoot-how-mychef-collaborations-work.json"
     },
     {
       "slug": "is-a-live-in-or-live-out-chef-better-for-your-dubai-home",
@@ -2335,10 +2096,22 @@
       "source": "blog/data/is-outdoor-catering-possible-during-dubai-s-summer-heat.json"
     },
     {
+      "slug": "monchef-alternatives-in",
+      "title": "MonChef alternatives in 2026",
+      "status": "retired",
+      "source": "blog/data/monchef-alternatives-in.json"
+    },
+    {
       "slug": "mychef-vs-cateringdubai-ae-which-is-better",
       "title": "myCHEF vs CateringDubai.ae: which is better in 2026",
       "status": "pending_review",
       "source": "blog/data/mychef-vs-cateringdubai-ae-which-is-better.json"
+    },
+    {
+      "slug": "mychef-vs-cateringindubai-which-is-better-in",
+      "title": "myCHEF vs CateringInDubai: which is better in 2026",
+      "status": "retired",
+      "source": "blog/data/mychef-vs-cateringindubai-which-is-better-in.json"
     },
     {
       "slug": "mychef-vs-cateringservicedubai-which-is-better",
@@ -2353,10 +2126,34 @@
       "source": "blog/data/mychef-vs-cedar-tree-catering-which-is-better.json"
     },
     {
+      "slug": "mychef-vs-chef-maison-which-is-better-in",
+      "title": "myCHEF vs Chef Maison: which is better in 2026",
+      "status": "retired",
+      "source": "blog/data/mychef-vs-chef-maison-which-is-better-in.json"
+    },
+    {
       "slug": "mychef-vs-cozymeal-which-is-better-in",
       "title": "myCHEF vs Cozymeal: what to check before a Dubai dinner",
       "status": "pending_review",
       "source": "blog/data/mychef-vs-cozymeal-which-is-better-in.json"
+    },
+    {
+      "slug": "mychef-vs-dish-ae-which-is-better-in",
+      "title": "myCHEF vs Dish.ae: what to check in an event proposal",
+      "status": "retired",
+      "source": "blog/data/mychef-vs-dish-ae-which-is-better-in.json"
+    },
+    {
+      "slug": "mychef-vs-monchef-which-is-better-in",
+      "title": "myCHEF vs MonChef: questions to compare a Dubai booking",
+      "status": "retired",
+      "source": "blog/data/mychef-vs-monchef-which-is-better-in.json"
+    },
+    {
+      "slug": "mychef-vs-pinch-gourmet-which-is-better-in",
+      "title": "myCHEF vs Pinch Gourmet: which is better in 2026",
+      "status": "retired",
+      "source": "blog/data/mychef-vs-pinch-gourmet-which-is-better-in.json"
     },
     {
       "slug": "mychef-vs-take-a-chef-which-is-better",
@@ -2365,10 +2162,34 @@
       "source": "blog/data/mychef-vs-take-a-chef-which-is-better.json"
     },
     {
+      "slug": "mychef-vs-taste-studio-which-is-better-in",
+      "title": "myCHEF vs Taste Studio: comparing event service scope",
+      "status": "retired",
+      "source": "blog/data/mychef-vs-taste-studio-which-is-better-in.json"
+    },
+    {
+      "slug": "neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
+      "title": "Neighbourhood enquiry to matched chef: how location bookings work",
+      "status": "retired",
+      "source": "blog/data/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work.json"
+    },
+    {
+      "slug": "pinch-gourmet-alternatives-in",
+      "title": "Pinch Gourmet alternatives in 2026",
+      "status": "retired",
+      "source": "blog/data/pinch-gourmet-alternatives-in.json"
+    },
+    {
       "slug": "private-chef-services-for-family-offices-a-complete-guide",
       "title": "Private chef services for family offices: a complete guide",
       "status": "pending_review",
       "source": "blog/data/private-chef-services-for-family-offices-a-complete-guide.json"
+    },
+    {
+      "slug": "private-chefs-for-elderly-care-in-dubai-complete-guide",
+      "title": "Cooking for older adults: what should a chef brief cover?",
+      "status": "retired",
+      "source": "blog/data/private-chefs-for-elderly-care-in-dubai-complete-guide.json"
     },
     {
       "slug": "private-chefs-for-professional-athletes-in-dubai-complete-guide",
@@ -2377,16 +2198,46 @@
       "source": "blog/data/private-chefs-for-professional-athletes-in-dubai-complete-guide.json"
     },
     {
+      "slug": "property-handover-to-first-chef-visit-household-onboarding-workflow",
+      "title": "Property handover to first chef visit: household onboarding workflow",
+      "status": "retired",
+      "source": "blog/data/property-handover-to-first-chef-visit-household-onboarding-workflow.json"
+    },
+    {
       "slug": "quote-to-delivery-day-how-dubai-catering-bookings-are-confirmed",
       "title": "Quote to delivery day: how Dubai catering bookings are confirmed",
       "status": "pending_review",
       "source": "blog/data/quote-to-delivery-day-how-dubai-catering-bookings-are-confirmed.json"
     },
     {
+      "slug": "smart-catering-alternatives-in",
+      "title": "Smart Catering alternatives in 2026",
+      "status": "retired",
+      "source": "blog/data/smart-catering-alternatives-in.json"
+    },
+    {
+      "slug": "take-a-chef-alternatives-in",
+      "title": "Take A Chef alternatives in 2026",
+      "status": "retired",
+      "source": "blog/data/take-a-chef-alternatives-in.json"
+    },
+    {
+      "slug": "taste-studio-alternatives-in",
+      "title": "Taste Studio alternatives in 2026",
+      "status": "retired",
+      "source": "blog/data/taste-studio-alternatives-in.json"
+    },
+    {
       "slug": "tasting-to-final-headcount-locking-your-catering-order",
       "title": "Tasting to final headcount: locking your catering order",
       "status": "pending_review",
       "source": "blog/data/tasting-to-final-headcount-locking-your-catering-order.json"
+    },
+    {
+      "slug": "venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
+      "title": "Venue partner booking to on-site chef setup: Dubai event workflow",
+      "status": "retired",
+      "source": "blog/data/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow.json"
     },
     {
       "slug": "weight-loss-meal-prep-in-dubai-chef-cooked-vs-packaged-plans",

@@ -474,7 +474,7 @@ export const CORPORATE_PACKAGES: readonly CorporatePackage[] = [
   proposal({
     id: 'corp-retainer-account',
     name: 'Corporate catering account',
-    ownerPath: '/corporate-retainer-dubai',
+    ownerPath: '/corporate',
     occasions: ['recurring corporate account'],
     sampleMenu: ['Drawn from office, lunch and event packages already on those pages'],
     portionNote: 'Credit, fees, expiry and overages are set only in the written agreement. No public monthly fee on this page.',

@@ -75,7 +75,7 @@
       "href": "/cuisines-dubai"
     }
   ],
-  "/apartment-private-dining-dubai": [
+  "/private-chef-dubai": [
     {
       "phrases": [
         "regular household cooking",
@@ -107,6 +107,98 @@
         "tasting menu"
       ],
       "href": "/luxury-dining-experiences"
+    },
+    {
+      "phrases": [
+        "full-time household plan",
+        "full-time private chef",
+        "full-time chef"
+      ],
+      "href": "/full-time-private-chef-dubai"
+    },
+    {
+      "phrases": [
+        "part-time household plan",
+        "part-time private chef",
+        "part-time chef"
+      ],
+      "href": "/part-time-private-chef-dubai"
+    },
+    {
+      "phrases": [
+        "meal preparation service",
+        "weekly meal preparation",
+        "weekly meal prep",
+        "batch cooking"
+      ],
+      "href": "/weekly-meal-prep-dubai"
+    },
+    {
+      "phrases": [
+        "healthy meal preparation",
+        "healthy meal prep"
+      ],
+      "href": "/wellness-meal-prep-dubai"
+    },
+    {
+      "phrases": [
+        "event catering options",
+        "catering services",
+        "catering formats"
+      ],
+      "href": "/catering-dubai"
+    },
+    {
+      "phrases": [
+        "household visit rates",
+        "private chef prices",
+        "plan calculator",
+        "chef pricing"
+      ],
+      "href": "/private-chef-dubai/pricing"
+    },
+    {
+      "phrases": [
+        "live-out arrangement",
+        "live-out chef"
+      ],
+      "href": "/private-chef-dubai/live-out-chef"
+    },
+    {
+      "phrases": [
+        "live-in arrangement",
+        "live-in chef"
+      ],
+      "href": "/private-chef-dubai/live-in-chef"
+    },
+    {
+      "phrases": [
+        "holiday villa chef",
+        "villa chef"
+      ],
+      "href": "/villas-private-residences"
+    },
+    {
+      "phrases": [
+        "short-term chef",
+        "short-stay chef"
+      ],
+      "href": "/private-chef-dubai/short-term-chef"
+    },
+    {
+      "phrases": [
+        "chef's profile",
+        "chef’s profile",
+        "chef profiles"
+      ],
+      "href": "/our-chefs"
+    },
+    {
+      "phrases": [
+        "chef's table",
+        "chef’s table"
+      ],
+      "href": "/chefs-table-dubai"
     }
   ],
   "/arabic-catering-dubai": [
@@ -281,7 +373,7 @@
         "how to choose a caterer",
         "compare caterers"
       ],
-      "href": "/how-to-choose-caterer-dubai"
+      "href": "/best-catering-companies-dubai"
     },
     {
       "phrases": [
@@ -367,7 +459,7 @@
         "seasonal celebrations",
         "festive catering"
       ],
-      "href": "/festive-catering-dubai"
+      "href": "/christmas-catering-dubai"
     },
     {
       "phrases": [
@@ -391,7 +483,7 @@
         "seasonal celebrations",
         "festive catering"
       ],
-      "href": "/festive-catering-dubai"
+      "href": "/christmas-catering-dubai"
     },
     {
       "phrases": [
@@ -587,7 +679,7 @@
         "how to choose a caterer",
         "compare caterers"
       ],
-      "href": "/how-to-choose-caterer-dubai"
+      "href": "/best-catering-companies-dubai"
     },
     {
       "phrases": [
@@ -981,7 +1073,7 @@
         "seasonal celebrations",
         "festive catering"
       ],
-      "href": "/festive-catering-dubai"
+      "href": "/christmas-catering-dubai"
     },
     {
       "phrases": [
@@ -990,6 +1082,71 @@
         "New Year’s Eve"
       ],
       "href": "/new-year-catering-dubai"
+    },
+    {
+      "phrases": [
+        "breakfast catering",
+        "breakfast delivery",
+        "office breakfast"
+      ],
+      "href": "/breakfast-catering-dubai"
+    },
+    {
+      "phrases": [
+        "Christmas catering",
+        "Christmas dinner",
+        "Christmas lunch"
+      ],
+      "href": "/christmas-catering-dubai"
+    },
+    {
+      "phrases": [
+        "Diwali celebration",
+        "Diwali catering"
+      ],
+      "href": "/diwali-catering-dubai"
+    },
+    {
+      "phrases": [
+        "Ramadan catering",
+        "Ramadan menus"
+      ],
+      "href": "/ramadan-catering-dubai"
+    },
+    {
+      "phrases": [
+        "brunch catering",
+        "brunch at home"
+      ],
+      "href": "/brunch-catering-dubai"
+    },
+    {
+      "phrases": [
+        "Indian catering",
+        "Indian menu"
+      ],
+      "href": "/indian-catering-dubai"
+    },
+    {
+      "phrases": [
+        "Eid celebration",
+        "Eid catering"
+      ],
+      "href": "/eid-catering-dubai"
+    },
+    {
+      "phrases": [
+        "romantic dinner",
+        "dinner for two"
+      ],
+      "href": "/romantic-dinner-dubai"
+    },
+    {
+      "phrases": [
+        "iftar catering",
+        "iftar menu"
+      ],
+      "href": "/ramadan-catering-dubai"
     }
   ],
   "/cocktail-party-catering-dubai": [
@@ -1078,7 +1235,7 @@
       "phrases": [
         "corporate catering checklist"
       ],
-      "href": "/corporate-catering-checklist-dubai"
+      "href": "/corporate"
     },
     {
       "phrases": [
@@ -1134,17 +1291,6 @@
         "drop-off service"
       ],
       "href": "/drop-off-catering-dubai"
-    }
-  ],
-  "/corporate-catering-checklist-dubai": [
-    {
-      "phrases": [
-        "recurring office meals",
-        "office catering",
-        "office lunches",
-        "office lunch"
-      ],
-      "href": "/office-catering-dubai"
     },
     {
       "phrases": [
@@ -1210,40 +1356,6 @@
         "live station"
       ],
       "href": "/live-cooking-stations-dubai"
-    },
-    {
-      "phrases": [
-        "corporate catering",
-        "company catering"
-      ],
-      "href": "/corporate"
-    },
-    {
-      "phrases": [
-        "delivered catering",
-        "drop-off catering",
-        "drop-off service"
-      ],
-      "href": "/drop-off-catering-dubai"
-    }
-  ],
-  "/corporate-retainer-dubai": [
-    {
-      "phrases": [
-        "event catering options",
-        "catering services",
-        "catering formats"
-      ],
-      "href": "/catering-dubai"
-    },
-    {
-      "phrases": [
-        "recurring office meals",
-        "office catering",
-        "office lunches",
-        "office lunch"
-      ],
-      "href": "/office-catering-dubai"
     },
     {
       "phrases": [
@@ -1417,7 +1529,7 @@
         "seasonal celebrations",
         "festive catering"
       ],
-      "href": "/festive-catering-dubai"
+      "href": "/christmas-catering-dubai"
     },
     {
       "phrases": [
@@ -1483,7 +1595,7 @@
         "how to choose a caterer",
         "compare caterers"
       ],
-      "href": "/how-to-choose-caterer-dubai"
+      "href": "/best-catering-companies-dubai"
     },
     {
       "phrases": [
@@ -1559,7 +1671,7 @@
         "seasonal celebrations",
         "festive catering"
       ],
-      "href": "/festive-catering-dubai"
+      "href": "/christmas-catering-dubai"
     },
     {
       "phrases": [
@@ -1573,7 +1685,7 @@
         "iftar catering",
         "iftar menu"
       ],
-      "href": "/iftar-catering-dubai"
+      "href": "/ramadan-catering-dubai"
     }
   ],
   "/engagement-catering-dubai": [
@@ -1647,7 +1759,7 @@
         "seasonal celebrations",
         "festive catering"
       ],
-      "href": "/festive-catering-dubai"
+      "href": "/christmas-catering-dubai"
     },
     {
       "phrases": [
@@ -1735,7 +1847,7 @@
         "iftar catering",
         "iftar menu"
       ],
-      "href": "/iftar-catering-dubai"
+      "href": "/ramadan-catering-dubai"
     }
   ],
   "/exhibition-catering-dubai": [
@@ -1787,89 +1899,6 @@
         "vetting process"
       ],
       "href": "/how-we-vet-our-chefs"
-    }
-  ],
-  "/festive-catering-dubai": [
-    {
-      "phrases": [
-        "event catering options",
-        "catering services",
-        "catering formats"
-      ],
-      "href": "/catering-dubai"
-    },
-    {
-      "phrases": [
-        "breakfast catering",
-        "breakfast delivery",
-        "office breakfast"
-      ],
-      "href": "/breakfast-catering-dubai"
-    },
-    {
-      "phrases": [
-        "Christmas catering",
-        "Christmas dinner",
-        "Christmas lunch"
-      ],
-      "href": "/christmas-catering-dubai"
-    },
-    {
-      "phrases": [
-        "Diwali celebration",
-        "Diwali catering"
-      ],
-      "href": "/diwali-catering-dubai"
-    },
-    {
-      "phrases": [
-        "New Year catering",
-        "New Year's Eve",
-        "New Year’s Eve"
-      ],
-      "href": "/new-year-catering-dubai"
-    },
-    {
-      "phrases": [
-        "Ramadan catering",
-        "Ramadan menus"
-      ],
-      "href": "/ramadan-catering-dubai"
-    },
-    {
-      "phrases": [
-        "brunch catering",
-        "brunch at home"
-      ],
-      "href": "/brunch-catering-dubai"
-    },
-    {
-      "phrases": [
-        "Indian catering",
-        "Indian menu"
-      ],
-      "href": "/indian-catering-dubai"
-    },
-    {
-      "phrases": [
-        "Eid celebration",
-        "Eid catering"
-      ],
-      "href": "/eid-catering-dubai"
-    },
-    {
-      "phrases": [
-        "romantic dinner",
-        "dinner for two"
-      ],
-      "href": "/romantic-dinner-dubai"
-    },
-    {
-      "phrases": [
-        "iftar catering",
-        "iftar menu"
-      ],
-      "href": "/iftar-catering-dubai"
     }
   ],
   "/founding-customer-offer": [
@@ -2058,7 +2087,7 @@
       "href": "/dessert-table-catering-dubai"
     }
   ],
-  "/guide/private-dining-dubai": [
+  "/luxury-dining-experiences": [
     {
       "phrases": [
         "regular household cooking",
@@ -2082,6 +2111,29 @@
         "tasting menu"
       ],
       "href": "/luxury-dining-experiences"
+    },
+    {
+      "phrases": [
+        "private cooking classes",
+        "private cooking class",
+        "cooking lesson"
+      ],
+      "href": "/private-cooking-classes-dubai"
+    },
+    {
+      "phrases": [
+        "yacht celebration",
+        "yacht catering",
+        "yacht party"
+      ],
+      "href": "/yachts"
+    },
+    {
+      "phrases": [
+        "chef's table",
+        "chef’s table"
+      ],
+      "href": "/chefs-table-dubai"
     }
   ],
   "/guides": [
@@ -2089,7 +2141,7 @@
       "phrases": [
         "corporate catering checklist"
       ],
-      "href": "/corporate-catering-checklist-dubai"
+      "href": "/corporate"
     },
     {
       "phrases": [
@@ -2109,14 +2161,14 @@
         "how to choose a caterer",
         "compare caterers"
       ],
-      "href": "/how-to-choose-caterer-dubai"
+      "href": "/best-catering-companies-dubai"
     },
     {
       "phrases": [
         "wedding menu planning",
         "wedding menu"
       ],
-      "href": "/wedding-catering-menu-planning-dubai"
+      "href": "/wedding-catering-dubai"
     },
     {
       "phrases": [
@@ -2219,24 +2271,6 @@
       "href": "/how-we-vet-our-chefs"
     }
   ],
-  "/how-to-choose-caterer-dubai": [
-    {
-      "phrases": [
-        "event catering options",
-        "catering services",
-        "catering formats"
-      ],
-      "href": "/catering-dubai"
-    },
-    {
-      "phrases": [
-        "catering prices guide",
-        "catering prices",
-        "catering costs"
-      ],
-      "href": "/dubai-catering-prices-guide"
-    }
-  ],
   "/how-we-vet-our-chefs": [
     {
       "phrases": [
@@ -2256,7 +2290,7 @@
       "href": "/our-chefs"
     }
   ],
-  "/iftar-catering-dubai": [
+  "/ramadan-catering-dubai": [
     {
       "phrases": [
         "event catering options",
@@ -2270,7 +2304,7 @@
         "seasonal celebrations",
         "festive catering"
       ],
-      "href": "/festive-catering-dubai"
+      "href": "/christmas-catering-dubai"
     },
     {
       "phrases": [
@@ -2285,6 +2319,13 @@
         "Eid catering"
       ],
       "href": "/eid-catering-dubai"
+    },
+    {
+      "phrases": [
+        "iftar catering",
+        "iftar menu"
+      ],
+      "href": "/ramadan-catering-dubai"
     }
   ],
   "/indian-catering-dubai": [
@@ -2524,47 +2565,6 @@
       "href": "/catering-packages-dubai"
     }
   ],
-  "/luxury-dining-experiences": [
-    {
-      "phrases": [
-        "regular household cooking",
-        "private chef service",
-        "household chef plans",
-        "household chef"
-      ],
-      "href": "/private-chef-dubai"
-    },
-    {
-      "phrases": [
-        "private cooking classes",
-        "private cooking class",
-        "cooking lesson"
-      ],
-      "href": "/private-cooking-classes-dubai"
-    },
-    {
-      "phrases": [
-        "yacht celebration",
-        "yacht catering",
-        "yacht party"
-      ],
-      "href": "/yachts"
-    },
-    {
-      "phrases": [
-        "romantic dinner",
-        "dinner for two"
-      ],
-      "href": "/romantic-dinner-dubai"
-    },
-    {
-      "phrases": [
-        "chef's table",
-        "chef’s table"
-      ],
-      "href": "/chefs-table-dubai"
-    }
-  ],
   "/mediterranean-catering-dubai": [
     {
       "phrases": [
@@ -2698,7 +2698,7 @@
         "seasonal celebrations",
         "festive catering"
       ],
-      "href": "/festive-catering-dubai"
+      "href": "/christmas-catering-dubai"
     },
     {
       "phrases": [
@@ -2714,7 +2714,7 @@
       "phrases": [
         "corporate catering checklist"
       ],
-      "href": "/corporate-catering-checklist-dubai"
+      "href": "/corporate"
     },
     {
       "phrases": [
@@ -2938,116 +2938,6 @@
       "href": "/private-chef-dubai"
     }
   ],
-  "/private-chef-dubai": [
-    {
-      "phrases": [
-        "full-time household plan",
-        "full-time private chef",
-        "full-time chef"
-      ],
-      "href": "/full-time-private-chef-dubai"
-    },
-    {
-      "phrases": [
-        "part-time household plan",
-        "part-time private chef",
-        "part-time chef"
-      ],
-      "href": "/part-time-private-chef-dubai"
-    },
-    {
-      "phrases": [
-        "meal preparation service",
-        "weekly meal preparation",
-        "weekly meal prep",
-        "batch cooking"
-      ],
-      "href": "/weekly-meal-prep-dubai"
-    },
-    {
-      "phrases": [
-        "healthy meal preparation",
-        "healthy meal prep"
-      ],
-      "href": "/wellness-meal-prep-dubai"
-    },
-    {
-      "phrases": [
-        "event catering options",
-        "catering services",
-        "catering formats"
-      ],
-      "href": "/catering-dubai"
-    },
-    {
-      "phrases": [
-        "household visit rates",
-        "private chef prices",
-        "plan calculator",
-        "chef pricing"
-      ],
-      "href": "/private-chef-dubai/pricing"
-    },
-    {
-      "phrases": [
-        "live-out arrangement",
-        "live-out chef"
-      ],
-      "href": "/private-chef-dubai/live-out-chef"
-    },
-    {
-      "phrases": [
-        "live-in arrangement",
-        "live-in chef"
-      ],
-      "href": "/private-chef-dubai/live-in-chef"
-    },
-    {
-      "phrases": [
-        "holiday villa chef",
-        "villa chef"
-      ],
-      "href": "/villas-private-residences"
-    },
-    {
-      "phrases": [
-        "yacht celebration",
-        "yacht catering",
-        "yacht party"
-      ],
-      "href": "/yachts"
-    },
-    {
-      "phrases": [
-        "short-term chef",
-        "short-stay chef"
-      ],
-      "href": "/private-chef-dubai/short-term-chef"
-    },
-    {
-      "phrases": [
-        "chef's profile",
-        "chef’s profile",
-        "chef profiles"
-      ],
-      "href": "/our-chefs"
-    },
-    {
-      "phrases": [
-        "private dining",
-        "plated dinner",
-        "tasting menu"
-      ],
-      "href": "/luxury-dining-experiences"
-    },
-    {
-      "phrases": [
-        "chef's table",
-        "chef’s table"
-      ],
-      "href": "/chefs-table-dubai"
-    }
-  ],
   "/private-chef-dubai/how-it-works": [
     {
       "phrases": [
@@ -3134,7 +3024,7 @@
         "how to choose a caterer",
         "compare caterers"
       ],
-      "href": "/how-to-choose-caterer-dubai"
+      "href": "/best-catering-companies-dubai"
     },
     {
       "phrases": [
@@ -3298,37 +3188,6 @@
         "vetting process"
       ],
       "href": "/how-we-vet-our-chefs"
-    }
-  ],
-  "/ramadan-catering-dubai": [
-    {
-      "phrases": [
-        "event catering options",
-        "catering services",
-        "catering formats"
-      ],
-      "href": "/catering-dubai"
-    },
-    {
-      "phrases": [
-        "seasonal celebrations",
-        "festive catering"
-      ],
-      "href": "/festive-catering-dubai"
-    },
-    {
-      "phrases": [
-        "Eid celebration",
-        "Eid catering"
-      ],
-      "href": "/eid-catering-dubai"
-    },
-    {
-      "phrases": [
-        "iftar catering",
-        "iftar menu"
-      ],
-      "href": "/iftar-catering-dubai"
     }
   ],
   "/referral-programme": [
@@ -3613,7 +3472,7 @@
         "wedding menu planning",
         "wedding menu"
       ],
-      "href": "/wedding-catering-menu-planning-dubai"
+      "href": "/wedding-catering-dubai"
     },
     {
       "phrases": [
@@ -3652,15 +3511,7 @@
         "wedding menu planning",
         "wedding menu"
       ],
-      "href": "/wedding-catering-menu-planning-dubai"
-    }
-  ],
-  "/wedding-catering-menu-planning-dubai": [
-    {
-      "phrases": [
-        "wedding catering checklist"
-      ],
-      "href": "/wedding-catering-checklist-dubai"
+      "href": "/wedding-catering-dubai"
     },
     {
       "phrases": [

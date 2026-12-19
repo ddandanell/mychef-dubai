@@ -33,7 +33,7 @@ const config: ServicePageConfig = {
           Indian catering Dubai
         </Link>{' '}
         and the{' '}
-        <Link to="/festive-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">
+        <Link to="/christmas-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">
           festive catering Dubai
         </Link>{' '}
         calendar. An informal gathering at home belongs on{' '}
@@ -165,7 +165,7 @@ const config: ServicePageConfig = {
       title: 'Festive Catering Dubai',
       description: 'The seasonal calendar this date sits on.',
       image: '/service-events.webp',
-      link: '/festive-catering-dubai',
+      link: '/christmas-catering-dubai',
     },
     {
       title: 'Private Party Catering',

@@ -78,7 +78,7 @@ export const CORPORATE_INVENTORY: readonly CorporateInvSection[] = [
       'A known headcount on named days. Consistency and the delivery window matter more than theatre. Recurring weeks are billed on actual service days. There is no automatic volume discount.',
     image: '/images/office-catering-dubai-hero.webp',
     imageAlt: 'Office catering laid out in a Dubai workplace. Experience concept shown.',
-    paths: ['/corporate', '/office-catering-dubai', '/corporate-retainer-dubai', '/corporate-catering-checklist-dubai'],
+    paths: ['/corporate', '/office-catering-dubai', '/corporate', '/corporate'],
     groups: [
       {
         heading: 'Breakfast',
@@ -263,7 +263,7 @@ export const CORPORATE_INVENTORY: readonly CorporateInvSection[] = [
       "Regular meals for your workforce, with rotating mains and dietary options labelled as agreed. Billing follows the confirmed meals and service schedule.",
     image: '/images/staff-meals-catering-dubai-hero.webp',
     imageAlt: 'Staff meals in a workplace canteen. Experience concept shown.',
-    paths: ['/corporate', '/staff-meals-catering-dubai', '/office-catering-dubai', '/corporate-retainer-dubai'],
+    paths: ['/corporate', '/staff-meals-catering-dubai', '/office-catering-dubai', '/corporate'],
     groups: [
       {
         heading: 'Meals',
@@ -473,7 +473,7 @@ export const CORPORATE_INVENTORY: readonly CorporateInvSection[] = [
       'Food, staff, equipment, delivery and 5% VAT sit on separate lines. An LPO or a consolidated invoice does not by itself create credit terms. A written account is a separate agreement.',
     image: '/images/catering-packages-dubai-hero.webp',
     imageAlt: 'Proposal and package planning. Experience concept shown.',
-    paths: ['/corporate', '/corporate-retainer-dubai', '/office-catering-dubai', '/corporate-catering-checklist-dubai'],
+    paths: ['/corporate', '/corporate', '/office-catering-dubai', '/corporate'],
     groups: [
       {
         heading: 'On every proposal',

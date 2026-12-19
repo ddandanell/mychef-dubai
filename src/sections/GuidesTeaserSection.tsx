@@ -16,7 +16,7 @@ const guides = [
     icon: DollarSign,
   },
   {
-    slug: '/wedding-catering-menu-planning-dubai',
+    slug: '/wedding-catering-dubai',
     title: 'Wedding Menu Planning',
     description: 'How to build a wedding menu, from the tasting to the dietary list to how the food is served.',
     icon: ClipboardList,

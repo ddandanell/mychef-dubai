@@ -3,7 +3,7 @@ import PageHero from '@/components/PageHero'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /how-we-vet-our-chefs
 //     primary:     "private chef background checks dubai"
-//     subkeywords: "are private chefs vetted dubai" · "private chef food safety dubai" · "are private chefs licensed in dubai" · "private chefs in dubai" · "personal chefs on offer in dubai" · "find a private chef" · "top personal chef services policies" · "find a personal chef"
+//     subkeywords: "are private chefs vetted dubai" · "private chef food safety dubai" · "are private chefs licensed in dubai" · "private chefs in dubai" · "personal chefs on offer in dubai" · "find a private chef" · "top personal chef services policies" · "find a personal chef" · "chef courses in dubai"
 //   Rule: primary in title, H1, first 100 words and one H2. Subkeywords inside sentences only. Never target another page's primary.
 // END KEYWORD LOCK
 import { useRef } from 'react'
@@ -218,7 +218,7 @@ export default function HowWeVetOurChefs() {
           </h2>
           <div className="vet-intro-text opacity-0 translate-y-8">
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
-              A chef’s work in a private home involves discretion, reliability and respect as well as cooking. We assess those qualities alongside practical ability and references, so the match reflects the needs of your household and guests. Explore our <Link to="/private-chef-dubai" className="text-gold-ink underline underline-offset-4">private chef Dubai</Link> matching and service options to see how these checks fit into arranging cooking at home. The path from training into a household kitchen is set out in <Link to="/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs" className="text-gold-ink underline underline-offset-4">how new chefs are placed</Link>.
+              A chef’s work in a private home involves discretion, reliability and respect as well as cooking. We assess those qualities alongside practical ability and references, so the match reflects the needs of your household and guests. Explore our <Link to="/private-chef-dubai" className="text-gold-ink underline underline-offset-4">private chef Dubai</Link> matching and service options to see how these checks fit into arranging cooking at home. The path from training into a household kitchen is set out in <Link to="/how-we-vet-our-chefs" className="text-gold-ink underline underline-offset-4">how new chefs are placed</Link>.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
               A licensed supplier employs the chef on a proper visa. We match the person to the house, run the checks, score the work and stand behind the booking. We are not an agency that hands you a stack of CVs and disappears. We are not the employer either.

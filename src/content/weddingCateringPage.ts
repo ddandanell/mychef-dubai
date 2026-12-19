@@ -35,7 +35,7 @@ export const WEDDING_SIBLING_LINKS = [
 /** pages["/wedding-catering-dubai"].internal_linking.supporting_guides */
 export const WEDDING_SUPPORTING_GUIDES = [
   { href: '/wedding-catering-checklist-dubai', label: 'Wedding catering checklist', note: 'The planning sequence' },
-  { href: '/wedding-catering-menu-planning-dubai', label: 'Wedding menu planning', note: 'Formats, tasting, sample menus' },
+  { href: '/wedding-catering-dubai', label: 'Wedding menu planning', note: 'Formats, tasting, sample menus' },
   { href: '/blog/wedding-catering-cost-dubai', label: 'Wedding catering cost', note: 'What changes the quote' },
 ] as const
 

@@ -129,7 +129,7 @@ export const otherEvents = [
   },
   {
     title: 'Festive catering',
-    href: '/festive-catering-dubai',
+    href: '/christmas-catering-dubai',
     linkLabel: 'Festive catering in Dubai',
   },
   {

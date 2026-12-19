@@ -71,5 +71,6 @@
   },
   "published_at": "2026-10-05T22:29:58.918Z",
   "updated_at": "2026-10-15T06:28:00Z",
-  "status": "published"
+  "status": "retired",
+  "retired_to": "/blog/can-a-private-chef-prepare-meals-for-home-recovery-in-dubai"
 }

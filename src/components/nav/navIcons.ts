@@ -1,6 +1,5 @@
 import {
   Briefcase,
-  CalendarClock,
   Clapperboard,
   ClipboardList,
   Cake,
@@ -66,8 +65,6 @@ export const NAV_CLUSTER_ICONS: Record<string, LucideIcon> = {
   '/exhibition-catering-dubai': Building2,
   '/staff-meals-catering-dubai': Users,
   '/production-catering-dubai': Clapperboard,
-  '/corporate-retainer-dubai': CalendarClock,
-  '/corporate-catering-checklist-dubai': ClipboardList,
   '/institutional-catering-dubai': Landmark,
   '/nursery-catering-dubai': Baby,
   '/school-catering-dubai': GraduationCap,

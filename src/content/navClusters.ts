@@ -108,8 +108,8 @@ const CORPORATE_NAV_GROUPS_RAW: NavGroup[] = [
       { href: '/conference-catering-dubai', label: 'Conference Catering', description: 'Breaks, lunch, multi-day' },
       { href: '/staff-meals-catering-dubai', label: 'Staff Meals', description: 'Workforce sittings, not waiter hire' },
       { href: '/production-catering-dubai', label: 'Production Catering', description: 'Crew meals and craft services' },
-      { href: '/corporate-retainer-dubai', label: 'Corporate Retainer', description: 'Monthly account, recurring meals' },
-      { href: '/corporate-catering-checklist-dubai', label: 'Planning Checklist', description: 'What to lock before you brief' },
+      { href: '/corporate', label: 'Corporate Retainer', description: 'Monthly account, recurring meals' },
+      { href: '/corporate', label: 'Planning Checklist', description: 'What to lock before you brief' },
     ],
   },
   {

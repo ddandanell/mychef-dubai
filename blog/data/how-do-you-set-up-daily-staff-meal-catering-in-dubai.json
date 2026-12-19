@@ -71,9 +71,10 @@
   },
   "published_at": "2026-11-28T08:08:07.814Z",
   "updated_at": "2026-11-28T08:08:07.814Z",
-  "status": "published",
+  "status": "retired",
   "hub": "corporate",
   "supporting_pages": [
     "/corporate"
-  ]
+  ],
+  "retired_to": "/staff-meals-catering-dubai"
 }

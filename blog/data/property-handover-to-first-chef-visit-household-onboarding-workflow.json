@@ -66,9 +66,10 @@
   },
   "published_at": "2026-12-09T22:16:28.476Z",
   "updated_at": "2026-12-09T22:16:28.476Z",
-  "status": "published",
+  "status": "retired",
   "hub": "private-chef",
   "supporting_pages": [
     "/full-time-private-chef-dubai"
-  ]
+  ],
+  "retired_to": "/private-chef-dubai"
 }

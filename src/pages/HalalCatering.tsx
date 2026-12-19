@@ -48,7 +48,7 @@ const halalFormats = [
     icon: Moon,
     title: 'Iftar & Suhoor Spreads',
     description: 'Generous halal Ramadan menus for iftar and suhoor, from dates and soups to mixed grills and traditional sweets.',
-    link: '/iftar-catering-dubai',
+    link: '/ramadan-catering-dubai',
   },
   {
     icon: Heart,
@@ -177,7 +177,7 @@ const relatedServices = [
     title: 'Iftar Catering',
     description: 'Generous halal iftar and suhoor spreads for homes, majlis, and corporate Ramadan events.',
     image: '/menu-appetizer.webp',
-    link: '/iftar-catering-dubai',
+    link: '/ramadan-catering-dubai',
   },
   {
     title: 'Halal Private Dining',

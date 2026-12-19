@@ -59,7 +59,7 @@ const mocktailFormats = [
     icon: Moon,
     title: 'Ramadan & Iftar Bars',
     description: 'Refreshing, alcohol-free drink stations designed for Iftar gatherings and Ramadan majlis, from dates-and-laban to fruit coolers.',
-    link: '/iftar-catering-dubai',
+    link: '/ramadan-catering-dubai',
   },
   {
     icon: Baby,
@@ -185,7 +185,7 @@ const relatedServices = [
     title: 'Iftar Catering',
     description: 'Refined Iftar menus and drink stations for Ramadan gatherings and majlis.',
     image: '/service-events.webp',
-    link: '/iftar-catering-dubai',
+    link: '/ramadan-catering-dubai',
   },
   {
     title: 'Corporate Catering',

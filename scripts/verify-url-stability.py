@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Gate: a URL that exists today is never deleted and never renamed.
+"""Gate: a URL that exists today is never deleted. Unapproved renames fail.
 
-Parking (noindex, still resolving) is allowed. A 301 of a live inventory URL
-is a URL change. Adding a new URL is allowed and is written back into the
-inventory so the next run freezes it too.
+Parking (noindex, still resolving) is allowed. An owner-approved 301 is allowed
+when the contract records the source in redirects[] and pages[url].indexation.redirect_to.
+Adding a new URL is allowed and is written back into the inventory so the next run freezes it too.
 
     python3 scripts/verify-url-stability.py
     python3 scripts/verify-url-stability.py --write-additions
@@ -58,6 +58,11 @@ def check(
     live_frozen = set(str(u) for u in (raw_live if raw_live is not None else frozen))
     pages = _pages(contract)
     redirects = _redirect_sources(vercel)
+    approved = {
+        str(row.get("from")): str(row.get("to") or "")
+        for row in (contract.get("redirects") or [])
+        if row.get("from")
+    }
 
     problems: list[str] = []
     frozen_set = set(frozen)
@@ -69,8 +74,14 @@ def check(
         page = pages.get(url)
         if not page:
             continue
-        if not _is_live(page) or url.rstrip("/") in redirects:
-            problems.append(f"URL_CHANGED {url} — a live URL may not 301 or be renamed; park it instead")
+        redirected = (not _is_live(page)) or url.rstrip("/") in redirects
+        if not redirected:
+            continue
+        dest = ((page.get("indexation") or {}).get("redirect_to") or "")
+        approved_to = approved.get(url) or approved.get(url.rstrip("/"))
+        if approved_to and dest.rstrip("/").endswith(approved_to.rstrip("/")):
+            continue
+        problems.append(f"URL_CHANGED {url} — a live URL may not 301 or be renamed unless the owner-approved contract records the redirect")
 
     added = sorted(u for u in pages if u not in frozen_set)
     return problems, added

@@ -71,7 +71,8 @@
   },
   "published_at": "2026-10-14T21:47:50.710Z",
   "updated_at": "2026-10-15T06:28:00Z",
-  "status": "published",
+  "status": "retired",
   "hub": "private-chef",
-  "category": "Household cooking"
+  "category": "Household cooking",
+  "retired_to": "/blog/how-much-does-weekly-meal-prep-cost-in-dubai"
 }

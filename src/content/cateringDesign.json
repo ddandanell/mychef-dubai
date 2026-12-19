@@ -543,7 +543,7 @@
         "anchor": "Home"
       },
       {
-        "url": "/festive-catering-dubai",
+        "url": "/christmas-catering-dubai",
         "anchor": "Festive catering"
       },
       {
@@ -575,7 +575,7 @@
         "anchor": "Home"
       },
       {
-        "url": "/festive-catering-dubai",
+        "url": "/christmas-catering-dubai",
         "anchor": "Festive catering"
       },
       {
@@ -767,7 +767,7 @@
         "anchor": "Home"
       },
       {
-        "url": "/festive-catering-dubai",
+        "url": "/christmas-catering-dubai",
         "anchor": "Festive catering"
       },
       {
@@ -857,7 +857,7 @@
       }
     ]
   },
-  "/corporate-catering-checklist-dubai": {
+  "/corporate": {
     "title": "Corporate Catering Checklist Dubai",
     "lead": "A corporate catering checklist for Dubai offices and events. Work through guest numbers, menus, dietary requirements, access, service timings, equipment and quote approval before confirming your booking.",
     "keyword": "corporate catering checklist dubai",
@@ -873,7 +873,7 @@
         "anchor": "Guides"
       },
       {
-        "url": "/corporate-catering-checklist-dubai",
+        "url": "/corporate",
         "anchor": "Corporate catering checklist",
         "current": true
       }
@@ -941,7 +941,7 @@
       }
     ]
   },
-  "/corporate-retainer-dubai": {
+  "/corporate": {
     "title": "Corporate Catering Contract Dubai",
     "lead": "A coordinated catering account for companies that book regularly, with a dedicated contact and agreed billing arrangements. The written agreement confirms any fees, credit, expiry dates and service commitments.",
     "keyword": "corporate catering contract dubai",
@@ -957,7 +957,7 @@
         "anchor": "Corporate dining"
       },
       {
-        "url": "/corporate-retainer-dubai",
+        "url": "/corporate",
         "anchor": "Corporate catering contract",
         "current": true
       }
@@ -1033,7 +1033,7 @@
         "anchor": "Home"
       },
       {
-        "url": "/festive-catering-dubai",
+        "url": "/christmas-catering-dubai",
         "anchor": "Festive catering"
       },
       {
@@ -1145,7 +1145,7 @@
         "anchor": "Home"
       },
       {
-        "url": "/festive-catering-dubai",
+        "url": "/christmas-catering-dubai",
         "anchor": "Festive catering"
       },
       {
@@ -1269,7 +1269,7 @@
       }
     ]
   },
-  "/festive-catering-dubai": {
+  "/christmas-catering-dubai": {
     "title": "Festive Catering Dubai",
     "lead": "Festive catering in Dubai for Ramadan, Eid, Diwali, Christmas and New Year. Explore menus that honour the occasion, with chefs and service coordinated for your home, office or chosen venue.",
     "keyword": "festive catering dubai",
@@ -1281,7 +1281,7 @@
         "anchor": "Home"
       },
       {
-        "url": "/festive-catering-dubai",
+        "url": "/christmas-catering-dubai",
         "anchor": "Festive catering",
         "current": true
       }
@@ -1381,7 +1381,7 @@
       }
     ]
   },
-  "/how-to-choose-caterer-dubai": {
+  "/best-catering-companies-dubai": {
     "title": "How to Choose a Caterer Dubai",
     "lead": "A practical 10-point checklist to help you compare caterers, spot red flags, and book a team that matches your event, venue, and guests.",
     "keyword": "how to choose a caterer dubai",
@@ -1397,7 +1397,7 @@
         "anchor": "Guides"
       },
       {
-        "url": "/how-to-choose-caterer-dubai",
+        "url": "/best-catering-companies-dubai",
         "anchor": "How to choose a caterer",
         "current": true
       }
@@ -1413,7 +1413,7 @@
       }
     ]
   },
-  "/iftar-catering-dubai": {
+  "/ramadan-catering-dubai": {
     "title": "Iftar Catering Dubai",
     "lead": "Iftar catering in Dubai, with dates, water and soup ready for Maghrib, followed by mezze, grills and desserts. Menus and service are planned for family tables, office gatherings and larger occasions.",
     "keyword": "iftar catering dubai",
@@ -1425,11 +1425,11 @@
         "anchor": "Home"
       },
       {
-        "url": "/festive-catering-dubai",
+        "url": "/christmas-catering-dubai",
         "anchor": "Festive catering"
       },
       {
-        "url": "/iftar-catering-dubai",
+        "url": "/ramadan-catering-dubai",
         "anchor": "Iftar catering",
         "current": true
       }
@@ -1625,7 +1625,7 @@
         "anchor": "Home"
       },
       {
-        "url": "/festive-catering-dubai",
+        "url": "/christmas-catering-dubai",
         "anchor": "Festive catering"
       },
       {
@@ -1793,7 +1793,7 @@
         "anchor": "Home"
       },
       {
-        "url": "/festive-catering-dubai",
+        "url": "/christmas-catering-dubai",
         "anchor": "Festive catering"
       },
       {
@@ -1809,7 +1809,7 @@
       }
     ]
   },
-  "/ramadan-catering-guide-dubai": {
+  "/ramadan-catering-dubai": {
     "title": "Ramadan Catering Guide Dubai: Iftar, Suhoor & Eid",
     "lead": "Ramadan is the most meaningful month of the year in Dubai, and the gatherings that mark it deserve careful planning. Whether you are hosting an intimate family iftar, a corporate suhoor, or a large community celebration, the catering should honour the rhythm of fasting, prayer, and hospitality.",
     "keyword": "ramadan catering guide dubai",
@@ -1825,7 +1825,7 @@
         "anchor": "Guides"
       },
       {
-        "url": "/ramadan-catering-guide-dubai",
+        "url": "/ramadan-catering-dubai",
         "anchor": "Ramadan catering guide",
         "current": true
       }
@@ -1905,7 +1905,7 @@
         "anchor": "Home"
       },
       {
-        "url": "/festive-catering-dubai",
+        "url": "/christmas-catering-dubai",
         "anchor": "Festive catering"
       },
       {
@@ -2061,7 +2061,7 @@
       }
     ]
   },
-  "/wedding-catering-menu-planning-dubai": {
+  "/wedding-catering-dubai": {
     "title": "Wedding Menu Planning Dubai",
     "lead": "Wedding menu planning in Dubai starts with your guests, venue and preferred service style. Compare plated dinners, sharing menus, buffets and live stations, then discuss tastings, dietary alternatives and the timing of each course.",
     "keyword": "wedding menu planning dubai",
@@ -2077,7 +2077,7 @@
         "anchor": "Guides"
       },
       {
-        "url": "/wedding-catering-menu-planning-dubai",
+        "url": "/wedding-catering-dubai",
         "anchor": "Wedding menu planning",
         "current": true
       }

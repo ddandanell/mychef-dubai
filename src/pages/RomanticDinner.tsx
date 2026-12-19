@@ -164,7 +164,7 @@ export default function RomanticDinner() {
           <p className="text-gray-400">
             Date night private chef Dubai and a romantic dinner at home Dubai are the same night, quoted from AED 2,400 for two.
             See the{' '}
-            <Link to="/guide/private-dining-dubai" className="text-gold hover:text-gold-light underline underline-offset-4">private dining guide</Link>{' '}
+            <Link to="/luxury-dining-experiences" className="text-gold hover:text-gold-light underline underline-offset-4">private dining guide</Link>{' '}
             for how the format compares, or the wider{' '}
             <Link to="/luxury-dining-experiences" className="text-gold hover:text-gold-light underline underline-offset-4">luxury dining experiences</Link>{' '}
             we run for couples and small groups. A standing household chef is a different product.
@@ -293,7 +293,7 @@ export default function RomanticDinner() {
           </div>
           <p className="text-gray-500 text-sm text-center mt-10 gsap-reveal">
             Still deciding? Explore our{' '}
-            <Link to="/guide/private-dining-dubai" className="text-gold hover:text-gold-light underline underline-offset-4">private dining planning guide</Link>{' '}
+            <Link to="/luxury-dining-experiences" className="text-gold hover:text-gold-light underline underline-offset-4">private dining planning guide</Link>{' '}
             for practical booking and preparation advice.
           </p>
         </div>

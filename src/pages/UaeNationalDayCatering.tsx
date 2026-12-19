@@ -42,7 +42,7 @@ const config: OccasionPageConfig = {
           Eid catering
         </Link>{' '}
         and the rest of{' '}
-        <Link to="/festive-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">
+        <Link to="/christmas-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">
           festive catering Dubai
         </Link>
         , or{' '}

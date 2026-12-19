@@ -66,9 +66,10 @@
   },
   "published_at": "2026-12-07T20:46:50.633Z",
   "updated_at": "2026-12-07T20:46:50.633Z",
-  "status": "published",
+  "status": "retired",
   "hub": "menus-dietary",
   "supporting_pages": [
     "/catering-dubai"
-  ]
+  ],
+  "retired_to": "/booking-protection-insurance"
 }

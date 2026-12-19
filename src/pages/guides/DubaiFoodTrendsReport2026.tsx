@@ -94,9 +94,9 @@ const howToUse = [
 ]
 
 const internalLinks = [
-  { title: 'Private Dining Dubai', link: '/guide/private-dining-dubai', description: 'How private dining works in Dubai and when it fits your event.' },
+  { title: 'Private Dining Dubai', link: '/luxury-dining-experiences', description: 'How private dining works in Dubai and when it fits your event.' },
   { title: 'Yacht Catering Checklist', link: '/yachts', description: 'A practical checklist for catering on Dubai yachts and boats.' },
-  { title: 'Wedding Menu Planning Guide', link: '/wedding-catering-menu-planning-dubai', description: 'How to plan a wedding catering menu from tasting to table.' },
+  { title: 'Wedding Menu Planning Guide', link: '/wedding-catering-dubai', description: 'How to plan a wedding catering menu from tasting to table.' },
   { title: 'Catering Dubai', link: '/catering-dubai', description: 'fully-coordinated catering for events, celebrations and corporate functions.' },
   { title: 'Private Chef Dubai', link: '/private-chef-dubai', description: 'Personal chef service for intimate dinners and daily dining.' },
 ]

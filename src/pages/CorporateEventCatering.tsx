@@ -196,7 +196,7 @@ export default function CorporateEventCatering() {
               retail launch catering
             </Link>
             {' '}and{' '}
-            <Link to="/blog/best-catering-companies-for-real-estate-open-houses-in-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">
+            <Link to="/blog/catering-for-real-estate-open-houses-in-dubai-complete-guide" className="text-gold-ink underline underline-offset-4 hover:text-gold">
               open-house catering
             </Link>
             .

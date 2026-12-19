@@ -57,7 +57,7 @@ const staffFormats = [
     icon: CalendarClock,
     title: 'Written account',
     description: 'A contract for regular bookings. Fees and credit are set in writing, not as a published monthly fee.',
-    link: '/corporate-retainer-dubai',
+    link: '/corporate',
   },
   {
     icon: ChefHat,
@@ -345,7 +345,7 @@ export default function StaffMealsCatering() {
             Staff meals catering in Dubai provides rotating menus for a regular workforce, with agreed portions, delivery windows and clear per-person pricing. Drop-off starts from AED 90 per person for 10 guests, with a minimum order of AED 900. Billing follows the confirmed service schedule.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Halal ingredients are the default. Vegetarian and vegan options are planned when named in the brief. For smaller office teams, explore <Link to="/office-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">office catering</Link>. For regular bookings, discuss <Link to="/corporate-retainer-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate catering contracts</Link>. Explore the full range of <Link to="/corporate" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate catering</Link>.
+            Halal ingredients are the default. Vegetarian and vegan options are planned when named in the brief. For smaller office teams, explore <Link to="/office-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">office catering</Link>. For regular bookings, discuss <Link to="/corporate" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate catering contracts</Link>. Explore the full range of <Link to="/corporate" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate catering</Link>.
           </p>
         </div>
       </section>

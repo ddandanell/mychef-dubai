@@ -167,7 +167,7 @@ export const CORPORATE_SIBLING_LINKS = [
   { href: '/office-catering-dubai', label: 'Office catering' },
   { href: '/corporate-event-catering-dubai', label: 'Corporate event catering' },
   { href: '/business-lunch-catering-dubai', label: 'Business lunch catering' },
-  { href: '/corporate-catering-checklist-dubai', label: 'Corporate catering checklist' },
+  { href: '/corporate', label: 'Corporate catering checklist' },
 ] as const
 
 export const corporateHero = {
@@ -238,8 +238,8 @@ export const moreCorporate = [
   { href: '/staff-meals-catering-dubai', label: 'Staff meals' },
   { href: '/production-catering-dubai', label: 'Production catering' },
   { href: '/brand-activation-catering-dubai', label: 'Brand activation catering' },
-  { href: '/corporate-retainer-dubai', label: 'Corporate catering account' },
-  { href: '/corporate-catering-checklist-dubai', label: 'Corporate catering checklist' },
+  { href: '/corporate', label: 'Corporate catering account' },
+  { href: '/corporate', label: 'Corporate catering checklist' },
   { href: '/blog/corporate-event-catering-ideas-dubai', label: 'Corporate event catering ideas' },
   { href: '/blog/corporate-catering-full-service-vs-drop-off', label: 'Full service versus drop-off' },
 ] as const

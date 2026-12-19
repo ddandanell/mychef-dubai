@@ -132,7 +132,7 @@ def children_of(pages: dict) -> dict:
     kids: dict[str, list] = {}
     for url, p in pages.items():
         hub = p.get("hub")
-        if not hub or hub == url or hub not in pages:
+        if not hub or hub == url or hub not in pages or hub in gone:
             continue
         if p.get("status") == "RETIRED" or p.get("noindex") or url in gone:
             continue
