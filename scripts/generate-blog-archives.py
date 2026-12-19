@@ -38,8 +38,19 @@ for n in range(2, math.ceil(len(posts) / 12) + 1):
         'authority': {'role': 'supporting', 'purpose': 'utility', 'money_page': '/catering-dubai',
                       'anchor': 'catering services in Dubai', 'title': title, 'h1': h1, 'description': description},
     }
+page_count = math.ceil(len(posts) / 12)
+surplus = [
+    url for url in list(contract['pages'])
+    if url.startswith('/blog/page/') and int(url.rsplit('/', 1)[1]) > page_count
+]
 if additions:
     file.write_text(daily.append_contract(original, additions))
+    contract = json.loads(file.read_text())
+if surplus:
+    for url in surplus:
+        contract['pages'].pop(url, None)
+    file.write_text(json.dumps(contract, ensure_ascii=False, indent=1) + '\n')
+if additions or surplus:
     for script in ['generate-page-authority.py', 'generate-keyword-locks.py', 'generate-breadcrumbs.py']:
         subprocess.run([sys.executable, str(ROOT / 'scripts' / script)], check=True)
-print(f'Blog archive contracts: {math.ceil(len(posts) / 12)} pages; {len(additions)} new records.')
+print(f'Blog archive contracts: {page_count} pages; {len(additions)} new records; {len(surplus)} retired empty pages.')

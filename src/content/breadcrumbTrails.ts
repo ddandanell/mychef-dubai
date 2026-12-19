@@ -1997,45 +1997,6 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Page 14"
   }
  ],
- "/blog/page/15": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "label": "Page 15"
-  }
- ],
- "/blog/page/16": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "label": "Page 16"
-  }
- ],
- "/blog/page/17": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "label": "Page 17"
-  }
- ],
  "/blog/page/2": [
   {
    "href": "/",
@@ -4396,18 +4357,6 @@ export const CHILDREN: Record<string, Crumb[]> = {
   {
    "href": "/blog/page/14",
    "label": "Page 14"
-  },
-  {
-   "href": "/blog/page/15",
-   "label": "Page 15"
-  },
-  {
-   "href": "/blog/page/16",
-   "label": "Page 16"
-  },
-  {
-   "href": "/blog/page/17",
-   "label": "Page 17"
   },
   {
    "href": "/blog/page/2",

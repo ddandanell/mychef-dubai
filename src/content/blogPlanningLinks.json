@@ -213,6 +213,25 @@
       "excerpt": "Compare catering proposals line by line: menu quantities, staffing hours, hire items, access charges, service scope, tax treatment and change deadlines."
     }
   ],
+  "/indian-catering-dubai": [
+    {
+      "url": "/blog/how-much-does-indian-catering-cost-in-dubai",
+      "title": "How much does Indian catering cost in Dubai?",
+      "excerpt": "Compare Indian catering costs in Dubai by total event quote, not just price per guest. Check what food, staff, equipment and clear-down are included."
+    }
+  ],
+  "/christmas-catering-dubai": [
+    {
+      "url": "/blog/how-much-does-christmas-catering-cost-in-dubai",
+      "title": "How much does Christmas catering cost in Dubai?",
+      "excerpt": "Compare Christmas catering prices in Dubai by menu, staffing and venue. See what to check in a quote for drop-off, buffet or plated Christmas service."
+    },
+    {
+      "url": "/blog/christmas-lunch-at-home-planning-dubai",
+      "title": "Christmas Lunch at Home in Dubai: Planning Guide",
+      "excerpt": "Plan Christmas lunch at a Dubai home around oven capacity, service time, children, a complete vegetarian plate and a clear chef-and-host division of work."
+    }
+  ],
   "/corporate": [
     {
       "url": "/blog/how-much-does-office-catering-cost-per-person-in-dubai",
@@ -231,12 +250,12 @@
     },
     {
       "url": "/blog/best-catering-companies-for-retail-launches-in-dubai",
-      "title": "Best catering companies for retail launches in Dubai 2026",
+      "title": "How to brief a caterer for a retail launch in Dubai",
       "excerpt": "Compare product launch catering in Dubai by service format, staffing and venue access. Choose what fits your retail launch and brief your caterer."
     },
     {
       "url": "/blog/best-catering-companies-for-law-firms-in-dubai",
-      "title": "Best catering companies for law firms in Dubai 2026",
+      "title": "Law firm catering in Dubai: how to compare proposals",
       "excerpt": "Compare law firm catering in Dubai for boardroom lunches and client receptions. Choose a service format and brief suppliers on timing, access and staffing."
     },
     {
@@ -278,6 +297,20 @@
       "url": "/blog/office-breakfast-planning-dubai",
       "title": "Office Breakfast Planning in Dubai",
       "excerpt": "Plan an office breakfast in Dubai with an arrival-wave calculation, service layout, menu brief, coffee plan, building access checklist and meeting timeline."
+    }
+  ],
+  "/afternoon-tea-catering-dubai": [
+    {
+      "url": "/blog/how-much-does-afternoon-tea-catering-cost-in-dubai",
+      "title": "How much does afternoon tea catering cost in Dubai?",
+      "excerpt": "Afternoon tea catering price in Dubai depends on format, staffing, tea service and equipment. Use this 2026 guide to compare quotes on equal terms."
+    }
+  ],
+  "/sushi-catering-dubai": [
+    {
+      "url": "/blog/how-much-does-a-sushi-chef-or-platter-service-cost-in-dubai",
+      "title": "How much does a sushi chef or platter service cost in Dubai?",
+      "excerpt": "Compare sushi catering prices in Dubai by quote, not by platter alone. See what affects the cost of delivery, an on-site chef and a staffed station."
     }
   ],
   "/events": [
@@ -347,6 +380,13 @@
       "excerpt": "Use this wedding planner catering tasting checklist to approve dishes, dietary needs and service details, with clear steps for venue checks and menu sign-off."
     }
   ],
+  "/live-cooking-stations-dubai": [
+    {
+      "url": "/blog/how-much-does-live-station-catering-cost-in-dubai",
+      "title": "How much does live station catering cost in Dubai?",
+      "excerpt": "Compare live station catering costs in Dubai by checking menus, chef staffing, equipment and venue access. Ask for a quote covering the full event."
+    }
+  ],
   "/full-time-private-chef-dubai": [
     {
       "url": "/blog/how-much-does-a-live-in-private-chef-cost-in-dubai",
@@ -392,6 +432,25 @@
       "url": "/blog/monthly-chef-booking-to-weekly-meal-plan-workflow",
       "title": "How do you review your first month with a household chef?",
       "excerpt": "Use a first month household chef review checklist to assess meals, portions, timing and kitchen handover, then agree clear changes for your next weekly plan."
+    }
+  ],
+  "/private-chef-dubai/live-in-chef": [
+    {
+      "url": "/blog/how-much-does-a-live-in-private-chef-cost-in-dubai",
+      "title": "How much does a live-in private chef cost in Dubai?",
+      "excerpt": "Compare the cost of a live-in private chef in Dubai with scheduled visits. Know what to ask about pay, groceries, accommodation and cover before you hire."
+    }
+  ],
+  "/diwali-catering-dubai": [
+    {
+      "url": "/blog/how-much-does-diwali-catering-cost-in-dubai",
+      "title": "How much does Diwali catering cost in Dubai?",
+      "excerpt": "Compare Diwali catering costs in Dubai by menu, staffing, equipment and venue access. See what to include in your brief and what to check before booking."
+    },
+    {
+      "url": "/blog/diwali-party-at-home-planning-dubai",
+      "title": "Diwali Party at Home in Dubai: A Planning Guide",
+      "excerpt": "Plan a Diwali gathering at home with a thoughtful menu, clearly confirmed dietary requirements, staggered arrivals, practical service stations and sweets."
     }
   ],
   "/yachts": [
@@ -453,6 +512,80 @@
       "excerpt": "A risk table and checklist of backup-plan questions for schools and nurseries to put to a meal caterer."
     }
   ],
+  "/product-launch-catering-dubai": [
+    {
+      "url": "/blog/best-catering-companies-for-retail-launches-in-dubai",
+      "title": "How to brief a caterer for a retail launch in Dubai",
+      "excerpt": "Compare product launch catering in Dubai by service format, staffing and venue access. Choose what fits your retail launch and brief your caterer."
+    }
+  ],
+  "/bar-services-dubai": [
+    {
+      "url": "/blog/can-a-dubai-caterer-add-a-mocktail-or-drinks-station",
+      "title": "Can a Dubai caterer add a mocktail or drinks station?",
+      "excerpt": "Planning mocktail bar catering Dubai? Confirm the menu, staff, ice, glassware and cleanup before booking, with a practical checklist for your event."
+    }
+  ],
+  "/bbq-catering-dubai": [
+    {
+      "url": "/blog/can-caterers-set-up-a-live-fire-cooking-station-in-dubai",
+      "title": "Can caterers set up a live-fire cooking station in Dubai?",
+      "excerpt": "Planning live-fire catering Dubai? Check venue permission, fuel, equipment, staffing and clear-down before choosing a cooking station for your event."
+    },
+    {
+      "url": "/blog/outdoor-villa-catering-kitchen-dubai",
+      "title": "Outdoor Villa Catering Kitchen Planning in Dubai",
+      "excerpt": "Plan the working kitchen behind a Dubai garden event: access routes, power questions, shaded preparation, service flow, equipment and an indoor fallback."
+    }
+  ],
+  "/dessert-table-catering-dubai": [
+    {
+      "url": "/blog/can-a-dessert-table-be-added-to-a-catering-package-in-dubai",
+      "title": "Can a dessert table be added to a catering package in Dubai?",
+      "excerpt": "Planning a dessert table catering add-on Dubai? Confirm menus, portions, staffing, setup and cake arrangements before adding it to your event quote."
+    }
+  ],
+  "/breakfast-catering-dubai": [
+    {
+      "url": "/blog/can-breakfast-catering-be-delivered-before-office-hours-in-dubai",
+      "title": "Can breakfast catering be delivered before office hours in Dubai?",
+      "excerpt": "Planning breakfast catering delivery Dubai before office hours? Check access, handover, setup and dietary details for a breakfast ready when staff arrive."
+    },
+    {
+      "url": "/blog/office-breakfast-planning-dubai",
+      "title": "Office Breakfast Planning in Dubai",
+      "excerpt": "Plan an office breakfast in Dubai with an arrival-wave calculation, service layout, menu brief, coffee plan, building access checklist and meeting timeline."
+    }
+  ],
+  "/allergy-safe-catering-dubai": [
+    {
+      "url": "/blog/how-do-caterers-manage-gluten-free-cross-contact-at-events",
+      "title": "How do caterers manage gluten-free cross-contact at events?",
+      "excerpt": "Gluten-free catering cross-contact Dubai: menu labels are not enough. Check kitchen handling, shared equipment and event service before booking."
+    }
+  ],
+  "/private-party-catering-dubai": [
+    {
+      "url": "/blog/how-much-does-small-party-catering-cost-in-dubai",
+      "title": "How much does small party catering cost in Dubai?",
+      "excerpt": "Small party catering cost Dubai: compare complete quotes, not food alone. Check menus, staffing, equipment and exclusions before planning your party."
+    },
+    {
+      "url": "/blog/dinner-party-timeline-dubai",
+      "title": "Dinner Party Timeline in Dubai: A Host’s Guide",
+      "excerpt": "Build a realistic dinner-party running order for a Dubai home, from chef access and guest arrivals to speeches, dessert, clearing and contingency time."
+    },
+    {
+      "url": "/blog/kids-and-adults-party-menu-dubai",
+      "title": "Kids and Adults Party Menu Planning in Dubai",
+      "excerpt": "Plan one birthday menu for children and adults with flexible portions, staggered serving, useful parent questions and a cake-to-cleanup running order."
+    },
+    {
+      "url": "/blog/outdoor-villa-catering-kitchen-dubai",
+      "title": "Outdoor Villa Catering Kitchen Planning in Dubai",
+      "excerpt": "Plan the working kitchen behind a Dubai garden event: access routes, power questions, shaded preparation, service flow, equipment and an indoor fallback."
+    }
+  ],
   "/luxury-dining-experiences": [
     {
       "url": "/blog/can-you-host-a-private-dining-experience-in-a-dubai-apartment",
@@ -495,6 +628,25 @@
       "excerpt": "Build a realistic dinner-party running order for a Dubai home, from chef access and guest arrivals to speeches, dessert, clearing and contingency time."
     }
   ],
+  "/wellness-meal-prep-dubai": [
+    {
+      "url": "/blog/can-a-private-chef-cook-keto-or-gluten-free-meals-in-dubai",
+      "title": "How to brief a chef for keto and gluten-free meals",
+      "excerpt": "Brief a chef on ingredients, portions, gluten cross-contact and kitchen arrangements. Share any clinician-provided dietary instructions before menu approval."
+    },
+    {
+      "url": "/blog/weekly-meal-prep-to-hitting-your-macros-complete-workflow",
+      "title": "How do you brief a meal-prep chef on a nutrition plan?",
+      "excerpt": "Build a meal prep chef nutrition plan brief with clear portions, dietary requirements and recipe rules. Learn what to agree before your chef starts cooking."
+    }
+  ],
+  "/production-catering-dubai": [
+    {
+      "url": "/blog/catering-for-film-and-tv-productions-in-dubai-complete-guide",
+      "title": "Film production catering: shifts, access and meal brief",
+      "excerpt": "Build a film production catering brief Dubai crews can use. Match meals to shifts, compare service formats and confirm access, dietary needs and responsibilities."
+    }
+  ],
   "/buffet-catering-dubai": [
     {
       "url": "/blog/buffet-layout-planning-dubai",
@@ -516,37 +668,11 @@
       "excerpt": "Plan a canapé reception around duration, guest movement and appetite, with worked quantity examples, service waves and a clear menu-and-staffing brief."
     }
   ],
-  "/christmas-catering-dubai": [
-    {
-      "url": "/blog/christmas-lunch-at-home-planning-dubai",
-      "title": "Christmas Lunch at Home in Dubai: Planning Guide",
-      "excerpt": "Plan Christmas lunch at a Dubai home around oven capacity, service time, children, a complete vegetarian plate and a clear chef-and-host division of work."
-    }
-  ],
   "/catering-packages-dubai": [
     {
       "url": "/blog/compare-catering-quotes-dubai",
       "title": "How to Compare Catering Quotes in Dubai",
       "excerpt": "Compare catering proposals line by line: menu quantities, staffing hours, hire items, access charges, service scope, tax treatment and change deadlines."
-    }
-  ],
-  "/private-party-catering-dubai": [
-    {
-      "url": "/blog/dinner-party-timeline-dubai",
-      "title": "Dinner Party Timeline in Dubai: A Host’s Guide",
-      "excerpt": "Build a realistic dinner-party running order for a Dubai home, from chef access and guest arrivals to speeches, dessert, clearing and contingency time."
-    },
-    {
-      "url": "/blog/outdoor-villa-catering-kitchen-dubai",
-      "title": "Outdoor Villa Catering Kitchen Planning in Dubai",
-      "excerpt": "Plan the working kitchen behind a Dubai garden event: access routes, power questions, shaded preparation, service flow, equipment and an indoor fallback."
-    }
-  ],
-  "/diwali-catering-dubai": [
-    {
-      "url": "/blog/diwali-party-at-home-planning-dubai",
-      "title": "Diwali Party at Home in Dubai: A Planning Guide",
-      "excerpt": "Plan a Diwali gathering at home with a thoughtful menu, clearly confirmed dietary requirements, staggered arrivals, practical service stations and sweets."
     }
   ],
   "/weekly-meal-prep-dubai": [
@@ -584,25 +710,11 @@
       "excerpt": "Build a dinner menu for mixed dietary preferences with a shared structure, equally thoughtful alternatives, clear guest questions and a careful service plan."
     }
   ],
-  "/breakfast-catering-dubai": [
-    {
-      "url": "/blog/office-breakfast-planning-dubai",
-      "title": "Office Breakfast Planning in Dubai",
-      "excerpt": "Plan an office breakfast in Dubai with an arrival-wave calculation, service layout, menu brief, coffee plan, building access checklist and meeting timeline."
-    }
-  ],
   "/office-catering-dubai": [
     {
       "url": "/blog/office-breakfast-planning-dubai",
       "title": "Office Breakfast Planning in Dubai",
       "excerpt": "Plan an office breakfast in Dubai with an arrival-wave calculation, service layout, menu brief, coffee plan, building access checklist and meeting timeline."
-    }
-  ],
-  "/bbq-catering-dubai": [
-    {
-      "url": "/blog/outdoor-villa-catering-kitchen-dubai",
-      "title": "Outdoor Villa Catering Kitchen Planning in Dubai",
-      "excerpt": "Plan the working kitchen behind a Dubai garden event: access routes, power questions, shaded preparation, service flow, equipment and an indoor fallback."
     }
   ],
   "/private-chef-dubai/how-it-works": [

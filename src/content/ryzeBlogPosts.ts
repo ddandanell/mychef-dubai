@@ -245,7 +245,7 @@ export const RYZE_BLOG_POSTS = [
   },
   {
     "slug": "/blog/best-catering-companies-for-retail-launches-in-dubai",
-    "title": "Best catering companies for retail launches in Dubai 2026",
+    "title": "How to brief a caterer for a retail launch in Dubai",
     "excerpt": "Compare product launch catering in Dubai by service format, staffing and venue access. Choose what fits your retail launch and brief your caterer.",
     "category": "Guides",
     "image": "https://media.get-ryze.ai/workspace-article-images-public/136de539-783d-4695-965c-ee8889ca3036/featured.jpg",
@@ -254,7 +254,7 @@ export const RYZE_BLOG_POSTS = [
   },
   {
     "slug": "/blog/best-catering-companies-for-law-firms-in-dubai",
-    "title": "Best catering companies for law firms in Dubai 2026",
+    "title": "Law firm catering in Dubai: how to compare proposals",
     "excerpt": "Compare law firm catering in Dubai for boardroom lunches and client receptions. Choose a service format and brief suppliers on timing, access and staffing.",
     "category": "Guides",
     "image": "https://media.get-ryze.ai/workspace-article-images-public/91e6df12-c4fe-439b-8228-90473180a080/featured.jpg",
