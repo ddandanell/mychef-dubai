@@ -152,7 +152,7 @@ export default function CateringPackages() {
           <p className="mt-6 font-inter text-body-sm text-gray-600 max-w-[62ch]">
             These are published starting packages for defined guest ranges. If you are comparing catering companies in Dubai, check what each quote includes before comparing the price. Our{' '}
             <Link to={PACKAGE_UPLINK.href} className="text-gold-ink underline underline-offset-4 hover:text-gold">
-              catering services in Dubai
+              catering Dubai
             </Link>
             {' '}also include food-only delivery and larger staffed events, quoted around your venue and guest count. For a recurring household cook rather than an event, explore{' '}
             <Link to="/private-chef-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">

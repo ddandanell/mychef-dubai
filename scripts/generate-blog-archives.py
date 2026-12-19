@@ -30,7 +30,7 @@ for n in range(2, math.ceil(len(posts) / 12) + 1):
         'intent_owner': {'primary_keyword': None, 'subkeywords': [], 'subkeyword_cap': 0},
         'on_page': {'title': title, 'h1': h1, 'h1_count': 1, 'meta_description': description},
         'indexation': {'robots': {'index': True, 'follow': True}, 'canonical': daily.SITE + url,
-                       'redirect_to': None, 'in_sitemap': True},
+                       'redirect_to': None, 'in_sitemap': False},
         'schema': ['CollectionPage', 'BreadcrumbList'],
         'internal_linking': {'breadcrumb': [{'url': '/', 'anchor': 'Home'},
             {'url': '/blog', 'anchor': 'Blog'}, {'url': url, 'anchor': f'Page {n}', 'current': True}]},

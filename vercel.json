@@ -688,6 +688,21 @@
       "source": "/blog/how-much-does-a-private-chef-cost-in-dubai-in",
       "destination": "/blog/how-much-does-private-chef-cost-dubai",
       "statusCode": 301
+    },
+    {
+      "source": "/booking-protection",
+      "destination": "/booking-protection-insurance",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/dubai-south",
+      "destination": "/locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/wellness-event-catering-dubai",
+      "destination": "/blog",
+      "statusCode": 301
     }
   ],
   "rewrites": [

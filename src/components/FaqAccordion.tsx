@@ -1,5 +1,6 @@
 import { useEffect, useId, useState, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router'
+import { inquiryLinkRel } from '@/lib/inquiryRel'
 
 export interface FaqItem {
   q: string
@@ -38,7 +39,7 @@ function renderAnswer(a: string): ReactNode {
     const [, text, href] = m
     if (href.startsWith('/')) {
       parts.push(
-        <Link key={k++} to={href} className="text-gold-dark underline decoration-gold/40 underline-offset-2 hover:decoration-gold">
+        <Link key={k++} to={href} rel={inquiryLinkRel(href)} className="text-gold-dark underline decoration-gold/40 underline-offset-2 hover:decoration-gold">
           {text}
         </Link>,
       )

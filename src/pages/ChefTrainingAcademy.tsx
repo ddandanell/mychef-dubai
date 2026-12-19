@@ -266,7 +266,7 @@ export default function ChefTrainingAcademy() {
               Foundation is two days from AED 2,500. Professional is five days from AED 6,500. Master is ten days from AED 12,000. Completing a course does not guarantee work. Graduates who meet the checks may apply to <Link to="/become-a-mychef" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">join the network</Link>.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-              Also read <Link to="/how-we-vet-our-chefs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">how chefs are checked</Link> and what <Link to="/mychef-certified" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">myCHEF certified</Link> actually means.
+              Also read <Link to="/how-we-vet-our-chefs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">how chefs are checked</Link>, what <Link to="/mychef-certified" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">myCHEF certified</Link> actually means, and <Link to="/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">how academy training leads to a kitchen placement</Link>.
             </p>
           </div>
         </div>

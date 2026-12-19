@@ -7,6 +7,7 @@ import { cn } from '../lib/utils'
 import EditorialHero from './private-chef/EditorialHero'
 import { isChefDesignPage } from '@/content/privateChefDesign'
 import { pageAuthorityFor } from '@/content/pageAuthority'
+import { inquiryLinkRel } from '@/lib/inquiryRel'
 
 type OverlayName = 'dark' | 'medium' | 'light' | 'left' | 'cinematic'
 
@@ -38,7 +39,7 @@ function HeroAction({
     return (
       <a
         href={cta.href}
-        {...(cta.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+        {...(cta.external ? { target: '_blank', rel: 'noopener noreferrer' } : { rel: inquiryLinkRel(cta.href) })}
         className={className}
         {...trackAttrs}
       >
@@ -47,7 +48,7 @@ function HeroAction({
     )
   }
   return (
-    <Link to={cta.href} className={className} {...trackAttrs}>
+    <Link to={cta.href} className={className} rel={inquiryLinkRel(cta.href)} {...trackAttrs}>
       {cta.label}
     </Link>
   )

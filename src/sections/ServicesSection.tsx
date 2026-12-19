@@ -13,7 +13,7 @@ const coreServices = [
     title: 'Private chef for your Dubai home',
     description: 'Book a chef for a few hours or find a long-term household match. Live-in, daily live-out and recurring visits, with food shaped around your home.',
     link: '/private-chef-dubai',
-    cta: 'Explore private chef services in Dubai',
+    cta: 'Explore private chef Dubai',
   },
   {
     image: '/images/catering-dubai-hero.webp',

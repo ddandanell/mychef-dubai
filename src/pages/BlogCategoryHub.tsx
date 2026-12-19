@@ -117,6 +117,8 @@ export default function BlogCategoryHub() {
                     srcSet={blogImageSrcSet(post.image)}
                     sizes="(min-width: 768px) 530px, calc(100vw - 40px)"
                     alt={post.title}
+                    width={blogImageDimensions(post.image)?.width || 1536}
+                    height={blogImageDimensions(post.image)?.height || 864}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                     loading="lazy"
                     decoding="async"
@@ -168,4 +170,4 @@ export default function BlogCategoryHub() {
     </div>
   )
 }
-import { blogImageSrcSet } from '@/lib/blogImages'
+import { blogImageDimensions, blogImageSrcSet } from '@/lib/blogImages'

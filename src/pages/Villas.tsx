@@ -83,7 +83,7 @@ const faqItems = [
   },
   {
     q: 'We are renting a villa for a holiday. Is this the right page?',
-    a: 'For a stay of a few days, open holiday villa chef. That page is built around a rental, a concierge and a short run of dinners. A resident household that wants the same chef back week after week belongs on [private chef](/private-chef-dubai). A single party in the rental is still catering.',
+    a: 'For a stay of a few days, open [holiday villa chef](/tourist-villa-chef-dubai). That page is built around a rental, a concierge and a short run of dinners. A resident household that wants the same chef back week after week belongs on [private chef Dubai](/private-chef-dubai). A single party in the rental is still catering.',
   },
 ]
 
@@ -251,7 +251,11 @@ export default function Villas() {
             <Link to="/luxury-dining-experiences" className="text-gold-ink underline underline-offset-4 hover:text-gold">
               luxury dining
             </Link>
-            . A roast cooked in the villa kitchen on 24 or 25 December is{' '}
+            . Guests staying in a rented holiday villa can also use our{' '}
+            <Link to="/tourist-villa-chef-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">
+              holiday villa chef
+            </Link>
+            {' '}service for a short run of dinners. A roast cooked in the villa kitchen on 24 or 25 December is{' '}
             <Link to="/christmas-catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">
               Christmas catering in Dubai
             </Link>

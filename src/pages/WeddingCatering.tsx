@@ -198,6 +198,13 @@ export default function WeddingCatering() {
             </Link>
             .
           </BodyCopy>
+          <BodyCopy className="mb-5">
+            Planners coordinating tastings and service windows can also read{' '}
+            <Link to="/blog/catering-services-for-wedding-planners-complete-guide" className="text-gold-ink underline underline-offset-4 hover:text-gold">
+              catering for wedding planners
+            </Link>
+            .
+          </BodyCopy>
           <BodyCopy className="mb-5">{WEDDING_IDENTITY}</BodyCopy>
           <BodyCopy>
             We are not a wedding planner. Venue, ceremony, florals, entertainment and photography stay with you or your planner. If you are comparing wedding caterers in Dubai, that distinction matters more than a brochure list of inclusions.

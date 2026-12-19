@@ -451,7 +451,7 @@
         {
           "path": "/blog/full-time-private-chef-day-off-cover-plan",
           "owner": "/full-time-private-chef-dubai",
-          "source_sha256": "31f34c3a4068a62d84dbce4de66630cf34c0b05e002e522313f3802205f5bf6d",
+          "source_sha256": "f44b46d1bfb82517f1d69398b981e51be340a6a9deeb090bdf45c6ea95765f54",
           "photo_ids": [
             "private-dining-133",
             "pasta-124",
@@ -478,12 +478,18 @@
               "intent": "informational",
               "note": "Observed demand is for the service topic, owned by the service page. Exact subquestion demand is unproven and no monthly volume is invented."
             }
-          }
+          },
+          "maintenance_reviews": [
+            {
+              "reason": "GSC indexing maintenance: expand duplicate-judged posts, replace parked internal links, keep locked titles.",
+              "at": "2026-12-19T16:53:18+00:00"
+            }
+          ]
         },
         {
           "path": "/blog/private-dinner-seating-and-service-flow-dubai",
           "owner": "/luxury-dining-experiences",
-          "source_sha256": "1a3dbea0bd013f33c842778807942b2284cc6e759ed74b2f897967755d295977",
+          "source_sha256": "4faf4f8d389c1d42abcfcc59bbbc998facd6db0d808997878bda44c5ae3ad48d",
           "photo_ids": [
             "private-dining-127",
             "private-dining-130",
@@ -510,7 +516,13 @@
               "intent": "informational",
               "note": "Observed demand is for the service topic. Exact subquestion demand is unproven and no monthly volume is invented."
             }
-          }
+          },
+          "maintenance_reviews": [
+            {
+              "reason": "GSC indexing maintenance: expand duplicate-judged posts, replace parked internal links, keep locked titles.",
+              "at": "2026-12-19T16:53:18+00:00"
+            }
+          ]
         },
         {
           "path": "/blog/school-caterer-backup-plan-missed-delivery",
@@ -666,7 +678,7 @@
         {
           "path": "/blog/anniversary-dinner-at-home-dubai",
           "owner": "/events",
-          "source_sha256": "4d8c19725e5a891719b81392c81c128e96f060196527c46c93a3af5393664587",
+          "source_sha256": "3b78ff2039f27be7c69a9f9c4511dac5f9169ca80847fddf9620cc24c30987f2",
           "photo_ids": [
             "private-dining-129",
             "private-dining-128",
@@ -693,7 +705,13 @@
               "intent": "informational",
               "note": "Observed demand is for the service topic. Exact subquestion demand is unproven and no monthly volume is invented."
             }
-          }
+          },
+          "maintenance_reviews": [
+            {
+              "reason": "GSC indexing maintenance: expand duplicate-judged posts, replace parked internal links, keep locked titles.",
+              "at": "2026-12-19T16:53:18+00:00"
+            }
+          ]
         },
         {
           "path": "/blog/sunset-yacht-trip-food-timing-dubai",
@@ -817,7 +835,7 @@
         {
           "path": "/blog/live-in-or-live-out-full-time-chef-dubai",
           "owner": "/full-time-private-chef-dubai",
-          "source_sha256": "9fc7d89f7e5aacb600cc60edc38d3feae7a171f388bf71ca2193ff94b7c05300",
+          "source_sha256": "fde1a47385fd5201094242345ab71bca5814e3ad04a2f9c62362967f3f619e56",
           "photo_ids": [
             "pasta-073",
             "private-dining-136",
@@ -844,12 +862,18 @@
               "intent": "informational",
               "note": "Observed demand is for the service topic, owned by the service page. Exact subquestion demand is unproven and no monthly volume is invented."
             }
-          }
+          },
+          "maintenance_reviews": [
+            {
+              "reason": "GSC indexing maintenance: expand duplicate-judged posts, replace parked internal links, keep locked titles.",
+              "at": "2026-12-19T16:53:18+00:00"
+            }
+          ]
         },
         {
           "path": "/blog/how-many-courses-private-dinner-dubai",
           "owner": "/luxury-dining-experiences",
-          "source_sha256": "916c0bd0a56b988c127a97f76d95e2089836b6232b1f5c9efd5d2ec3359aedf7",
+          "source_sha256": "6fd7c3b9e0831b6d6a2191ad533b2a35b450e71310311bd5ae1e648e55c4597d",
           "photo_ids": [
             "private-dining-131",
             "private-dining-129",
@@ -876,7 +900,13 @@
               "intent": "informational",
               "note": "Observed demand is for the service topic. Exact subquestion demand is unproven and no monthly volume is invented."
             }
-          }
+          },
+          "maintenance_reviews": [
+            {
+              "reason": "GSC indexing maintenance: expand duplicate-judged posts, replace parked internal links, keep locked titles.",
+              "at": "2026-12-19T16:53:18+00:00"
+            }
+          ]
         },
         {
           "path": "/blog/switching-school-meal-caterers-dubai",
@@ -1119,7 +1149,7 @@
         {
           "path": "/blog/do-private-chefs-in-dubai-clean-the-kitchen-after-cooking",
           "owner": "/private-chef-dubai",
-          "source_sha256": "d0d6dab34db09957b80db343e89f59588b0eeaf0794837905b5fd1a05063c2d7",
+          "source_sha256": "bec33c243a8b76b5ab4ec29c71816bb706ba98c58111d6b0d33238f4a86bf8c3",
           "photo_ids": [
             "pasta-121",
             "pasta-123",
@@ -1146,7 +1176,13 @@
               "intent": "informational",
               "note": "Observed demand is for the service topic. Demand for this exact subquestion is unproven; no volume is invented."
             }
-          }
+          },
+          "maintenance_reviews": [
+            {
+              "reason": "GSC indexing maintenance: expand duplicate-judged posts, replace parked internal links, keep locked titles.",
+              "at": "2026-12-19T16:53:18+00:00"
+            }
+          ]
         },
         {
           "path": "/blog/housewarming-party-food-dubai",
@@ -1535,7 +1571,7 @@
         {
           "path": "/blog/part-time-or-full-time-private-chef-dubai",
           "owner": "/full-time-private-chef-dubai",
-          "source_sha256": "f6117a1943496af95631b5f6308baabce92e9b9a590ea0d95525cea73ffec967",
+          "source_sha256": "81bc20e30bfb1e73aa9e1badced298cc750cc609ff8c2535c9990da17c6af4e5",
           "photo_ids": [
             "live-cooking-112",
             "breakfast-029",
@@ -1555,12 +1591,18 @@
               "exact_query_demand": "The head query shows measured demand on the owner page; no recorded impressions for the exact phrase 'part time or full time private chef' — the comparison angle is unproven as an exact query.",
               "volume": "No third-party keyword volume used; measured GSC impressions only."
             }
-          }
+          },
+          "maintenance_reviews": [
+            {
+              "reason": "GSC indexing maintenance: expand duplicate-judged posts, replace parked internal links, keep locked titles.",
+              "at": "2026-12-19T16:53:18+00:00"
+            }
+          ]
         },
         {
           "path": "/blog/private-dining-at-home-vs-restaurant-dubai",
           "owner": "/luxury-dining-experiences",
-          "source_sha256": "0172cb12aa3b6b7e6c60fc8c0815ba7fb3139da9a1cbd7f080b140b928bb20b1",
+          "source_sha256": "d3ebf84988918509d978ca4b6a2848166ddab08f1744e1bbc4250f10a253fb57",
           "photo_ids": [
             "private-dining-137",
             "private-dining-131",
@@ -1580,7 +1622,13 @@
               "exact_query_demand": "No recorded impressions for the exact phrase 'private dining at home vs restaurant' — exact demand unproven; the private-dining and at-home queries above evidence the cluster.",
               "volume": "No third-party keyword volume used; measured GSC impressions only."
             }
-          }
+          },
+          "maintenance_reviews": [
+            {
+              "reason": "GSC indexing maintenance: expand duplicate-judged posts, replace parked internal links, keep locked titles.",
+              "at": "2026-12-19T16:53:18+00:00"
+            }
+          ]
         },
         {
           "path": "/blog/how-to-choose-school-meals-catering-dubai",

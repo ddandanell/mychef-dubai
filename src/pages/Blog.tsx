@@ -147,6 +147,36 @@ export default function Blog() {
         <div className="grid gap-4 md:grid-cols-3">{BLOG_START_HERE.map(path => BLOG_POSTS.find(p => p.slug === path)).filter(Boolean).map(post => <Link key={post!.slug} to={post!.slug} className="border border-gray-200 p-5 text-black hover:border-gold"><h3 className="font-playfair text-h4 mb-3">{post!.title}</h3><p className="text-sm text-gray-600">{post!.excerpt}</p></Link>)}</div>
       </div></section>}
 
+      {current === 1 && (
+        <section className="bg-cream section-padding border-b border-gray-200" data-blog-archive-index>
+          <div className="container-custom max-w-[1100px]">
+            <div className="text-center mb-10">
+              <SectionLabel align="center">Complete index</SectionLabel>
+              <h2 className="font-playfair text-h2 text-black">Every published guide</h2>
+              <p className="font-inter text-body text-gray-500 max-w-[640px] mx-auto mt-4">
+                Browse the full myCHEF Dubai journal from this page. Each article is linked here so a reader, or a crawler, can reach it without relying only on later archive pages.
+              </p>
+            </div>
+            <div className="grid md:grid-cols-2 gap-10">
+              {BLOG_HUBS.map((hub) => (
+                <div key={hub.slug}>
+                  <h3 className="font-playfair text-h4 text-black mb-4">{hub.title}</h3>
+                  <ul className="space-y-2">
+                    {postsInHub(hub.slug).map((post) => (
+                      <li key={post.slug}>
+                        <Link to={post.slug} className="font-inter text-body-sm text-gray-600 hover:text-gold underline-offset-4 hover:underline">
+                          {post.title}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* ═══════════════ Blog Grid ═══════════════ */}
       <section className="bg-white section-padding">
         <div className="container-custom max-w-[1100px]">

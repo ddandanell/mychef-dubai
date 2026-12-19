@@ -387,7 +387,7 @@ export default function LiveCookingStations() {
             Choose stations that complement the occasion, from carved shawarma and freshly finished pasta to a dessert cart. The team assesses the menu, equipment and service space so the stations work together and guests can move comfortably between them.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Licensed culinary partner chefs cook. Power, fuel and ventilation are checked before we promise flame. See <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering in Dubai</Link> when you want a buffet or plated service instead.
+            Licensed culinary partner chefs cook. Power, fuel and ventilation are checked before we promise flame. See <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering in Dubai</Link> when you want a buffet or plated service instead. For outdoor flame and venue rules, read <Link to="/blog/can-caterers-set-up-a-live-fire-cooking-station-in-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">whether a live-fire station can be set up</Link>.
           </p>
         </div>
       </section>

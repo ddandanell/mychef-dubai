@@ -32,7 +32,7 @@ function AboutImage({ name, priority = false, sizes = '(min-width: 900px) 50vw, 
 const destinations = [
   { name: 'Dubai', region: 'United Arab Emirates', href: '/', link: 'Discover myCHEF Dubai', text: 'Our newest chapter, opened in February. We bring the group’s international experience to households, private celebrations and business occasions across Dubai, with planning shaped around the city’s homes, venues and ways of hosting.' },
   { name: 'Bali', region: 'Indonesia', href: 'https://mychef.id', link: 'Visit myCHEF Bali', text: 'Part of our established international operations. Bali connects our wider team with a place where private villas, shared meals and a warm welcome are central to the guest experience.' },
-  { name: 'Cape Town', region: 'South Africa', href: 'https://www.mychefs.co.za', link: 'Visit myCHEF South Africa', text: 'Our catering group also operates in Cape Town. It is another home for the same belief that a memorable occasion starts with good food and the people who know how to look after a room.' },
+  { name: 'Cape Town', region: 'South Africa', href: 'https://mychefs.co.za/', link: 'Visit myCHEF South Africa', text: 'Our catering group also operates in Cape Town. It is another home for the same belief that a memorable occasion starts with good food and the people who know how to look after a room.' },
   { name: 'Hawaii', region: 'United States', href: 'https://mychef-hawaii.com', link: 'Visit myCHEF Hawaii', text: 'Hawaii is part of our international footprint, bringing another setting and perspective to the group. Across destinations, we value thoughtful preparation, generous hospitality and a meal that belongs to its occasion.' },
 ]
 const roles = [

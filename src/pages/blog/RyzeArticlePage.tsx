@@ -11,6 +11,7 @@ import { articlePhotography, withArticlePhotography } from '@/lib/blogPhotograph
 import { blogServiceFor } from '@/content/blogServiceTargets'
 import { getHub, getPost } from '@/content/blogTaxonomy'
 import { trailFor } from '@/content/breadcrumbTrails'
+import { inquiryLinkRel } from '@/lib/inquiryRel'
 
 export interface RyzeArticle {
   slug: string
@@ -147,7 +148,7 @@ export default function RyzeArticlePage({ article }: { article: RyzeArticle }) {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             {!chefOverviewInBody && <Link to={serviceHref} className="btn-primary">Explore {serviceLabel}</Link>}
-            <Link to={enquiryHref} className="btn-secondary">Discuss your requirements</Link>
+            <Link to={enquiryHref} rel={inquiryLinkRel(enquiryHref)} className="btn-secondary">Discuss your requirements</Link>
             <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="btn-secondary">
               <Phone size={16} className="mr-2" />
               Chat on WhatsApp

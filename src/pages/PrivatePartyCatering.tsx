@@ -130,7 +130,8 @@ export default function PrivatePartyCatering() {
         <div className="container-custom py-5 font-inter text-body-sm text-gray-700">
           Hosting a birthday? See the birthday menus, service options and quote route on{' '}
           <Link to="/birthday-catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-black">Birthday Catering Dubai</Link>.
-          For other private gatherings, explore the party service below.
+          For other private gatherings, explore the party service below. Bachelor and bachelorette groups can also read{' '}
+          <Link to="/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai" className="text-gold-ink underline underline-offset-4 hover:text-black">whether that catering can be booked</Link>.
         </div>
       </div>
 
