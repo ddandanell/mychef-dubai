@@ -227,7 +227,7 @@ export default function ChristmasCatering() {
         <div className="christmas-container">
           <span id="catering-planning" className="christmas-anchor" />
           <h2>Christmas Catering Dubai Menus &amp; Prices</h2>
-          <p>The three buffets include skilled waiters, plates, cutlery, glasses and a Christmas-themed buffet setup. The family-style Traditional menu has its own minimum and service arrangements.</p>
+          <p>The three buffets include skilled waiters, plates, cutlery, glasses and a Christmas-themed buffet setup. The family-style Traditional menu has its own minimum and service arrangements. For other hosted celebrations through the year, see <Link to="/events">private event catering in Dubai</Link>.</p>
           <div className="christmas-comparison">
             {christmasMenus.map(menu => (
               <div key={menu.id}>

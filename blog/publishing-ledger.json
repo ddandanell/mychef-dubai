@@ -291,8 +291,8 @@
         },
         {
           "path": "/blog/surprise-dinner-arrivals-deliveries",
-          "owner": "/events",
-          "source_sha256": "d915378a5c86b2b6d3be20247d6c7d51ae087c5da674dd264a847247bdafd70d",
+          "owner": "/luxury-dining-experiences",
+          "source_sha256": "3452557d3e334c942a52a91fd1244bb885dbe745c24ecc785be430b6957c5298",
           "photo_ids": [
             "private-dining-138",
             "private-dining-127",
@@ -324,6 +324,10 @@
             {
               "reason": "Initial pre-publication visual review: replace generic hero attribution with a precise, truthful description of the photographed service context.",
               "at": "2026-10-15T08:49:43+00:00"
+            },
+            {
+              "reason": "Wave 4 internal-link tightening: realign owner links and money-page assignment for private dining and private chef.",
+              "at": "2026-12-19T21:11:48+00:00"
             }
           ]
         },
@@ -693,8 +697,8 @@
         },
         {
           "path": "/blog/anniversary-dinner-at-home-dubai",
-          "owner": "/events",
-          "source_sha256": "3b78ff2039f27be7c69a9f9c4511dac5f9169ca80847fddf9620cc24c30987f2",
+          "owner": "/private-chef-dubai",
+          "source_sha256": "fb97fb7f8b2065bc0917b2c29ce202465f5143a8165da63175e9a76400c44ae3",
           "photo_ids": [
             "private-dining-129",
             "private-dining-128",
@@ -726,6 +730,10 @@
             {
               "reason": "GSC indexing maintenance: expand duplicate-judged posts, replace parked internal links, keep locked titles.",
               "at": "2026-12-19T16:53:18+00:00"
+            },
+            {
+              "reason": "Wave 4 internal-link tightening: realign owner links and money-page assignment for private dining and private chef.",
+              "at": "2026-12-19T21:11:48+00:00"
             }
           ]
         },

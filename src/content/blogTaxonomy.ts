@@ -372,6 +372,10 @@ const ALL_CONTEXTUAL_LINKS: ContextualLink[] = [
     "url": "/institutional-catering-dubai"
   },
   {
+    "phrase": "New Year catering in Dubai",
+    "url": "/new-year-catering-dubai"
+  },
+  {
     "phrase": "desert dining in Dubai",
     "url": "/desert-dining-dubai"
   },
