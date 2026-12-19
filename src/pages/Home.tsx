@@ -10,6 +10,7 @@ import SEO from '@/components/SEO'
 import TrustSignalStrip from '@/components/TrustSignalStrip'
 import LocationStrip from '@/components/LocationStrip'
 import HeroSection from '@/sections/HeroSection'
+import FestiveMenusSection from '@/sections/FestiveMenusSection'
 import ServicesSection from '@/sections/ServicesSection'
 import FestivePlanningSection from '@/sections/FestivePlanningSection'
 import TrustSection from '@/sections/TrustSection'
@@ -36,6 +37,7 @@ export default function Home() {
         schema={homepageGraph()}
       />
       <HeroSection />
+      <FestiveMenusSection />
       <TrustSignalStrip />
       <ServicesSection />
       <ClientReviews inline />
