@@ -271,6 +271,9 @@ export default function InfluencerPartnerships() {
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
               Learn more about <Link to="/partner-with-us" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">partnership options</Link>, explore our <Link to="/press" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">press kit</Link>, or book a <Link to="/private-chef-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private chef experience</Link> to see what we do first-hand.
             </p>
+            <p className="font-inter text-body-lg text-gray-500 leading-relaxed mt-5">
+              Villa, yacht, event planner and concierge routes sit on <Link to="/partners" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">myCHEF partner programmes</Link>.
+            </p>
           </div>
         </div>
       </section>

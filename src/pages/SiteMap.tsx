@@ -119,7 +119,7 @@ export default function SiteMap() {
             <ul className="space-y-2 font-inter text-body-sm">
               <li><Link to="/romantic-dinner-dubai" className="text-gray-600 hover:text-gold transition-colors">/romantic-dinner-dubai</Link></li>
               <li><Link to="/private-party-catering-dubai" className="text-gray-600 hover:text-gold transition-colors">/private-party-catering-dubai</Link></li>
-              <li>/uae-national-day-catering-dubai</li>
+              <li><Link to="/uae-national-day-catering-dubai" className="text-gray-600 hover:text-gold transition-colors">/uae-national-day-catering-dubai</Link></li>
               <li><Link to="/ramadan-catering-dubai" className="text-gray-600 hover:text-gold transition-colors">/ramadan-catering-dubai</Link></li>
               <li><Link to="/eid-catering-dubai" className="text-gray-600 hover:text-gold transition-colors">/eid-catering-dubai</Link></li>
               <li><Link to="/diwali-catering-dubai" className="text-gray-600 hover:text-gold transition-colors">/diwali-catering-dubai</Link></li>

@@ -263,6 +263,9 @@ export default function MyChefCertified() {
               myCHEF Certified is an internal selection standard, not a government licence. It includes document checks, a practical cooking assessment, references and supervised or smaller initial assignments. PIC certification is preferred; individual credentials are confirmed during assessment.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
+              The designation sits with <Link to="/trust-and-programs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">myCHEF trust and programmes</Link>.
+            </p>
+            <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
               The house pays the published rate for the job. Quality extra is paid to the cook. Level 1 is starting. Level 2 is a month of consistently strong scores. Level 3 is that standard held for three months. Safety is a stop, not a score.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">

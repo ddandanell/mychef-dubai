@@ -20,3 +20,4 @@ python3 scripts/verify-keyword-locks.py
 tsc -b
 vite build
 PRERENDER_CONCURRENCY=2 tsx scripts/prerender.ts
+python3 scripts/verify-public-pages.py

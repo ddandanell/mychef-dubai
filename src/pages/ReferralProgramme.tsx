@@ -184,6 +184,9 @@ export default function ReferralProgramme() {
               </div>
             ))}
           </div>
+          <p className="ref-fade opacity-0 translate-y-8 mt-8 text-center font-inter text-body text-gray-600">
+            Referral credit sits alongside <Link to="/trust-and-programs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">myCHEF trust and programmes</Link>.
+          </p>
         </div>
       </section>
 

@@ -170,7 +170,14 @@ export default function Events() {
             <Link to={siloIntro.diningHref} className="text-gold-ink underline underline-offset-4 hover:text-gold">
               {siloIntro.diningLabel}
             </Link>
-            . Christmas, Diwali, Ramadan and National Day sit on{' '}
+            . Christmas, Diwali, Ramadan and{' '}
+            <Link
+              to="/uae-national-day-catering-dubai"
+              className="text-gold-ink underline underline-offset-4 hover:text-gold"
+            >
+              UAE National Day catering
+            </Link>
+            {' '}sit on{' '}
             <Link
               to="/christmas-catering-dubai"
               className="text-gold-ink underline underline-offset-4 hover:text-gold"

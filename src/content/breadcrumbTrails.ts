@@ -231,7 +231,7 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Corporate & Team Catering"
   },
   {
-   "label": "Best catering companies for law firms in Dubai 2026"
+   "label": "Law firm catering in Dubai: how to compare proposals"
   }
  ],
  "/blog/best-catering-companies-for-retail-launches-in-dubai": [
@@ -248,7 +248,7 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Corporate & Team Catering"
   },
   {
-   "label": "Best catering companies for retail launches in Dubai 2026"
+   "label": "How to brief a caterer for a retail launch in Dubai"
   }
  ],
  "/blog/best-corporate-event-catering-companies-in-dubai": [
@@ -1995,45 +1995,6 @@ export const TRAILS: Record<string, Crumb[]> = {
   },
   {
    "label": "Page 14"
-  }
- ],
- "/blog/page/15": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "label": "Page 15"
-  }
- ],
- "/blog/page/16": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "label": "Page 16"
-  }
- ],
- "/blog/page/17": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "label": "Page 17"
   }
  ],
  "/blog/page/2": [
@@ -4398,18 +4359,6 @@ export const CHILDREN: Record<string, Crumb[]> = {
    "label": "Page 14"
   },
   {
-   "href": "/blog/page/15",
-   "label": "Page 15"
-  },
-  {
-   "href": "/blog/page/16",
-   "label": "Page 16"
-  },
-  {
-   "href": "/blog/page/17",
-   "label": "Page 17"
-  },
-  {
    "href": "/blog/page/2",
    "label": "Page 2"
   },
@@ -4527,11 +4476,11 @@ export const CHILDREN: Record<string, Crumb[]> = {
  "/blog/topic/corporate": [
   {
    "href": "/blog/best-catering-companies-for-law-firms-in-dubai",
-   "label": "Best catering companies for law firms in Dubai 2026"
+   "label": "Law firm catering in Dubai: how to compare proposals"
   },
   {
    "href": "/blog/best-catering-companies-for-retail-launches-in-dubai",
-   "label": "Best catering companies for retail launches in Dubai 2026"
+   "label": "How to brief a caterer for a retail launch in Dubai"
   },
   {
    "href": "/blog/business-meeting-food-arrival-timing-dubai",

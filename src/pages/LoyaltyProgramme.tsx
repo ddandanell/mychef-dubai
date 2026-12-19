@@ -263,6 +263,9 @@ export default function LoyaltyProgramme() {
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
               Also see the <Link to="/referral-programme" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">referral programme</Link> and <Link to="/mychef-membership" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">membership</Link>.
             </p>
+            <p className="font-inter text-body-lg text-gray-500 leading-relaxed mt-5">
+              Points and dining credits sit with the other <Link to="/trust-and-programs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">myCHEF trust and programmes</Link>.
+            </p>
           </div>
         </div>
       </section>

@@ -32,10 +32,13 @@ def main(rendered):
     daily.verify()
     ledger, contract = daily.read(daily.LEDGER), daily.read(daily.CONTRACT)
     photos = {p['id']: p for p in daily.read('src/content/previousWorkPhotos.json')}
+    redirects = {r['source'] for r in daily.read('vercel.json')['redirects']}
     reports = []
     for batch in ledger['batches']:
         for entry in batch['articles']:
             route = entry['path']
+            if route in redirects:
+                continue
             article = daily.read('blog/data/' + route.split('/')[-1] + '.json')
             opening = unescape(re.sub('<[^>]*>', '', re.search(r'<p\b[^>]*>(.*?)</p>', article['body_html'], re.S)[1]))
             evidence = entry['review']['demand_evidence']

@@ -250,7 +250,7 @@
         {
           "path": "/blog/hybrid-workshop-catering-numbers",
           "owner": "/corporate",
-          "source_sha256": "b3616f529f85909e1dbea789198076f0a811cb7c85aa8184b94fa80cc9f7e4f9",
+          "source_sha256": "90324ae6eacf2cb2c90cef3954b6e65a275073bf690214b9b1f8ba7cd5705bf5",
           "photo_ids": [
             "buffets-066",
             "buffets-059",
@@ -282,6 +282,10 @@
             {
               "reason": "Initial pre-publication visual review: replace generic hero attribution with a precise, truthful description of the photographed service context.",
               "at": "2026-10-15T08:49:43+00:00"
+            },
+            {
+              "reason": "Wave 3 HTML audit cleanup: add one contextual parent-service link in each listed supporting article without changing titles, owners or existing links.",
+              "at": "2026-12-19T20:07:00+00:00"
             }
           ]
         },
@@ -527,7 +531,7 @@
         {
           "path": "/blog/school-caterer-backup-plan-missed-delivery",
           "owner": "/institutional-catering-dubai",
-          "source_sha256": "aa982a3e8e2634b79c9b23635deb03530c4aa739a90816ae85ddb0b026930e2f",
+          "source_sha256": "4856d25aced38d77f4a299d472b458606566d438a81261a9bc79a913447b778c",
           "photo_ids": [
             "buffets-061",
             "buffets-064",
@@ -554,7 +558,13 @@
               "intent": "informational",
               "note": "Observed demand is for the service topic. Exact subquestion demand is unproven and no monthly volume is invented."
             }
-          }
+          },
+          "maintenance_reviews": [
+            {
+              "reason": "Wave 3 HTML audit cleanup: add one contextual parent-service link in each listed supporting article without changing titles, owners or existing links.",
+              "at": "2026-12-19T20:07:00+00:00"
+            }
+          ]
         }
       ],
       "verification": {
@@ -777,7 +787,7 @@
         {
           "path": "/blog/weight-loss-meal-prep-dubai-chef-cooked-vs-packaged",
           "owner": "/private-chef-dubai",
-          "source_sha256": "27fde00bef454d1c7e06f5fea133d2feddbf2c4c5b797e40dc6b62c6fe286e32",
+          "source_sha256": "60e2fad5427fdcf0c9a73229983f0e0afc18046af30be493c9a88d4d78a0af05",
           "photo_ids": [
             "boxed-canapes-026",
             "boxed-canapes-022",
@@ -809,6 +819,10 @@
             {
               "reason": "Owner-approved Wave 2 pruning: repoint internal links from retired URLs onto live canonical destinations.",
               "at": "2026-12-19T17:54:22+00:00"
+            },
+            {
+              "reason": "Wave 3 HTML audit cleanup: add one contextual parent-service link in each listed supporting article without changing titles, owners or existing links.",
+              "at": "2026-12-19T20:07:00+00:00"
             }
           ]
         },
@@ -923,7 +937,7 @@
         {
           "path": "/blog/switching-school-meal-caterers-dubai",
           "owner": "/institutional-catering-dubai",
-          "source_sha256": "5cae02739237e36107721bd823a74384292ac03c328bb89f9654e539b365aa39",
+          "source_sha256": "25433d9e5c3689541a257af000ff43964d23165f0723bf79976db757bccb0920",
           "photo_ids": [
             "buffets-066",
             "buffets-071",
@@ -950,7 +964,13 @@
               "intent": "informational",
               "note": "Observed demand is for the service topic. Exact subquestion demand is unproven and no monthly volume is invented."
             }
-          }
+          },
+          "maintenance_reviews": [
+            {
+              "reason": "Wave 3 HTML audit cleanup: add one contextual parent-service link in each listed supporting article without changing titles, owners or existing links.",
+              "at": "2026-12-19T20:07:00+00:00"
+            }
+          ]
         }
       ],
       "verification": {
@@ -1042,7 +1062,7 @@
         {
           "path": "/blog/business-meeting-food-arrival-timing-dubai",
           "owner": "/corporate",
-          "source_sha256": "050bdf48bf740505eb21d376206a44a8dad8277773d7929ea160e06779b1c5d5",
+          "source_sha256": "c9c986ab5a0a1fc2cde052c2c48fe4eb02e57be7f3747d465a4daf2344759fa1",
           "photo_ids": [
             "boxed-canapes-025",
             "boxed-canapes-026",
@@ -1069,12 +1089,18 @@
               "intent": "informational",
               "note": "Observed demand is for the service topic. Demand for this exact subquestion is unproven; no volume is invented."
             }
-          }
+          },
+          "maintenance_reviews": [
+            {
+              "reason": "Wave 3 HTML audit cleanup: add one contextual parent-service link in each listed supporting article without changing titles, owners or existing links.",
+              "at": "2026-12-19T20:07:00+00:00"
+            }
+          ]
         },
         {
           "path": "/blog/engagement-party-food-planning-dubai",
           "owner": "/events",
-          "source_sha256": "8104de5e1e11741e77529fb6bdb4994a49a4a93937a3f511d926a895dec4dddb",
+          "source_sha256": "e36a1e7a352190cb4f9f9b49346bfb1e2fbf8fe4d1304c4df151c65c637e9e62",
           "photo_ids": [
             "canapes-096",
             "desserts-047",
@@ -1101,7 +1127,13 @@
               "intent": "informational",
               "note": "Observed demand is for the service topic. Demand for this exact subquestion is unproven; no volume is invented."
             }
-          }
+          },
+          "maintenance_reviews": [
+            {
+              "reason": "Wave 3 HTML audit cleanup: add one contextual parent-service link in each listed supporting article without changing titles, owners or existing links.",
+              "at": "2026-12-19T20:07:00+00:00"
+            }
+          ]
         },
         {
           "path": "/blog/corporate-yacht-catering-charter-dubai",
@@ -1199,7 +1231,7 @@
         {
           "path": "/blog/housewarming-party-food-dubai",
           "owner": "/catering-dubai",
-          "source_sha256": "b9d3d7513daa42baf34dfb4ec80bc51d49c9357567c76db37d7f54e49d1aa3df",
+          "source_sha256": "d3fe152a7aaefbf2a38bc8ad2164dae7f6f4ef42af6a9f6a38928eb251bf4a36",
           "photo_ids": [
             "canapes-098",
             "boxed-canapes-022",
@@ -1226,7 +1258,13 @@
               "intent": "informational",
               "note": "Observed demand is for the service topic. Demand for this exact subquestion is unproven; no volume is invented."
             }
-          }
+          },
+          "maintenance_reviews": [
+            {
+              "reason": "Wave 3 HTML audit cleanup: add one contextual parent-service link in each listed supporting article without changing titles, owners or existing links.",
+              "at": "2026-12-19T20:07:00+00:00"
+            }
+          ]
         },
         {
           "path": "/blog/household-staff-meals-dubai",
@@ -1295,7 +1333,7 @@
         {
           "path": "/blog/school-menu-changes-parent-communication",
           "owner": "/institutional-catering-dubai",
-          "source_sha256": "940dfa1adc3b3703b0abed191dcc7dc9b5525eabf73cc1a5efacbd01b8f8812f",
+          "source_sha256": "c89f902b0ca3f2befc69cf8415c73716d1fbe2fe45c54f0f2e3be73b6214ec87",
           "photo_ids": [
             "breakfast-029",
             "breakfast-032",
@@ -1322,7 +1360,13 @@
               "intent": "informational",
               "note": "Observed demand is for the service topic. Demand for this exact subquestion is unproven; no volume is invented."
             }
-          }
+          },
+          "maintenance_reviews": [
+            {
+              "reason": "Wave 3 HTML audit cleanup: add one contextual parent-service link in each listed supporting article without changing titles, owners or existing links.",
+              "at": "2026-12-19T20:07:00+00:00"
+            }
+          ]
         }
       ],
       "verification": {
@@ -1446,7 +1490,7 @@
         {
           "path": "/blog/can-you-book-bachelor-party-catering-in-dubai",
           "owner": "/events",
-          "source_sha256": "d27c15cbf98f30661807935485f6f5a2939e44bf3a2f99cdbc8df6e361e6a35e",
+          "source_sha256": "5fd1ce3e7474d9fba0526ca34dfc3fe9674a0f252e890ebdfef21059c9375459",
           "photo_ids": [
             "canapes-097",
             "canapes-098",
@@ -1473,7 +1517,13 @@
               "intent": "informational",
               "note": "Observed demand is for the service topic. Exact subquestion demand is unproven and no monthly volume is invented."
             }
-          }
+          },
+          "maintenance_reviews": [
+            {
+              "reason": "Wave 3 HTML audit cleanup: add one contextual parent-service link in each listed supporting article without changing titles, owners or existing links.",
+              "at": "2026-12-19T20:07:00+00:00"
+            }
+          ]
         },
         {
           "path": "/blog/can-yacht-catering-menus-be-customised-for-dietary-needs",
