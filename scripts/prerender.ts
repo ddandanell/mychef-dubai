@@ -4,6 +4,7 @@ import path from "node:path"
 import { fileURLToPath } from "node:url"
 import express from "express"
 import type { Browser, Page } from "puppeteer"
+import { BLOG_ARCHIVE_PATHS } from "../src/content/blogArchive"
 import { BLOG_TOPIC_HUB_PATHS } from "../src/content/blogTaxonomy"
 import { auditDist } from "./verify-google-brand.ts"
 
@@ -109,7 +110,9 @@ const PARKED_ROUTES: string[] = (() => {
  * Return the normalized list of routes to prerender: every URL in sitemap.xml
  * PLUS every static route declared in src/routes.tsx (dynamic expansions such
  * as /locations/:slug only come from the sitemap; /blog/topic/:hub is added
- * from BLOG_TOPIC_HUB_PATHS because those URLs are noindex and off the sitemap).
+ * from BLOG_TOPIC_HUB_PATHS because those URLs are noindex and off the sitemap;
+ * /blog/page/N is added from BLOG_ARCHIVE_PATHS because pagination stays off
+ * the sitemap but /blog still links to those archive pages).
  * The union matters: noindex pages (legal pages, the nested private-chef
  * modules, blog topic hubs) are correctly absent from the sitemap but must
  * still ship as real HTML, and a sitemap-only source silently turned them
@@ -144,6 +147,10 @@ function readRoutes(): string[] {
   if (topicExtra.length > 0) {
     console.log(`Prerendering ${topicExtra.length} noindex blog topic hub(s): ${topicExtra.join(", ")}`)
   }
+  const archiveExtra = BLOG_ARCHIVE_PATHS.filter((p) => !fromSitemap.includes(p) && !skip.has(p))
+  if (archiveExtra.length > 0) {
+    console.log(`Prerendering ${archiveExtra.length} blog archive page(s): ${archiveExtra.join(", ")}`)
+  }
   const dropped = fromSitemap.filter((p) => skip.has(p))
   if (dropped.length > 0) {
     console.warn(`WARNING: sitemap still lists redirected path(s), skipping: ${dropped.join(", ")}`)
@@ -158,6 +165,7 @@ function readRoutes(): string[] {
       ...extra,
       ...PARKED_ROUTES.filter((p) => !skip.has(p)),
       ...BLOG_TOPIC_HUB_PATHS.filter((p) => !skip.has(p)),
+      ...BLOG_ARCHIVE_PATHS.filter((p) => !skip.has(p)),
     ]),
   )
   return unique.sort((a, b) => (a === "/" ? 1 : b === "/" ? -1 : a.localeCompare(b)))
@@ -533,6 +541,16 @@ async function main(): Promise<void> {
       await sitemapCheck.close()
     }
     await renderRoutes(browser, url, routes)
+    const missingArchive = BLOG_ARCHIVE_PATHS.filter((route) => {
+      const file = path.join(DIST_DIR, route.replace(/^\//, ""), "index.html")
+      return !fs.existsSync(file)
+    })
+    if (missingArchive.length > 0) {
+      throw new Error(`Missing prerendered blog archive page(s): ${missingArchive.join(", ")}`)
+    }
+    if (BLOG_ARCHIVE_PATHS.length > 0) {
+      console.log(`Blog archive HTML present for ${BLOG_ARCHIVE_PATHS.length} page(s).`)
+    }
     // SPA shell for the few routes that are deliberately not prerendered
     // (/inquiry, /thank-you, /seo/*). Unknown URLs must NOT hit this file —
     // vercel.json no longer catch-all rewrites, so Vercel serves 404.html.

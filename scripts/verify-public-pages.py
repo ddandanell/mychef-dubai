@@ -6,6 +6,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 import argparse
 import json
+import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -46,6 +47,17 @@ class Page(HTMLParser):
             self.h1[-1] += data
 
 
+def blog_archive_paths():
+    """Active /blog/page/N routes from the same inventory the archive nav uses."""
+    result = subprocess.run(
+        ['node', '--import', 'tsx', '-e',
+         "import { BLOG_ARCHIVE_PATHS } from './src/content/blogArchive.ts';"
+         "process.stdout.write(JSON.stringify(BLOG_ARCHIVE_PATHS))"],
+        cwd=ROOT, check=True, capture_output=True, text=True,
+    )
+    return json.loads(result.stdout)
+
+
 def audit():
     dist = ROOT / 'dist'
     pages = {
@@ -63,6 +75,24 @@ def audit():
     links_checked = 0
     if len(pages) < 150:
         errors.append('Prerender is incomplete; build the entire website first.')
+
+    try:
+        archive_paths = blog_archive_paths()
+    except (subprocess.CalledProcessError, json.JSONDecodeError, FileNotFoundError) as error:
+        errors.append(f'Could not read blog archive paths: {error}')
+        archive_paths = []
+    for archive in archive_paths:
+        html = dist / archive.lstrip('/') / 'index.html'
+        if not html.is_file():
+            errors.append(f'{archive}: missing prerendered blog archive HTML')
+        elif archive not in pages:
+            errors.append(f'{archive}: prerendered file was not loaded as a public page')
+    blog = pages.get('/blog')
+    if blog:
+        for href in set(blog.links):
+            destination = urlsplit(href).path.rstrip('/') or '/'
+            if destination.startswith('/blog/page/') and destination not in pages:
+                errors.append(f'/blog: archive link has no public page: {href}')
 
     for path, page in pages.items():
         titles[page.title].append(path)

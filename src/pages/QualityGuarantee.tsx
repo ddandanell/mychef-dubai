@@ -213,6 +213,9 @@ export default function QualityGuarantee() {
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
               Read <Link to="/how-we-vet-our-chefs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">how chefs are checked</Link>, the <Link to="/booking-protection-insurance" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">cancellation policy</Link>, or start with <Link to="/private-chef-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private chef</Link> if the job is a household, not a night.
             </p>
+            <p className="font-inter text-body-lg text-gray-500 leading-relaxed mt-5">
+              The quality process sits with <Link to="/trust-and-programs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">myCHEF trust and programmes</Link>.
+            </p>
           </div>
         </div>
       </section>

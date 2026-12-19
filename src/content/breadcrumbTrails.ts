@@ -231,7 +231,7 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Corporate & Team Catering"
   },
   {
-   "label": "Best catering companies for law firms in Dubai 2026"
+   "label": "Law firm catering in Dubai: how to compare proposals"
   }
  ],
  "/blog/best-catering-companies-for-retail-launches-in-dubai": [
@@ -248,7 +248,7 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Corporate & Team Catering"
   },
   {
-   "label": "Best catering companies for retail launches in Dubai 2026"
+   "label": "How to brief a caterer for a retail launch in Dubai"
   }
  ],
  "/blog/best-corporate-event-catering-companies-in-dubai": [
@@ -4527,11 +4527,11 @@ export const CHILDREN: Record<string, Crumb[]> = {
  "/blog/topic/corporate": [
   {
    "href": "/blog/best-catering-companies-for-law-firms-in-dubai",
-   "label": "Best catering companies for law firms in Dubai 2026"
+   "label": "Law firm catering in Dubai: how to compare proposals"
   },
   {
    "href": "/blog/best-catering-companies-for-retail-launches-in-dubai",
-   "label": "Best catering companies for retail launches in Dubai 2026"
+   "label": "How to brief a caterer for a retail launch in Dubai"
   },
   {
    "href": "/blog/business-meeting-food-arrival-timing-dubai",
