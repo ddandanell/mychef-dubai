@@ -117,12 +117,10 @@ export default function SiteMap() {
           <div>
             <h2 className="font-playfair text-xl text-black mb-4">Seasonal & themed</h2>
             <ul className="space-y-2 font-inter text-body-sm">
-              <li><Link to="/festive-catering-dubai" className="text-gray-600 hover:text-gold transition-colors">/festive-catering-dubai</Link></li>
               <li><Link to="/romantic-dinner-dubai" className="text-gray-600 hover:text-gold transition-colors">/romantic-dinner-dubai</Link></li>
               <li><Link to="/private-party-catering-dubai" className="text-gray-600 hover:text-gold transition-colors">/private-party-catering-dubai</Link></li>
               <li>/uae-national-day-catering-dubai</li>
               <li><Link to="/ramadan-catering-dubai" className="text-gray-600 hover:text-gold transition-colors">/ramadan-catering-dubai</Link></li>
-              <li><Link to="/iftar-catering-dubai" className="text-gray-600 hover:text-gold transition-colors">/iftar-catering-dubai</Link></li>
               <li><Link to="/eid-catering-dubai" className="text-gray-600 hover:text-gold transition-colors">/eid-catering-dubai</Link></li>
               <li><Link to="/diwali-catering-dubai" className="text-gray-600 hover:text-gold transition-colors">/diwali-catering-dubai</Link></li>
               <li><Link to="/christmas-catering-dubai" className="text-gray-600 hover:text-gold transition-colors">/christmas-catering-dubai</Link></li>
@@ -157,7 +155,6 @@ export default function SiteMap() {
               <li><Link to="/review" className="text-gray-600 hover:text-gold transition-colors">/review</Link></li>
               <li><Link to="/referral-programme" className="text-gray-600 hover:text-gold transition-colors">/referral-programme</Link></li>
               <li><Link to="/mychef-membership" className="text-gray-600 hover:text-gold transition-colors">/mychef-membership</Link></li>
-              <li>/corporate-retainer-dubai</li>
               <li>/postpartum-meal-prep-dubai</li>
               <li>/fitness-meal-prep-dubai</li>
               <li>/tourist-villa-chef-dubai</li>
@@ -170,7 +167,6 @@ export default function SiteMap() {
               <li><Link to="/influencer-partnerships" className="text-gray-600 hover:text-gold transition-colors">/influencer-partnerships</Link></li>
               <li><Link to="/full-time-private-chef-dubai" className="text-gray-600 hover:text-gold transition-colors">/full-time-private-chef-dubai</Link></li>
               <li>/kids-nutrition-chef-dubai</li>
-              <li><Link to="/apartment-private-dining-dubai" className="text-gray-600 hover:text-gold transition-colors">/apartment-private-dining-dubai</Link></li>
               <li><Link to="/chefs-table-dubai" className="text-gray-600 hover:text-gold transition-colors">/chefs-table-dubai</Link></li>
               <li><Link to="/part-time-private-chef-dubai" className="text-gray-600 hover:text-gold transition-colors">/part-time-private-chef-dubai</Link></li>
               <li><Link to="/partner-with-us" className="text-gray-600 hover:text-gold transition-colors">/partner-with-us</Link></li>
@@ -231,22 +227,17 @@ export default function SiteMap() {
             <ul className="space-y-2 font-inter text-body-sm">
               <li><Link to="/guides" className="text-gray-600 hover:text-gold transition-colors">/guides</Link></li>
               <li><Link to="/dubai-catering-prices-guide" className="text-gray-600 hover:text-gold transition-colors">/dubai-catering-prices-guide</Link></li>
-              <li><Link to="/how-to-choose-caterer-dubai" className="text-gray-600 hover:text-gold transition-colors">/how-to-choose-caterer-dubai</Link></li>
               <li><Link to="/villa-catering-ideas-dubai" className="text-gray-600 hover:text-gold transition-colors">/villa-catering-ideas-dubai</Link></li>
               <li><Link to="/wedding-catering-checklist-dubai" className="text-gray-600 hover:text-gold transition-colors">/wedding-catering-checklist-dubai</Link></li>
-              <li><Link to="/corporate-catering-checklist-dubai" className="text-gray-600 hover:text-gold transition-colors">/corporate-catering-checklist-dubai</Link></li>
               <li><Link to="/private-chef-vs-catering-dubai" className="text-gray-600 hover:text-gold transition-colors">/private-chef-vs-catering-dubai</Link></li>
               <li><Link to="/buffet-vs-plated-dubai" className="text-gray-600 hover:text-gold transition-colors">/buffet-vs-plated-dubai</Link></li>
-              <li>/ramadan-catering-guide-dubai</li>
               <li>/luxury-dinner-planning-guide-dubai</li>
             </ul>
           </div>
           <div>
             <h2 className="font-playfair text-xl text-black mb-4">Linkable assets / guides</h2>
             <ul className="space-y-2 font-inter text-body-sm">
-              <li><Link to="/guide/private-dining-dubai" className="text-gray-600 hover:text-gold transition-colors">/guide/private-dining-dubai</Link></li>
               <li>/dubai-event-catering-price-guide-2026</li>
-              <li><Link to="/wedding-catering-menu-planning-dubai" className="text-gray-600 hover:text-gold transition-colors">/wedding-catering-menu-planning-dubai</Link></li>
               <li><Link to="/dubai-food-trends-report-2026" className="text-gray-600 hover:text-gold transition-colors">/dubai-food-trends-report-2026</Link></li>
             </ul>
           </div>

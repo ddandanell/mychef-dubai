@@ -56,7 +56,7 @@ const schema = {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.mychef.ae/' },
-        { '@type': 'ListItem', position: 2, name: 'Festive catering', item: 'https://www.mychef.ae/festive-catering-dubai' },
+        { '@type': 'ListItem', position: 2, name: 'Festive catering', item: 'https://www.mychef.ae/christmas-catering-dubai' },
         { '@type': 'ListItem', position: 3, name: 'Christmas catering', item: URL },
       ],
     },
@@ -200,7 +200,7 @@ export default function ChristmasCatering() {
         <div className="christmas-container christmas-split">
           <div>
             <nav className="christmas-breadcrumb" aria-label="Breadcrumb">
-              <Link to="/">Home</Link><span aria-hidden>/</span><Link to="/festive-catering-dubai">Festive catering</Link><span aria-hidden>/</span><span aria-current="page">Christmas catering</span>
+              <Link to="/">Home</Link><span aria-hidden>/</span><Link to="/christmas-catering-dubai">Festive catering</Link><span aria-hidden>/</span><span aria-current="page">Christmas catering</span>
             </nav>
             <h1>Christmas Catering Dubai</h1>
             <p>Bring Christmas dinner to your home, office or venue in Dubai. Choose a staffed buffet, a Traditional Christmas dinner, a private chef or roast turkey delivery.</p>
@@ -312,7 +312,7 @@ export default function ChristmasCatering() {
         <div className="christmas-container christmas-narrow">
           <h2>Christmas catering questions</h2>
           <FaqAccordion items={faq} />
-          <p className="christmas-related"><Link to="/blog/christmas-lunch-at-home-planning-dubai">Plan Christmas lunch at home</Link> · <Link to="/catering-dubai">Explore catering services in Dubai</Link> · <Link to="/festive-catering-dubai">See other festive menus</Link></p>
+          <p className="christmas-related"><Link to="/blog/christmas-lunch-at-home-planning-dubai">Plan Christmas lunch at home</Link> · <Link to="/catering-dubai">Explore catering services in Dubai</Link> · <Link to="/christmas-catering-dubai">See other festive menus</Link></p>
         </div>
       </section>
 

@@ -67,9 +67,10 @@
   },
   "published_at": "2026-11-28T08:08:13.361Z",
   "updated_at": "2026-11-28T08:08:13.361Z",
-  "status": "published",
+  "status": "retired",
   "hub": "outdoor",
   "supporting_pages": [
     "/catering-dubai"
-  ]
+  ],
+  "retired_to": "/blog/how-to-choose-indoor-or-outdoor-catering-in-dubai"
 }

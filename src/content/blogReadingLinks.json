@@ -17,7 +17,7 @@
     "catering-detail-corporate": {
       "before": "Work through the ",
       "label": "corporate catering checklist",
-      "href": "/corporate-catering-checklist-dubai",
+      "href": "/corporate",
       "after": " to connect the menu with the business agenda."
     },
     "catering-detail-timing": {
@@ -91,7 +91,7 @@
     "catering-detail-corporate": {
       "before": "Work through the ",
       "label": "corporate catering checklist",
-      "href": "/corporate-catering-checklist-dubai",
+      "href": "/corporate",
       "after": " to connect the menu with the business agenda."
     },
     "catering-detail-dropoff": {
@@ -171,7 +171,7 @@
     "catering-detail-corporate": {
       "before": "Work through the ",
       "label": "corporate catering checklist",
-      "href": "/corporate-catering-checklist-dubai",
+      "href": "/corporate",
       "after": " to connect the menu with the business agenda."
     }
   },
@@ -307,7 +307,7 @@
     "catering-detail-seasonal": {
       "before": "Explore ",
       "label": "iftar catering",
-      "href": "/iftar-catering-dubai",
+      "href": "/ramadan-catering-dubai",
       "after": " and agree the serving schedule around your gathering."
     },
     "catering-detail-halal": {
@@ -327,7 +327,7 @@
     "catering-detail-venue": {
       "before": "Use the practical questions in our ",
       "label": "catering planning guide",
-      "href": "/how-to-choose-caterer-dubai",
+      "href": "/best-catering-companies-dubai",
       "after": " when confirming access, work space and venue responsibilities."
     },
     "catering-detail-timing": {
@@ -431,19 +431,19 @@
     "chef-detail-your-service": {
       "before": "Comparing ways to book a chef? Our ",
       "label": "Chef Maison alternatives guide",
-      "href": "/blog/chef-maison-alternatives-in",
+      "href": "/catering-dubai",
       "after": " gives you questions to use when comparing the proposed cooking and service responsibilities."
     },
     "chef-detail-chef-match": {
       "before": "If Take a Chef is on your shortlist, the ",
       "label": "Take a Chef alternatives comparison",
-      "href": "/blog/take-a-chef-alternatives-in",
+      "href": "/private-chef-dubai",
       "after": " can help you check who selects the chef and who coordinates the booking."
     },
     "chef-detail-trial": {
       "before": "For a provider-specific checklist, see our ",
       "label": "MonChef alternatives guide",
-      "href": "/blog/monchef-alternatives-in",
+      "href": "/catering-dubai",
       "after": " and compare written inclusions against the same household or event brief."
     }
   },
@@ -515,14 +515,6 @@
       "after": " and choose savoury dishes, lighter plates and something sweet."
     }
   },
-  "/blog/dinner-party-menu-ideas-dubai": {
-    "choose-a-coherent-menu": {
-      "before": "Browse our ",
-      "label": "menu collection",
-      "href": "/menus",
-      "after": " and select a few dishes you would enjoy serving together."
-    }
-  },
   "/blog/dubai-school-food-rules-2026": {
     "begin-with-the-current-official-requirements": {
       "before": "Bring these questions to your ",
@@ -569,14 +561,6 @@
       "label": "nursery meals and packed-lunch guide",
       "href": "/blog/nursery-meals-vs-packed-lunch-dubai#compare-the-full-responsibilities",
       "after": " before deciding how the service will operate."
-    }
-  },
-  "/blog/weekly-meal-prep-vs-full-time-chef-dubai": {
-    "flexibility-and-lifestyle-fit": {
-      "before": "Review ",
-      "label": "how your household chef plan works",
-      "href": "/private-chef-dubai/how-your-plan-works",
-      "after": " when deciding how visits should fit travel, entertaining and your usual week."
     }
   },
   "/blog/yacht-party-menu-ideas-dubai": {
@@ -639,20 +623,20 @@
     "catering-detail-scope": {
       "before": "If dish.ae is on your shortlist, read our ",
       "label": "dish.ae alternatives guide",
-      "href": "/blog/dish-ae-alternatives-in",
+      "href": "/catering-dubai",
       "after": " before deciding which parts of the event you want the catering team to handle."
     },
     "catering-detail-comparison": [
       {
         "before": "For a CateringInDubai shortlist, use the ",
         "label": "CateringInDubai alternatives checklist",
-        "href": "/blog/cateringindubai-alternatives-in",
+        "href": "/catering-dubai",
         "after": " to frame the questions you send with your brief."
       },
       {
         "before": "You can also read our ",
         "label": "myCHEF and CateringInDubai comparison",
-        "href": "/blog/mychef-vs-cateringindubai-which-is-better-in",
+        "href": "/catering-dubai",
         "after": " before requesting like-for-like written proposals."
       }
     ],
@@ -660,39 +644,39 @@
       {
         "before": "If you are considering CateringDubai.ae, our ",
         "label": "CateringDubai.ae alternatives guide",
-        "href": "/blog/cateringdubai-ae-alternatives-in",
+        "href": "/catering-dubai",
         "after": " helps you compare the proposed menu, staffing and complete cost."
       },
       {
         "before": "For Cedar Tree enquiries, the ",
         "label": "Cedar Tree Catering alternatives guide",
-        "href": "/blog/cedar-tree-catering-alternatives-in",
+        "href": "/catering-dubai",
         "after": " offers a separate checklist for comparing inclusions and service arrangements."
       }
     ],
     "catering-detail-close": {
       "before": "If Smart Catering is among the providers you are researching, read our ",
       "label": "Smart Catering alternatives guide",
-      "href": "/blog/smart-catering-alternatives-in",
+      "href": "/catering-dubai",
       "after": " and verify any provider-specific detail against its current written proposal."
     },
     "catering-detail-venue": {
       "before": "For a Pinch Gourmet shortlist, the ",
       "label": "Pinch Gourmet alternatives guide",
-      "href": "/blog/pinch-gourmet-alternatives-in",
+      "href": "/catering-dubai",
       "after": " helps you prepare questions about the food, venue and service required."
     },
     "catering-detail-brief": [
       {
         "before": "If Taste Studio is on your list, use our ",
         "label": "Taste Studio alternatives guide",
-        "href": "/blog/taste-studio-alternatives-in",
+        "href": "/catering-dubai",
         "after": " to prepare a consistent brief for the providers you contact."
       },
       {
         "before": "Our ",
         "label": "myCHEF and Pinch Gourmet comparison",
-        "href": "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
+        "href": "/catering-dubai",
         "after": " provides another set of questions for checking fit; confirm current details with each provider."
       }
     ]

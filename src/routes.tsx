@@ -46,7 +46,6 @@ const RomanticDinner: PreloadableComponent = lazyPreloadable(() => import('./pag
 const UaeNationalDayCatering: PreloadableComponent = lazyPreloadable(() => import('./pages/UaeNationalDayCatering'))
 const BirthdayCatering: PreloadableComponent = lazyPreloadable(() => import('./pages/BirthdayCatering'))
 const WeddingCatering: PreloadableComponent = lazyPreloadable(() => import('./pages/WeddingCatering'))
-const RamadanIftar: PreloadableComponent = lazyPreloadable(() => import('./pages/RamadanIftar'))
 const ChristmasCatering: PreloadableComponent = lazyPreloadable(() => import('./pages/ChristmasCatering'))
 const NewYearCatering: PreloadableComponent = lazyPreloadable(() => import('./pages/NewYearCatering'))
 const BrunchCatering: PreloadableComponent = lazyPreloadable(() => import('./pages/BrunchCatering'))
@@ -54,7 +53,6 @@ const BreakfastCatering: PreloadableComponent = lazyPreloadable(() => import('./
 const DropOffCatering: PreloadableComponent = lazyPreloadable(() => import('./pages/DropOffCatering'))
 const PrivateJetCatering: PreloadableComponent = lazyPreloadable(() => import('./pages/PrivateJetCatering'))
 const TastingMenu: PreloadableComponent = lazyPreloadable(() => import('./pages/TastingMenu'))
-const FestiveCatering: PreloadableComponent = lazyPreloadable(() => import('./pages/FestiveCatering'))
 const FAQ: PreloadableComponent = lazyPreloadable(() => import('./pages/FAQ'))
 const Gallery: PreloadableComponent = lazyPreloadable(() => import('./pages/Gallery'))
 const VenuePartners: PreloadableComponent = lazyPreloadable(() => import('./pages/VenuePartners'))
@@ -112,23 +110,17 @@ const YachtPartyMenuIdeas: PreloadableComponent = lazyPreloadable(() => import('
 const PrivateChefCostDubai: PreloadableComponent = lazyPreloadable(() => import('./pages/blog/PrivateChefCostDubai'))
 const WeddingCateringCost: PreloadableComponent = lazyPreloadable(() => import('./pages/blog/WeddingCateringCost'))
 const CorporateCateringFullServiceVsDropOff: PreloadableComponent = lazyPreloadable(() => import('./pages/blog/CorporateCateringFullServiceVsDropOff'))
-const WeeklyMealPrepVsFullTimeChef: PreloadableComponent = lazyPreloadable(() => import('./pages/blog/WeeklyMealPrepVsFullTimeChef'))
 const BestPrivateChefBirthdayDinnerDubai: PreloadableComponent = lazyPreloadable(() => import('./pages/blog/BestPrivateChefBirthdayDinnerDubai'))
 const PrivateChefPalmJumeirahGuide: PreloadableComponent = lazyPreloadable(() => import('./pages/blog/PrivateChefPalmJumeirahGuide'))
 const HalalPrivateDiningDubaiWhatToAsk: PreloadableComponent = lazyPreloadable(() => import('./pages/blog/HalalPrivateDiningDubaiWhatToAsk'))
 const DubaiCateringPricesGuide: PreloadableComponent = lazyPreloadable(() => import('./pages/guides/DubaiCateringPricesGuide'))
 const CateringCostCalculator: PreloadableComponent = lazyPreloadable(() => import('./pages/CateringCostCalculator'))
-const HowToChooseCatererDubai: PreloadableComponent = lazyPreloadable(() => import('./pages/guides/HowToChooseCatererDubai'))
 const VillaCateringIdeas: PreloadableComponent = lazyPreloadable(() => import('./pages/guides/VillaCateringIdeas'))
 const WeddingCateringChecklist: PreloadableComponent = lazyPreloadable(() => import('./pages/guides/WeddingCateringChecklist'))
-const CorporateCateringChecklist: PreloadableComponent = lazyPreloadable(() => import('./pages/guides/CorporateCateringChecklist'))
 const PrivateChefVsCatering: PreloadableComponent = lazyPreloadable(() => import('./pages/guides/PrivateChefVsCatering'))
 const BuffetVsPlated: PreloadableComponent = lazyPreloadable(() => import('./pages/guides/BuffetVsPlated'))
-const RamadanCateringGuide: PreloadableComponent = lazyPreloadable(() => import('./pages/guides/RamadanCateringGuide'))
 const LuxuryDinnerPlanningGuide: PreloadableComponent = lazyPreloadable(() => import('./pages/guides/LuxuryDinnerPlanningGuide'))
-const PrivateDiningGuide: PreloadableComponent = lazyPreloadable(() => import('./pages/guides/PrivateDiningGuide'))
 const EventCateringPriceGuide2026: PreloadableComponent = lazyPreloadable(() => import('./pages/EventCateringPriceGuide2026'))
-const WeddingMenuPlanningGuide: PreloadableComponent = lazyPreloadable(() => import('./pages/guides/WeddingMenuPlanningGuide'))
 const DubaiFoodTrendsReport2026: PreloadableComponent = lazyPreloadable(() => import('./pages/guides/DubaiFoodTrendsReport2026'))
 const BarServices: PreloadableComponent = lazyPreloadable(() => import('./pages/BarServices'))
 const ProductLaunchCatering: PreloadableComponent = lazyPreloadable(() => import('./pages/ProductLaunchCatering'))
@@ -160,12 +152,10 @@ const ReferralProgramme: PreloadableComponent = lazyPreloadable(() => import('./
 const QualityGuarantee: PreloadableComponent = lazyPreloadable(() => import('./pages/QualityGuarantee'))
 const AllergySafeCatering: PreloadableComponent = lazyPreloadable(() => import('./pages/AllergySafeCatering'))
 const MyChefMembership: PreloadableComponent = lazyPreloadable(() => import('./pages/MyChefMembership'))
-const CorporateRetainer: PreloadableComponent = lazyPreloadable(() => import('./pages/CorporateRetainer'))
 const PostpartumMealPrep: PreloadableComponent = lazyPreloadable(() => import('./pages/PostpartumMealPrep'))
 const FitnessMealPrep: PreloadableComponent = lazyPreloadable(() => import('./pages/FitnessMealPrep'))
 const TouristVillaChef: PreloadableComponent = lazyPreloadable(() => import('./pages/TouristVillaChef'))
 const ProposalDinner: PreloadableComponent = lazyPreloadable(() => import('./pages/ProposalDinner'))
-const ApartmentPrivateDining: PreloadableComponent = lazyPreloadable(() => import('./pages/ApartmentPrivateDining'))
 const ChefsTable: PreloadableComponent = lazyPreloadable(() => import('./pages/ChefsTable'))
 const PartTimePrivateChef: PreloadableComponent = lazyPreloadable(() => import('./pages/PartTimePrivateChef'))
 const PartnerWithUs: PreloadableComponent = lazyPreloadable(() => import('./pages/PartnerWithUs'))
@@ -231,7 +221,6 @@ export const routes: AppRoute[] = [
   { path: "/uae-national-day-catering-dubai", element: <UaeNationalDayCatering />, preload: UaeNationalDayCatering.preload },
   { path: "/birthday-catering-dubai", element: <BirthdayCatering />, preload: BirthdayCatering.preload },
   { path: "/wedding-catering-dubai", element: <WeddingCatering />, preload: WeddingCatering.preload },
-  { path: "/iftar-catering-dubai", element: <RamadanIftar />, preload: RamadanIftar.preload },
   { path: "/christmas-catering-dubai", element: <ChristmasCatering />, preload: ChristmasCatering.preload },
   { path: "/new-year-catering-dubai", element: <NewYearCatering />, preload: NewYearCatering.preload },
   { path: "/brunch-catering-dubai", element: <BrunchCatering />, preload: BrunchCatering.preload },
@@ -239,7 +228,6 @@ export const routes: AppRoute[] = [
   { path: "/drop-off-catering-dubai", element: <DropOffCatering />, preload: DropOffCatering.preload },
   { path: "/private-jet-catering-dubai", element: <PrivateJetCatering />, preload: PrivateJetCatering.preload },
   { path: "/tasting-menu-dubai", element: <TastingMenu />, preload: TastingMenu.preload },
-  { path: "/festive-catering-dubai", element: <FestiveCatering />, preload: FestiveCatering.preload },
   { path: "/faq", element: <FAQ />, preload: FAQ.preload },
   { path: "/gallery", element: <Gallery />, preload: Gallery.preload },
   { path: "/venue-partners", element: <VenuePartners />, preload: VenuePartners.preload },
@@ -297,23 +285,17 @@ export const routes: AppRoute[] = [
   { path: "/blog/yacht-party-menu-ideas-dubai", element: <YachtPartyMenuIdeas />, preload: YachtPartyMenuIdeas.preload },
   { path: "/blog/how-much-does-private-chef-cost-dubai", element: <PrivateChefCostDubai />, preload: PrivateChefCostDubai.preload },
   { path: "/blog/corporate-catering-full-service-vs-drop-off", element: <CorporateCateringFullServiceVsDropOff />, preload: CorporateCateringFullServiceVsDropOff.preload },
-  { path: "/blog/weekly-meal-prep-vs-full-time-chef-dubai", element: <WeeklyMealPrepVsFullTimeChef />, preload: WeeklyMealPrepVsFullTimeChef.preload },
   { path: "/blog/best-private-chef-birthday-dinner-dubai", element: <BestPrivateChefBirthdayDinnerDubai />, preload: BestPrivateChefBirthdayDinnerDubai.preload },
   { path: "/blog/private-chef-palm-jumeirah-guide", element: <PrivateChefPalmJumeirahGuide />, preload: PrivateChefPalmJumeirahGuide.preload },
   { path: "/blog/halal-private-dining-dubai-what-to-ask", element: <HalalPrivateDiningDubaiWhatToAsk />, preload: HalalPrivateDiningDubaiWhatToAsk.preload },
   { path: "/dubai-catering-prices-guide", element: <DubaiCateringPricesGuide />, preload: DubaiCateringPricesGuide.preload },
   { path: "/catering-cost-calculator-dubai", element: <CateringCostCalculator />, preload: CateringCostCalculator.preload },
-  { path: "/how-to-choose-caterer-dubai", element: <HowToChooseCatererDubai />, preload: HowToChooseCatererDubai.preload },
   { path: "/villa-catering-ideas-dubai", element: <VillaCateringIdeas />, preload: VillaCateringIdeas.preload },
   { path: "/wedding-catering-checklist-dubai", element: <WeddingCateringChecklist />, preload: WeddingCateringChecklist.preload },
-  { path: "/corporate-catering-checklist-dubai", element: <CorporateCateringChecklist />, preload: CorporateCateringChecklist.preload },
   { path: "/private-chef-vs-catering-dubai", element: <PrivateChefVsCatering />, preload: PrivateChefVsCatering.preload },
   { path: "/buffet-vs-plated-dubai", element: <BuffetVsPlated />, preload: BuffetVsPlated.preload },
-  { path: "/ramadan-catering-guide-dubai", element: <RamadanCateringGuide />, preload: RamadanCateringGuide.preload },
   { path: "/luxury-dinner-planning-guide-dubai", element: <LuxuryDinnerPlanningGuide />, preload: LuxuryDinnerPlanningGuide.preload },
-  { path: "/guide/private-dining-dubai", element: <PrivateDiningGuide />, preload: PrivateDiningGuide.preload },
   { path: "/dubai-event-catering-price-guide-2026", element: <EventCateringPriceGuide2026 />, preload: EventCateringPriceGuide2026.preload },
-  { path: "/wedding-catering-menu-planning-dubai", element: <WeddingMenuPlanningGuide />, preload: WeddingMenuPlanningGuide.preload },
   { path: "/dubai-food-trends-report-2026", element: <DubaiFoodTrendsReport2026 />, preload: DubaiFoodTrendsReport2026.preload },
   { path: "/bar-services-dubai", element: <BarServices />, preload: BarServices.preload },
   { path: "/product-launch-catering-dubai", element: <ProductLaunchCatering />, preload: ProductLaunchCatering.preload },
@@ -345,12 +327,10 @@ export const routes: AppRoute[] = [
   { path: "/quality-guarantee-dubai", element: <QualityGuarantee />, preload: QualityGuarantee.preload },
   { path: "/allergy-safe-catering-dubai", element: <AllergySafeCatering />, preload: AllergySafeCatering.preload },
   { path: "/mychef-membership", element: <MyChefMembership />, preload: MyChefMembership.preload },
-  { path: "/corporate-retainer-dubai", element: <CorporateRetainer />, preload: CorporateRetainer.preload },
   { path: "/postpartum-meal-prep-dubai", element: <PostpartumMealPrep />, preload: PostpartumMealPrep.preload },
   { path: "/fitness-meal-prep-dubai", element: <FitnessMealPrep />, preload: FitnessMealPrep.preload },
   { path: "/tourist-villa-chef-dubai", element: <TouristVillaChef />, preload: TouristVillaChef.preload },
   { path: "/proposal-dinner-dubai", element: <ProposalDinner />, preload: ProposalDinner.preload },
-  { path: "/apartment-private-dining-dubai", element: <ApartmentPrivateDining />, preload: ApartmentPrivateDining.preload },
   { path: "/chefs-table-dubai", element: <ChefsTable />, preload: ChefsTable.preload },
   { path: "/part-time-private-chef-dubai", element: <PartTimePrivateChef />, preload: PartTimePrivateChef.preload },
   { path: "/partner-with-us", element: <PartnerWithUs />, preload: PartnerWithUs.preload },
@@ -364,7 +344,6 @@ export const routes: AppRoute[] = [
   { path: "/blog/brunch-at-home-dubai", element: <HandoffPage />, preload: HandoffPage.preload },
   { path: "/blog/corporate-event-catering-ideas-dubai", element: <HandoffPage />, preload: HandoffPage.preload },
   { path: "/blog/desert-dinner-party-dubai", element: <HandoffPage />, preload: HandoffPage.preload },
-  { path: "/blog/dinner-party-menu-ideas-dubai", element: <HandoffPage />, preload: HandoffPage.preload },
   { path: "/blog/grazing-table-vs-buffet-dubai", element: <HandoffPage />, preload: HandoffPage.preload },
   { path: "/blog/how-far-ahead-book-caterer-dubai", element: <HandoffPage />, preload: HandoffPage.preload },
   { path: "/blog/how-to-hire-a-private-chef-dubai", element: <HandoffPage />, preload: HandoffPage.preload },

@@ -23,12 +23,6 @@
     "money_page": "/catering-dubai",
     "anchor": "catering services in Dubai"
   },
-  "/apartment-private-dining-dubai": {
-    "role": "supporting",
-    "purpose": "service-detail",
-    "money_page": "/luxury-dining-experiences",
-    "anchor": "private dining experiences in Dubai"
-  },
   "/arabic-catering-dubai": {
     "role": "supporting",
     "purpose": "service-detail",
@@ -149,15 +143,6 @@
     "h1": "Best catering companies for law firms in Dubai 2026",
     "description": "Compare law firm catering in Dubai for boardroom lunches and client receptions. Choose a service format and brief suppliers on timing, access and staffing."
   },
-  "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/corporate",
-    "anchor": "corporate catering in Dubai",
-    "title": "Open House Catering in Dubai: Compare Quotes | myCHEF",
-    "h1": "Best catering companies for real estate open houses in Dubai 2026",
-    "description": "Compare real estate open house catering in Dubai by staffing, setup and clear-down. Choose a service format that suits your property and viewing schedule."
-  },
   "/blog/best-catering-companies-for-retail-launches-in-dubai": {
     "role": "supporting",
     "purpose": "editorial",
@@ -166,24 +151,6 @@
     "title": "Briefing a Retail Launch Caterer in Dubai | myCHEF",
     "h1": "Best catering companies for retail launches in Dubai 2026",
     "description": "Compare product launch catering in Dubai by service format, staffing and venue access. Choose what fits your retail launch and brief your caterer."
-  },
-  "/blog/best-catering-companies-for-schools-in-dubai": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/institutional-catering-dubai",
-    "anchor": "institutional catering in Dubai",
-    "title": "School Event Catering in Dubai: How to Compare | myCHEF",
-    "h1": "Best catering companies for schools in Dubai 2026",
-    "description": "Compare school catering in Dubai for a one-off event. Choose between drop-off, buffet and plated service, and know what to ask about staffing and diets."
-  },
-  "/blog/best-catering-companies-in-abu-dhabi": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/catering-dubai",
-    "anchor": "catering services in Dubai",
-    "title": "Dubai Catering Only: No Abu Dhabi Bookings | myCHEF",
-    "h1": "myCHEF caters in Dubai and does not cover Abu Dhabi",
-    "description": "myCHEF coordinates catering in Dubai for homes, offices and celebrations. We do not accept Abu Dhabi bookings. Start with a Dubai brief instead."
   },
   "/blog/best-cocktail-party-catering-companies-in-dubai": {
     "role": "supporting",
@@ -317,15 +284,6 @@
     "description": "A useful villa chef brief describes the kitchen, access and cooking schedule. Confirm the menu, staffing and price in writing.",
     "lead": "A useful villa chef brief describes the kitchen, access and cooking schedule. Confirm the menu, staffing and price in writing. Separate an ongoing household routine from a holiday stay or one-off dinner so the service fits the property."
   },
-  "/blog/best-private-chefs-in-abu-dhabi": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/private-chef-dubai",
-    "anchor": "private chef services in Dubai",
-    "title": "Private Chefs in Dubai Only, Not Abu Dhabi | myCHEF",
-    "h1": "Private chef bookings with myCHEF are for Dubai",
-    "description": "myCHEF places private chefs in Dubai homes and villas. We do not send chefs to Abu Dhabi. Start with a Dubai household or dinner brief."
-  },
   "/blog/best-private-chefs-in-dubai-for-home-dining": {
     "role": "supporting",
     "purpose": "editorial",
@@ -381,15 +339,6 @@
     "title": "Comparing Yacht Catering Proposals in Dubai | myCHEF",
     "description": "A yacht catering proposal in Dubai needs the galley, boarding window and menu, not only a price. myCHEF caters the food and does not hire or supply the boat.",
     "lead": "A yacht catering proposal in Dubai needs the galley, boarding window and menu, not only a price. myCHEF caters the food and does not hire or supply the boat. Compare galley space, marina loading, chilled storage, service hours and the captain’s requirements on the same brief."
-  },
-  "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/catering-dubai",
-    "anchor": "catering services in Dubai",
-    "title": "Moving a Dubai Catering Date: What to Confirm | myCHEF",
-    "h1": "How to move a catering date in Dubai",
-    "description": "How to move a catering date in Dubai: notice, the published deposit schedule, and what to confirm with your caterer before the new date is held."
   },
   "/blog/brunch-at-home-dubai": {
     "role": "supporting",
@@ -528,15 +477,6 @@
     "h1": "Custom yacht catering menus for dietary needs in Dubai",
     "description": "How dietary needs are handled in yacht catering in Dubai: briefing allergies, halal and vegetarian requests, and galley limits before departure day."
   },
-  "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/events",
-    "anchor": "event catering in Dubai",
-    "title": "Briefing a Hens or Bachelor Dinner in Dubai | myCHEF",
-    "h1": "Can you book bachelor or bachelorette party catering in Dubai?",
-    "description": "Bachelor or bachelorette party catering Dubai: compare dinner and canapé formats, clarify staffing and kitchen needs, and prepare a useful event brief."
-  },
   "/blog/can-you-book-bachelor-party-catering-in-dubai": {
     "role": "supporting",
     "purpose": "editorial",
@@ -582,28 +522,11 @@
     "money_page": "/corporate",
     "anchor": "corporate catering in Dubai"
   },
-  "/blog/catering-for-facilities-management-firms-complete-guide": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/corporate",
-    "anchor": "corporate catering in Dubai",
-    "title": "Facilities Management Catering in Dubai | myCHEF",
-    "h1": "Catering for facilities management firms: complete 2026 guide",
-    "description": "Planning catering for facilities management companies in Dubai? Build a site brief, compare like-for-like quotes and assign access, staffing and clean-up."
-  },
   "/blog/catering-for-film-and-tv-productions-in-dubai-complete-guide": {
     "role": "supporting",
     "purpose": "editorial",
     "money_page": "/corporate",
     "anchor": "corporate catering in Dubai"
-  },
-  "/blog/catering-for-international-schools-in-dubai-complete-guide": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/institutional-catering-dubai",
-    "anchor": "institutional catering in Dubai",
-    "h1": "School event catering briefs: access, timing and dietary needs",
-    "title": "School Event Catering Brief: Dubai Checklist | myCHEF"
   },
   "/blog/catering-for-real-estate-open-houses-in-dubai-complete-guide": {
     "role": "supporting",
@@ -628,39 +551,6 @@
     "title": "Catering for Wedding Planners in Dubai | myCHEF",
     "h1": "Catering services for wedding planners: complete 2026 guide",
     "description": "Compare catering services for wedding planners in Dubai with one brief. Check menus, staffing, venue access and clear-down before choosing a supplier."
-  },
-  "/blog/cateringdubai-ae-alternatives-in": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/catering-dubai",
-    "anchor": "catering services in Dubai"
-  },
-  "/blog/cateringindubai-alternatives-in": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/catering-dubai",
-    "anchor": "catering services in Dubai"
-  },
-  "/blog/cedar-tree-catering-alternatives-in": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/catering-dubai",
-    "anchor": "catering services in Dubai"
-  },
-  "/blog/chef-maison-alternatives-in": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/private-chef-dubai",
-    "anchor": "private chef services in Dubai"
-  },
-  "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/private-chef-dubai",
-    "anchor": "private chef services in Dubai",
-    "title": "What Chef Training Shows Before a Dubai Booking | myCHEF",
-    "h1": "Chef training academy to kitchen placement: how myCHEF vets new chefs",
-    "description": "Chef courses in Dubai show what a chef studied, not how they’ll work in your kitchen. Learn what to ask about experience, dietary needs and service."
   },
   "/blog/christmas-lunch-at-home-planning-dubai": {
     "role": "supporting",
@@ -713,38 +603,17 @@
     "h1": "Corporate yacht catering in Dubai: food for a business charter",
     "description": "Planning catering for a corporate yacht charter in Dubai? Formats, timing against the itinerary and what to confirm before boarding, in one guide."
   },
-  "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/private-chef-dubai",
-    "anchor": "private chef services in Dubai",
-    "title": "Cuisine Preferences for a Private Chef in Dubai | myCHEF",
-    "h1": "Cuisine preference form to confirmed menu: how myCHEF matches chefs",
-    "description": "Brief a private chef in Dubai on your cuisine preferences, must-have dishes and dietary needs, then check the proposed menu before confirming it."
-  },
   "/blog/desert-dinner-party-dubai": {
     "role": "supporting",
     "purpose": "editorial",
     "money_page": "/luxury-dining-experiences",
     "anchor": "private dining experiences in Dubai"
   },
-  "/blog/dinner-party-menu-ideas-dubai": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/events",
-    "anchor": "event catering in Dubai"
-  },
   "/blog/dinner-party-timeline-dubai": {
     "role": "supporting",
     "purpose": "editorial",
     "money_page": "/events",
     "anchor": "event catering in Dubai"
-  },
-  "/blog/dish-ae-alternatives-in": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/catering-dubai",
-    "anchor": "catering services in Dubai"
   },
   "/blog/diwali-party-at-home-planning-dubai": {
     "role": "supporting",
@@ -784,15 +653,6 @@
     "title": "Engagement Party Food Planning in Dubai | myCHEF",
     "h1": "Engagement party food planning in Dubai: a guide for two families",
     "description": "How do you plan the food for an engagement party at home in Dubai? Formats that suit two families, a worked example and the details to agree in advance."
-  },
-  "/blog/event-planner-partnership-to-signed-proposal-how-it-works": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/events",
-    "anchor": "event catering in Dubai",
-    "title": "Event Planner Catering Partnership Dubai: Proposal | myCHEF",
-    "h1": "Event planner partnership to signed proposal: how it works",
-    "description": "Set up an event planner catering partnership in Dubai: brief the caterer, compare staffing and inclusions, and send the right proposal for signature."
   },
   "/blog/family-dinner-staggered-arrivals": {
     "role": "supporting",
@@ -874,24 +734,6 @@
     "h1": "How do caterers manage gluten-free cross-contact at events?",
     "description": "Gluten-free catering cross-contact Dubai: menu labels are not enough. Check kitchen handling, shared equipment and event service before booking."
   },
-  "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/catering-dubai",
-    "anchor": "catering services in Dubai",
-    "title": "Choose an Indoor or Outdoor Setup in Dubai | myCHEF",
-    "h1": "How do you choose indoor or outdoor catering in Dubai?",
-    "description": "Choose indoor or outdoor catering Dubai hosts can plan with confidence. Compare venue access, guest comfort, service needs and a workable indoor fallback."
-  },
-  "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/corporate",
-    "anchor": "corporate catering in Dubai",
-    "title": "Staff Meal Catering Dubai: A Practical Setup Guide | myCHEF",
-    "h1": "How do you set up daily staff meal catering in Dubai?",
-    "description": "Set up staff meal catering Dubai teams can manage: compare formats, brief dietary needs, check site access and agree daily ordering responsibilities."
-  },
   "/blog/how-far-ahead-book-caterer-dubai": {
     "role": "supporting",
     "purpose": "editorial",
@@ -915,15 +757,6 @@
     "title": "When to Book Birthday Catering in Dubai | myCHEF",
     "h1": "How far in advance should you book birthday catering in Dubai?",
     "description": "Birthday catering booking lead time Dubai: enquire once your date and venue are set. Learn what to confirm about menus, staffing and guest deadlines."
-  },
-  "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/corporate",
-    "anchor": "corporate catering in Dubai",
-    "title": "How Early to Book a Company Lunch in Dubai | myCHEF",
-    "h1": "How far in advance should you book corporate catering in Dubai?",
-    "description": "Corporate catering booking lead time in Dubai depends on your event. Learn when to enquire, what to confirm and how to brief your caterer clearly."
   },
   "/blog/how-long-does-a-private-chef-home-visit-take-in-dubai": {
     "role": "supporting",
@@ -1160,15 +993,6 @@
     "h1": "How much does weekly meal prep cost in Dubai?",
     "description": "Compare weekly meal prep prices in Dubai by portions, groceries and delivery or chef visits. See what to ask for before you accept a weekly quote."
   },
-  "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/private-chef-dubai",
-    "anchor": "private chef services in Dubai",
-    "title": "Weekly Meal-Prep Quotes: Inclusions to Check | myCHEF",
-    "h1": "What should a weekly meal-prep quote include?",
-    "description": "Compare weekly meal-prep quotes by portions, groceries, cooking visits, containers and cleanup. Use the current service page for plans and prices."
-  },
   "/blog/how-much-does-yacht-catering-cost-in-dubai": {
     "role": "supporting",
     "purpose": "editorial",
@@ -1186,15 +1010,6 @@
     "title": "Indoor or Outdoor Catering Dubai: How to Choose | myCHEF",
     "h1": "Indoor or outdoor catering in Dubai: how to choose",
     "description": "Decide between indoor and outdoor catering in Dubai: season, kitchen access, equipment and guest comfort checks to settle before booking a caterer."
-  },
-  "/blog/how-to-choose-school-meals-catering-dubai": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/institutional-catering-dubai",
-    "anchor": "institutional catering service in Dubai",
-    "title": "Choosing School Meals Catering in Dubai | myCHEF",
-    "h1": "How to choose a school meals catering service in Dubai",
-    "description": "A practical checklist for choosing a school meals catering service in Dubai: menu rotation, halal and allergen handling, service counts and trial tastings."
   },
   "/blog/how-to-connect-a-private-chef-to-your-yacht-charter-in-dubai": {
     "role": "supporting",
@@ -1253,15 +1068,6 @@
     "money_page": "/catering-dubai",
     "anchor": "catering services in Dubai"
   },
-  "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/events",
-    "anchor": "event catering in Dubai",
-    "title": "Influencer Catering for a Dubai Shoot | myCHEF",
-    "h1": "Influencer request to styled shoot: how myCHEF collaborations work",
-    "description": "Plan influencer collaboration catering in Dubai. Build a shoot brief that separates food for filming from guest service and covers timings and usage rights."
-  },
   "/blog/is-a-private-chef-worth-it-in-dubai-in": {
     "role": "supporting",
     "purpose": "editorial",
@@ -1306,12 +1112,6 @@
     "money_page": "/luxury-dining-experiences",
     "anchor": "private dining experiences in Dubai"
   },
-  "/blog/monchef-alternatives-in": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/private-chef-dubai",
-    "anchor": "private chef services in Dubai"
-  },
   "/blog/monthly-chef-booking-to-weekly-meal-plan-workflow": {
     "role": "supporting",
     "purpose": "editorial",
@@ -1319,51 +1119,6 @@
     "anchor": "long-term household chef services in Dubai",
     "h1": "How do you review your first month with a household chef?",
     "title": "First Month Household Chef Review Checklist | myCHEF"
-  },
-  "/blog/mychef-vs-cateringindubai-which-is-better-in": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/catering-dubai",
-    "anchor": "catering services in Dubai"
-  },
-  "/blog/mychef-vs-chef-maison-which-is-better-in": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/private-chef-dubai",
-    "anchor": "private chef services in Dubai"
-  },
-  "/blog/mychef-vs-dish-ae-which-is-better-in": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/catering-dubai",
-    "anchor": "catering services in Dubai"
-  },
-  "/blog/mychef-vs-monchef-which-is-better-in": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/private-chef-dubai",
-    "anchor": "private chef services in Dubai"
-  },
-  "/blog/mychef-vs-pinch-gourmet-which-is-better-in": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/catering-dubai",
-    "anchor": "catering services in Dubai"
-  },
-  "/blog/mychef-vs-taste-studio-which-is-better-in": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/catering-dubai",
-    "anchor": "catering services in Dubai"
-  },
-  "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/private-chef-dubai",
-    "anchor": "private chef services in Dubai",
-    "title": "Private Chef Near Me Dubai: How Booking Works 2026 | myCHEF",
-    "h1": "Neighbourhood enquiry to matched chef: how location bookings work",
-    "description": "Searching private chef near me Dubai? See how your neighbourhood enquiry becomes a matched chef, and what to send so your 2026 booking moves fast."
   },
   "/blog/nursery-meals-vs-packed-lunch-dubai": {
     "role": "supporting",
@@ -1566,12 +1321,6 @@
     "h1": "Party food portions per guest: planning a home buffet in Dubai",
     "description": "How much food per guest for a home party in Dubai? Portion rules by party format, a worked 12-guest example and mistakes that skew catering orders."
   },
-  "/blog/pinch-gourmet-alternatives-in": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/catering-dubai",
-    "anchor": "catering services in Dubai"
-  },
   "/blog/private-chef-and-household-helper-kitchen-roles": {
     "role": "supporting",
     "purpose": "editorial",
@@ -1651,12 +1400,6 @@
     "money_page": "/private-chef-dubai",
     "anchor": "private chef services in Dubai"
   },
-  "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/full-time-private-chef-dubai",
-    "anchor": "long-term household chef services in Dubai"
-  },
   "/blog/private-chefs-for-expat-families-in-dubai-complete-guide": {
     "role": "supporting",
     "purpose": "editorial",
@@ -1686,15 +1429,6 @@
     "title": "Private Dinner Seating and Service Flow Checklist | myCHEF",
     "h1": "How to plan seating and service flow for a private dinner at home",
     "description": "Plan who sits where, how courses reach each guest and where the chef works at a private dinner for 8 to 12. Table, timings and a host checklist for Dubai."
-  },
-  "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/full-time-private-chef-dubai",
-    "anchor": "a full-time household chef in Dubai",
-    "title": "New Home Chef Setup in Dubai: First Visit Checklist | myCHEF",
-    "h1": "Property handover to first chef visit: household onboarding workflow",
-    "description": "Plan your new home chef setup in Dubai. Check the kitchen, confirm building access and agree groceries, equipment and meals before the first visit."
   },
   "/blog/ramadan-iftar-catering-trends-2026": {
     "role": "supporting",
@@ -1729,12 +1463,6 @@
     "h1": "Telling parents about school menu changes in Dubai",
     "description": "Changing a school or nursery menu in Dubai? A simple timeline and message checklist for telling parents clearly, including allergen and contact details."
   },
-  "/blog/smart-catering-alternatives-in": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/catering-dubai",
-    "anchor": "catering services in Dubai"
-  },
   "/blog/sunset-yacht-trip-food-timing-dubai": {
     "role": "supporting",
     "purpose": "editorial",
@@ -1761,18 +1489,6 @@
     "title": "Switching School Meal Caterers in Dubai: A Plan | myCHEF",
     "h1": "Switching school meal caterers in Dubai: a handover plan",
     "description": "Plan the handover before switching school meal caterers in Dubai. Confirm records, dietary lists, delivery changes and parent communication for the first term."
-  },
-  "/blog/take-a-chef-alternatives-in": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/private-chef-dubai",
-    "anchor": "private chef services in Dubai"
-  },
-  "/blog/taste-studio-alternatives-in": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/catering-dubai",
-    "anchor": "catering services in Dubai"
   },
   "/blog/three-hour-yacht-party-food-timeline-dubai": {
     "role": "supporting",
@@ -1828,15 +1544,6 @@
     "money_page": "/catering-dubai",
     "anchor": "catering services in Dubai"
   },
-  "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/events",
-    "anchor": "event catering in Dubai",
-    "title": "Venue Partner Catering Dubai: Chef Setup Guide | myCHEF",
-    "h1": "Venue partner booking to on-site chef setup: Dubai event workflow",
-    "description": "Plan venue partner catering in Dubai. Confirm kitchen access, compare service formats and brief your chef on staffing, load-in and service timing."
-  },
   "/blog/wedding-catering-cost-dubai": {
     "role": "supporting",
     "purpose": "editorial",
@@ -1856,12 +1563,6 @@
     "anchor": "private chef services in Dubai",
     "h1": "How do you brief a meal-prep chef on a nutrition plan?",
     "title": "Meal Prep Nutrition Plan: What to Include | myCHEF"
-  },
-  "/blog/weekly-meal-prep-vs-full-time-chef-dubai": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/full-time-private-chef-dubai",
-    "anchor": "long-term household chef services in Dubai"
   },
   "/blog/weight-loss-meal-prep-dubai-chef-cooked-vs-packaged": {
     "role": "supporting",
@@ -2054,12 +1755,6 @@
     "money_page": "/corporate",
     "anchor": "corporate catering in Dubai"
   },
-  "/corporate-catering-checklist-dubai": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/corporate",
-    "anchor": "corporate catering in Dubai"
-  },
   "/corporate-dinner-package-dubai": {
     "role": "supporting",
     "purpose": "service-detail",
@@ -2067,12 +1762,6 @@
     "anchor": "corporate catering in Dubai"
   },
   "/corporate-event-catering-dubai": {
-    "role": "supporting",
-    "purpose": "service-detail",
-    "money_page": "/corporate",
-    "anchor": "corporate catering in Dubai"
-  },
-  "/corporate-retainer-dubai": {
     "role": "supporting",
     "purpose": "service-detail",
     "money_page": "/corporate",
@@ -2174,12 +1863,6 @@
     "money_page": "/catering-dubai",
     "anchor": "catering services in Dubai"
   },
-  "/festive-catering-dubai": {
-    "role": "supporting",
-    "purpose": "service-detail",
-    "money_page": "/catering-dubai",
-    "anchor": "catering services in Dubai"
-  },
   "/fitness-meal-prep-dubai": {
     "role": "supporting",
     "purpose": "service-detail",
@@ -2222,16 +1905,6 @@
     "money_page": "/catering-dubai",
     "anchor": "catering services in Dubai"
   },
-  "/guide/private-dining-dubai": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/luxury-dining-experiences",
-    "anchor": "private dining experiences in Dubai",
-    "h1": "A Host’s Guide to Planning a Private Dinner in Dubai",
-    "title": "How to Plan a Private Dinner at Home in Dubai | myCHEF",
-    "description": "Start a private dinner plan with the people at the table, the space available and the pace of the evening. Confirm the menu, staffing and price in writing.",
-    "lead": "Start a private dinner plan with the people at the table, the space available and the pace of the evening. Confirm the menu, staffing and price in writing. Use this guide to organise the menu, kitchen, guest requirements and service handover."
-  },
   "/guides": {
     "role": "supporting",
     "purpose": "editorial",
@@ -2262,23 +1935,11 @@
     "money_page": "/private-chef-dubai",
     "anchor": "private chef services in Dubai"
   },
-  "/how-to-choose-caterer-dubai": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/catering-dubai",
-    "anchor": "catering services in Dubai"
-  },
   "/how-we-vet-our-chefs": {
     "role": "supporting",
     "purpose": "editorial",
     "money_page": "/private-chef-dubai",
     "anchor": "private chef services in Dubai"
-  },
-  "/iftar-catering-dubai": {
-    "role": "supporting",
-    "purpose": "service-detail",
-    "money_page": "/catering-dubai",
-    "anchor": "catering services in Dubai"
   },
   "/indian-catering-dubai": {
     "role": "supporting",
@@ -2698,12 +2359,6 @@
     "money_page": "/catering-dubai",
     "anchor": "catering services in Dubai"
   },
-  "/ramadan-catering-guide-dubai": {
-    "role": "supporting",
-    "purpose": "editorial",
-    "money_page": "/catering-dubai",
-    "anchor": "catering services in Dubai"
-  },
   "/referral-programme": {
     "role": "supporting",
     "purpose": "editorial",
@@ -2825,12 +2480,6 @@
   "/wedding-catering-dubai": {
     "role": "supporting",
     "purpose": "service-detail",
-    "money_page": "/events",
-    "anchor": "event catering in Dubai"
-  },
-  "/wedding-catering-menu-planning-dubai": {
-    "role": "supporting",
-    "purpose": "editorial",
     "money_page": "/events",
     "anchor": "event catering in Dubai"
   },

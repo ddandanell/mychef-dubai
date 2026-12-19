@@ -66,9 +66,10 @@
   },
   "published_at": "2026-12-08T22:07:07.826Z",
   "updated_at": "2026-12-08T22:07:07.826Z",
-  "status": "published",
+  "status": "retired",
   "hub": "celebrations",
   "supporting_pages": [
     "/events"
-  ]
+  ],
+  "retired_to": "/partners/event-planners-dubai"
 }

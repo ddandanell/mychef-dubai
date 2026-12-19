@@ -163,15 +163,6 @@ export const RYZE_BLOG_POSTS = [
     "date": "11 December 2026"
   },
   {
-    "slug": "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
-    "title": "Property handover to first chef visit: household onboarding workflow",
-    "excerpt": "Plan your new home chef setup in Dubai. Check the kitchen, confirm building access and agree groceries, equipment and meals before the first visit.",
-    "category": "Guides",
-    "image": "https://media.get-ryze.ai/workspace-article-images-public/b923df78-df1d-458a-b22b-7224f7938585/featured.jpg",
-    "hub": "private-chef",
-    "date": "10 December 2026"
-  },
-  {
     "slug": "/blog/how-much-does-a-private-chef-cost-in-dubai-per-month",
     "title": "How much does a private chef cost in Dubai per month?",
     "excerpt": "Compare private chef Dubai monthly cost quotes on the same terms. Check visit dates, meal portions, groceries and extra charges before you commit.",
@@ -190,60 +181,6 @@ export const RYZE_BLOG_POSTS = [
     "date": "10 December 2026"
   },
   {
-    "slug": "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
-    "title": "Cuisine preference form to confirmed menu: how myCHEF matches chefs",
-    "excerpt": "Brief a private chef in Dubai on your cuisine preferences, must-have dishes and dietary needs, then check the proposed menu before confirming it.",
-    "category": "Guides",
-    "image": "https://media.get-ryze.ai/workspace-article-images-public/9ea3144d-1364-40a3-b32a-04b00288c12f/featured.jpg",
-    "hub": "private-chef",
-    "date": "9 December 2026"
-  },
-  {
-    "slug": "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
-    "title": "Influencer request to styled shoot: how myCHEF collaborations work",
-    "excerpt": "Plan influencer collaboration catering in Dubai. Build a shoot brief that separates food for filming from guest service and covers timings and usage rights.",
-    "category": "Guides",
-    "image": "https://media.get-ryze.ai/workspace-article-images-public/d2aa583a-dcae-493a-bced-5c9e595838f2/featured.jpg",
-    "hub": "celebrations",
-    "date": "9 December 2026"
-  },
-  {
-    "slug": "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
-    "title": "Event planner partnership to signed proposal: how it works",
-    "excerpt": "Set up an event planner catering partnership in Dubai: brief the caterer, compare staffing and inclusions, and send the right proposal for signature.",
-    "category": "Guides",
-    "image": "https://media.get-ryze.ai/workspace-article-images-public/38a1a4d3-a431-49f4-a638-dbef7571141d/featured.jpg",
-    "hub": "celebrations",
-    "date": "9 December 2026"
-  },
-  {
-    "slug": "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
-    "title": "Chef training academy to kitchen placement: how myCHEF vets new chefs",
-    "excerpt": "Chef courses in Dubai show what a chef studied, not how they’ll work in your kitchen. Learn what to ask about experience, dietary needs and service.",
-    "category": "Guides",
-    "image": "https://media.get-ryze.ai/workspace-article-images-public/f3c69eb7-ed45-4f4e-bf2a-9444d351db07/featured.jpg",
-    "hub": "private-chef",
-    "date": "8 December 2026"
-  },
-  {
-    "slug": "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
-    "title": "How to move a catering date in Dubai",
-    "excerpt": "How a Dubai catering date moves, using the published deposit schedule rather than a separate insurance product.",
-    "category": "Guides",
-    "image": "https://media.get-ryze.ai/workspace-article-images-public/8b54d42c-cade-4558-8649-e6d1784b5728/featured.jpg",
-    "hub": "menus-dietary",
-    "date": "8 December 2026"
-  },
-  {
-    "slug": "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
-    "title": "Neighbourhood enquiry to matched chef: how location bookings work",
-    "excerpt": "Searching private chef near me Dubai? See how your neighbourhood enquiry becomes a matched chef, and what to send so your 2026 booking moves fast.",
-    "category": "Guides",
-    "image": "https://media.get-ryze.ai/workspace-article-images-public/aabfa64a-1801-41c0-a1de-9a461afabe8f/featured.jpg",
-    "hub": "private-chef",
-    "date": "8 December 2026"
-  },
-  {
     "slug": "/blog/private-chef-services-for-diplomatic-households-complete-guide",
     "title": "Private chef services for diplomatic households: complete 2026 guide",
     "excerpt": "Choosing a private chef for diplomatic households in Dubai? Compare service formats and brief your chef on access, menus, staffing and changes.",
@@ -260,24 +197,6 @@ export const RYZE_BLOG_POSTS = [
     "image": "https://media.get-ryze.ai/workspace-article-images-public/ade0303b-4310-434c-8a20-ec8fd766e885/featured.jpg",
     "hub": "private-chef",
     "date": "5 December 2026"
-  },
-  {
-    "slug": "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
-    "title": "Venue partner booking to on-site chef setup: Dubai event workflow",
-    "excerpt": "Plan venue partner catering in Dubai. Confirm kitchen access, compare service formats and brief your chef on staffing, load-in and service timing.",
-    "category": "Guides",
-    "image": "https://media.get-ryze.ai/workspace-article-images-public/3e310344-0f31-4cee-a5e3-88b5d40413f4/featured.jpg",
-    "hub": "celebrations",
-    "date": "5 December 2026"
-  },
-  {
-    "slug": "/blog/catering-for-facilities-management-firms-complete-guide",
-    "title": "Catering for facilities management firms: complete 2026 guide",
-    "excerpt": "Planning catering for facilities management companies in Dubai? Build a site brief, compare like-for-like quotes and assign access, staffing and clean-up.",
-    "category": "Guides",
-    "image": "https://media.get-ryze.ai/workspace-article-images-public/83b96065-89db-424e-957c-53c96c523e9f/featured.jpg",
-    "hub": "corporate",
-    "date": "4 December 2026"
   },
   {
     "slug": "/blog/private-chef-services-for-influencers-complete-guide",
@@ -334,15 +253,6 @@ export const RYZE_BLOG_POSTS = [
     "date": "2 December 2026"
   },
   {
-    "slug": "/blog/best-catering-companies-for-schools-in-dubai",
-    "title": "Best catering companies for schools in Dubai 2026",
-    "excerpt": "Compare school catering in Dubai for a one-off event. Choose between drop-off, buffet and plated service, and know what to ask about staffing and diets.",
-    "category": "Guides",
-    "image": "https://media.get-ryze.ai/workspace-article-images-public/585ff1c2-9900-4465-bdd6-09795daea117/featured.jpg",
-    "hub": "institutional",
-    "date": "2 December 2026"
-  },
-  {
     "slug": "/blog/best-catering-companies-for-law-firms-in-dubai",
     "title": "Best catering companies for law firms in Dubai 2026",
     "excerpt": "Compare law firm catering in Dubai for boardroom lunches and client receptions. Choose a service format and brief suppliers on timing, access and staffing.",
@@ -350,33 +260,6 @@ export const RYZE_BLOG_POSTS = [
     "image": "https://media.get-ryze.ai/workspace-article-images-public/91e6df12-c4fe-439b-8228-90473180a080/featured.jpg",
     "hub": "corporate",
     "date": "2 December 2026"
-  },
-  {
-    "slug": "/blog/best-catering-companies-in-abu-dhabi",
-    "title": "myCHEF caters in Dubai and does not cover Abu Dhabi",
-    "excerpt": "myCHEF coordinates catering in Dubai and does not accept Abu Dhabi bookings.",
-    "category": "Guides",
-    "image": "https://media.get-ryze.ai/workspace-article-images-public/2e034b8b-50a8-4a69-a964-21d90ae0ef70/featured.jpg",
-    "hub": "menus-dietary",
-    "date": "1 December 2026"
-  },
-  {
-    "slug": "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
-    "title": "Best catering companies for real estate open houses in Dubai 2026",
-    "excerpt": "Compare real estate open house catering in Dubai by staffing, setup and clear-down. Choose a service format that suits your property and viewing schedule.",
-    "category": "Guides",
-    "image": "https://media.get-ryze.ai/workspace-article-images-public/a44c0d40-1921-41e7-9ad1-ecfd836be397/featured.jpg",
-    "hub": "corporate",
-    "date": "1 December 2026"
-  },
-  {
-    "slug": "/blog/best-private-chefs-in-abu-dhabi",
-    "title": "Private chef bookings with myCHEF are for Dubai",
-    "excerpt": "myCHEF places private chefs in Dubai and does not send chefs to Abu Dhabi.",
-    "category": "Guides",
-    "image": "https://media.get-ryze.ai/workspace-article-images-public/70299fda-62c6-4b7f-b00a-243fbadac0dc/featured.jpg",
-    "hub": "private-chef",
-    "date": "1 December 2026"
   },
   {
     "slug": "/blog/can-a-dubai-caterer-add-a-mocktail-or-drinks-station",
@@ -406,15 +289,6 @@ export const RYZE_BLOG_POSTS = [
     "date": "28 November 2026"
   },
   {
-    "slug": "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
-    "title": "How do you choose indoor or outdoor catering in Dubai?",
-    "excerpt": "Choose indoor or outdoor catering Dubai hosts can plan with confidence. Compare venue access, guest comfort, service needs and a workable indoor fallback.",
-    "category": "Guides",
-    "image": "https://media.get-ryze.ai/workspace-article-images-public/f082fcab-f044-4c66-9306-39260f5d4c3b/featured.jpg",
-    "hub": "outdoor",
-    "date": "28 November 2026"
-  },
-  {
     "slug": "/blog/can-breakfast-catering-be-delivered-before-office-hours-in-dubai",
     "title": "Can breakfast catering be delivered before office hours in Dubai?",
     "excerpt": "Planning breakfast catering delivery Dubai before office hours? Check access, handover, setup and dietary details for a breakfast ready when staff arrive.",
@@ -433,15 +307,6 @@ export const RYZE_BLOG_POSTS = [
     "date": "28 November 2026"
   },
   {
-    "slug": "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
-    "title": "How do you set up daily staff meal catering in Dubai?",
-    "excerpt": "Set up staff meal catering Dubai teams can manage: compare formats, brief dietary needs, check site access and agree daily ordering responsibilities.",
-    "category": "Guides",
-    "image": "https://media.get-ryze.ai/workspace-article-images-public/4f405496-63c1-4e43-b6de-103326b4fb7a/featured.jpg",
-    "hub": "corporate",
-    "date": "28 November 2026"
-  },
-  {
     "slug": "/blog/how-much-does-small-party-catering-cost-in-dubai",
     "title": "How much does small party catering cost in Dubai?",
     "excerpt": "Small party catering cost Dubai: compare complete quotes, not food alone. Check menus, staffing, equipment and exclusions before planning your party.",
@@ -451,29 +316,11 @@ export const RYZE_BLOG_POSTS = [
     "date": "28 November 2026"
   },
   {
-    "slug": "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
-    "title": "How far in advance should you book corporate catering in Dubai?",
-    "excerpt": "Corporate catering booking lead time in Dubai depends on your event. Learn when to enquire, what to confirm and how to brief your caterer clearly.",
-    "category": "Guides",
-    "image": "https://media.get-ryze.ai/workspace-article-images-public/d02905fa-26f6-4563-ac3f-5a6bdbe4b54b/featured.jpg",
-    "hub": "corporate",
-    "date": "28 November 2026"
-  },
-  {
     "slug": "/blog/how-far-in-advance-should-you-book-birthday-catering-in-dubai",
     "title": "How far in advance should you book birthday catering in Dubai?",
     "excerpt": "Birthday catering booking lead time Dubai: enquire once your date and venue are set. Learn what to confirm about menus, staffing and guest deadlines.",
     "category": "Guides",
     "image": "https://media.get-ryze.ai/workspace-article-images-public/50f1cf34-78c7-4724-8a3d-8844a9eed6f3/featured.jpg",
-    "hub": "celebrations",
-    "date": "28 November 2026"
-  },
-  {
-    "slug": "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
-    "title": "Can you book bachelor or bachelorette party catering in Dubai?",
-    "excerpt": "Bachelor or bachelorette party catering Dubai: compare dinner and canapé formats, clarify staffing and kitchen needs, and prepare a useful event brief.",
-    "category": "Guides",
-    "image": "https://media.get-ryze.ai/workspace-article-images-public/33e16d89-3913-4b5d-8bb1-c2b597210bf7/featured.jpg",
     "hub": "celebrations",
     "date": "28 November 2026"
   },
@@ -493,15 +340,6 @@ export const RYZE_BLOG_POSTS = [
     "category": "Planning guides",
     "image": "/images/previous-work/mychef-wide-view-of-a-breakfast-buffet-with-pastries-and-juices-034-large.webp",
     "hub": "private-chef",
-    "date": "25 October 2026"
-  },
-  {
-    "slug": "/blog/how-to-choose-school-meals-catering-dubai",
-    "title": "How to choose a school meals catering service in Dubai",
-    "excerpt": "A five-check evaluation for choosing a school meals catering service in Dubai, with questions to ask and red flags.",
-    "category": "Planning guides",
-    "image": "/images/previous-work/mychef-breakfast-display-with-finger-sandwiches-quiches-and-fresh-flowers-032-large.webp",
-    "hub": "institutional",
     "date": "25 October 2026"
   },
   {
@@ -856,15 +694,6 @@ export const RYZE_BLOG_POSTS = [
     "date": "15 October 2026"
   },
   {
-    "slug": "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in",
-    "title": "What should a weekly meal-prep quote include?",
-    "excerpt": "Compare weekly meal-prep quotes by portions, groceries, cooking visits, containers and cleanup. Use the current service page for plans and prices.",
-    "category": "Household cooking",
-    "image": "/images/previous-work/mychef-chef-at-a-live-pasta-station-with-pasta-varieties-and-sauces-072-large.webp",
-    "hub": "private-chef",
-    "date": "15 October 2026"
-  },
-  {
     "slug": "/blog/can-i-pause-or-skip-a-week-of-meal-prep-delivery",
     "title": "How do you change a scheduled meal-prep chef visit?",
     "excerpt": "Changing a meal-prep chef visit? Confirm dates, groceries, charges and the next appointment in writing before updating your household schedule.",
@@ -1009,15 +838,6 @@ export const RYZE_BLOG_POSTS = [
     "date": "8 October 2026"
   },
   {
-    "slug": "/blog/catering-for-international-schools-in-dubai-complete-guide",
-    "title": "School event catering briefs: access, timing and dietary needs",
-    "excerpt": "Build a school event catering brief Dubai caterers can assess. Plan campus access, serving times, dietary needs and staffing before comparing event proposals.",
-    "category": "Planning guides",
-    "image": "/images/catering-editorial-2026/office-catering-dubai-1200.webp",
-    "hub": "corporate",
-    "date": "7 October 2026"
-  },
-  {
     "slug": "/blog/monthly-chef-booking-to-weekly-meal-plan-workflow",
     "title": "How do you review your first month with a household chef?",
     "excerpt": "Use a first month household chef review checklist to assess meals, portions, timing and kitchen handover, then agree clear changes for your next weekly plan.",
@@ -1054,15 +874,6 @@ export const RYZE_BLOG_POSTS = [
     "date": "6 October 2026"
   },
   {
-    "slug": "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
-    "title": "Cooking for older adults: what should a chef brief cover?",
-    "excerpt": "A household chef older adults meal brief starts with preferences and clear responsibilities. Plan menus, dietary instructions, serving and kitchen handovers.",
-    "category": "Guides",
-    "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/db9072ef-9774-443b-a8b0-0d55409da5e6/featured.jpg",
-    "hub": "private-chef",
-    "date": "6 October 2026"
-  },
-  {
     "slug": "/blog/catering-for-embassies-in-dubai-complete-guide",
     "title": "Embassy event catering: access and service briefing checklist",
     "excerpt": "Build an embassy event catering brief Dubai teams can act on. Confirm access, dietary needs, staffing and clearance before approving the menu and service plan.",
@@ -1090,38 +901,11 @@ export const RYZE_BLOG_POSTS = [
     "date": "3 October 2026"
   },
   {
-    "slug": "/blog/mychef-vs-chef-maison-which-is-better-in",
-    "title": "myCHEF vs Chef Maison: which is better in 2026",
-    "excerpt": "myCHEF vs Chef Maison compared for 2026: vetting, menu design, pricing model, events and the questions to ask before you book a private chef in Dubai.",
-    "category": "Guides",
-    "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/062655d6-669b-4fc3-b14f-07f4c3f6a4b6/featured.jpg",
-    "hub": "menus-dietary",
-    "date": "2 October 2026"
-  },
-  {
-    "slug": "/blog/mychef-vs-cateringindubai-which-is-better-in",
-    "title": "myCHEF vs CateringInDubai: which is better in 2026",
-    "excerpt": "myCHEF vs CateringInDubai compared for 2026: in-home chefs, halal standards, menu design and cleanup, with a scorecard and what to ask before you book.",
-    "category": "Guides",
-    "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/9790829a-4bed-4928-b35d-2129db34c184/featured.jpg",
-    "hub": "menus-dietary",
-    "date": "2 October 2026"
-  },
-  {
     "slug": "/blog/best-gluten-free-catering-companies-in-dubai",
     "title": "Questions to Ask About a Gluten-Free Event Menu",
     "excerpt": "A gluten-free event menu requires clear ingredient and preparation questions. Explain each guest’s requirements and ask the provider about feasible controls, labels and cross-contact limitations.",
     "category": "Guides",
     "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/eb437486-6d1c-4b8d-923c-5c61897f24a2/featured.jpg",
-    "hub": "menus-dietary",
-    "date": "2 October 2026"
-  },
-  {
-    "slug": "/blog/cateringindubai-alternatives-in",
-    "title": "CateringInDubai alternatives in 2026",
-    "excerpt": "Comparing CateringInDubai alternatives for 2026? See how myCHEF's vetted private chefs and full-service catering compare, plus three other routes to book.",
-    "category": "Guides",
-    "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/36a2631a-e5fc-4ed0-b3cf-edb02bc95fe4/featured.jpg",
     "hub": "menus-dietary",
     "date": "2 October 2026"
   },
@@ -1144,38 +928,11 @@ export const RYZE_BLOG_POSTS = [
     "date": "2 October 2026"
   },
   {
-    "slug": "/blog/mychef-vs-dish-ae-which-is-better-in",
-    "title": "myCHEF vs Dish.ae: what to check in an event proposal",
-    "excerpt": "Use this mychef vs dish.ae event proposal comparison to choose by written scope. Check menus, staffing, dietary needs, equipment and clearing before you book.",
-    "category": "Guides",
-    "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/b5aea01b-b753-48f8-af29-eed2e2271327/featured.jpg",
-    "hub": "menus-dietary",
-    "date": "2 October 2026"
-  },
-  {
     "slug": "/blog/best-home-catering-services-in-dubai",
     "title": "What equipment should you check before home catering?",
     "excerpt": "Use this home catering equipment checklist to check appliances, fridge space, serving items and clear-up duties before agreeing your Dubai event catering brief.",
     "category": "Guides",
     "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/49584aeb-8e08-40da-9d8c-20d92083ddd4/featured.jpg",
-    "hub": "menus-dietary",
-    "date": "1 October 2026"
-  },
-  {
-    "slug": "/blog/mychef-vs-monchef-which-is-better-in",
-    "title": "myCHEF vs MonChef: questions to compare a Dubai booking",
-    "excerpt": "Use this mychef vs monchef booking comparison to choose by written scope. Check menus, chef vetting, staffing, equipment and dietary needs before booking.",
-    "category": "Guides",
-    "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/4707e1ed-f1d5-4cf6-a19e-2046b7bc9618/featured.jpg",
-    "hub": "menus-dietary",
-    "date": "1 October 2026"
-  },
-  {
-    "slug": "/blog/mychef-vs-taste-studio-which-is-better-in",
-    "title": "myCHEF vs Taste Studio: comparing event service scope",
-    "excerpt": "myCHEF vs Taste Studio service comparison for 2026: compare scope, chef vetting, halal standards and pricing models before booking your Dubai event.",
-    "category": "Guides",
-    "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/16e169b0-9daa-4635-9abd-584b73a9ffc2/featured.jpg",
     "hub": "menus-dietary",
     "date": "1 October 2026"
   },
@@ -1189,51 +946,6 @@ export const RYZE_BLOG_POSTS = [
     "date": "30 September 2026"
   },
   {
-    "slug": "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
-    "title": "myCHEF vs Pinch Gourmet: which is better in 2026",
-    "excerpt": "myCHEF vs Pinch Gourmet in 2026: compare vetting, halal standards, menu design and events to choose the right private chef or caterer in Dubai.",
-    "category": "Guides",
-    "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/397af68c-56e5-4cbd-835d-9fa6afde8ca7/featured.jpg",
-    "hub": "menus-dietary",
-    "date": "30 September 2026"
-  },
-  {
-    "slug": "/blog/smart-catering-alternatives-in",
-    "title": "Smart Catering alternatives in 2026",
-    "excerpt": "Compare Smart Catering alternatives in 2026. myCHEF suits private dining and catered events in Dubai; assess chef selection, staffing and event scope.",
-    "category": "Guides",
-    "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/6f7fc38d-e057-421b-850c-b744f2eef9e3/featured.jpg",
-    "hub": "menus-dietary",
-    "date": "29 September 2026"
-  },
-  {
-    "slug": "/blog/take-a-chef-alternatives-in",
-    "title": "Take A Chef alternatives in 2026",
-    "excerpt": "Compare Take a Chef alternatives for Dubai dining and events. myCHEF suits briefs needing vetted chefs, weekly meal prep or catering. See what to ask before booking.",
-    "category": "Guides",
-    "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/1c54b38d-2929-4256-9528-06b7ef93485e/featured.jpg",
-    "hub": "menus-dietary",
-    "date": "29 September 2026"
-  },
-  {
-    "slug": "/blog/cateringdubai-ae-alternatives-in",
-    "title": "CateringDubai.ae alternatives in 2026",
-    "excerpt": "Compare CateringDubai.ae alternatives in 2026. myCHEF suits chef-led meals and catered events; see when venue teams, direct hiring or drop-off fit better.",
-    "category": "Guides",
-    "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/c5528911-6a11-42e3-96a5-f2621369bcf4/featured.jpg",
-    "hub": "menus-dietary",
-    "date": "29 September 2026"
-  },
-  {
-    "slug": "/blog/dish-ae-alternatives-in",
-    "title": "Dish.ae alternatives in 2026",
-    "excerpt": "Compare dish.ae alternatives in 2026. myCHEF fits chef-led home dining and catered events; see when drop-off catering or cooking yourself makes more sense.",
-    "category": "Guides",
-    "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/cd7783b9-ee95-4ac4-9b9e-b685aab81735/featured.jpg",
-    "hub": "menus-dietary",
-    "date": "26 September 2026"
-  },
-  {
     "slug": "/blog/best-cozymeal-alternatives-for-private-dining-in-dubai",
     "title": "Best Cozymeal alternatives for private dining in Dubai",
     "excerpt": "Compare Cozymeal alternatives Dubai hosts can consider in 2026. myCHEF fits private dinners with vetted chefs; see when a direct chef or caterer fits better.",
@@ -1241,51 +953,6 @@ export const RYZE_BLOG_POSTS = [
     "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/00c2c3b6-8bd4-4338-a393-9d1d58dc622a/featured.jpg",
     "hub": "private-chef",
     "date": "26 September 2026"
-  },
-  {
-    "slug": "/blog/taste-studio-alternatives-in",
-    "title": "Taste Studio alternatives in 2026",
-    "excerpt": "Compare taste studio alternatives in 2026. myCHEF suits chef-led home dining and event catering in Dubai. Check menus, staffing and practical arrangements.",
-    "category": "Guides",
-    "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/38de2e23-8f0e-4d71-8f2c-e9002b7d3eb2/featured.jpg",
-    "hub": "menus-dietary",
-    "date": "26 September 2026"
-  },
-  {
-    "slug": "/blog/pinch-gourmet-alternatives-in",
-    "title": "Pinch Gourmet alternatives in 2026",
-    "excerpt": "Compare Pinch Gourmet alternatives in 2026. Choose myCHEF for a vetted chef, or assess drop-off and venue catering by menu, staffing and service scope.",
-    "category": "Guides",
-    "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/1cd0b4a1-fb88-49ff-9b63-d5ed2704c3bf/featured.jpg",
-    "hub": "menus-dietary",
-    "date": "25 September 2026"
-  },
-  {
-    "slug": "/blog/cedar-tree-catering-alternatives-in",
-    "title": "Cedar Tree Catering alternatives in 2026",
-    "excerpt": "Compare Cedar Tree Catering alternatives in 2026. myCHEF fits chef-led home dining and tailored events; use the service checklist to compare catering briefs.",
-    "category": "Guides",
-    "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/438a23cb-bfdd-489d-9977-1234daef5482/featured.jpg",
-    "hub": "menus-dietary",
-    "date": "25 September 2026"
-  },
-  {
-    "slug": "/blog/monchef-alternatives-in",
-    "title": "MonChef alternatives in 2026",
-    "excerpt": "Compare MonChef alternatives in 2026. myCHEF fits Dubai home dining and events needing vetted chefs; learn when a direct chef or venue caterer fits better.",
-    "category": "Guides",
-    "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/7b45dd05-f189-49fd-b9d8-7f6b8d099cfa/featured.jpg",
-    "hub": "menus-dietary",
-    "date": "25 September 2026"
-  },
-  {
-    "slug": "/blog/chef-maison-alternatives-in",
-    "title": "Chef Maison alternatives in 2026",
-    "excerpt": "Chef Maison alternatives compared for 2026 - myCHEF for vetted home dining and events, full-service caterers for weddings and large corporate parties.",
-    "category": "Guides",
-    "image": "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/c1799038-9ed4-4c74-9ab4-db58a110cd7a/featured.jpg",
-    "hub": "menus-dietary",
-    "date": "24 September 2026"
   },
   {
     "slug": "/blog/buffet-layout-planning-dubai",

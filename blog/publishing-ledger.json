@@ -582,7 +582,7 @@
         {
           "path": "/blog/can-meal-prep-portions-be-adjusted-for-kids",
           "owner": "/private-chef-dubai",
-          "source_sha256": "35d15f27c97674ec5cd8b1215421b20614367e229bf4903659cfdc86dae8ef4e",
+          "source_sha256": "755f712fa11f9602ceffac7fd3bd08e156630ce2cc22ddeaa24fab9e2504814e",
           "photo_ids": [
             "buffets-066",
             "boxed-canapes-091",
@@ -609,7 +609,13 @@
               "intent": "informational",
               "note": "Observed demand is for the service topic. Exact subquestion demand is unproven and no monthly volume is invented."
             }
-          }
+          },
+          "maintenance_reviews": [
+            {
+              "reason": "Owner-approved Wave 2 pruning: repoint internal links from retired URLs onto live canonical destinations.",
+              "at": "2026-12-19T17:54:22+00:00"
+            }
+          ]
         },
         {
           "path": "/blog/can-catering-companies-in-dubai-provide-serving-staff-and-cleanup",
@@ -771,7 +777,7 @@
         {
           "path": "/blog/weight-loss-meal-prep-dubai-chef-cooked-vs-packaged",
           "owner": "/private-chef-dubai",
-          "source_sha256": "63a8b3fdc643f01849cd64eba00878a1434ee4a32d3fd866329f0480f19bca97",
+          "source_sha256": "27fde00bef454d1c7e06f5fea133d2feddbf2c4c5b797e40dc6b62c6fe286e32",
           "photo_ids": [
             "boxed-canapes-026",
             "boxed-canapes-022",
@@ -798,7 +804,13 @@
               "intent": "informational",
               "note": "Observed demand is for the service topic. Exact subquestion demand is unproven and no monthly volume is invented."
             }
-          }
+          },
+          "maintenance_reviews": [
+            {
+              "reason": "Owner-approved Wave 2 pruning: repoint internal links from retired URLs onto live canonical destinations.",
+              "at": "2026-12-19T17:54:22+00:00"
+            }
+          ]
         },
         {
           "path": "/blog/how-many-guests-can-a-dubai-caterer-serve",

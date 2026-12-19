@@ -62,7 +62,7 @@ export const planningDetails: Record<string, PlanningDetail> = {
     sections: [
       { heading: 'Share the event’s working schedule', paragraphs: [
         'Include guest arrival, speeches, presentations, performances and the intended meal times. The kitchen schedule must allow for loading, setup, preparation and clearing as well as service. Tell us which timings are fixed and which are provisional. A drinks reception before a seated dinner needs a different staffing and preparation plan from a buffet served during a conference break.',
-        'For a wedding, use the [wedding planning checklist](/wedding-catering-checklist-dubai) to align the guest list, venue and tasting. For a company event, the [corporate catering checklist](/corporate-catering-checklist-dubai) helps organise approvals and operational details.',
+        'For a wedding, use the [wedding planning checklist](/wedding-catering-checklist-dubai) to align the guest list, venue and tasting. For a company event, the [corporate catering checklist](/corporate) helps organise approvals and operational details.',
       ] },
       { heading: 'Clarify the boundaries of the food brief', paragraphs: [
         'List the items you want the culinary team to quote: food, drinks service, chefs, waitstaff, serviceware, equipment and clear-down. Identify furniture, linen, flowers and entertainment that another supplier is handling. Keeping those responsibilities visible reduces gaps and avoids two suppliers pricing the same item. The agreed proposal should identify both inclusions and exclusions.',

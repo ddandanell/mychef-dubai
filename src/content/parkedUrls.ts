@@ -11,12 +11,10 @@
 export const PARKED: readonly string[] = [
  "/asian-catering-dubai",
  "/birthday-catering-package-dubai",
- "/blog/dinner-party-menu-ideas-dubai",
  "/blog/halal-private-dining-dubai-what-to-ask",
  "/blog/private-chef-date-night-dubai",
  "/blog/private-chef-vs-restaurant-dubai",
  "/blog/vegan-catering-dubai-guide",
- "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
  "/date-night-package-dubai",
  "/family-feast-package-dubai",
  "/fitness-meal-prep-dubai",

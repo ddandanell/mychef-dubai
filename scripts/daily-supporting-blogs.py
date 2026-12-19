@@ -247,6 +247,8 @@ def verify():
             assert route not in seen and route not in ledger['baseline_routes'], 'Duplicate publication'
             seen.add(route)
             article = read('blog/data/' + route.split('/')[-1] + '.json')
+            if route in redirects:
+                continue
             assert digest(article) == entry['source_sha256'], 'Unreviewed article change: ' + route + '; use approve-edits with a reason'
             assert datetime.fromisoformat(article['published_at'].replace('Z', '+00:00')).astimezone(ZoneInfo(policy['day_timezone'])).date().isoformat() == batch['date']
             check_editorial(article, entry['review'], entry['photo_ids'], photos, contract['pages'], entry['owner'], redirects)

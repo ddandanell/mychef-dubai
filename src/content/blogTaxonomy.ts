@@ -84,7 +84,7 @@ const ALL_BLOG_POSTS: BlogPost[] = [
     "date": "September 2026"
   },
   {
-    "slug": "/blog/dinner-party-menu-ideas-dubai",
+    "slug": "/private-party-catering-dubai",
     "title": "Dinner Party Menu Ideas Dubai",
     "excerpt": "Dinner party menu ideas for Dubai homes: choose a balanced sequence of dishes, plan dietary needs and compare sharing or plated service.",
     "category": "Dinner Party",
@@ -219,7 +219,7 @@ const ALL_BLOG_POSTS: BlogPost[] = [
     "date": "July 2026"
   },
   {
-    "slug": "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
+    "slug": "/weekly-meal-prep-dubai",
     "title": "Weekly Meal Prep vs Hiring a Full-Time Chef in Dubai",
     "excerpt": "Compare weekly meal prep services and full-time private chefs in Dubai by cost, flexibility, vetting, and lifestyle fit so you can choose the right option.",
     "category": "Meal Prep",
@@ -320,7 +320,7 @@ export const BLOG_HUBS: BlogHub[] = [
     "description": "Hosting through Ramadan and the Dubai seasonal calendar: iftar and suhoor menus, timing, guest numbers and what books out early.",
     "pillar": {
       "label": "Iftar Catering Dubai",
-      "url": "/iftar-catering-dubai"
+      "url": "/ramadan-catering-dubai"
     },
     "intro": "Hosting through Ramadan and the Dubai seasonal calendar — iftar menus, timing and trends. Our iftar catering covers the service; these guides cover the planning."
   },
@@ -451,7 +451,7 @@ const EXTRA_PILLARS: Record<string, BlogPillar[]> = {
   "/best-catering-companies-dubai": [
     { label: "Explore Catering Dubai", url: "/catering-dubai" }
   ],
-  "/blog/dinner-party-menu-ideas-dubai": [
+  "/private-party-catering-dubai": [
     { label: "Private Party Catering Dubai", url: "/private-party-catering-dubai" }
   ],
   "/blog/how-far-ahead-book-caterer-dubai": [
@@ -539,11 +539,11 @@ export function getHub(slug: string): BlogHub | undefined {
 const HUB_START_HERE: Record<string, string[]> = {
   'private-chef': ['/blog/how-to-hire-a-private-chef-dubai', '/blog/household-menu-brief-dubai', '/blog/private-chef-trial-dubai'],
   corporate: ['/blog/best-corporate-event-catering-companies-in-dubai', '/blog/best-corporate-lunch-catering-companies-in-dubai', '/blog/how-to-connect-office-facilities-management-to-lunch-catering'],
-  celebrations: ['/blog/dinner-party-timeline-dubai', '/blog/best-kids-birthday-party-caterers-in-dubai', '/blog/dinner-party-menu-ideas-dubai'],
+  celebrations: ['/blog/dinner-party-timeline-dubai', '/blog/best-kids-birthday-party-caterers-in-dubai', '/private-party-catering-dubai'],
   outdoor: ['/blog/three-hour-yacht-party-food-timeline-dubai', '/blog/how-to-connect-a-private-chef-to-your-yacht-charter-in-dubai', '/blog/best-desert-dining-catering-companies-in-dubai'],
   'menus-dietary': ['/blog/compare-catering-quotes-dubai', '/blog/buffet-layout-planning-dubai', '/blog/mixed-diet-dinner-party-dubai'],
   seasonal: ['/blog/best-ramadan-iftar-catering-companies-in-dubai', '/blog/christmas-lunch-at-home-planning-dubai', '/blog/diwali-party-at-home-planning-dubai'],
-  institutional: ['/blog/dubai-school-food-rules-2026', '/blog/catering-for-international-schools-in-dubai-complete-guide', '/blog/nursery-meals-vs-packed-lunch-dubai'],
+  institutional: ['/blog/dubai-school-food-rules-2026', '/school-catering-dubai', '/blog/nursery-meals-vs-packed-lunch-dubai'],
 }
 
 export function postsInHub(hubSlug: string): BlogPost[] {
@@ -566,7 +566,7 @@ export function pillarsFor(slug: string): BlogPillar[] {
   const hub = post ? getHub(post.hub) : undefined
   // A wedding or desert hub is not the booking destination for a party or yacht guide.
   const exactServiceOnly = new Set([
-    "/blog/dinner-party-menu-ideas-dubai",
+    "/private-party-catering-dubai",
     "/blog/grazing-table-vs-buffet-dubai",
     "/blog/nye-party-catering-dubai",
     "/blog/yacht-party-menu-ideas-dubai",

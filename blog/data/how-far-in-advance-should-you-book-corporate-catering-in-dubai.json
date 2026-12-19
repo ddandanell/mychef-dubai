@@ -84,9 +84,10 @@
   },
   "published_at": "2026-11-28T08:08:04.209Z",
   "updated_at": "2026-11-28T08:08:04.209Z",
-  "status": "published",
+  "status": "retired",
   "hub": "corporate",
   "supporting_pages": [
     "/corporate"
-  ]
+  ],
+  "retired_to": "/blog/how-far-in-advance-book-corporate-catering-dubai"
 }

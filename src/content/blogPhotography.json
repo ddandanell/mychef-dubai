@@ -555,82 +555,6 @@
       "alt": "Sandwiches, pastries and refreshments arranged for exhibition hospitality"
     }
   },
-  "/blog/cateringdubai-ae-alternatives-in": {
-    "inline": [
-      {
-        "src": "/images/catering-editorial-2026/corporate-catering-checklist-dubai-support-1200.webp",
-        "alt": "Pastries, fruit, breakfast jars and coffee arranged for a meeting break",
-        "caption": "Compare what is supplied for setup, service and clearing.",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "/images/catering-editorial-2026/corporate-catering-checklist-dubai-1200.webp",
-        "alt": "Office catering platters with small sandwiches, salad and fruit",
-        "caption": "Use the same meal brief when reviewing provider proposals.",
-        "width": 1200,
-        "height": 800
-      }
-    ],
-    "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking."
-  },
-  "/blog/cateringindubai-alternatives-in": {
-    "inline": [
-      {
-        "src": "/images/catering-editorial-2026/catering-packages-dubai-support-1200.webp",
-        "alt": "Lamb cutlets with tabbouleh, hummus and vegetable side dishes",
-        "caption": "Separate menu scope from equipment and staffing.",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "/images/catering-editorial-2026/catering-packages-dubai-1200.webp",
-        "alt": "A staffed-buffet setting with serving dishes and covered warmers",
-        "caption": "Match the format to the venue and expected guest count.",
-        "width": 1200,
-        "height": 800
-      }
-    ],
-    "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking."
-  },
-  "/blog/cedar-tree-catering-alternatives-in": {
-    "inline": [
-      {
-        "src": "/images/catering-editorial-2026/cuisines-dubai-support-1200.webp",
-        "alt": "An international menu selection with curry, rice, sushi and grilled dishes",
-        "caption": "Compare variety and portions across a complete menu.",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "/images/catering-editorial-2026/cuisines-dubai-1200.webp",
-        "alt": "Grilled fish, vegetables and salads representing different menu options",
-        "caption": "Confirm which dishes, accompaniments and serving items are included.",
-        "width": 1200,
-        "height": 800
-      }
-    ],
-    "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking."
-  },
-  "/blog/chef-maison-alternatives-in": {
-    "inline": [
-      {
-        "src": "/images/blog/villa-concierge-recurring-private-chef-dubai-2.webp",
-        "alt": "A chef portioning prepared meals into food containers",
-        "caption": "Distinguish meal preparation from food served immediately.",
-        "width": 640,
-        "height": 360
-      },
-      {
-        "src": "/images/blog/villa-concierge-recurring-private-chef-dubai-3.webp",
-        "alt": "A chef setting out lunch on a shaded villa terrace",
-        "caption": "Use the cooking schedule and household routine to compare arrangements.",
-        "width": 640,
-        "height": 360
-      }
-    ],
-    "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking."
-  },
   "/blog/christmas-lunch-at-home-planning-dubai": {
     "inline": [
       {
@@ -687,29 +611,6 @@
       }
     ],
     "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking."
-  },
-  "/blog/dish-ae-alternatives-in": {
-    "inline": [
-      {
-        "src": "/images/catering-editorial-2026/drop-off-catering-dubai-support-1200.webp",
-        "alt": "A family-style spread with roast chicken, rice, hummus and vegetables",
-        "caption": "Check the menu, portions and handover responsibilities together.",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "/images/catering-editorial-2026/menus-support-1200.webp",
-        "alt": "A menu display with rice, roasted vegetables, salads and savoury pastries",
-        "caption": "Compare the full food selection and the service it requires.",
-        "width": 1200,
-        "height": 800
-      }
-    ],
-    "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking.",
-    "hero": {
-      "src": "/images/catering-editorial-2026/corporate-support-1536.webp",
-      "alt": "A business catering table with filled wraps, canapés, salad and fruit"
-    }
   },
   "/blog/diwali-party-at-home-planning-dubai": {
     "inline": [
@@ -810,159 +711,6 @@
     ],
     "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking."
   },
-  "/blog/monchef-alternatives-in": {
-    "inline": [
-      {
-        "src": "/images/private-chef-guides-2026/family-cooking-1200.webp",
-        "alt": "A chef portioning cooked chicken and vegetables in a kitchen",
-        "caption": "Compare the meals, schedule and practical responsibilities.",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "/images/private-chef-guides-2026/menu-planning-1200.webp",
-        "alt": "A chef writing a menu beside vegetables and fresh herbs",
-        "caption": "A written menu brief makes proposals easier to assess.",
-        "width": 1200,
-        "height": 800
-      }
-    ],
-    "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking."
-  },
-  "/blog/mychef-vs-cateringindubai-which-is-better-in": {
-    "inline": [
-      {
-        "src": "/images/catering-editorial-2026/brand-activation-catering-dubai-support-1200.webp",
-        "alt": "Small canapés and savoury bites displayed on tiered stone platters",
-        "caption": "Confirm how the provider handles setup and presentation.",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "/images/catering-editorial-2026/brand-activation-catering-dubai-1200.webp",
-        "alt": "Small plated bites and salad arranged on a reception counter",
-        "caption": "Keep the menu and staffing scope together when comparing options.",
-        "width": 1200,
-        "height": 800
-      }
-    ],
-    "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking."
-  },
-  "/blog/mychef-vs-chef-maison-which-is-better-in": {
-    "inline": [
-      {
-        "src": "/images/private-chef-2026/pasta-1200.webp",
-        "alt": "Hands shaping fresh pasta beside a floured work surface",
-        "caption": "Ask about cuisine experience and the work involved in the menu.",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "/images/private-chef-2026/chefs-table-1200.webp",
-        "alt": "A chef presenting plated food to guests at a kitchen counter",
-        "caption": "Compare chef interaction, preparation and service expectations.",
-        "width": 1200,
-        "height": 800
-      }
-    ],
-    "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking.",
-    "hero": {
-      "src": "/images/private-chef-2026/planning-1536.webp",
-      "alt": "A chef and client discussing a written menu at the kitchen table"
-    }
-  },
-  "/blog/mychef-vs-dish-ae-which-is-better-in": {
-    "inline": [
-      {
-        "src": "/images/catering-editorial-2026/corporate-dinner-package-dubai-support-1200.webp",
-        "alt": "A dinner spread with sliced roast beef, rice, chicken and vegetables",
-        "caption": "Different event formats need different staff and service plans.",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "/images/catering-editorial-2026/exhibition-catering-dubai-support-1200.webp",
-        "alt": "An overhead catering selection with chicken, vegetables and savoury tartlets",
-        "caption": "Compare the complete menu against the same guest brief.",
-        "width": 1200,
-        "height": 800
-      }
-    ],
-    "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking.",
-    "hero": {
-      "src": "/images/catering-editorial-2026/corporate-dinner-package-dubai-1536.webp",
-      "alt": "A chef finishing plated dishes at a kitchen counter"
-    }
-  },
-  "/blog/mychef-vs-monchef-which-is-better-in": {
-    "inline": [
-      {
-        "src": "/images/private-chef-2026/breakfast-1200.webp",
-        "alt": "Eggs, breads, fruit and breakfast dishes arranged on a kitchen table",
-        "caption": "Define which daily meals the household needs.",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "/images/private-chef-2026/household-1200.webp",
-        "alt": "A chef preparing a meal in a domestic kitchen",
-        "caption": "Assess how the chef’s working routine fits your kitchen.",
-        "width": 1200,
-        "height": 800
-      }
-    ],
-    "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking.",
-    "hero": {
-      "src": "/images/blog-2026/monchef-alternatives-in-hero.webp",
-      "alt": "A chef and household discussing food around a kitchen island"
-    }
-  },
-  "/blog/mychef-vs-pinch-gourmet-which-is-better-in": {
-    "inline": [
-      {
-        "src": "/images/catering-editorial-2026/live-cooking-stations-dubai-support-1200.webp",
-        "alt": "A shawarma station with sliced meat, flatbread, salads and sauces",
-        "caption": "Confirm whether live cooking is part of the proposed service.",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "/images/catering-editorial-2026/gala-dinner-catering-dubai-1200.webp",
-        "alt": "Formal dining dishes with a plated main and shared accompaniments",
-        "caption": "Compare menus, equipment and staffing on the same basis.",
-        "width": 1200,
-        "height": 800
-      }
-    ],
-    "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking.",
-    "hero": {
-      "src": "/images/catering-editorial-2026/catering-dubai-1536.webp",
-      "alt": "A chef and service colleague preparing dishes in a kitchen"
-    }
-  },
-  "/blog/mychef-vs-taste-studio-which-is-better-in": {
-    "inline": [
-      {
-        "src": "/images/catering-editorial-2026/italian-catering-dubai-1200.webp",
-        "alt": "Pasta, antipasti and bread arranged on an Italian dining table",
-        "caption": "State cuisine preferences and the intended serving style.",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "/images/catering-editorial-2026/mediterranean-catering-dubai-1200.webp",
-        "alt": "Grilled fish, salads, hummus and bread on a sunlit table",
-        "caption": "Look at the balance of dishes across the whole meal.",
-        "width": 1200,
-        "height": 800
-      }
-    ],
-    "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking.",
-    "hero": {
-      "src": "/images/catering-editorial-2026/how-to-choose-caterer-dubai-1536.webp",
-      "alt": "A menu-planning conversation in a bright kitchen"
-    }
-  },
   "/blog/office-breakfast-planning-dubai": {
     "inline": [
       {
@@ -995,25 +743,6 @@
         "src": "/images/catering-editorial-2026/support-tidy-kitchen-1200.webp",
         "alt": "Beautiful clean domestic kitchen after cooking, neatly stacked ivory plates, folded linen towels, stainless sink and warm wood shelves, no people, late afternoon daylight",
         "caption": "Confirm preparation space and the kitchen reset after service.",
-        "width": 1200,
-        "height": 800
-      }
-    ],
-    "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking."
-  },
-  "/blog/pinch-gourmet-alternatives-in": {
-    "inline": [
-      {
-        "src": "/images/catering-editorial-2026/asian-catering-dubai-support-1200.webp",
-        "alt": "Glazed fish with greens, noodles and steamed dumplings",
-        "caption": "Compare cuisines, portions and presentation against one written brief.",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "/images/catering-editorial-2026/asian-catering-dubai-1200.webp",
-        "alt": "Dim sum, rice and regional Asian dishes photographed from above",
-        "caption": "Assess the complete menu rather than isolated signature dishes.",
         "width": 1200,
         "height": 800
       }
@@ -1057,29 +786,6 @@
       }
     ],
     "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking."
-  },
-  "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide": {
-    "inline": [
-      {
-        "src": "/images/catering-editorial-2026/hospital-catering-dubai-support-1200.webp",
-        "alt": "A plate of fish, vegetables and grains beside a bowl of soup",
-        "caption": "Discuss individual preferences and any required dietary guidance.",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "/images/catering-editorial-2026/hospital-catering-dubai-1200.webp",
-        "alt": "Prepared main dishes, vegetables and soup on a table",
-        "caption": "Agree portions, textures and serving arrangements for the person eating.",
-        "width": 1200,
-        "height": 800
-      }
-    ],
-    "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking.",
-    "hero": {
-      "src": "/images/private-chef-guides-2026/family-cooking-1536.webp",
-      "alt": "A chef portioning cooked chicken and vegetables in a kitchen"
-    }
   },
   "/blog/private-chefs-for-expat-families-in-dubai-complete-guide": {
     "inline": [
@@ -1125,75 +831,6 @@
     "hero": {
       "src": "/images/private-chef-2026/household-1536.webp",
       "alt": "A chef preparing a meal in a domestic kitchen"
-    }
-  },
-  "/blog/smart-catering-alternatives-in": {
-    "inline": [
-      {
-        "src": "/images/catering-editorial-2026/corporate-event-catering-dubai-support-1200.webp",
-        "alt": "An event buffet with hot serving dishes, lamb cutlets and small canapés",
-        "caption": "Compare staff, equipment and service responsibilities.",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "/images/catering-editorial-2026/corporate-retainer-dubai-1200.webp",
-        "alt": "Shared lunch dishes and fruit arranged in an office dining space",
-        "caption": "Check that menu quantities match the confirmed attendance.",
-        "width": 1200,
-        "height": 800
-      }
-    ],
-    "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking.",
-    "hero": {
-      "src": "/images/blog-2026/smart-catering-alternatives-in-hero.webp",
-      "alt": "A catered buffet set beside a shared office kitchen"
-    }
-  },
-  "/blog/take-a-chef-alternatives-in": {
-    "inline": [
-      {
-        "src": "/images/blog-2026/villa-preparation-kitchen.webp",
-        "alt": "A chef preparing vegetables at a spacious villa kitchen island",
-        "caption": "Share usable kitchen space and preparation requirements.",
-        "width": 1536,
-        "height": 1024
-      },
-      {
-        "src": "/images/blog/private-chef-vs-restaurant-dubai-3.webp",
-        "alt": "A chef finishing plated food in a private kitchen",
-        "caption": "Compare what the chef prepares, plates and clears.",
-        "width": 1920,
-        "height": 1280
-      }
-    ],
-    "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking.",
-    "hero": {
-      "src": "/images/blog-2026/take-a-chef-alternatives-in-hero.webp",
-      "alt": "A chef preparing ingredients beside a tablet in a home kitchen"
-    }
-  },
-  "/blog/taste-studio-alternatives-in": {
-    "inline": [
-      {
-        "src": "/images/catering-editorial-2026/dubai-event-catering-price-guide-2026-1200.webp",
-        "alt": "Plated fish and meat dishes with vegetables at a catered table",
-        "caption": "Review presentation alongside food quantities and staffing.",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "/images/catering-editorial-2026/uae-national-day-catering-dubai-support-1200.webp",
-        "alt": "An Emirati-style feast with rice, lamb, dates and sweet dumplings",
-        "caption": "Ask which accompaniments and serving arrangements are included.",
-        "width": 1200,
-        "height": 800
-      }
-    ],
-    "provenance": "Existing myCHEF repository editorial assets; not evidence of a specific client booking.",
-    "hero": {
-      "src": "/images/catering-editorial-2026/product-launch-catering-dubai-1536.webp",
-      "alt": "Small bites and refreshments on a product launch reception table"
     }
   },
   "/blog/three-hour-yacht-party-food-timeline-dubai": {
@@ -1278,29 +915,6 @@
     "hero": {
       "src": "/images/blog-2026/dinner-party-timeline-dubai.webp",
       "alt": "An evening dinner table set with ivory linen, flowers and candlelight"
-    }
-  },
-  "/blog/catering-for-international-schools-in-dubai-complete-guide": {
-    "inline": [
-      {
-        "src": "/images/blog-2026/best-corporate-lunch-catering-companies-in-dubai-hero.webp",
-        "alt": "Colleagues serving themselves lunch from a prepared buffet",
-        "caption": "Plan who receives and sets out the office lunch.",
-        "width": 1376,
-        "height": 768
-      },
-      {
-        "src": "/images/catering-editorial-2026/business-lunch-catering-dubai-1200.webp",
-        "alt": "Individual lunch boxes with grains, vegetables and prepared mains",
-        "caption": "Separate individual portions from the shared serving arrangement.",
-        "width": 1200,
-        "height": 800
-      }
-    ],
-    "provenance": "Reused myCHEF editorial concept assets already in the repository; illustrative planning imagery, not evidence of a particular client booking.",
-    "hero": {
-      "src": "/images/catering-editorial-2026/office-catering-dubai-1200.webp",
-      "alt": "A prepared selection of meals for an office catering service"
     }
   },
   "/blog/guest-list-to-plated-dinner-private-chef-event-workflow": {
@@ -1690,29 +1304,6 @@
         "width": 960,
         "height": 1280,
         "caption": "Long indoor dining table set with plates, glasses and chairs."
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF photographs from the October 2026 uploads; existing approved assets reused for editorial illustration."
-  },
-  "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in": {
-    "hero": {
-      "src": "/images/previous-work/mychef-chef-at-a-live-pasta-station-with-pasta-varieties-and-sauces-072-large.webp",
-      "alt": "Chef at a live pasta station with pasta varieties and sauces."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-outdoor-pasta-buffet-with-pasta-varieties-sauces-and-herbs-125-large.webp",
-        "alt": "Outdoor pasta buffet with pasta varieties, sauces and herbs.",
-        "width": 1024,
-        "height": 768,
-        "caption": "Outdoor pasta buffet with pasta varieties, sauces and herbs."
-      },
-      {
-        "src": "/images/previous-work/mychef-salad-buffet-with-colourful-bowls-and-a-floral-centrepiece-081-large.webp",
-        "alt": "Salad buffet with colourful bowls and a floral centrepiece.",
-        "width": 1280,
-        "height": 960,
-        "caption": "Salad buffet with colourful bowls and a floral centrepiece."
       }
     ],
     "provenance": "Owner-supplied myCHEF photographs from the October 2026 uploads; existing approved assets reused for editorial illustration."
@@ -2614,29 +2205,6 @@
     ],
     "provenance": "Owner-supplied myCHEF previous-work photographs, catalogued source batches. Illustrate service context; not evidence of the hypothetical plan described."
   },
-  "/blog/how-to-choose-school-meals-catering-dubai": {
-    "hero": {
-      "src": "/images/previous-work/mychef-breakfast-display-with-finger-sandwiches-quiches-and-fresh-flowers-032-large.webp",
-      "alt": "Breakfast display with finger sandwiches, quiches and fresh flowers."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-breakfast-pastry-display-with-doughnuts-croissants-and-muffins-036-large.webp",
-        "alt": "Breakfast pastry display with doughnuts, croissants and muffins.",
-        "caption": "A pastry display with doughnuts, croissants and muffins at a myCHEF buffet.",
-        "width": 1280,
-        "height": 598
-      },
-      {
-        "src": "/images/previous-work/mychef-indoor-catering-buffet-with-salads-warm-dishes-and-serving-plates-066-large.webp",
-        "alt": "Indoor catering buffet with salads, warm dishes and serving plates.",
-        "caption": "An indoor catering buffet set with salads and serving plates.",
-        "width": 1280,
-        "height": 960
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF previous-work photographs, catalogued source batches. Illustrate service context; not evidence of the hypothetical plan described."
-  },
   "/blog/best-catering-companies-for-law-firms-in-dubai": {
     "hero": {
       "src": "/images/previous-work/mychef-chef-at-a-garden-bbq-station-with-skewers-and-vegetable-displays-001-large.webp",
@@ -2654,29 +2222,6 @@
         "src": "/images/previous-work/mychef-garden-bbq-display-with-skewers-salads-and-a-chef-ready-for-service-003-large.webp",
         "alt": "Garden BBQ display with skewers, salads and a chef ready for service.",
         "caption": "Garden BBQ display with skewers, salads and a chef ready for service. Shown as service context, not as proof of a particular booking.",
-        "width": 1280,
-        "height": 960
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
-  },
-  "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai": {
-    "hero": {
-      "src": "/images/previous-work/mychef-chef-turning-food-on-an-outdoor-grill-beside-a-villa-004-large.webp",
-      "alt": "Chef turning food on an outdoor grill beside a villa."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-outdoor-skewer-buffet-with-vegetables-and-a-mychef-station-sign-005-large.webp",
-        "alt": "Outdoor skewer buffet with vegetables and a myCHEF station sign.",
-        "caption": "Outdoor skewer buffet with vegetables and a myCHEF station sign. Shown as service context, not as proof of a particular booking.",
-        "width": 1280,
-        "height": 960
-      },
-      {
-        "src": "/images/previous-work/mychef-wide-view-of-a-garden-bbq-buffet-beneath-palm-trees-006-large.webp",
-        "alt": "Wide view of a garden BBQ buffet beneath palm trees.",
-        "caption": "Wide view of a garden BBQ buffet beneath palm trees. Shown as service context, not as proof of a particular booking.",
         "width": 1280,
         "height": 960
       }
@@ -2702,98 +2247,6 @@
         "caption": "Chef grilling skewers at an outdoor charcoal BBQ. Shown as service context, not as proof of a particular booking.",
         "width": 1280,
         "height": 853
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
-  },
-  "/blog/best-catering-companies-for-schools-in-dubai": {
-    "hero": {
-      "src": "/images/previous-work/mychef-close-view-of-colourful-skewers-at-a-garden-bbq-buffet-010-large.webp",
-      "alt": "Close view of colourful skewers at a garden BBQ buffet."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-chef-behind-a-shaded-outdoor-bbq-station-beside-a-villa-011-large.webp",
-        "alt": "Chef behind a shaded outdoor BBQ station beside a villa.",
-        "caption": "Chef behind a shaded outdoor BBQ station beside a villa. Shown as service context, not as proof of a particular booking.",
-        "width": 1280,
-        "height": 576
-      },
-      {
-        "src": "/images/previous-work/mychef-tiered-bbq-ingredient-display-with-a-waterfront-view-012-large.webp",
-        "alt": "Tiered BBQ ingredient display with a waterfront view.",
-        "caption": "Tiered BBQ ingredient display with a waterfront view. Shown as service context, not as proof of a particular booking.",
-        "width": 800,
-        "height": 600
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
-  },
-  "/blog/best-catering-companies-in-abu-dhabi": {
-    "hero": {
-      "src": "/images/previous-work/mychef-chef-cooking-meat-and-vegetables-at-a-villa-bbq-grill-013-large.webp",
-      "alt": "Chef cooking meat and vegetables at a villa BBQ grill."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-angled-view-of-marinated-skewers-vegetables-and-burger-patties-014-large.webp",
-        "alt": "Angled view of marinated skewers, vegetables and burger patties.",
-        "caption": "Angled view of marinated skewers, vegetables and burger patties. Shown as service context, not as proof of a particular booking.",
-        "width": 800,
-        "height": 600
-      },
-      {
-        "src": "/images/previous-work/mychef-waterfront-bbq-station-with-burger-patties-and-a-vegetable-display-015-large.webp",
-        "alt": "Waterfront BBQ station with burger patties and a vegetable display.",
-        "caption": "Waterfront BBQ station with burger patties and a vegetable display. Shown as service context, not as proof of a particular booking.",
-        "width": 800,
-        "height": 600
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
-  },
-  "/blog/best-private-chefs-in-abu-dhabi": {
-    "hero": {
-      "src": "/images/previous-work/mychef-chef-behind-a-garden-skewer-buffet-beneath-palm-trees-016-large.webp",
-      "alt": "Chef behind a garden skewer buffet beneath palm trees."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-chef-grilling-skewers-beside-an-outdoor-bbq-ingredient-display-017-large.webp",
-        "alt": "Chef grilling skewers beside an outdoor BBQ ingredient display.",
-        "caption": "Chef grilling skewers beside an outdoor BBQ ingredient display. Shown as service context, not as proof of a particular booking.",
-        "width": 800,
-        "height": 600
-      },
-      {
-        "src": "/images/previous-work/mychef-chef-tending-a-grill-of-skewers-during-an-evening-service-018-large.webp",
-        "alt": "Chef tending a grill of skewers during an evening service.",
-        "caption": "Chef tending a grill of skewers during an evening service. Shown as service context, not as proof of a particular booking.",
-        "width": 768,
-        "height": 1024
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
-  },
-  "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works": {
-    "hero": {
-      "src": "/images/previous-work/mychef-chef-behind-a-warmly-lit-bbq-buffet-with-skewers-and-sauces-019-large.webp",
-      "alt": "Chef behind a warmly lit BBQ buffet with skewers and sauces."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-chef-preparing-skewers-on-a-live-bbq-grill-020-large.webp",
-        "alt": "Chef preparing skewers on a live BBQ grill.",
-        "caption": "Chef preparing skewers on a live BBQ grill. Shown as service context, not as proof of a particular booking.",
-        "width": 592,
-        "height": 796
-      },
-      {
-        "src": "/images/previous-work/mychef-chef-cooking-skewers-at-an-indoor-bbq-station-021-large.webp",
-        "alt": "Chef cooking skewers at an indoor BBQ station.",
-        "caption": "Chef cooking skewers at an indoor BBQ station. Shown as service context, not as proof of a particular booking.",
-        "width": 768,
-        "height": 1024
       }
     ],
     "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
@@ -2890,29 +2343,6 @@
     ],
     "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
   },
-  "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai": {
-    "hero": {
-      "src": "/images/previous-work/mychef-wide-view-of-a-breakfast-buffet-with-pastries-and-juices-034-large.webp",
-      "alt": "Wide view of a breakfast buffet with pastries and juices."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-breakfast-sweets-and-sliced-fruit-on-a-styled-buffet-table-035-large.webp",
-        "alt": "Breakfast sweets and sliced fruit on a styled buffet table.",
-        "caption": "Breakfast sweets and sliced fruit on a styled buffet table. Shown as service context, not as proof of a particular booking.",
-        "width": 960,
-        "height": 1280
-      },
-      {
-        "src": "/images/previous-work/mychef-breakfast-pastry-display-with-doughnuts-croissants-and-muffins-036-large.webp",
-        "alt": "Breakfast pastry display with doughnuts, croissants and muffins.",
-        "caption": "Breakfast pastry display with doughnuts, croissants and muffins. Shown as service context, not as proof of a particular booking.",
-        "width": 1280,
-        "height": 598
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
-  },
   "/blog/can-you-host-a-private-dining-experience-in-a-dubai-apartment": {
     "hero": {
       "src": "/images/previous-work/mychef-christmas-buffet-with-red-floral-arrangements-and-festive-food-displays-037-large.webp",
@@ -2936,29 +2366,6 @@
     ],
     "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
   },
-  "/blog/catering-for-facilities-management-firms-complete-guide": {
-    "hero": {
-      "src": "/images/previous-work/mychef-long-festive-buffet-with-wooden-serving-stands-and-red-flowers-040-large.webp",
-      "alt": "Long festive buffet with wooden serving stands and red flowers."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-angled-view-of-a-christmas-buffet-with-garlands-and-bite-sized-dishes-041-large.webp",
-        "alt": "Angled view of a Christmas buffet with garlands and bite-sized dishes.",
-        "caption": "Angled view of a Christmas buffet with garlands and bite-sized dishes. Shown as service context, not as proof of a particular booking.",
-        "width": 960,
-        "height": 1280
-      },
-      {
-        "src": "/images/previous-work/mychef-covered-outdoor-christmas-buffet-with-a-row-of-chafing-dishes-042-large.webp",
-        "alt": "Covered outdoor Christmas buffet with a row of chafing dishes.",
-        "caption": "Covered outdoor Christmas buffet with a row of chafing dishes. Shown as service context, not as proof of a particular booking.",
-        "width": 960,
-        "height": 1280
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
-  },
   "/blog/catering-services-for-wedding-planners-complete-guide": {
     "hero": {
       "src": "/images/previous-work/mychef-christmas-dessert-display-with-fruit-sweets-and-red-floral-details-043-large.webp",
@@ -2977,29 +2384,6 @@
         "alt": "Long covered Christmas buffet ready for outdoor service.",
         "caption": "Long covered Christmas buffet ready for outdoor service. Shown as service context, not as proof of a particular booking.",
         "width": 960,
-        "height": 1280
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
-  },
-  "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs": {
-    "hero": {
-      "src": "/images/previous-work/mychef-festive-christmas-canape-table-with-red-flowers-and-green-garlands-046-large.webp",
-      "alt": "Festive Christmas canapé table with red flowers and green garlands."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-dessert-buffet-with-bite-sized-sweets-fruit-and-floral-arrangements-047-large.webp",
-        "alt": "Dessert buffet with bite-sized sweets, fruit and floral arrangements.",
-        "caption": "Dessert buffet with bite-sized sweets, fruit and floral arrangements. Shown as service context, not as proof of a particular booking.",
-        "width": 1140,
-        "height": 1280
-      },
-      {
-        "src": "/images/previous-work/mychef-long-dessert-display-with-assorted-sweets-in-a-warm-indoor-setting-048-large.webp",
-        "alt": "Long dessert display with assorted sweets in a warm indoor setting.",
-        "caption": "Long dessert display with assorted sweets in a warm indoor setting. Shown as service context, not as proof of a particular booking.",
-        "width": 1081,
         "height": 1280
       }
     ],
@@ -3051,52 +2435,6 @@
     ],
     "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
   },
-  "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs": {
-    "hero": {
-      "src": "/images/previous-work/mychef-chef-serving-at-a-taco-station-with-bright-yellow-taco-shells-055-large.webp",
-      "alt": "Chef serving at a taco station with bright yellow taco shells."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-chef-with-a-mexican-taco-spread-and-assorted-sauces-056-large.webp",
-        "alt": "Chef with a Mexican taco spread and assorted sauces.",
-        "caption": "Chef with a Mexican taco spread and assorted sauces. Shown as service context, not as proof of a particular booking.",
-        "width": 576,
-        "height": 1024
-      },
-      {
-        "src": "/images/previous-work/mychef-indoor-buffet-with-salads-bread-warm-dishes-and-stacked-plates-057-large.webp",
-        "alt": "Indoor buffet with salads, bread, warm dishes and stacked plates.",
-        "caption": "Indoor buffet with salads, bread, warm dishes and stacked plates. Shown as service context, not as proof of a particular booking.",
-        "width": 1280,
-        "height": 960
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
-  },
-  "/blog/event-planner-partnership-to-signed-proposal-how-it-works": {
-    "hero": {
-      "src": "/images/previous-work/mychef-long-catered-buffet-with-flowers-and-covered-chafing-dishes-058-large.webp",
-      "alt": "Long catered buffet with flowers and covered chafing dishes."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-service-staff-preparing-a-long-catered-buffet-indoors-059-large.webp",
-        "alt": "Service staff preparing a long catered buffet indoors.",
-        "caption": "Service staff preparing a long catered buffet indoors. Shown as service context, not as proof of a particular booking.",
-        "width": 960,
-        "height": 1280
-      },
-      {
-        "src": "/images/previous-work/mychef-buffet-table-with-salads-canapes-and-fresh-floral-arrangements-060-large.webp",
-        "alt": "Buffet table with salads, canapés and fresh floral arrangements.",
-        "caption": "Buffet table with salads, canapés and fresh floral arrangements. Shown as service context, not as proof of a particular booking.",
-        "width": 960,
-        "height": 1280
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
-  },
   "/blog/how-do-caterers-manage-gluten-free-cross-contact-at-events": {
     "hero": {
       "src": "/images/previous-work/mychef-long-buffet-with-salads-and-warm-dishes-in-an-event-space-061-large.webp",
@@ -3114,52 +2452,6 @@
         "src": "/images/previous-work/mychef-styled-buffet-with-a-floral-centrepiece-salads-and-serving-bowls-063-large.webp",
         "alt": "Styled buffet with a floral centrepiece, salads and serving bowls.",
         "caption": "Styled buffet with a floral centrepiece, salads and serving bowls. Shown as service context, not as proof of a particular booking.",
-        "width": 960,
-        "height": 1280
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
-  },
-  "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai": {
-    "hero": {
-      "src": "/images/previous-work/mychef-long-row-of-warm-buffet-dishes-with-a-chef-at-the-far-end-064-large.webp",
-      "alt": "Long row of warm buffet dishes with a chef at the far end."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-buffet-table-with-chafing-dishes-plates-and-a-floral-arrangement-065-large.webp",
-        "alt": "Buffet table with chafing dishes, plates and a floral arrangement.",
-        "caption": "Buffet table with chafing dishes, plates and a floral arrangement. Shown as service context, not as proof of a particular booking.",
-        "width": 1280,
-        "height": 960
-      },
-      {
-        "src": "/images/previous-work/mychef-indoor-catering-buffet-with-salads-warm-dishes-and-serving-plates-066-large.webp",
-        "alt": "Indoor catering buffet with salads, warm dishes and serving plates.",
-        "caption": "Indoor catering buffet with salads, warm dishes and serving plates. Shown as service context, not as proof of a particular booking.",
-        "width": 1280,
-        "height": 960
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
-  },
-  "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai": {
-    "hero": {
-      "src": "/images/previous-work/mychef-styled-buffet-with-a-leafy-centrepiece-and-decorative-serving-stands-067-large.webp",
-      "alt": "Styled buffet with a leafy centrepiece and decorative serving stands."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-garden-catering-display-with-woven-panels-and-food-stations-068-large.webp",
-        "alt": "Garden catering display with woven panels and food stations.",
-        "caption": "Garden catering display with woven panels and food stations. Shown as service context, not as proof of a particular booking.",
-        "width": 800,
-        "height": 600
-      },
-      {
-        "src": "/images/previous-work/mychef-buffet-spread-with-a-sea-view-behind-the-serving-table-069-large.webp",
-        "alt": "Buffet spread with a sea view behind the serving table.",
-        "caption": "Buffet spread with a sea view behind the serving table. Shown as service context, not as proof of a particular booking.",
         "width": 960,
         "height": 1280
       }
@@ -3185,29 +2477,6 @@
         "caption": "Chef at a live pasta station with pasta varieties and sauces. Shown as service context, not as proof of a particular booking.",
         "width": 1024,
         "height": 768
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
-  },
-  "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai": {
-    "hero": {
-      "src": "/images/previous-work/mychef-chef-behind-an-indoor-pasta-station-with-ingredients-and-serving-bowls-073-large.webp",
-      "alt": "Chef behind an indoor pasta station with ingredients and serving bowls."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-chef-preparing-pasta-at-an-outdoor-live-cooking-station-074-large.webp",
-        "alt": "Chef preparing pasta at an outdoor live cooking station.",
-        "caption": "Chef preparing pasta at an outdoor live cooking station. Shown as service context, not as proof of a particular booking.",
-        "width": 960,
-        "height": 1280
-      },
-      {
-        "src": "/images/previous-work/mychef-ramadan-buffet-with-lanterns-warm-dishes-and-decorative-food-displays-075-large.webp",
-        "alt": "Ramadan buffet with lanterns, warm dishes and decorative food displays.",
-        "caption": "Ramadan buffet with lanterns, warm dishes and decorative food displays. Shown as service context, not as proof of a particular booking.",
-        "width": 1280,
-        "height": 959
       }
     ],
     "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
@@ -3695,52 +2964,6 @@
     ],
     "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
   },
-  "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work": {
-    "hero": {
-      "src": "/images/previous-work/mychef-chef-behind-a-ramadan-station-with-copper-serving-dishes-139-large.webp",
-      "alt": "Chef behind a Ramadan station with copper serving dishes."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-large-garden-buffet-with-food-stations-and-decorated-round-tables-140-large.webp",
-        "alt": "Large garden buffet with food stations and decorated round tables.",
-        "caption": "Large garden buffet with food stations and decorated round tables. Shown as service context, not as proof of a particular booking.",
-        "width": 1280,
-        "height": 960
-      },
-      {
-        "src": "/images/previous-work/mychef-outdoor-evening-ramadan-buffet-with-warm-lighting-and-palm-trees-141-large.webp",
-        "alt": "Outdoor evening Ramadan buffet with warm lighting and palm trees.",
-        "caption": "Outdoor evening Ramadan buffet with warm lighting and palm trees. Shown as service context, not as proof of a particular booking.",
-        "width": 1280,
-        "height": 960
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
-  },
-  "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work": {
-    "hero": {
-      "src": "/images/previous-work/mychef-ramadan-buffet-in-a-garden-with-chafing-dishes-and-serving-plates-142-large.webp",
-      "alt": "Ramadan buffet in a garden with chafing dishes and serving plates."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-ramadan-food-display-with-lanterns-and-gold-decorative-details-143-large.webp",
-        "alt": "Ramadan food display with lanterns and gold decorative details.",
-        "caption": "Ramadan food display with lanterns and gold decorative details. Shown as service context, not as proof of a particular booking.",
-        "width": 960,
-        "height": 1280
-      },
-      {
-        "src": "/images/previous-work/mychef-roast-carving-station-with-vegetables-beneath-heat-lamps-144-large.webp",
-        "alt": "Roast carving station with vegetables beneath heat lamps.",
-        "caption": "Roast carving station with vegetables beneath heat lamps. Shown as service context, not as proof of a particular booking.",
-        "width": 960,
-        "height": 1280
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
-  },
   "/blog/private-chef-services-for-diplomatic-households-complete-guide": {
     "hero": {
       "src": "/images/previous-work/mychef-roast-carving-station-with-a-waterfront-view-behind-the-buffet-145-large.webp",
@@ -3829,52 +3052,6 @@
         "caption": "Outdoor BBQ buffet with a chef, colourful skewers and blue balloons. Shown as service context, not as proof of a particular booking.",
         "width": 1280,
         "height": 960
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
-  },
-  "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow": {
-    "hero": {
-      "src": "/images/previous-work/mychef-garden-bbq-display-with-skewers-salads-and-a-chef-ready-for-service-003-large.webp",
-      "alt": "Garden BBQ display with skewers, salads and a chef ready for service."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-chef-turning-food-on-an-outdoor-grill-beside-a-villa-004-large.webp",
-        "alt": "Chef turning food on an outdoor grill beside a villa.",
-        "caption": "Chef turning food on an outdoor grill beside a villa. Shown as service context, not as proof of a particular booking.",
-        "width": 768,
-        "height": 1024
-      },
-      {
-        "src": "/images/previous-work/mychef-outdoor-skewer-buffet-with-vegetables-and-a-mychef-station-sign-005-large.webp",
-        "alt": "Outdoor skewer buffet with vegetables and a myCHEF station sign.",
-        "caption": "Outdoor skewer buffet with vegetables and a myCHEF station sign. Shown as service context, not as proof of a particular booking.",
-        "width": 1280,
-        "height": 960
-      }
-    ],
-    "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."
-  },
-  "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow": {
-    "hero": {
-      "src": "/images/previous-work/mychef-wide-view-of-a-garden-bbq-buffet-beneath-palm-trees-006-large.webp",
-      "alt": "Wide view of a garden BBQ buffet beneath palm trees."
-    },
-    "inline": [
-      {
-        "src": "/images/previous-work/mychef-chef-arranging-skewers-at-a-bbq-station-beside-a-villa-wall-007-large.webp",
-        "alt": "Chef arranging skewers at a BBQ station beside a villa wall.",
-        "caption": "Chef arranging skewers at a BBQ station beside a villa wall. Shown as service context, not as proof of a particular booking.",
-        "width": 1024,
-        "height": 768
-      },
-      {
-        "src": "/images/previous-work/mychef-raw-burger-patties-and-marinated-ingredients-at-a-bbq-preparation-station-008-large.webp",
-        "alt": "Raw burger patties and marinated ingredients at a BBQ preparation station.",
-        "caption": "Raw burger patties and marinated ingredients at a BBQ preparation station. Shown as service context, not as proof of a particular booking.",
-        "width": 960,
-        "height": 1280
       }
     ],
     "provenance": "Owner-supplied myCHEF previous-work photographs. They illustrate service context and are not evidence of the plan described in the guide."

@@ -15,8 +15,9 @@ import { RYZE_BLOG_PATHS } from '@/content/ryzeBlogPaths'
  */
 export default function SiloTrail() {
   const { pathname } = useLocation()
-  const trail = trailFor(pathname)
-  if (trail.length < 2 || hasOwnHeroTrail(pathname) || RYZE_BLOG_PATHS.includes(pathname)) return null
+  const clean = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname
+  const trail = trailFor(clean)
+  if (trail.length < 2 || hasOwnHeroTrail(clean) || RYZE_BLOG_PATHS.includes(clean)) return null
 
   return (
     <nav aria-label="Breadcrumb" className="pointer-events-none absolute inset-x-0 top-0 z-20">

@@ -67,9 +67,10 @@
   },
   "published_at": "2026-12-01T21:40:55.969Z",
   "updated_at": "2026-12-01T21:40:55.969Z",
-  "status": "published",
+  "status": "retired",
   "hub": "institutional",
   "supporting_pages": [
     "/institutional-catering-dubai"
-  ]
+  ],
+  "retired_to": "/school-catering-dubai"
 }

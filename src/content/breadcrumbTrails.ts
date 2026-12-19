@@ -44,19 +44,6 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Allergy safe catering"
   }
  ],
- "/apartment-private-dining-dubai": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/luxury-dining-experiences",
-   "label": "Luxury dining"
-  },
-  {
-   "label": "Private chef for apartment"
-  }
- ],
  "/arabic-catering-dubai": [
   {
    "href": "/",
@@ -247,23 +234,6 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Best catering companies for law firms in Dubai 2026"
   }
  ],
- "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "href": "/blog/topic/corporate",
-   "label": "Corporate & Team Catering"
-  },
-  {
-   "label": "Best catering companies for real estate open houses in Dubai 2026"
-  }
- ],
  "/blog/best-catering-companies-for-retail-launches-in-dubai": [
   {
    "href": "/",
@@ -279,40 +249,6 @@ export const TRAILS: Record<string, Crumb[]> = {
   },
   {
    "label": "Best catering companies for retail launches in Dubai 2026"
-  }
- ],
- "/blog/best-catering-companies-for-schools-in-dubai": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "href": "/blog/topic/institutional",
-   "label": "Nurseries, Schools & Canteens"
-  },
-  {
-   "label": "Best catering companies for schools in Dubai 2026"
-  }
- ],
- "/blog/best-catering-companies-in-abu-dhabi": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "href": "/blog/topic/menus-dietary",
-   "label": "Menus, Brunch & Dietary"
-  },
-  {
-   "label": "myCHEF caters in Dubai and does not cover Abu Dhabi"
   }
  ],
  "/blog/best-corporate-event-catering-companies-in-dubai": [
@@ -423,23 +359,6 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Best Private Chefs for Villas in Dubai: What to Compare"
   }
  ],
- "/blog/best-private-chefs-in-abu-dhabi": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "href": "/blog/topic/private-chef",
-   "label": "Private Chef Guides"
-  },
-  {
-   "label": "Private chef bookings with myCHEF are for Dubai"
-  }
- ],
  "/blog/best-private-chefs-in-dubai-for-home-dining": [
   {
    "href": "/",
@@ -450,7 +369,7 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Blog"
   },
   {
-   "label": "Household chef or event catering: which arrangement do you need?"
+   "label": "Best private chefs in Dubai for home dining"
   }
  ],
  "/blog/best-private-cooking-class-experiences-in-dubai": [
@@ -516,23 +435,6 @@ export const TRAILS: Record<string, Crumb[]> = {
   },
   {
    "label": "Best Yacht Catering Companies in Dubai: What to Compare"
-  }
- ],
- "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "href": "/blog/topic/menus-dietary",
-   "label": "Menus, Brunch & Dietary"
-  },
-  {
-   "label": "How to move a catering date in Dubai"
   }
  ],
  "/blog/brunch-at-home-dubai": [
@@ -783,23 +685,6 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Custom yacht catering menus for dietary needs in Dubai"
   }
  ],
- "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "href": "/blog/topic/celebrations",
-   "label": "Weddings, Parties & Celebrations"
-  },
-  {
-   "label": "Can you book bachelor or bachelorette party catering in Dubai?"
-  }
- ],
  "/blog/can-you-book-bachelor-party-catering-in-dubai": [
   {
    "href": "/",
@@ -864,36 +749,6 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Catering Access When There Is No Service Lift"
   }
  ],
- "/blog/catering-for-facilities-management-firms-complete-guide": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "href": "/blog/topic/corporate",
-   "label": "Corporate & Team Catering"
-  },
-  {
-   "label": "Catering for facilities management firms: complete 2026 guide"
-  }
- ],
- "/blog/catering-for-international-schools-in-dubai-complete-guide": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "label": "School event catering briefs: access, timing and dietary needs"
-  }
- ],
  "/blog/catering-leftovers-plan-dubai": [
   {
    "href": "/",
@@ -926,23 +781,6 @@ export const TRAILS: Record<string, Crumb[]> = {
   },
   {
    "label": "Catering services for wedding planners: complete 2026 guide"
-  }
- ],
- "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "href": "/blog/topic/private-chef",
-   "label": "Private Chef Guides"
-  },
-  {
-   "label": "Chef training academy to kitchen placement: how myCHEF vets new chefs"
   }
  ],
  "/blog/christmas-lunch-at-home-planning-dubai": [
@@ -1056,23 +894,6 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Corporate yacht catering in Dubai: food for a business charter"
   }
  ],
- "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "href": "/blog/topic/private-chef",
-   "label": "Private Chef Guides"
-  },
-  {
-   "label": "Cuisine preference form to confirmed menu: how myCHEF matches chefs"
-  }
- ],
  "/blog/desert-dinner-party-dubai": [
   {
    "href": "/",
@@ -1174,23 +995,6 @@ export const TRAILS: Record<string, Crumb[]> = {
   },
   {
    "label": "Engagement party food planning in Dubai: a guide for two families"
-  }
- ],
- "/blog/event-planner-partnership-to-signed-proposal-how-it-works": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "href": "/blog/topic/celebrations",
-   "label": "Weddings, Parties & Celebrations"
-  },
-  {
-   "label": "Event planner partnership to signed proposal: how it works"
   }
  ],
  "/blog/family-dinner-staggered-arrivals": [
@@ -1338,40 +1142,6 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "How do caterers manage gluten-free cross-contact at events?"
   }
  ],
- "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "href": "/blog/topic/outdoor",
-   "label": "Outdoor & Destination Dining"
-  },
-  {
-   "label": "How do you choose indoor or outdoor catering in Dubai?"
-  }
- ],
- "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "href": "/blog/topic/corporate",
-   "label": "Corporate & Team Catering"
-  },
-  {
-   "label": "How do you set up daily staff meal catering in Dubai?"
-  }
- ],
  "/blog/how-far-ahead-book-caterer-dubai": [
   {
    "href": "/",
@@ -1421,23 +1191,6 @@ export const TRAILS: Record<string, Crumb[]> = {
   },
   {
    "label": "How far in advance should you book birthday catering in Dubai?"
-  }
- ],
- "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "href": "/blog/topic/corporate",
-   "label": "Corporate & Team Catering"
-  },
-  {
-   "label": "How far in advance should you book corporate catering in Dubai?"
   }
  ],
  "/blog/how-long-does-a-private-chef-home-visit-take-in-dubai": [
@@ -1874,19 +1627,6 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "How much does weekly meal prep cost in Dubai?"
   }
  ],
- "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "label": "What should a weekly meal-prep quote include?"
-  }
- ],
  "/blog/how-much-does-yacht-catering-cost-in-dubai": [
   {
    "href": "/",
@@ -1919,23 +1659,6 @@ export const TRAILS: Record<string, Crumb[]> = {
   },
   {
    "label": "Indoor or outdoor catering in Dubai: how to choose"
-  }
- ],
- "/blog/how-to-choose-school-meals-catering-dubai": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "href": "/blog/topic/institutional",
-   "label": "Nurseries, Schools & Canteens"
-  },
-  {
-   "label": "How to choose a school meals catering service in Dubai"
   }
  ],
  "/blog/how-to-connect-a-private-chef-to-your-yacht-charter-in-dubai": [
@@ -2041,23 +1764,6 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Iftar at home"
   }
  ],
- "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "href": "/blog/topic/celebrations",
-   "label": "Weddings, Parties & Celebrations"
-  },
-  {
-   "label": "Influencer request to styled shoot: how myCHEF collaborations work"
-  }
- ],
  "/blog/is-a-private-chef-worth-it-in-dubai-in": [
   {
    "href": "/",
@@ -2138,23 +1844,6 @@ export const TRAILS: Record<string, Crumb[]> = {
   },
   {
    "label": "How do you review your first month with a household chef?"
-  }
- ],
- "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "href": "/blog/topic/private-chef",
-   "label": "Private Chef Guides"
-  },
-  {
-   "label": "Neighbourhood enquiry to matched chef: how location bookings work"
   }
  ],
  "/blog/nursery-meals-vs-packed-lunch-dubai": [
@@ -2647,23 +2336,6 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "How to plan seating and service flow for a private dinner at home"
   }
  ],
- "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "href": "/blog/topic/private-chef",
-   "label": "Private Chef Guides"
-  },
-  {
-   "label": "Property handover to first chef visit: household onboarding workflow"
-  }
- ],
  "/blog/ramadan-iftar-catering-trends-2026": [
   {
    "href": "/",
@@ -2794,23 +2466,6 @@ export const TRAILS: Record<string, Crumb[]> = {
   },
   {
    "label": "A Yacht Party Food Timeline for Three Hours in Dubai"
-  }
- ],
- "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/blog",
-   "label": "Blog"
-  },
-  {
-   "href": "/blog/topic/celebrations",
-   "label": "Weddings, Parties & Celebrations"
-  },
-  {
-   "label": "Venue partner booking to on-site chef setup: Dubai event workflow"
   }
  ],
  "/blog/wedding-catering-cost-dubai": [
@@ -2969,8 +2624,8 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Home"
   },
   {
-   "href": "/festive-catering-dubai",
-   "label": "Festive catering"
+   "href": "/christmas-catering-dubai",
+   "label": "Christmas catering"
   },
   {
    "label": "Breakfast catering"
@@ -2982,8 +2637,8 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Home"
   },
   {
-   "href": "/festive-catering-dubai",
-   "label": "Festive catering"
+   "href": "/christmas-catering-dubai",
+   "label": "Christmas catering"
   },
   {
    "label": "Brunch catering"
@@ -3198,10 +2853,6 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Home"
   },
   {
-   "href": "/festive-catering-dubai",
-   "label": "Festive catering"
-  },
-  {
    "label": "Christmas catering"
   }
  ],
@@ -3266,19 +2917,6 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Corporate booking terms"
   }
  ],
- "/corporate-catering-checklist-dubai": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/guides",
-   "label": "Guides"
-  },
-  {
-   "label": "Corporate catering checklist"
-  }
- ],
  "/corporate-dinner-package-dubai": [
   {
    "href": "/",
@@ -3303,19 +2941,6 @@ export const TRAILS: Record<string, Crumb[]> = {
   },
   {
    "label": "Corporate event catering"
-  }
- ],
- "/corporate-retainer-dubai": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/corporate",
-   "label": "Corporate dining"
-  },
-  {
-   "label": "Corporate catering contract"
   }
  ],
  "/corporate/menus-prices": [
@@ -3372,8 +2997,8 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Home"
   },
   {
-   "href": "/festive-catering-dubai",
-   "label": "Festive catering"
+   "href": "/christmas-catering-dubai",
+   "label": "Christmas catering"
   },
   {
    "label": "Diwali catering"
@@ -3437,8 +3062,8 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Home"
   },
   {
-   "href": "/festive-catering-dubai",
-   "label": "Festive catering"
+   "href": "/christmas-catering-dubai",
+   "label": "Christmas catering"
   },
   {
    "label": "Eid catering"
@@ -3486,15 +3111,6 @@ export const TRAILS: Record<string, Crumb[]> = {
   },
   {
    "label": "FAQ"
-  }
- ],
- "/festive-catering-dubai": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "label": "Festive catering"
   }
  ],
  "/founding-customer-offer": [
@@ -3571,19 +3187,6 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Grazing tables"
   }
  ],
- "/guide/private-dining-dubai": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/guides",
-   "label": "Guides"
-  },
-  {
-   "label": "Private dining guide"
-  }
- ],
  "/guides": [
   {
    "href": "/",
@@ -3645,19 +3248,6 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "How booking works"
   }
  ],
- "/how-to-choose-caterer-dubai": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/guides",
-   "label": "Guides"
-  },
-  {
-   "label": "How to choose a caterer"
-  }
- ],
  "/how-we-vet-our-chefs": [
   {
    "href": "/",
@@ -3669,19 +3259,6 @@ export const TRAILS: Record<string, Crumb[]> = {
   },
   {
    "label": "How chefs are vetted"
-  }
- ],
- "/iftar-catering-dubai": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/festive-catering-dubai",
-   "label": "Festive catering"
-  },
-  {
-   "label": "Iftar catering"
   }
  ],
  "/indian-catering-dubai": [
@@ -3899,8 +3476,8 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Home"
   },
   {
-   "href": "/festive-catering-dubai",
-   "label": "Festive catering"
+   "href": "/christmas-catering-dubai",
+   "label": "Christmas catering"
   },
   {
    "label": "New year catering"
@@ -4294,24 +3871,11 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Home"
   },
   {
-   "href": "/festive-catering-dubai",
-   "label": "Festive catering"
+   "href": "/christmas-catering-dubai",
+   "label": "Christmas catering"
   },
   {
    "label": "Ramadan catering"
-  }
- ],
- "/ramadan-catering-guide-dubai": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/guides",
-   "label": "Guides"
-  },
-  {
-   "label": "Ramadan catering guide"
   }
  ],
  "/referral-programme": [
@@ -4450,8 +4014,8 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Home"
   },
   {
-   "href": "/festive-catering-dubai",
-   "label": "Festive catering"
+   "href": "/christmas-catering-dubai",
+   "label": "Christmas catering"
   },
   {
    "label": "Uae national day catering"
@@ -4561,19 +4125,6 @@ export const TRAILS: Record<string, Crumb[]> = {
    "label": "Wedding catering"
   }
  ],
- "/wedding-catering-menu-planning-dubai": [
-  {
-   "href": "/",
-   "label": "Home"
-  },
-  {
-   "href": "/guides",
-   "label": "Guides"
-  },
-  {
-   "label": "Wedding menu planning"
-  }
- ],
  "/weekly-meal-prep-dubai": [
   {
    "href": "/",
@@ -4620,7 +4171,6 @@ export const HERO_ROUTES: string[] = [
  "/",
  "/about",
  "/allergy-safe-catering-dubai",
- "/apartment-private-dining-dubai",
  "/arabic-catering-dubai",
  "/asian-catering-dubai",
  "/baby-shower-catering-dubai",
@@ -4636,7 +4186,6 @@ export const HERO_ROUTES: string[] = [
  "/blog/corporate-catering-full-service-vs-drop-off",
  "/blog/corporate-event-catering-ideas-dubai",
  "/blog/desert-dinner-party-dubai",
- "/blog/dinner-party-menu-ideas-dubai",
  "/blog/dubai-school-food-rules-2026",
  "/blog/grazing-table-vs-buffet-dubai",
  "/blog/halal-private-dining-dubai-what-to-ask",
@@ -4655,7 +4204,6 @@ export const HERO_ROUTES: string[] = [
  "/blog/topic/:hub",
  "/blog/vegan-catering-dubai-guide",
  "/blog/wedding-catering-cost-dubai",
- "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
  "/blog/yacht-party-menu-ideas-dubai",
  "/booking-protection-insurance",
  "/brand-activation-catering-dubai",
@@ -4682,10 +4230,8 @@ export const HERO_ROUTES: string[] = [
  "/contact",
  "/corporate",
  "/corporate-booking-terms",
- "/corporate-catering-checklist-dubai",
  "/corporate-dinner-package-dubai",
  "/corporate-event-catering-dubai",
- "/corporate-retainer-dubai",
  "/corporate/menus-prices",
  "/cuisines-dubai",
  "/date-night-package-dubai",
@@ -4701,7 +4247,6 @@ export const HERO_ROUTES: string[] = [
  "/exhibition-catering-dubai",
  "/family-feast-package-dubai",
  "/faq",
- "/festive-catering-dubai",
  "/fitness-meal-prep-dubai",
  "/founding-customer-offer",
  "/full-time-private-chef-dubai",
@@ -4709,15 +4254,12 @@ export const HERO_ROUTES: string[] = [
  "/gallery",
  "/gift-cards",
  "/grazing-table-dubai",
- "/guide/private-dining-dubai",
  "/guides",
  "/halal-catering-dubai",
  "/halal-private-dining-dubai",
  "/hospital-catering-dubai",
  "/how-it-works",
- "/how-to-choose-caterer-dubai",
  "/how-we-vet-our-chefs",
- "/iftar-catering-dubai",
  "/indian-catering-dubai",
  "/influencer-partnerships",
  "/inquiry",
@@ -4770,7 +4312,6 @@ export const HERO_ROUTES: string[] = [
  "/proposal-dinner-dubai",
  "/quality-guarantee-dubai",
  "/ramadan-catering-dubai",
- "/ramadan-catering-guide-dubai",
  "/referral-programme",
  "/review",
  "/romantic-dinner-dubai",
@@ -4790,7 +4331,6 @@ export const HERO_ROUTES: string[] = [
  "/vip-club",
  "/wedding-catering-checklist-dubai",
  "/wedding-catering-dubai",
- "/wedding-catering-menu-planning-dubai",
  "/weekly-meal-prep-dubai",
  "/wellness-meal-prep-dubai",
  "/yachts"
@@ -4832,10 +4372,6 @@ export const CHILDREN: Record<string, Crumb[]> = {
   {
    "href": "/blog/how-long-does-meal-prep-stay-fresh-in-the-fridge",
    "label": "How long does meal prep stay fresh in the fridge?"
-  },
-  {
-   "href": "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in",
-   "label": "What should a weekly meal-prep quote include?"
   },
   {
    "href": "/blog/is-it-safe-to-let-a-private-chef-cook-in-my-home-in-dubai",
@@ -4924,10 +4460,6 @@ export const CHILDREN: Record<string, Crumb[]> = {
    "label": "Can catering companies in Dubai provide serving staff and cleanup?"
   },
   {
-   "href": "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
-   "label": "Can you book bachelor or bachelorette party catering in Dubai?"
-  },
-  {
    "href": "/blog/can-you-book-bachelor-party-catering-in-dubai",
    "label": "Bachelor and bachelorette party catering in Dubai"
   },
@@ -4942,10 +4474,6 @@ export const CHILDREN: Record<string, Crumb[]> = {
   {
    "href": "/blog/engagement-party-food-planning-dubai",
    "label": "Engagement party food planning in Dubai: a guide for two families"
-  },
-  {
-   "href": "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
-   "label": "Event planner partnership to signed proposal: how it works"
   },
   {
    "href": "/blog/housewarming-party-food-dubai",
@@ -4984,10 +4512,6 @@ export const CHILDREN: Record<string, Crumb[]> = {
    "label": "Indoor or outdoor catering in Dubai: how to choose"
   },
   {
-   "href": "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
-   "label": "Influencer request to styled shoot: how myCHEF collaborations work"
-  },
-  {
    "href": "/blog/party-food-portions-per-guest-dubai",
    "label": "Party food portions per guest: planning a home buffet in Dubai"
   },
@@ -4998,20 +4522,12 @@ export const CHILDREN: Record<string, Crumb[]> = {
   {
    "href": "/blog/surprise-dinner-arrivals-deliveries",
    "label": "A Surprise Dinner Plan for Arrivals and Deliveries"
-  },
-  {
-   "href": "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
-   "label": "Venue partner booking to on-site chef setup: Dubai event workflow"
   }
  ],
  "/blog/topic/corporate": [
   {
    "href": "/blog/best-catering-companies-for-law-firms-in-dubai",
    "label": "Best catering companies for law firms in Dubai 2026"
-  },
-  {
-   "href": "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
-   "label": "Best catering companies for real estate open houses in Dubai 2026"
   },
   {
    "href": "/blog/best-catering-companies-for-retail-launches-in-dubai",
@@ -5026,24 +4542,12 @@ export const CHILDREN: Record<string, Crumb[]> = {
    "label": "Can breakfast catering be delivered before office hours in Dubai?"
   },
   {
-   "href": "/blog/catering-for-facilities-management-firms-complete-guide",
-   "label": "Catering for facilities management firms: complete 2026 guide"
-  },
-  {
    "href": "/blog/corporate-catering-for-tech-startups-complete-guide",
    "label": "Corporate catering for tech startups: complete 2026 guide"
   },
   {
-   "href": "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
-   "label": "How do you set up daily staff meal catering in Dubai?"
-  },
-  {
    "href": "/blog/how-far-in-advance-book-corporate-catering-dubai",
    "label": "How far ahead to book corporate catering in Dubai"
-  },
-  {
-   "href": "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
-   "label": "How far in advance should you book corporate catering in Dubai?"
   },
   {
    "href": "/blog/how-much-does-corporate-lunch-catering-cost-in-dubai",
@@ -5064,16 +4568,8 @@ export const CHILDREN: Record<string, Crumb[]> = {
  ],
  "/blog/topic/institutional": [
   {
-   "href": "/blog/best-catering-companies-for-schools-in-dubai",
-   "label": "Best catering companies for schools in Dubai 2026"
-  },
-  {
    "href": "/blog/corporate-catering-for-universities-complete-guide",
    "label": "Corporate catering for universities: complete 2026 guide"
-  },
-  {
-   "href": "/blog/how-to-choose-school-meals-catering-dubai",
-   "label": "How to choose a school meals catering service in Dubai"
   },
   {
    "href": "/blog/school-caterer-backup-plan-missed-delivery",
@@ -5089,14 +4585,6 @@ export const CHILDREN: Record<string, Crumb[]> = {
   }
  ],
  "/blog/topic/menus-dietary": [
-  {
-   "href": "/blog/best-catering-companies-in-abu-dhabi",
-   "label": "myCHEF caters in Dubai and does not cover Abu Dhabi"
-  },
-  {
-   "href": "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
-   "label": "How to move a catering date in Dubai"
-  },
   {
    "href": "/blog/catering-access-without-service-lift",
    "label": "Catering Access When There Is No Service Lift"
@@ -5152,10 +4640,6 @@ export const CHILDREN: Record<string, Crumb[]> = {
    "label": "Corporate yacht catering in Dubai: food for a business charter"
   },
   {
-   "href": "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
-   "label": "How do you choose indoor or outdoor catering in Dubai?"
-  },
-  {
    "href": "/blog/how-much-does-bbq-catering-cost-in-dubai",
    "label": "How much does BBQ catering cost in Dubai?"
   },
@@ -5174,10 +4658,6 @@ export const CHILDREN: Record<string, Crumb[]> = {
  ],
  "/blog/topic/private-chef": [
   {
-   "href": "/blog/best-private-chefs-in-abu-dhabi",
-   "label": "Private chef bookings with myCHEF are for Dubai"
-  },
-  {
    "href": "/blog/can-a-private-chef-prepare-meals-for-home-recovery-in-dubai",
    "label": "Can a private chef prepare recovery meals at home in Dubai?"
   },
@@ -5188,14 +4668,6 @@ export const CHILDREN: Record<string, Crumb[]> = {
   {
    "href": "/blog/can-you-host-a-private-dining-experience-in-a-dubai-apartment",
    "label": "Can you host a private dining experience in a Dubai apartment?"
-  },
-  {
-   "href": "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
-   "label": "Chef training academy to kitchen placement: how myCHEF vets new chefs"
-  },
-  {
-   "href": "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
-   "label": "Cuisine preference form to confirmed menu: how myCHEF matches chefs"
   },
   {
    "href": "/blog/do-private-chefs-in-dubai-clean-the-kitchen-after-cooking",
@@ -5242,10 +4714,6 @@ export const CHILDREN: Record<string, Crumb[]> = {
    "label": "Live-in or live-out chef at home in Dubai: what to decide?"
   },
   {
-   "href": "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
-   "label": "Neighbourhood enquiry to matched chef: how location bookings work"
-  },
-  {
    "href": "/blog/part-time-or-full-time-private-chef-dubai",
    "label": "Part-time or full-time private chef: how many hours?"
   },
@@ -5272,10 +4740,6 @@ export const CHILDREN: Record<string, Crumb[]> = {
   {
    "href": "/blog/private-dining-at-home-vs-restaurant-dubai",
    "label": "Private dining at home or a private room: which to choose?"
-  },
-  {
-   "href": "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
-   "label": "Property handover to first chef visit: household onboarding workflow"
   },
   {
    "href": "/blog/same-day-private-chef-dinner-dubai",
@@ -5392,10 +4856,6 @@ export const CHILDREN: Record<string, Crumb[]> = {
   {
    "href": "/corporate-event-catering-dubai",
    "label": "Corporate event catering"
-  },
-  {
-   "href": "/corporate-retainer-dubai",
-   "label": "Corporate catering contract"
   },
   {
    "href": "/corporate/menus-prices",
@@ -5548,44 +5008,6 @@ export const CHILDREN: Record<string, Crumb[]> = {
    "label": "Trust and programs"
   }
  ],
- "/festive-catering-dubai": [
-  {
-   "href": "/breakfast-catering-dubai",
-   "label": "Breakfast catering"
-  },
-  {
-   "href": "/brunch-catering-dubai",
-   "label": "Brunch catering"
-  },
-  {
-   "href": "/christmas-catering-dubai",
-   "label": "Christmas catering"
-  },
-  {
-   "href": "/diwali-catering-dubai",
-   "label": "Diwali catering"
-  },
-  {
-   "href": "/eid-catering-dubai",
-   "label": "Eid catering"
-  },
-  {
-   "href": "/iftar-catering-dubai",
-   "label": "Iftar catering"
-  },
-  {
-   "href": "/new-year-catering-dubai",
-   "label": "New year catering"
-  },
-  {
-   "href": "/ramadan-catering-dubai",
-   "label": "Ramadan catering"
-  },
-  {
-   "href": "/uae-national-day-catering-dubai",
-   "label": "Uae national day catering"
-  }
- ],
  "/guides": [
   {
    "href": "/blog",
@@ -5641,7 +5063,7 @@ export const CHILDREN: Record<string, Crumb[]> = {
   },
   {
    "href": "/blog/best-private-chefs-in-dubai-for-home-dining",
-   "label": "Household chef or event catering: which arrangement do you need?"
+   "label": "Best private chefs in Dubai for home dining"
   },
   {
    "href": "/blog/best-private-cooking-class-experiences-in-dubai",
@@ -5678,10 +5100,6 @@ export const CHILDREN: Record<string, Crumb[]> = {
   {
    "href": "/blog/canape-reception-planning-dubai",
    "label": "Canapé Reception Planning in Dubai"
-  },
-  {
-   "href": "/blog/catering-for-international-schools-in-dubai-complete-guide",
-   "label": "School event catering briefs: access, timing and dietary needs"
   },
   {
    "href": "/blog/christmas-lunch-at-home-planning-dubai",
@@ -5844,10 +5262,6 @@ export const CHILDREN: Record<string, Crumb[]> = {
    "label": "Catering cost calculator"
   },
   {
-   "href": "/corporate-catering-checklist-dubai",
-   "label": "Corporate catering checklist"
-  },
-  {
    "href": "/dubai-catering-prices-guide",
    "label": "Catering prices"
   },
@@ -5860,20 +5274,8 @@ export const CHILDREN: Record<string, Crumb[]> = {
    "label": "Food trends 2026"
   },
   {
-   "href": "/guide/private-dining-dubai",
-   "label": "Private dining guide"
-  },
-  {
-   "href": "/how-to-choose-caterer-dubai",
-   "label": "How to choose a caterer"
-  },
-  {
    "href": "/private-chef-vs-catering-dubai",
    "label": "Private chef or catering"
-  },
-  {
-   "href": "/ramadan-catering-guide-dubai",
-   "label": "Ramadan catering guide"
   },
   {
    "href": "/villa-catering-ideas-dubai",
@@ -5882,10 +5284,6 @@ export const CHILDREN: Record<string, Crumb[]> = {
   {
    "href": "/wedding-catering-checklist-dubai",
    "label": "Wedding catering checklist"
-  },
-  {
-   "href": "/wedding-catering-menu-planning-dubai",
-   "label": "Wedding menu planning"
   }
  ],
  "/institutional-catering-dubai": [
@@ -5925,10 +5323,6 @@ export const CHILDREN: Record<string, Crumb[]> = {
   }
  ],
  "/luxury-dining-experiences": [
-  {
-   "href": "/apartment-private-dining-dubai",
-   "label": "Private chef for apartment"
-  },
   {
    "href": "/desert-dining-dubai",
    "label": "Desert dining"

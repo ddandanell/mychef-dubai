@@ -84,7 +84,7 @@ const ACTIVE_PATHS = new Set([
   CATERING_PATHS.menus,
   '/blog/wedding-catering-cost-dubai',
   '/wedding-catering-checklist-dubai',
-  '/wedding-catering-menu-planning-dubai',
+  '/wedding-catering-dubai',
 ])
 
 export function cateringClusterActive(pathname: string) {

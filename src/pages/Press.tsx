@@ -48,12 +48,12 @@ const linkableResources = [
   {
     title: 'Wedding Catering Menu Planning Guide',
     description: 'How to design a wedding menu, from canapés to late-night stations.',
-    href: '/wedding-catering-menu-planning-dubai',
+    href: '/wedding-catering-dubai',
   },
   {
     title: 'Private Dining Guide',
     description: 'Everything hosts need to know about hiring a private chef in Dubai.',
-    href: '/guide/private-dining-dubai',
+    href: '/luxury-dining-experiences',
   },
   {
     title: 'Dubai Food Trends Report 2026',

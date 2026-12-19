@@ -2,9 +2,6 @@
 export interface SeoAuditOverride { title?: string; description?: string }
 
 export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
-  "/blog/take-a-chef-alternatives-in": {
-    "description": "Compare Take a Chef alternatives for Dubai dining and events. Explore myCHEF for private chefs, weekly meal prep or catering, and what to ask before booking."
-  },
   "/school-catering-dubai": {
     "description": "School catering in Dubai for lunches and canteen service. Discuss pupil ages, meal numbers, dietary policies and facilities before requesting a proposal.",
     "title": "School Catering Dubai | Lunches & Canteen Proposals | myCHEF"
@@ -33,10 +30,6 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
   "/events": {
     "title": "Event Catering Dubai | Buffets From AED 120 | myCHEF",
     "description": "Event catering Dubai from AED 120 per person for a staffed buffet, before 5% VAT. Birthdays, weddings and private parties, with chefs and setup quoted."
-  },
-  "/wedding-catering-menu-planning-dubai": {
-    "title": "Wedding Menu Planning Dubai | Tastings | myCHEF",
-    "description": "Wedding menu planning in Dubai: compare plated dinners, buffets and live stations, then plan tastings, dietary alternatives and service around your venue."
   },
   "/blog/corporate-event-catering-ideas-dubai": {
     "title": "Corporate Event Catering Ideas Dubai | myCHEF",
@@ -110,9 +103,6 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
   },
   "/staff-meals-catering-dubai": {
     "title": "Staff Meals Catering Dubai | Daily Team Meals | myCHEF"
-  },
-  "/iftar-catering-dubai": {
-    "title": "Iftar Catering Dubai | Ramadan Menus | myCHEF"
   },
   "/ramadan-catering-dubai": {
     "title": "Ramadan Catering Dubai 2027 | Iftar & Suhoor | myCHEF",
@@ -296,10 +286,6 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
     "title": "Desert Dinner Party Dubai: Planning Guide | myCHEF",
     "description": "Plan a desert dinner party in Dubai with practical guidance on venue permission, access, cooking facilities, menus and service."
   },
-  "/blog/dinner-party-menu-ideas-dubai": {
-    "title": "Dinner Party Menu Ideas Dubai | myCHEF",
-    "description": "Dinner party menu ideas for Dubai homes: choose a balanced sequence of dishes, plan dietary needs and compare sharing or plated service."
-  },
   "/blog/dubai-school-food-rules-2026": {
     "title": "Dubai School Food Rules 2026 | myCHEF",
     "description": "A practical checklist for verifying Dubai school food requirements, provider approvals, menus, allergen information and responsibilities in 2026."
@@ -415,14 +401,6 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
     "title": "Canapé Catering Dubai | Finger Food & 50 Menu Ideas | myCHEF",
     "description": "Canapé catering in Dubai with 50 finger food ideas for parties and receptions. Explore hot, cold, vegetarian and sweet bites from AED 150pp before VAT."
   },
-  "/festive-catering-dubai": {
-    "title": "Festive Catering Dubai | Christmas, Diwali & Eid | myCHEF",
-    "description": "Festive catering in Dubai for Christmas, Diwali, Ramadan, Eid and New Year. Explore seasonal menus and service options for homes, offices and celebrations."
-  },
-  "/corporate-catering-checklist-dubai": {
-    "title": "Corporate Catering Checklist Dubai | Event Guide | myCHEF",
-    "description": "A corporate catering checklist for Dubai offices and events: guest counts, menus, access, equipment, dietary requirements, service times and written quotes."
-  },
   "/indian-catering-dubai": {
     "title": "Indian Catering Dubai | Regional Menus | myCHEF",
     "description": "Indian catering in Dubai with biryani, tandoor dishes, regional curries and chaat. Plan vegetarian or mixed menus for home celebrations and company events."
@@ -442,10 +420,6 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
   "/blog/private-chef-palm-jumeirah-guide": {
     "title": "Palm Jumeirah Dinner Planning: Kitchen & Access | myCHEF",
     "description": "A Palm Jumeirah dinner brief should explain property access, the kitchen and where guests will eat. Confirm the menu, staffing and price in writing."
-  },
-  "/guide/private-dining-dubai": {
-    "title": "How to Plan a Private Dinner at Home in Dubai | myCHEF",
-    "description": "Start a private dinner plan with the people at the table, the space available and the pace of the evening. Confirm the menu, staffing and price in writing."
   },
   "/blog/best-yacht-catering-services-in-dubai": {
     "title": "Comparing Yacht Catering Proposals in Dubai | myCHEF",

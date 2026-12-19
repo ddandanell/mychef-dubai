@@ -198,7 +198,7 @@ RULES = [
     },
     {
         "id": "never-delete-pages",
-        "rule": "Never delete a page. Park it (noindex, still resolving) if it must leave Google.",
+        "rule": "Never delete a page. Park it (noindex, still resolving) if it must leave Google. Owner-approved pruning waves may 301 a reviewed URL onto a live canonical owner.",
         "why": "A deleted URL drops the rankings, the links and the history. Parking keeps the URL alive "
                "while telling Google not to show it.",
         "where": "docs/seo/url-inventory.json · scripts/verify-url-stability.py · docs/seo/parked-urls.json",
@@ -238,7 +238,7 @@ RULES = [
     },
     {
         "id": "never-change-urls",
-        "rule": "Never change a live URL. New URLs may be added; a rename is a deletion.",
+        "rule": "Never change a live URL without an owner-approved 301 recorded in the contract. New URLs may be added; a silent rename is a deletion.",
         "why": "Changing a path that already ranks is how a page falls out of Google with no 301 anyone "
                "remembers to keep. The inventory freezes every contract URL the day it appears.",
         "where": "docs/seo/url-inventory.json · scripts/verify-url-stability.py",

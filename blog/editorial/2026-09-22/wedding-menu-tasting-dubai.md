@@ -20,7 +20,7 @@ If a particular dish has family significance, explain why. Is the important feat
 
 Share practical venue information too. Kitchen access, finishing space, service routes and equipment affect what can be delivered. A dish that looks excellent for four tasting plates still needs a credible event service plan.
 
-Use the [wedding menu planning guide](/wedding-catering-menu-planning-dubai) to organise the food brief and the [wedding checklist](/wedding-catering-checklist-dubai) for the wider coordination questions. The tasting should sit within that planning process, not replace it.
+Use the [wedding menu planning guide](/wedding-catering-dubai) to organise the food brief and the [wedding checklist](/wedding-catering-checklist-dubai) for the wider coordination questions. The tasting should sit within that planning process, not replace it.
 
 ## Taste the sequence, not just isolated favourites
 

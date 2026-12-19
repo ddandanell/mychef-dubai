@@ -156,7 +156,7 @@ export default function Corporate() {
           <Link to="/office-catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-black">Regular office catering</Link>
           <Link to="/corporate-event-catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-black">One-off company events</Link>
           <Link to="/business-lunch-catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-black">Business lunches</Link>
-          <Link to="/blog/catering-for-facilities-management-firms-complete-guide" className="text-gold-ink underline underline-offset-4 hover:text-black">Facilities teams</Link>
+          <Link to="/blog/how-to-connect-office-facilities-management-to-lunch-catering" className="text-gold-ink underline underline-offset-4 hover:text-black">Facilities teams</Link>
           <Link to="/blog/corporate-catering-for-universities-complete-guide" className="text-gold-ink underline underline-offset-4 hover:text-black">University catering</Link>
         </div>
       </nav>

@@ -26,7 +26,7 @@ const services = {
   glutenFree: { href: '/allergy-safe-catering-dubai', label: 'allergy-aware catering', anchor: 'allergy-aware catering and dietary planning in Dubai' },
   grazing: { href: '/grazing-table-dubai', label: 'grazing tables', anchor: 'grazing tables in Dubai' },
   halal: { href: '/halal-catering-dubai', label: 'halal catering', anchor: 'halal catering in Dubai' },
-  iftar: { href: '/iftar-catering-dubai', label: 'iftar catering', anchor: 'iftar catering in Dubai' },
+  iftar: { href: '/ramadan-catering-dubai', label: 'iftar catering', anchor: 'iftar catering in Dubai' },
   vegan: { href: '/vegan-catering-dubai', label: 'vegan catering', anchor: 'vegan catering in Dubai' },
   buffet: { href: '/buffet-catering-dubai', label: 'buffet catering', anchor: 'buffet catering in Dubai' },
   canape: { href: '/canape-catering-dubai', label: 'canapé catering', anchor: 'canapé catering in Dubai' },

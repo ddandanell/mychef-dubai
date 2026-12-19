@@ -70,9 +70,10 @@
   },
   "published_at": "2026-12-08T22:07:23.104Z",
   "updated_at": "2026-12-08T22:07:23.104Z",
-  "status": "published",
+  "status": "retired",
   "hub": "celebrations",
   "supporting_pages": [
     "/events"
-  ]
+  ],
+  "retired_to": "/influencer-partnerships"
 }

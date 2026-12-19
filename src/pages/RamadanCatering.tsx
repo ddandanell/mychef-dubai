@@ -2,7 +2,7 @@ import { NonCateringVisual } from '@/components/catering/CateringEditorial'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /ramadan-catering-dubai
 //     primary:     "ramadan catering dubai"
-//     subkeywords: "ramadan catering dubai price" · "ramadan catering cost per person dubai" · "best ramadan catering dubai" · "ramadan catering packages dubai" · "ramadan catering menu dubai" · "ramadan majlis catering dubai" · "ramadan buffet catering" · "ramadan iftar buffet dubai price"
+//     subkeywords: "ramadan catering dubai price" · "ramadan catering cost per person dubai" · "best ramadan catering dubai" · "ramadan catering packages dubai" · "ramadan catering menu dubai" · "ramadan majlis catering dubai" · "ramadan buffet catering" · "ramadan iftar buffet dubai price" · "iftar catering dubai" · "ramadan catering guide dubai"
 //   Rule: primary in title, H1, first 100 words and one H2. Subkeywords inside sentences only. Never target another page's primary.
 // END KEYWORD LOCK
 import { useRef } from 'react'
@@ -42,7 +42,7 @@ const ramadanFormats = [
     icon: Moon,
     title: 'Iftar catering',
     description: 'Dates, soup, Arabic mains and grills, timed to Maghrib at the address you give us.',
-    link: '/iftar-catering-dubai',
+    link: '/ramadan-catering-dubai',
   },
   {
     icon: Sunrise,
@@ -171,7 +171,7 @@ const relatedServices = [
     title: 'Iftar Catering',
     description: 'The Maghrib sitting: dates, soup, grills and mains.',
     image: '/service-events.webp',
-    link: '/iftar-catering-dubai',
+    link: '/ramadan-catering-dubai',
   },
   {
     title: 'Suhoor Catering',
@@ -363,7 +363,7 @@ export default function RamadanCatering() {
             A staffed buffet starts from AED 120 per person. Live stations from AED 150. Drop-off from AED 90. All before 5% VAT. No chef is guaranteed by name. Dietary notes go into the first draft.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Explore menus and service for the sunset meal with <Link to="/iftar-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">iftar catering</Link>. Suhoor can be included in your Ramadan proposal. The planning guide is the <Link to="/ramadan-catering-guide-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Ramadan catering guide</Link>. Eid after the month sits on <Link to="/eid-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Eid feasts</Link>. Book six to eight weeks ahead of Ramadan 2027.
+            Explore menus and service for the sunset meal with <Link to="/ramadan-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">iftar catering</Link>. Suhoor can be included in your Ramadan proposal. The planning guide is the <Link to="/ramadan-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Ramadan catering guide</Link>. Eid after the month sits on <Link to="/eid-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Eid feasts</Link>. Book six to eight weeks ahead of Ramadan 2027.
           </p>
         </div>
       </section>
@@ -542,7 +542,7 @@ export default function RamadanCatering() {
             {' '}see the latest{' '}
             Ramadan iftar catering trends for 2026,
             {' '}or browse dedicated{' '}
-            <Link to="/iftar-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">iftar</Link>{' '}
+            <Link to="/ramadan-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">iftar</Link>{' '}
             and{' '}
             <Link to="/ramadan-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">suhoor catering</Link>.
           </p>

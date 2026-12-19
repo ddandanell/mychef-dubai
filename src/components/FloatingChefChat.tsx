@@ -34,13 +34,10 @@ const topicMap: Record<string, string> = {
   '/blog/wedding-catering-cost-dubai': 'wedding catering cost',
   '/birthday-catering-dubai': 'birthday catering',
   '/cuisines-dubai': 'world cuisines',
-  '/festive-catering-dubai': 'festive catering',
   '/menus': 'our menus',
   '/guides': 'our planning guides',
   '/dubai-food-trends-report-2026': 'Dubai food trends',
   '/dubai-event-catering-price-guide-2026': 'event catering prices',
-  '/guide/private-dining-dubai': 'private dining',
-  '/wedding-catering-menu-planning-dubai': 'wedding menu planning',
   '/inquiry': 'your custom quote',
 }
 

@@ -172,7 +172,7 @@ export default function Events() {
             </Link>
             . Christmas, Diwali, Ramadan and National Day sit on{' '}
             <Link
-              to="/festive-catering-dubai"
+              to="/christmas-catering-dubai"
               className="text-gold-ink underline underline-offset-4 hover:text-gold"
             >
               festive catering Dubai

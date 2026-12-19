@@ -184,7 +184,7 @@ const faqs = [
   },
   {
     q: 'Can I get a BBQ if I live in an apartment with only a balcony?',
-    a: 'Open flame is not permitted on typical Dubai apartment balconies. A live BBQ needs a garden, terrace, rooftop, beach or yacht deck that allows it. For an apartment we cook a menu that does not need a fire on the balcony. See [apartment private dining in Dubai](/apartment-private-dining-dubai).',
+    a: 'Open flame is not permitted on typical Dubai apartment balconies. A live BBQ needs a garden, terrace, rooftop, beach or yacht deck that allows it. For an apartment we cook a menu that does not need a fire on the balcony. See [apartment private dining in Dubai](/private-chef-dubai).',
   },
   {
     q: 'Do you use charcoal or gas grills?',

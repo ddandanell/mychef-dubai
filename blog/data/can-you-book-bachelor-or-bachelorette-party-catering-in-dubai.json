@@ -71,9 +71,10 @@
   },
   "published_at": "2026-11-28T08:08:02.357Z",
   "updated_at": "2026-11-28T08:08:02.357Z",
-  "status": "published",
+  "status": "retired",
   "hub": "celebrations",
   "supporting_pages": [
     "/events"
-  ]
+  ],
+  "retired_to": "/blog/can-you-book-bachelor-party-catering-in-dubai"
 }

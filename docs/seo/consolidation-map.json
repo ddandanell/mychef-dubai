@@ -408,6 +408,390 @@
       "to": "/catering-dubai",
       "reason": "Guess-URL returned the empty SPA shell (soft 404); best live catering URL is the catering hub",
       "executed": "2026-09-06 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/apartment-private-dining-dubai",
+      "to": "/private-chef-dubai",
+      "reason": "Crawled - not indexed; 0 clicks, 14 impr, 5 sessions, 0 leads in 90d; apartment intent belongs on the private chef page.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
+      "to": "/blog/catering-for-real-estate-open-houses-in-dubai-complete-guide",
+      "reason": "Same topic as the open-house complete guide; discovered - not indexed; 0 clicks, 0 sessions.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/best-catering-companies-for-schools-in-dubai",
+      "to": "/school-catering-dubai",
+      "reason": "School catering intent owned by /school-catering-dubai; unknown to Google; 0 clicks, 0 sessions.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/best-catering-companies-in-abu-dhabi",
+      "to": "/catering-dubai",
+      "reason": "Off-geo (Abu Dhabi; contract forbids Abu Dhabi targeting); page says Dubai only; unknown to Google; 0 clicks, 0 sessions.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/best-private-chefs-in-abu-dhabi",
+      "to": "/private-chef-dubai",
+      "reason": "Off-geo (Abu Dhabi); discovered - not indexed; 0 clicks, 0 sessions.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
+      "to": "/booking-protection-insurance",
+      "reason": "Internal workflow/process post (published Dec 2026) with 0 impressions and 0 sessions in 90d; describes an internal process, not a buyer search.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
+      "to": "/blog/can-you-book-bachelor-party-catering-in-dubai",
+      "reason": "Near-duplicate of the older bachelor/bachelorette post; discovered - not indexed; 0 clicks, 0 sessions.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/catering-for-facilities-management-firms-complete-guide",
+      "to": "/blog/how-to-connect-office-facilities-management-to-lunch-catering",
+      "reason": "Same facilities-management topic as the older FM lunch post (435 impr); discovered - not indexed; 0 clicks, 0 sessions.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/catering-for-international-schools-in-dubai-complete-guide",
+      "to": "/school-catering-dubai",
+      "reason": "School catering intent owned by /school-catering-dubai; 1 click, 362 impr at pos 54, 7 sessions, 0 leads in 90d. | FLAGS: 1 GSC clicks in 90d",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/cateringdubai-ae-alternatives-in",
+      "to": "/catering-dubai",
+      "reason": "Competitor comparison/alternatives post with broken '-in' slug; 0 leads in 90d. FLAG: see GSC clicks/impressions in columns; small.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/cateringindubai-alternatives-in",
+      "to": "/catering-dubai",
+      "reason": "Competitor comparison/alternatives post with broken '-in' slug; 0 leads in 90d. FLAG: see GSC clicks/impressions in columns; small.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/cedar-tree-catering-alternatives-in",
+      "to": "/catering-dubai",
+      "reason": "Competitor comparison/alternatives post with broken '-in' slug; 0 leads in 90d. FLAG: see GSC clicks/impressions in columns; small.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/chef-maison-alternatives-in",
+      "to": "/catering-dubai",
+      "reason": "Competitor comparison/alternatives post with broken '-in' slug; 0 leads in 90d. FLAG: see GSC clicks/impressions in columns; small.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
+      "to": "/how-we-vet-our-chefs",
+      "reason": "Internal workflow/process post (published Dec 2026) with 0 impressions and 0 sessions in 90d; describes an internal process, not a buyer search.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
+      "to": "/private-chef-dubai",
+      "reason": "Internal workflow/process post (published Dec 2026) with 0 impressions and 0 sessions in 90d; describes an internal process, not a buyer search.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/dinner-party-menu-ideas-dubai",
+      "to": "/private-party-catering-dubai",
+      "reason": "Parked noindex post still linked from 1 post; 0 clicks; 301 removes the dead end.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/dish-ae-alternatives-in",
+      "to": "/catering-dubai",
+      "reason": "Competitor comparison/alternatives post with broken '-in' slug; 0 leads in 90d. FLAG: see GSC clicks/impressions in columns; small.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
+      "to": "/partners/event-planners-dubai",
+      "reason": "Internal workflow/process post (published Dec 2026) with 0 impressions and 0 sessions in 90d; describes an internal process, not a buyer search.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
+      "to": "/blog/how-to-choose-indoor-or-outdoor-catering-in-dubai",
+      "reason": "Duplicate of the indexed indoor/outdoor post (which has 1 click, 387 impr); 0 clicks, 0 sessions.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
+      "to": "/staff-meals-catering-dubai",
+      "reason": "Staff meals intent owned by /staff-meals-catering-dubai (4 leads in 90d); 0 clicks, 0 sessions.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
+      "to": "/blog/how-far-in-advance-book-corporate-catering-dubai",
+      "reason": "Duplicate of the indexed corporate booking lead-time post (1 click, 983 impr); 0 clicks, 0 sessions.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/how-to-choose-school-meals-catering-dubai",
+      "to": "/school-catering-dubai",
+      "reason": "School meals intent owned by /school-catering-dubai; 0 clicks, 14 impr, 4 sessions, 0 leads.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
+      "to": "/influencer-partnerships",
+      "reason": "Internal workflow/process post (published Dec 2026) with 0 impressions and 0 sessions in 90d; describes an internal process, not a buyer search.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/monchef-alternatives-in",
+      "to": "/catering-dubai",
+      "reason": "Competitor comparison/alternatives post with broken '-in' slug; 0 leads in 90d. FLAG: see GSC clicks/impressions in columns; small.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/mychef-vs-cateringindubai-which-is-better-in",
+      "to": "/catering-dubai",
+      "reason": "Competitor comparison/alternatives post with broken '-in' slug; 0 leads in 90d. FLAG: see GSC clicks/impressions in columns; small.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/mychef-vs-chef-maison-which-is-better-in",
+      "to": "/catering-dubai",
+      "reason": "Competitor comparison/alternatives post with broken '-in' slug; 0 leads in 90d. FLAG: see GSC clicks/impressions in columns; small.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/mychef-vs-dish-ae-which-is-better-in",
+      "to": "/catering-dubai",
+      "reason": "Competitor comparison/alternatives post with broken '-in' slug; 0 leads in 90d. FLAG: see GSC clicks/impressions in columns; small.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/mychef-vs-monchef-which-is-better-in",
+      "to": "/catering-dubai",
+      "reason": "Competitor comparison, broken '-in' slug, 0 leads. FLAG: 2 clicks / 263 impr in 90d. | FLAGS: 2 GSC clicks in 90d",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
+      "to": "/catering-dubai",
+      "reason": "Competitor comparison/alternatives post with broken '-in' slug; 0 leads in 90d. FLAG: see GSC clicks/impressions in columns; small.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/mychef-vs-taste-studio-which-is-better-in",
+      "to": "/catering-dubai",
+      "reason": "Competitor comparison, broken '-in' slug, 0 leads. FLAG: 2 clicks / 151 impr in 90d. | FLAGS: 2 GSC clicks in 90d",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
+      "to": "/private-chef-dubai",
+      "reason": "Internal workflow/process post (published Dec 2026) with 0 impressions and 0 sessions in 90d; describes an internal process, not a buyer search.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/pinch-gourmet-alternatives-in",
+      "to": "/catering-dubai",
+      "reason": "Competitor comparison/alternatives post with broken '-in' slug; 0 leads in 90d. FLAG: see GSC clicks/impressions in columns; small.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
+      "to": "/blog/can-a-private-chef-prepare-meals-for-home-recovery-in-dubai",
+      "reason": "Overlaps the home-recovery meals post; 0 clicks, 0 impr, 3 sessions, 0 leads.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
+      "to": "/private-chef-dubai",
+      "reason": "Internal workflow/process post (published Dec 2026) with 0 impressions and 0 sessions in 90d; describes an internal process, not a buyer search.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/smart-catering-alternatives-in",
+      "to": "/catering-dubai",
+      "reason": "Competitor comparison/alternatives post with broken '-in' slug; 0 leads in 90d. FLAG: see GSC clicks/impressions in columns; small.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/take-a-chef-alternatives-in",
+      "to": "/private-chef-dubai",
+      "reason": "Competitor comparison/alternatives post with broken '-in' slug; 0 leads in 90d. FLAG: see GSC clicks/impressions in columns; small.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/taste-studio-alternatives-in",
+      "to": "/catering-dubai",
+      "reason": "Competitor comparison/alternatives post with broken '-in' slug; 0 leads in 90d. FLAG: see GSC clicks/impressions in columns; small.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
+      "to": "/venue-partners",
+      "reason": "Internal workflow/process post (published Dec 2026) with 0 impressions and 0 sessions in 90d; describes an internal process, not a buyer search.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
+      "to": "/weekly-meal-prep-dubai",
+      "reason": "Parked noindex post still linked from 2 posts; 0 clicks; 301 removes the dead end.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/corporate-catering-checklist-dubai",
+      "to": "/corporate",
+      "reason": "Corporate checklist competing with /corporate on corporate queries (corporate catering 196 impr); 0 clicks, 1,076 impr, 4 sessions, 0 leads in 90d.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/corporate-retainer-dubai",
+      "to": "/corporate",
+      "reason": "Weak corporate variant; 0 clicks, 37 impr, 10 sessions, 0 leads in 90d.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/festive-catering-dubai",
+      "to": "/christmas-catering-dubai",
+      "reason": "Umbrella seasonal page splitting Christmas queries: 'christmas catering dubai' 128 impr here vs 405 on /christmas-catering-dubai; 0 clicks, 5 sessions, 0 leads in 90d.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/guide/private-dining-dubai",
+      "to": "/luxury-dining-experiences",
+      "reason": "Private-dining planning guide overlapping the private dining hub; 0 clicks, 23 impr, 3 sessions, 0 leads in 90d.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/how-to-choose-caterer-dubai",
+      "to": "/best-catering-companies-dubai",
+      "reason": "Same intent as /best-catering-companies-dubai (now titled 'Choosing a Catering Company: What to Check'); 0 clicks, 336 impr, 5 sessions, 0 leads in 90d.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/iftar-catering-dubai",
+      "to": "/ramadan-catering-dubai",
+      "reason": "Overlaps /ramadan-catering-dubai (Iftar & Suhoor); 0 clicks, 11 impressions, 7 sessions, 0 leads in 90d.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/ramadan-catering-guide-dubai",
+      "to": "/ramadan-catering-dubai",
+      "reason": "Duplicate of /ramadan-catering-dubai; 0 clicks, 0 sessions in 90d; GSC still shows stale noindex.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/wedding-catering-menu-planning-dubai",
+      "to": "/wedding-catering-dubai",
+      "reason": "Third wedding URL next to /wedding-catering-dubai and /wedding-catering-checklist-dubai; 0 clicks, 251 impr at pos 49, 5 sessions, 0 leads in 90d.",
+      "executed": "2026-12-19 via scripts/retire-url.py"
+    },
+    {
+      "phase": "ad hoc",
+      "status": "done",
+      "from": "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in",
+      "to": "/blog/how-much-does-weekly-meal-prep-cost-in-dubai",
+      "reason": "Broken '-in' slug; the clean slug already exists as a separate newer post. 0 clicks, 29 impr, 13 sessions, 0 leads; has 1 dofollow referring domain, passed on by the 301. | FLAGS: backlinks 1 from 1 ref domains (1 dofollow)",
+      "executed": "2026-12-19 via scripts/retire-url.py"
     }
   ]
 }
