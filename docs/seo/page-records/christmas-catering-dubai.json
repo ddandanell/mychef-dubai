@@ -82,6 +82,7 @@
     "src/lib/organizationSchema.ts",
     "src/lib/serviceAreas.ts",
     "src/lib/utils.ts",
+    "src/lib/whatsapp.ts",
     "src/pages/ChristmasCatering.tsx",
     "src/styles/catering-editorial.css",
     "src/styles/christmas-catering.css"
