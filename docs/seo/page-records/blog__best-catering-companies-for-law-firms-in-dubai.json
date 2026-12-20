@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/best-catering-companies-for-law-firms-in-dubai",
+  "path": "/blog/best-catering-companies-for-law-firms-in-dubai",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Compare law firm catering in Dubai for boardroom lunches and client receptions. Choose a service format and brief suppliers on timing, access and staffing.",
+  "keywords": {
+    "primary": "law firm catering dubai",
+    "secondary": [],
+    "primary_owner": "/blog/best-catering-companies-for-law-firms-in-dubai",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Law Firm Catering in Dubai: Compare Proposals | myCHEF",
+    "description": "Compare law firm catering in Dubai for boardroom lunches and client receptions. Choose a service format and brief suppliers on timing, access and staffing.",
+    "h1": [
+      "Law firm catering in Dubai: how to compare proposals"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/best-catering-companies-for-law-firms-in-dubai",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/best-catering-companies-for-law-firms-in-dubai.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/best-catering-companies-for-law-firms-in-dubai.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 1701,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "What makes a caterer a good fit for a law firm?"
+      },
+      {
+        "level": "h2",
+        "text": "Which catering format fits your event?"
+      },
+      {
+        "level": "h3",
+        "text": "Drop-off lunch: best for an internal session"
+      },
+      {
+        "level": "h3",
+        "text": "Staffed refreshments: best for a boardroom break"
+      },
+      {
+        "level": "h3",
+        "text": "Staffed canapés: best for a standing client reception"
+      },
+      {
+        "level": "h2",
+        "text": "How do you compare proposals on the same terms?"
+      },
+      {
+        "level": "h2",
+        "text": "What should the event-day brief say?"
+      },
+      {
+        "level": "h2",
+        "text": "FAQ"
+      },
+      {
+        "level": "h2",
+        "text": "Related guides"
+      },
+      {
+        "level": "h2",
+        "text": "Request a proposal for your event"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "How much does office catering cost per person in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does corporate lunch catering cost in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "Corporate catering for tech startups: complete 2026 guide"
+      },
+      {
+        "level": "h2",
+        "text": "Plan corporate catering in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "Find the menu for your next event."
+      },
+      {
+        "level": "h3",
+        "text": "Corporate menus & prices"
+      },
+      {
+        "level": "h2",
+        "text": "See the details. Picture your occasion."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/topic/corporate",
+        "anchor": "Corporate & Team Catering"
+      },
+      {
+        "url": "/blog/best-catering-companies-for-law-firms-in-dubai",
+        "anchor": "Law firm catering in Dubai: how to compare proposals",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/corporate",
+      "anchor": "corporate catering in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/corporate",
+        "anchor": "corporate catering in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

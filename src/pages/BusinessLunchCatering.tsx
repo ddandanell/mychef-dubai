@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /business-lunch-catering-dubai
 //     primary:     "business lunch catering dubai"
@@ -318,7 +319,7 @@ export default function BusinessLunchCatering() {
             Business lunches for boardrooms and client meetings, with discreet service that respects your agenda. Drop-off starts from AED 90 per person; bespoke plated dining is AED 700–950 per person.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 blun-hero-cta">Request a quote for this package</Link>
+            <Link to={inquiryHref('/business-lunch-catering-dubai')} className="btn-primary opacity-0 translate-y-4 blun-hero-cta">Request a quote for this package</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -346,7 +347,7 @@ export default function BusinessLunchCatering() {
             Business lunch catering in Dubai keeps the meal aligned with your meeting. Choose a labelled working lunch delivered ready to serve, or a plated client lunch with attentive table service. Menus, access and timings are agreed around your agenda.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
-            Delivered working lunches start from AED 90 per person. Chef-led plated client lunches are AED 700 to 950 per person. Choose the format that suits the meeting. For regular team meals, explore <Link to="/office-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">office catering</Link>. A seated evening for 10 to 15 guests is the <Link to="/corporate-dinner-package-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate dinner package</Link>. Explore the full range of <Link to="/corporate" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate catering in Dubai</Link>.
+            Delivered working lunches start from AED 90 per person. Chef-led plated client lunches are AED 700 to 950 per person. Choose the format that suits the meeting. For regular team meals, explore <Link to="/office-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">office catering</Link>. A seated evening for 10 to 15 guests is the <Link to="/corporate-dinner-package-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">corporate dinner package</Link>. Explore the full range of <Link to="/corporate" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">corporate catering in Dubai</Link>.
           </p>
         </div>
       </section>
@@ -463,7 +464,7 @@ export default function BusinessLunchCatering() {
           <div className="blun-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="blun-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -574,7 +575,7 @@ export default function BusinessLunchCatering() {
             Send the date, the floor, the headcount and whether anyone should stay in the room. You get an itemised proposal. Dietary notes can follow.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request a corporate catering quote</Link>
+            <Link to={inquiryHref('/business-lunch-catering-dubai')} className="btn-primary">Request a corporate catering quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

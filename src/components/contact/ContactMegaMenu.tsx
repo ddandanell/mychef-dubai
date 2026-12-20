@@ -1,8 +1,9 @@
-import { Link } from 'react-router'
+import { Link, useLocation } from 'react-router'
 import { ArrowRight } from 'lucide-react'
 import { NavigationMenuLink } from '@/components/ui/navigation-menu'
 import { CONTACT_NAV } from '@/content/contactNav'
 import { CONTACT_ICONS } from './contactIcons'
+import { inquiryHref } from '@/lib/inquiry'
 
 function MegaColumn({
   heading,
@@ -42,6 +43,7 @@ function MegaColumn({
 }
 
 export default function ContactMegaMenu() {
+  const { pathname } = useLocation()
   const reach = CONTACT_NAV.slice(0, 2)
   const company = CONTACT_NAV.slice(2)
 
@@ -53,7 +55,7 @@ export default function ContactMegaMenu() {
       </div>
       <p className="mt-5 border-t border-gold/25 px-3.5 pt-4 font-inter text-body-sm text-white/45">
         Already know what you need?{' '}
-        <Link to="/inquiry" className="text-gold hover:text-gold-light">
+        <Link to={inquiryHref(pathname === '/inquiry' ? undefined : pathname)} className="text-gold hover:text-gold-light">
           Request a proposal.
         </Link>
       </p>

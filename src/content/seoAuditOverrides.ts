@@ -358,7 +358,7 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
     "description": "Part time private chef in Dubai from AED 900 member rate with 4+ prepaid visits per month. Single visits also welcome. Compare cooking options and prices."
   },
   "/catering-dubai": {
-    "description": "Catering Dubai from AED 90 per person for drop-off and AED 120 for a staffed buffet, before 5% VAT. Homes, offices and private parties, with waiters only when needed.",
+    "description": "Catering Dubai from AED 90 per person drop-off and AED 120 staffed buffet, before 5% VAT. Homes, offices and parties, with waiters when needed.",
     "title": "Catering Dubai | Drop-Off From AED 90 | myCHEF"
   },
   "/wedding-catering-dubai": {

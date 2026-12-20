@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /ramadan-catering-dubai
 //     primary:     "ramadan catering dubai"
@@ -363,7 +364,7 @@ export default function RamadanCatering() {
             A staffed buffet starts from AED 120 per person. Live stations from AED 150. Drop-off from AED 90. All before 5% VAT. No chef is guaranteed by name. Dietary notes go into the first draft.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Explore menus and service for the sunset meal with <Link to="/ramadan-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">iftar catering</Link>. Suhoor can be included in your Ramadan proposal. The planning guide is the <Link to="/ramadan-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Ramadan catering guide</Link>. Eid after the month sits on <Link to="/eid-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Eid feasts</Link>. For other hosted gatherings, see <Link to="/events" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">event catering in Dubai</Link>. Book six to eight weeks ahead of Ramadan 2027.
+            Explore menus and service for the sunset meal with <Link to="/ramadan-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">iftar catering</Link>. Suhoor can be included in your Ramadan proposal. The planning guide is the <Link to="/ramadan-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">Ramadan catering guide</Link>. Eid after the month sits on <Link to="/eid-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">Eid feasts</Link>. For other hosted gatherings, see <Link to="/events" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">event catering in Dubai</Link>. Book six to eight weeks ahead of Ramadan 2027.
           </p>
         </div>
       </section>
@@ -433,7 +434,7 @@ export default function RamadanCatering() {
           <div className="ram-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="ram-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -542,9 +543,9 @@ export default function RamadanCatering() {
             {' '}see the latest{' '}
             Ramadan iftar catering trends for 2026,
             {' '}or browse dedicated{' '}
-            <Link to="/ramadan-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">iftar</Link>{' '}
+            <Link to="/ramadan-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">iftar</Link>{' '}
             and{' '}
-            <Link to="/ramadan-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">suhoor catering</Link>.
+            <Link to="/ramadan-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">suhoor catering</Link>.
           </p>
         </div>
       </section>
@@ -561,7 +562,7 @@ export default function RamadanCatering() {
             Tell us Maghrib or Fajr, guest count and whether it is home, majlis or office. We send an itemised Ramadan catering Dubai quote. Book six to eight weeks ahead.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Secure My Ramadan Date</Link>
+            <Link to={inquiryHref('/ramadan-catering-dubai')} className="btn-primary">Secure My Ramadan Date</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

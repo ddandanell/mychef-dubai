@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /catering-cost-calculator-dubai
 //     primary:     "catering cost calculator dubai"
@@ -129,7 +130,7 @@ export default function CateringCostCalculator() {
             {/* Calculator */}
             <div className="bg-cream p-8 md:p-10">
               <div className="flex items-center gap-3 mb-8">
-                <Calculator className="text-gold" size={28} />
+                <Calculator className="text-gold-ink" size={28} />
                 <h2 className="font-playfair text-h3 text-black">Catering cost calculator Dubai</h2>
               </div>
 
@@ -161,7 +162,7 @@ export default function CateringCostCalculator() {
                     Number of Guests
                   </label>
                   <div className="flex items-center gap-4">
-                    <Users className="text-gold" size={20} />
+                    <Users className="text-gold-ink" size={20} />
                     <input
                       type="number"
                       min={selectedService.minGuests}
@@ -246,7 +247,7 @@ export default function CateringCostCalculator() {
 
           {/* Disclaimer */}
           <div className="mt-10 grid grid-cols-[20px_minmax(0,1fr)] items-start gap-x-3 gap-y-4 bg-gray-50 p-6">
-            <Info className="text-gold row-span-2 mt-0.5" size={18} />
+            <Info className="text-gold-ink row-span-2 mt-0.5" size={18} />
             <p className="font-inter text-body-sm text-gray-500">
               The estimate uses our published starting prices and your selected service level. The final price depends on
               the menu, ingredients, staffing, service hours and venue requirements. Request a written proposal
@@ -306,7 +307,7 @@ export default function CateringCostCalculator() {
             Send the date, guest count and format. The calculator is a start. The itemised quote is the figure you book against.
           </p>
           <Link
-            to="/inquiry"
+            to={inquiryHref('/catering-cost-calculator-dubai')}
             className="btn-primary inline-flex items-center gap-2"
           >
             Request your quote <ArrowRight size={16} />

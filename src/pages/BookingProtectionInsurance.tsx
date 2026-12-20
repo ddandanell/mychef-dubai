@@ -26,6 +26,7 @@ import { breadcrumbSchema, faqPageSchema, serviceSchema } from '../utils/schema'
 import FaqAccordion from '../components/FaqAccordion'
 import { SectionLabel } from '../components/system'
 import { CANCELLATION_FAQ_ANSWER, DEPOSIT_FAQ_ANSWER } from '@/content/bookingTerms'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I would like the written cancellation and deposit terms (via mychef.ae/booking-protection-insurance)')
@@ -131,7 +132,7 @@ const relatedServices = [
   },
   {
     title: 'Venue Partners',
-    description: 'Trusted villas, yachts, and venues where we regularly deliver seamless events.',
+    description: 'Trusted villas, yachts and venues where our teams regularly set up, serve and clear down.',
     image: '/service-villa.webp',
     link: '/venue-partners',
   },
@@ -216,7 +217,7 @@ export default function BookingProtectionInsurance() {
         <div className="absolute inset-0 bg-black/50" />
 
         <div className="relative z-10 container-custom text-center max-w-[800px] py-20">
-          <nav className="mb-6 opacity-0 translate-y-4 bpi-hero-h1">
+          <nav className="mb-6 bpi-hero-h1">
             <ol className="flex items-center justify-center gap-2 font-inter text-body-sm">
               <li><Link to="/" className="text-gray-400 hover:text-gold transition-colors">Home</Link></li>
               <li className="text-gray-400">/</li>
@@ -224,19 +225,19 @@ export default function BookingProtectionInsurance() {
             </ol>
           </nav>
 
-          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 opacity-0 translate-y-10 bpi-hero-h1">
+          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 bpi-hero-h1">
             Catering Cancellation Policy Dubai
           </h1>
-          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 bpi-hero-sub">
+          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed bpi-hero-sub">
             A 50% deposit confirms the booking. The balance is due seven days before. Cancellation follows 15 days, 8 to 14 days, 48 hours to 7 days, and under 48 hours.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary opacity-0 translate-y-4 bpi-hero-cta">Request a quote</Link>
+            <Link to={inquiryHref('/booking-protection-insurance')} className="btn-primary bpi-hero-cta">Request a quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-secondary opacity-0 translate-y-4 bpi-hero-cta"
+              className="btn-secondary bpi-hero-cta"
             >
               <Phone size={16} className="mr-2" />
               Chat on WhatsApp
@@ -256,13 +257,13 @@ export default function BookingProtectionInsurance() {
           </h2>
           <div className="bpi-intro-text opacity-0 translate-y-8">
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
-              The catering cancellation policy Dubai lives in the <Link to="/private-client-booking-terms" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private client booking terms</Link> and the <Link to="/corporate-booking-terms" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate booking terms</Link>. This page explains them in plain English. It does not replace them.
+              The catering cancellation policy Dubai lives in the <Link to="/private-client-booking-terms" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">private client booking terms</Link> and the <Link to="/corporate-booking-terms" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">corporate booking terms</Link>. This page explains them in plain English. It does not replace them.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
               Cancel in writing. Fifteen or more days before: the deposit is refunded less committed costs; we may retain 5% of the booking value for administration. Eight to 14 days: half the deposit is refunded, less committed costs. Forty-eight hours to seven days: the deposit is retained in full, together with committed costs. Less than 48 hours: up to 100% of the booking value may be payable. Days are calendar dates in Dubai time, UTC+4.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-              Also read <Link to="/how-we-vet-our-chefs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">how chefs are checked</Link> and <Link to="/quality-guarantee-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">what happens if the service falls short</Link>. If a claim later needs a date change, see <Link to="/booking-protection-insurance" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">how a rescheduled event is handled</Link>.
+              Also read <Link to="/how-we-vet-our-chefs" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">how chefs are checked</Link> and <Link to="/quality-guarantee-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">what happens if the service falls short</Link>. If a claim later needs a date change, see <Link to="/booking-protection-insurance" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">how a rescheduled event is handled</Link>.
             </p>
           </div>
         </div>
@@ -283,7 +284,7 @@ export default function BookingProtectionInsurance() {
               const Icon = item.icon
               return (
                 <div key={i} className="bpi-protection-card bg-white p-8 opacity-0 translate-y-10">
-                  <Icon size={32} className="text-gold mb-4" />
+                  <Icon size={32} className="text-gold-ink mb-4" />
                   <h3 className="font-playfair text-h3 text-black mb-3">{item.title}</h3>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
                 </div>
@@ -351,7 +352,9 @@ export default function BookingProtectionInsurance() {
                     src={svc.image}
                     alt={svc.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    loading="lazy" decoding="async"/>
+                    loading="lazy" decoding="async"
+                  width={1344}
+                  height={752}/>
                 </div>
                 <div className="p-6">
                   <h4 className="font-playfair text-h4 text-white mb-2">{svc.title}</h4>
@@ -376,7 +379,7 @@ export default function BookingProtectionInsurance() {
             Get a clear written proposal with deposit, cancellation, and insurance details for your private chef or catering event in Dubai.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary">Request a quote</Link>
+            <Link to={inquiryHref('/booking-protection-insurance')} className="btn-primary">Request a quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

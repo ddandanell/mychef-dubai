@@ -3,27 +3,18 @@
   "reviewed_at": "2026-10-05",
   "url": "https://www.mychef.ae/apartment-private-dining-dubai",
   "path": "/apartment-private-dining-dubai",
-  "role": "indexable page",
+  "role": "redirect",
   "page_type": "Commercial landing",
   "silo": "Dining Experiences",
-  "purpose": "Sell a distinct private dining or learning occasion.",
+  "purpose": "Redirect visitors to /private-chef-dubai",
   "keywords": {
-    "primary": "private chef for apartment dubai",
-    "secondary": [
-      "private chef apartment dubai price",
-      "best private chef for apartment dubai",
-      "apartment private dining packages dubai",
-      "apartment dinner party dubai",
-      "private dinner in dubai",
-      "chef to chef dubai",
-      "personal chef availability in dubai",
-      "private dining chef"
-    ],
-    "primary_owner": "/apartment-private-dining-dubai",
+    "primary": null,
+    "secondary": [],
+    "primary_owner": null,
     "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
     "search_volume": null,
     "volume_status": "Keyword research retained in the private audit; account metrics are not published",
-    "intent": "transactional",
+    "intent": "navigational",
     "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
   },
   "metadata": {
@@ -33,174 +24,23 @@
       "Private Chef for Apartment Dubai. A beautiful dinner, in your own space."
     ]
   },
-  "metadata_source": "local production prerender",
+  "metadata_source": "SEO contract; alias or route not prerendered",
   "indexation": {
-    "canonical": "https://www.mychef.ae/apartment-private-dining-dubai",
-    "robots": "index, follow",
-    "in_sitemap": true,
-    "redirect_to": null
+    "canonical": "https://www.mychef.ae/private-chef-dubai",
+    "robots": {
+      "index": false,
+      "follow": true,
+      "googlebot": "noindex, follow"
+    },
+    "in_sitemap": false,
+    "redirect_to": "/private-chef-dubai"
   },
-  "source_files": [
-    "src/components/FaqAccordion.tsx",
-    "src/components/PageHero.tsx",
-    "src/components/SEO.tsx",
-    "src/components/TrustSignalStrip.tsx",
-    "src/components/blog/BlogProse.tsx",
-    "src/components/blog/BlogReadingLink.tsx",
-    "src/components/catering/CateringEditorial.tsx",
-    "src/components/catering/CateringPlanningArticle.tsx",
-    "src/components/private-chef/EditorialHero.tsx",
-    "src/components/private-chef/ServiceImage.tsx",
-    "src/components/system/index.tsx",
-    "src/content/blogLinkRules.json",
-    "src/content/blogMedia.json",
-    "src/content/blogReadingLinks.json",
-    "src/content/cateringDesign.json",
-    "src/content/cateringDesign.ts",
-    "src/content/cateringDesignIndex.json",
-    "src/content/pageAuthority.json",
-    "src/content/pageAuthority.ts",
-    "src/content/parkedUrls.ts",
-    "src/content/privateChefDesign.ts",
-    "src/content/serviceLinkRules.json",
-    "src/content/siloMap.ts",
-    "src/context/WhatsAppMessageContext.tsx",
-    "src/hooks/useScrollTrigger.ts",
-    "src/lib/blogEditorial.ts",
-    "src/lib/blogImages.ts",
-    "src/lib/deferNonCritical.ts",
-    "src/lib/imageAssetUrl.ts",
-    "src/lib/jsonld.ts",
-    "src/lib/lazyPreloadable.tsx",
-    "src/lib/organizationSchema.ts",
-    "src/lib/serviceAreas.ts",
-    "src/lib/utils.ts",
-    "src/pages/ApartmentPrivateDining.tsx",
-    "src/styles/catering-editorial.css",
-    "src/utils/schema.ts"
-  ],
+  "source_files": [],
   "content_review": {
     "baseline_observed": true,
     "baseline_word_count": 695,
-    "current_word_count": 2128,
-    "headings": [
-      {
-        "level": "h2",
-        "text": "Private chef for apartment Dubai is catering in a compact kitchen"
-      },
-      {
-        "level": "h2",
-        "text": "Compact kitchen, full clear-down"
-      },
-      {
-        "level": "h3",
-        "text": "Built for a compact kitchen"
-      },
-      {
-        "level": "h3",
-        "text": "Two to eight guests"
-      },
-      {
-        "level": "h3",
-        "text": "One night, then clear-down"
-      },
-      {
-        "level": "h3",
-        "text": "Courses at your table"
-      },
-      {
-        "level": "h2",
-        "text": "Two published numbers. Then the quote."
-      },
-      {
-        "level": "h3",
-        "text": "Date Night for two"
-      },
-      {
-        "level": "h3",
-        "text": "Dinner with friends"
-      },
-      {
-        "level": "h3",
-        "text": "A celebration at the apartment table"
-      },
-      {
-        "level": "h3",
-        "text": "A longer tasting"
-      },
-      {
-        "level": "h2",
-        "text": "Questions before an apartment dinner"
-      },
-      {
-        "level": "h3",
-        "text": "Will the chef fit in my apartment kitchen?"
-      },
-      {
-        "level": "h3",
-        "text": "How many guests can an apartment dinner take?"
-      },
-      {
-        "level": "h3",
-        "text": "Do I need special equipment?"
-      },
-      {
-        "level": "h3",
-        "text": "What is a private chef apartment Dubai price?"
-      },
-      {
-        "level": "h3",
-        "text": "Can the chef cook around dietary requirements?"
-      },
-      {
-        "level": "h3",
-        "text": "Nearby pages"
-      },
-      {
-        "level": "h2",
-        "text": "Book the apartment night"
-      },
-      {
-        "level": "h2",
-        "text": "An apartment dinner with the comfort of home"
-      },
-      {
-        "level": "h2",
-        "text": "Plan for your apartment, not an imaginary restaurant kitchen"
-      },
-      {
-        "level": "h2",
-        "text": "Use a compact kitchen to its strengths"
-      },
-      {
-        "level": "h2",
-        "text": "Make home and building access straightforward"
-      },
-      {
-        "level": "h2",
-        "text": "Choose courses that belong together"
-      },
-      {
-        "level": "h2",
-        "text": "Give every person in the service a clear role"
-      },
-      {
-        "level": "h2",
-        "text": "Make the table work as well as it looks"
-      },
-      {
-        "level": "h2",
-        "text": "Design the evening around how you want to host"
-      },
-      {
-        "level": "h2",
-        "text": "Let’s shape the details around you."
-      },
-      {
-        "level": "h2",
-        "text": "Client reviews"
-      }
-    ],
+    "current_word_count": null,
+    "headings": [],
     "baseline_findings": [],
     "log": "docs/editorial-audit/2026-10-05/README.md",
     "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
@@ -238,8 +78,8 @@
         "alt_anchors": []
       },
       {
-        "url": "/guide/private-dining-dubai",
-        "anchor": "Private dining guide",
+        "url": "/luxury-dining-experiences",
+        "anchor": "Luxury dining",
         "alt_anchors": []
       }
     ],
@@ -277,13 +117,10 @@
     "do_not_link": [
       "/private-chef-dubai/our-chefs",
       "/chefs/sofia-pastry-chef",
-      "/staff-meals-catering-dubai",
-      "/private-party-catering-dubai",
       "/canape-catering-dubai",
       "/production-catering-dubai",
       "/corporate-catering-dubai",
       "/healthcare-catering-dubai",
-      "/school-catering-dubai",
       "/nursery-catering-dubai",
       "/university-catering-dubai",
       "/government-event-catering-dubai",
@@ -320,7 +157,54 @@
       "/event-catering-prices-2026",
       "/guides/event-catering-prices-2026",
       "/jbr",
-      "/luxury-catering-dubai"
+      "/luxury-catering-dubai",
+      "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
+      "/blog/best-catering-companies-for-schools-in-dubai",
+      "/blog/best-catering-companies-in-abu-dhabi",
+      "/blog/best-private-chefs-in-abu-dhabi",
+      "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
+      "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
+      "/blog/catering-for-facilities-management-firms-complete-guide",
+      "/blog/catering-for-international-schools-in-dubai-complete-guide",
+      "/blog/cateringdubai-ae-alternatives-in",
+      "/blog/cateringindubai-alternatives-in",
+      "/blog/cedar-tree-catering-alternatives-in",
+      "/blog/chef-maison-alternatives-in",
+      "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
+      "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
+      "/blog/dinner-party-menu-ideas-dubai",
+      "/blog/dish-ae-alternatives-in",
+      "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
+      "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
+      "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
+      "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
+      "/blog/how-to-choose-school-meals-catering-dubai",
+      "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
+      "/blog/monchef-alternatives-in",
+      "/blog/mychef-vs-cateringindubai-which-is-better-in",
+      "/blog/mychef-vs-chef-maison-which-is-better-in",
+      "/blog/mychef-vs-dish-ae-which-is-better-in",
+      "/blog/mychef-vs-monchef-which-is-better-in",
+      "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
+      "/blog/mychef-vs-taste-studio-which-is-better-in",
+      "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
+      "/blog/pinch-gourmet-alternatives-in",
+      "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
+      "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
+      "/blog/smart-catering-alternatives-in",
+      "/blog/take-a-chef-alternatives-in",
+      "/blog/taste-studio-alternatives-in",
+      "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
+      "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
+      "/corporate-catering-checklist-dubai",
+      "/corporate-retainer-dubai",
+      "/festive-catering-dubai",
+      "/guide/private-dining-dubai",
+      "/how-to-choose-caterer-dubai",
+      "/iftar-catering-dubai",
+      "/ramadan-catering-guide-dubai",
+      "/wedding-catering-menu-planning-dubai",
+      "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in"
     ]
   }
 }

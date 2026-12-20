@@ -50,6 +50,8 @@
     "src/content/pageAuthority.json",
     "src/content/pageAuthority.ts",
     "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
     "src/content/privateChefDesign.ts",
     "src/content/serviceLinkRules.json",
     "src/content/siloMap.ts",
@@ -58,6 +60,7 @@
     "src/lib/blogEditorial.ts",
     "src/lib/blogImages.ts",
     "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
     "src/lib/jsonld.ts",
     "src/lib/lazyPreloadable.tsx",
     "src/lib/organizationSchema.ts",
@@ -69,7 +72,7 @@
   "content_review": {
     "baseline_observed": false,
     "baseline_word_count": null,
-    "current_word_count": 12163,
+    "current_word_count": 12184,
     "headings": [
       {
         "level": "h2",
@@ -110,6 +113,10 @@
       {
         "level": "h3",
         "text": "Afternoon High Tea Menu"
+      },
+      {
+        "level": "h2",
+        "text": "Client reviews"
       },
       {
         "level": "h2",
@@ -393,7 +400,7 @@
       },
       {
         "level": "h2",
-        "text": "Client reviews"
+        "text": "From our buffets and breakfast events."
       }
     ],
     "baseline_findings": [],

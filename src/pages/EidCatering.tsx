@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /eid-catering-dubai
 //     primary:     "eid catering dubai"
@@ -324,7 +325,7 @@ export default function EidCatering() {
             Eid catering in Dubai for Eid al-Fitr and Eid al-Adha, with generous halal menus for your home or majlis. Share mezze, grills, traditional rice dishes and sweets with the people joining your celebration.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 eid-hero-cta">Get an Eid Quote</Link>
+            <Link to={inquiryHref('/eid-catering-dubai')} className="btn-primary opacity-0 translate-y-4 eid-hero-cta">Get an Eid Quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -354,7 +355,7 @@ export default function EidCatering() {
             A staffed buffet starts from AED 120 per person. Live stations from AED 150. Drop-off from AED 90. All before 5% VAT. No chef is guaranteed by name. Dietary notes go into the first draft.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            The month before sits on <Link to="/ramadan-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Ramadan catering in Dubai</Link>. Year-round mezze and ouzi sit on <Link to="/arabic-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Arabic catering</Link>. Sweets as a display sit on a <Link to="/dessert-table-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">dessert table</Link>. Format choice sits on <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">luxury catering in Dubai</Link>. For other hosted gatherings, see <Link to="/events" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private event catering in Dubai</Link>. Book six to eight weeks ahead.
+            The month before sits on <Link to="/ramadan-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">Ramadan catering in Dubai</Link>. Year-round mezze and ouzi sit on <Link to="/arabic-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">Arabic catering</Link>. Sweets as a display sit on a <Link to="/dessert-table-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">dessert table</Link>. Format choice sits on <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">luxury catering in Dubai</Link>. For other hosted gatherings, see <Link to="/events" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">private event catering in Dubai</Link>. Book six to eight weeks ahead.
           </p>
         </div>
       </section>
@@ -424,7 +425,7 @@ export default function EidCatering() {
           <div className="eid-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="eid-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -535,7 +536,7 @@ export default function EidCatering() {
             Tell us Eid al-Fitr or Eid al-Adha, how many people and whether you want ouzi. We send an itemised Eid catering Dubai quote. Book six to eight weeks ahead.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Get an Eid Quote</Link>
+            <Link to={inquiryHref('/eid-catering-dubai')} className="btn-primary">Get an Eid Quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

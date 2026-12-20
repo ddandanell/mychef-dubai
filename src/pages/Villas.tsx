@@ -21,6 +21,7 @@ import {
   EditorialImage,
 } from '@/components/system'
 import { useWhatsAppMessage } from '@/context/WhatsAppMessageContext'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const PAGE_WHATSAPP_MESSAGE =
@@ -365,7 +366,7 @@ export default function Villas() {
             Standing chef or one night. Guest count if you have it. We typically reply within 15 minutes during business hours.
           </p>
           <CTAGroup>
-            <Link to="/inquiry" className="btn-primary">
+            <Link to={inquiryHref('/villas-private-residences')} className="btn-primary">
               Get a villa quote
             </Link>
             <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="btn-secondary">

@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /staff-meals-catering-dubai
 //     primary:     "staff meals catering dubai"
@@ -318,7 +319,7 @@ export default function StaffMealsCatering() {
             Regular staff meals delivered to an agreed timetable, with halal sourcing as standard. Drop-off starts from AED 90 per person, and billing reflects the confirmed meals and service days.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 staff-hero-cta">Request a corporate catering quote</Link>
+            <Link to={inquiryHref('/staff-meals-catering-dubai')} className="btn-primary opacity-0 translate-y-4 staff-hero-cta">Request a corporate catering quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -345,7 +346,7 @@ export default function StaffMealsCatering() {
             Staff meals catering in Dubai provides rotating menus for a regular workforce, with agreed portions, delivery windows and clear per-person pricing. Drop-off starts from AED 90 per person for 10 guests, with a minimum order of AED 900. Billing follows the confirmed service schedule.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Halal ingredients are the default. Vegetarian and vegan options are planned when named in the brief. For smaller office teams, explore <Link to="/office-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">office catering</Link>. For regular bookings, discuss <Link to="/corporate" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate catering contracts</Link>. Explore the full range of <Link to="/corporate" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate catering</Link>.
+            Halal ingredients are the default. Vegetarian and vegan options are planned when named in the brief. For smaller office teams, explore <Link to="/office-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">office catering</Link>. For regular bookings, discuss <Link to="/corporate" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">corporate catering contracts</Link>. Explore the full range of <Link to="/corporate" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">corporate catering</Link>.
           </p>
         </div>
       </section>
@@ -428,7 +429,7 @@ export default function StaffMealsCatering() {
           <div className="staff-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="staff-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -539,7 +540,7 @@ export default function StaffMealsCatering() {
             Tell us your headcount, schedule, and dietary needs and we'll build a reliable staff meals plan: daily, canteen, or recurring retainer: with halal menus and clear, predictable pricing.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request a corporate catering quote</Link>
+            <Link to={inquiryHref('/staff-meals-catering-dubai')} className="btn-primary">Request a corporate catering quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

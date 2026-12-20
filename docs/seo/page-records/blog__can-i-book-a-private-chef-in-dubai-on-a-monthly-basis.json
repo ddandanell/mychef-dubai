@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/can-i-book-a-private-chef-in-dubai-on-a-monthly-basis",
+  "path": "/blog/can-i-book-a-private-chef-in-dubai-on-a-monthly-basis",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Choose cooking days around meals at home, kitchen access and travel. Separate fresh service from batch preparation before agreeing your monthly chef plan.",
+  "keywords": {
+    "primary": "monthly chef plan cooking days",
+    "secondary": [],
+    "primary_owner": "/blog/can-i-book-a-private-chef-in-dubai-on-a-monthly-basis",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Monthly Chef Plans: Choosing Your Cooking Days | myCHEF",
+    "description": "Choose cooking days around meals at home, kitchen access and travel. Separate fresh service from batch preparation before agreeing your monthly chef plan.",
+    "h1": [
+      "How do you choose cooking days for a monthly chef plan?"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/can-i-book-a-private-chef-in-dubai-on-a-monthly-basis",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/can-i-book-a-private-chef-in-dubai-on-a-monthly-basis.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/can-i-book-a-private-chef-in-dubai-on-a-monthly-basis.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 2583,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "How do you choose cooking days for a monthly chef plan?"
+      },
+      {
+        "level": "h3",
+        "text": "1. Map home meals"
+      },
+      {
+        "level": "h3",
+        "text": "2. Choose the format"
+      },
+      {
+        "level": "h3",
+        "text": "3. Check kitchen access"
+      },
+      {
+        "level": "h3",
+        "text": "4. Match the menu"
+      },
+      {
+        "level": "h3",
+        "text": "5. Confirm dated visits"
+      },
+      {
+        "level": "h2",
+        "text": "Which cooking pattern fits your household?"
+      },
+      {
+        "level": "h2",
+        "text": "Why the right cooking days vary"
+      },
+      {
+        "level": "h2",
+        "text": "What should you check in the kitchen before choosing dates?"
+      },
+      {
+        "level": "h2",
+        "text": "How do dietary requirements affect cooking days?"
+      },
+      {
+        "level": "h2",
+        "text": "What should the monthly proposal include?"
+      },
+      {
+        "level": "h2",
+        "text": "How should you handle travel and changing routines?"
+      },
+      {
+        "level": "h2",
+        "text": "Can you combine fresh dinners and meal preparation?"
+      },
+      {
+        "level": "h2",
+        "text": "Should you choose cooking days before choosing meals?"
+      },
+      {
+        "level": "h2",
+        "text": "Does a monthly household plan cover a dinner party?"
+      },
+      {
+        "level": "h2",
+        "text": "FAQ"
+      },
+      {
+        "level": "h2",
+        "text": "Related guides"
+      },
+      {
+        "level": "h2",
+        "text": "Ready to discuss your cooking schedule?"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "Part-time or full-time private chef: how many hours?"
+      },
+      {
+        "level": "h3",
+        "text": "Live-in or live-out chef at home in Dubai: what to decide?"
+      },
+      {
+        "level": "h3",
+        "text": "Full-time private chef day off: how to plan meals while they rest"
+      },
+      {
+        "level": "h2",
+        "text": "Plan long-term household chef services in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "A closer look at our previous tables."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/can-i-book-a-private-chef-in-dubai-on-a-monthly-basis",
+        "anchor": "How do you choose cooking days for a monthly chef plan?",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/full-time-private-chef-dubai",
+      "anchor": "long-term household chef services in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/full-time-private-chef-dubai",
+        "anchor": "long-term household chef services in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

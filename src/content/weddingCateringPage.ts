@@ -16,7 +16,7 @@ export const WEDDING_KEYWORD_LOCK = {
     'Wedding Catering Dubai with a vetted myCHEF team. Menus, service and clear-down handled so you stay a guest at your own table.',
 } as const
 
-export const WEDDING_INQUIRY_HREF = '/inquiry'
+export const WEDDING_INQUIRY_HREF = '/inquiry?from=/wedding-catering-dubai'
 
 export const WEDDING_WHATSAPP_MESSAGE =
   "Hi myCHEF Dubai, I'm planning wedding catering. Date: __, Guests: __, Venue: __, Format: __ (via mychef.ae/wedding-catering-dubai)"

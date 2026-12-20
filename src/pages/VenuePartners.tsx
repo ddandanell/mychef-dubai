@@ -13,6 +13,7 @@ import SEO from '@/components/SEO'
 import PageHero from '@/components/PageHero'
 import TrustSignalStrip from '@/components/TrustSignalStrip'
 import { breadcrumbSchema, organizationSchema } from '@/utils/schema'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I\'d like to request a quote for a venue partner (via mychef.ae/venue-partners)')
@@ -291,7 +292,7 @@ export default function VenuePartners() {
                       {partner.location}
                     </p>
                     <Link
-                      to="/inquiry"
+                      to={inquiryHref('/venue-partners')}
                       className="btn-primary w-full"
                     >
                       Request Quote for This Venue
@@ -338,7 +339,7 @@ export default function VenuePartners() {
             </div>
             <p className="mt-6 font-inter text-body-sm text-gray-500">
               Already have an event in mind?{' '}
-              <Link to="/inquiry" className="text-gold hover:underline">
+              <Link to={inquiryHref('/venue-partners')} className="text-gold hover:underline">
                 Request a custom quote
               </Link>
               .

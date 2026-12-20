@@ -24,6 +24,7 @@ import { breadcrumbSchema, faqPageSchema, serviceSchema } from '../utils/schema'
 import FaqAccordion from '../components/FaqAccordion'
 import { useWhatsAppMessage } from '@/context/WhatsAppMessageContext'
 import { SectionLabel } from '../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I\'d like to discuss postpartum meal prep (via mychef.ae/postpartum-meal-prep-dubai)')
@@ -198,7 +199,7 @@ export default function PostpartumMealPrep() {
         <div className="absolute inset-0 bg-black/50" />
 
         <div className="relative z-10 container-custom text-center max-w-[800px] py-20">
-          <nav className="mb-6 opacity-0 translate-y-4 ppm-hero-h1">
+          <nav className="mb-6 ppm-hero-h1">
             <ol className="flex items-center justify-center gap-2 font-inter text-body-sm">
               <li><Link to="/" className="text-gray-400 hover:text-gold transition-colors">Home</Link></li>
               <li className="text-gray-400">/</li>
@@ -206,19 +207,19 @@ export default function PostpartumMealPrep() {
             </ol>
           </nav>
 
-          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 opacity-0 translate-y-10 ppm-hero-h1">
+          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 ppm-hero-h1">
             Postpartum Meal Prep Dubai: recovery food, cooked at home
           </h1>
-          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 ppm-hero-sub">
+          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed ppm-hero-sub">
             Postpartum meal prep Dubai, cooked in your kitchen for the weeks after birth. A four-hour Fridge Reset is AED 1,350 single or AED 900 member with 4+ prepaid visits per month. Before 5% VAT, groceries and transport.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary opacity-0 translate-y-4 ppm-hero-cta">Plan My Postpartum Meals</Link>
+            <Link to={inquiryHref('/postpartum-meal-prep-dubai')} className="btn-primary ppm-hero-cta">Plan My Postpartum Meals</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-secondary opacity-0 translate-y-4 ppm-hero-cta"
+              className="btn-secondary ppm-hero-cta"
             >
               <Phone size={16} className="mr-2" />
               WhatsApp About Postpartum Meals
@@ -247,7 +248,7 @@ export default function PostpartumMealPrep() {
               A four-hour Fridge Reset is AED 1,350 single or AED 900 member with 4+ prepaid visits per month. Before 5% VAT; groceries at actual cost, no markup, and zone transport AED 40–130 per visit are separate. Choose weekly visits around your household’s needs. If you have dietary instructions from your doctor or nutritionist, share the relevant guidance so we can discuss whether the chef can follow it.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-              When the fourth trimester is over, <Link to="/weekly-meal-prep-dubai" className="text-gold hover:underline">weekly meal prep</Link> is the same job without the recovery brief. For general health, see <Link to="/wellness-meal-prep-dubai" className="text-gold hover:underline">wellness meal prep</Link>. A standing cook most days lives on <Link to="/private-chef-dubai" className="text-gold hover:underline">private chef Dubai</Link>. For a celebration with table service, ask about private dining.
+              When the fourth trimester is over, <Link to="/weekly-meal-prep-dubai" className="text-gold-ink hover:underline">weekly meal prep</Link> is the same job without the recovery brief. For general health, see <Link to="/wellness-meal-prep-dubai" className="text-gold-ink hover:underline">wellness meal prep</Link>. A standing cook most days lives on <Link to="/private-chef-dubai" className="text-gold-ink hover:underline">private chef Dubai</Link>. For a celebration with table service, ask about private dining.
             </p>
           </div>
         </div>
@@ -268,7 +269,7 @@ export default function PostpartumMealPrep() {
               const Icon = item.icon
               return (
                 <div key={i} className="ppm-feature-card bg-white p-8 opacity-0 translate-y-10">
-                  <Icon size={32} className="text-gold mb-4" />
+                  <Icon size={32} className="text-gold-ink mb-4" />
                   <h3 className="font-playfair text-h3 text-black mb-3">{item.title}</h3>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
                 </div>
@@ -336,7 +337,9 @@ export default function PostpartumMealPrep() {
                     src={svc.image}
                     alt={svc.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    loading="lazy" decoding="async"/>
+                    loading="lazy" decoding="async"
+                  width={1344}
+                  height={752}/>
                 </div>
                 <div className="p-6">
                   <h4 className="font-playfair text-h4 text-white mb-2">{svc.title}</h4>
@@ -362,7 +365,7 @@ export default function PostpartumMealPrep() {
             Tell us who eats, your food preferences and which days would help most. Start with one visit or choose a prepaid member plan. We confirm the menu, chef and complete price before booking.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary">Plan My Postpartum Meals</Link>
+            <Link to={inquiryHref('/postpartum-meal-prep-dubai')} className="btn-primary">Plan My Postpartum Meals</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

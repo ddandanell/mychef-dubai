@@ -1,5 +1,58 @@
 User-agent: *
 Allow: /
+Disallow: /seo
+Disallow: /seo/
+Disallow: /api/
 Disallow: /thank-you
+Disallow: /fallback.html
+
+# AI search & retrieval crawlers (explicitly allowed on public pages)
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /seo
+Disallow: /seo/
+Disallow: /api/
+Disallow: /thank-you
+Disallow: /fallback.html
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /seo
+Disallow: /seo/
+Disallow: /api/
+Disallow: /thank-you
+Disallow: /fallback.html
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /seo
+Disallow: /seo/
+Disallow: /api/
+Disallow: /thank-you
+Disallow: /fallback.html
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /seo
+Disallow: /seo/
+Disallow: /api/
+Disallow: /thank-you
+Disallow: /fallback.html
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /seo
+Disallow: /seo/
+Disallow: /api/
+Disallow: /thank-you
+Disallow: /fallback.html
+
+User-agent: GPTBot
+Allow: /
+Disallow: /seo
+Disallow: /seo/
+Disallow: /api/
+Disallow: /thank-you
+Disallow: /fallback.html
 
 Sitemap: https://www.mychef.ae/sitemap.xml

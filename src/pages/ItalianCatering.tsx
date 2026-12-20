@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /italian-catering-dubai
 //     primary:     "italian catering dubai"
@@ -173,7 +174,7 @@ const faqs = [
   { q: "Do you cater Italian menus for corporate lunches and office events?", a: "Yes, we cater Italian menus for corporate lunches, networking receptions, and office celebrations, where a live pasta station is a natural icebreaker that keeps guests mingling. We handle everything from a relaxed buffet to a plated business dinner, with setup and cleanup included. See our wider [corporate catering](/corporate) options for team events of any size." },
   { q: "Will there be enough food, and what happens to leftovers?", a: "We plan generous portions so no guest leaves hungry, calculating quantities to your headcount, event length, and menu style. Italian sharing food is abundant by nature, and any leftovers from a buffet are yours to keep. We would rather your table feels full and welcoming than tightly rationed." },
   { q: "Should I choose a buffet, a live station, or a plated Italian dinner?", a: "Buffets and live pasta or pizza stations suit larger, relaxed gatherings where guests mingle and serve themselves, while a plated multi-course dinner fits formal weddings and refined celebrations. Italian food works well in every format because it holds its quality beautifully. Tell us your guest count and the mood you want, and we will recommend the format that fits best." },
-  { q: "How is your Italian catering different from ordering from a restaurant?", a: "Unlike a restaurant delivery, our chefs cook fresh on site at your venue, so pasta is made by hand and served warm rather than arriving in boxes. You get menu design, sourcing, live cooking, serving, and full cleanup as one seamless service in your own space. It is the authenticity of an Italian kitchen brought to your event, tailored entirely to your guests." },
+  { q: "How is your Italian catering different from ordering from a restaurant?", a: "Unlike a restaurant delivery, our chefs cook fresh on site at your venue, so pasta is made by hand and served warm rather than arriving in boxes. You get menu design, sourcing, live cooking, serving and full cleanup under one booking in your own space. It is the authenticity of an Italian kitchen brought to your event, tailored entirely to your guests." },
 ]
 
 const relatedServices = [
@@ -325,7 +326,7 @@ export default function ItalianCatering() {
             Italian catering in Dubai, with handmade pasta, generous antipasti and carefully prepared regional dishes. Choose an interactive pasta station or a relaxed succession of courses at your table.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 ital-hero-cta">Request your quote</Link>
+            <Link to={inquiryHref('/italian-catering-dubai')} className="btn-primary opacity-0 translate-y-4 ital-hero-cta">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -354,7 +355,7 @@ export default function ItalianCatering() {
             The quote moves with guest count, the menu, and how much of the work happens in the room. We start from a published format and adjust it to your date. What to check: the named chef, an itemised quote, and who buys the ingredients. Dietary notes go into the first menu draft.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Menus can be led by <Link to="/chefs/marco-italian-chef" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Marco Rossi</Link> when the match fits. Wood-fired pizza and live pasta need space and, for fire, an outdoor plot. Apartment balconies and yachts have limits. We check first. See <Link to="/live-cooking-stations-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">live cooking stations</Link> and <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering in Dubai</Link>.
+            Menus can be led by <Link to="/chefs/marco-italian-chef" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">Marco Rossi</Link> when the match fits. Wood-fired pizza and live pasta need space and, for fire, an outdoor plot. Apartment balconies and yachts have limits. We check first. See <Link to="/live-cooking-stations-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">live cooking stations</Link> and <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering in Dubai</Link>.
           </p>
         </div>
       </section>
@@ -424,7 +425,7 @@ export default function ItalianCatering() {
           <div className="ital-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="ital-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -535,7 +536,7 @@ export default function ItalianCatering() {
             Name the headcount, the room, and whether pork stays off. We put dietary notes on the first menu draft and quote the night as an itemised figure.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request your quote</Link>
+            <Link to={inquiryHref('/italian-catering-dubai')} className="btn-primary">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

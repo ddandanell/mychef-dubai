@@ -24,6 +24,7 @@ import TrustSignalStrip from '../components/TrustSignalStrip'
 import { breadcrumbSchema, faqPageSchema, serviceSchema } from '../utils/schema'
 import FaqAccordion from '../components/FaqAccordion'
 import { SectionLabel } from '../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I\'d like to discuss an influencer partnership (via mychef.ae/influencer-partnerships)')
@@ -220,7 +221,7 @@ export default function InfluencerPartnerships() {
         <div className="absolute inset-0 bg-black/50" />
 
         <div className="relative z-10 container-custom text-center max-w-[800px] py-20">
-          <nav className="mb-6 opacity-0 translate-y-4 ip-hero-h1">
+          <nav className="mb-6 ip-hero-h1">
             <ol className="flex items-center justify-center gap-2 font-inter text-body-sm">
               <li><Link to="/" className="text-gray-400 hover:text-gold transition-colors">Home</Link></li>
               <li className="text-gray-400">/</li>
@@ -228,19 +229,19 @@ export default function InfluencerPartnerships() {
             </ol>
           </nav>
 
-          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 opacity-0 translate-y-10 ip-hero-h1">
+          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 ip-hero-h1">
             Food Influencer Partnerships Dubai
           </h1>
-          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 ip-hero-sub">
+          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed ip-hero-sub">
             Culinary collaborations for content creators, from a single private dining experience to an agreed ongoing partnership. Scope, deliverables and commercial terms are confirmed in writing.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary opacity-0 translate-y-4 ip-hero-cta">Discuss a Partnership</Link>
+            <Link to={inquiryHref('/influencer-partnerships')} className="btn-primary ip-hero-cta">Discuss a Partnership</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-secondary opacity-0 translate-y-4 ip-hero-cta"
+              className="btn-secondary ip-hero-cta"
             >
               <Phone size={16} className="mr-2" />
               Chat on WhatsApp
@@ -269,10 +270,10 @@ export default function InfluencerPartnerships() {
               Our partnerships team handles menu curation, chef matching, styling, shoot timing, and usage rights. You bring your voice and audience; we bring the culinary production value that makes every post stand out.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-              Learn more about <Link to="/partner-with-us" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">partnership options</Link>, explore our <Link to="/press" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">press kit</Link>, or book a <Link to="/private-chef-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private chef experience</Link> to see what we do first-hand.
+              Learn more about <Link to="/partner-with-us" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">partnership options</Link>, explore our <Link to="/press" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">press kit</Link>, or book a <Link to="/private-chef-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">private chef experience</Link> to see what we do first-hand.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed mt-5">
-              Villa, yacht, event planner and concierge routes sit on <Link to="/partners" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">myCHEF partner programmes</Link>.
+              Villa, yacht, event planner and concierge routes sit on <Link to="/partners" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">myCHEF partner programmes</Link>.
             </p>
           </div>
         </div>
@@ -293,7 +294,7 @@ export default function InfluencerPartnerships() {
               const Icon = item.icon
               return (
                 <div key={i} className="ip-inclusion-card bg-white p-8 opacity-0 translate-y-10">
-                  <Icon size={32} className="text-gold mb-4" />
+                  <Icon size={32} className="text-gold-ink mb-4" />
                   <h3 className="font-playfair text-h3 text-black mb-3">{item.title}</h3>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
                 </div>
@@ -384,7 +385,9 @@ export default function InfluencerPartnerships() {
                     src={svc.image}
                     alt={svc.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    loading="lazy" decoding="async"/>
+                    loading="lazy" decoding="async"
+                  width={1344}
+                  height={752}/>
                 </div>
                 <div className="p-6">
                   <h4 className="font-playfair text-h4 text-white mb-2">{svc.title}</h4>
@@ -410,7 +413,7 @@ export default function InfluencerPartnerships() {
             Share your media kit and collaboration idea. We will review your profile and propose a partnership that works for your audience and ours.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary">Discuss a Partnership</Link>
+            <Link to={inquiryHref('/influencer-partnerships')} className="btn-primary">Discuss a Partnership</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

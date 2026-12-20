@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /live-cooking-stations-dubai
 //     primary:     "live cooking stations dubai"
@@ -198,7 +199,7 @@ const faqs = [
   { q: "How far in advance do I need to book, especially in peak season?", a: "For most events two to four weeks gives us time to design the stations, plan the menu, and confirm chefs and staff. Peak season in Dubai runs November to March, when wedding and corporate dates fill quickly, so we strongly recommend booking earlier for those months. If your event is sooner, still reach out, we'll always tell you honestly what we can deliver." },
   { q: "Can you brand or theme the stations for a corporate event or launch?", a: "Yes. We design branded, themed station counters with custom signage, styling, and menus to match your company or event look, which makes them a natural talking point at [corporate](/corporate) launches and conferences. The live interaction also breaks the ice and gives your event a premium, memorable edge. Send us your brief and we'll propose a station concept built around it." },
   { q: "How are live cooking stations different from a standard buffet?", a: "With live stations, chefs cook and plate each dish fresh to order in front of guests, so the food is hotter, more interactive, and doubles as entertainment, unlike a buffet where dishes sit pre-prepared in trays. Stations also spread guests around the room and shorten queues at larger events. Many clients combine a couple of live stations with a buffet or plated service for the best of both." },
-  { q: "Can I mix live stations with a plated dinner or full catering service?", a: "Absolutely. Live stations pair beautifully with a seated plated dinner, a buffet, or a canapé reception, for example live stations during the drinks reception followed by a plated main course. We design the whole flow as one seamless service through our wider [catering in Dubai](/catering-dubai). Tell us your running order and we'll build a menu and timeline around it." },
+  { q: "Can I mix live stations with a plated dinner or full catering service?", a: "Absolutely. Live stations pair beautifully with a seated plated dinner, a buffet, or a canapé reception, for example live stations during the drinks reception followed by a plated main course. We coordinate the full running order under one booking through our wider [catering in Dubai](/catering-dubai). Tell us your running order and we'll build a menu and timeline around it." },
   { q: "Do you offer dessert and sweet live stations too?", a: "Yes, our live dessert stations include crepes, flambé, live ice cream, and plated desserts finished to order, making a memorable sweet finale that entertains as much as it tastes. They're a favourite at weddings and celebrations alongside savoury carving, pasta, and grill counters. We'll help you choose the right sweet station to round off your menu." },
 ]
 
@@ -357,7 +358,7 @@ export default function LiveCookingStations() {
             Live cooking stations in Dubai bring the chef’s craft into your event, with pasta, grills, carving, shawarma or desserts prepared in front of guests. From AED {BBQ.fromPerPerson} per person, from {BBQ.minGuests} guests, before 5% VAT.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 lcs-hero-cta">Build My Live Station Package</Link>
+            <Link to={inquiryHref('/live-cooking-stations-dubai')} className="btn-primary opacity-0 translate-y-4 lcs-hero-cta">Build My Live Station Package</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -387,7 +388,7 @@ export default function LiveCookingStations() {
             Choose stations that complement the occasion, from carved shawarma and freshly finished pasta to a dessert cart. The team assesses the menu, equipment and service space so the stations work together and guests can move comfortably between them.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Licensed culinary partner chefs cook. Power, fuel and ventilation are checked before we promise flame. See <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering in Dubai</Link> when you want a buffet or plated service instead. For outdoor flame and venue rules, read <Link to="/blog/can-caterers-set-up-a-live-fire-cooking-station-in-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">whether a live-fire station can be set up</Link>.
+            Licensed culinary partner chefs cook. Power, fuel and ventilation are checked before we promise flame. See <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering in Dubai</Link> when you want a buffet or plated service instead. For outdoor flame and venue rules, read <Link to="/blog/can-caterers-set-up-a-live-fire-cooking-station-in-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">whether a live-fire station can be set up</Link>.
           </p>
         </div>
       </section>
@@ -457,7 +458,7 @@ export default function LiveCookingStations() {
           <div className="lcs-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="lcs-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -568,7 +569,7 @@ export default function LiveCookingStations() {
             Date, guest count, venue and whether flame is allowed. We typically reply within 15 minutes during business hours.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Build My Live Station Package</Link>
+            <Link to={inquiryHref('/live-cooking-stations-dubai')} className="btn-primary">Build My Live Station Package</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

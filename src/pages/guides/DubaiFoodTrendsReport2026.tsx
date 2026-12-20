@@ -26,6 +26,7 @@ import TrustSignalStrip from '../../components/TrustSignalStrip'
 import FaqAccordion from '../../components/FaqAccordion'
 import { SectionLabel } from '../../components/system'
 import { LOGO_URL } from '@/lib/organizationSchema'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I read your Dubai Food Trends Report 2026 and would like a custom catering proposal.')
@@ -243,7 +244,7 @@ export default function DubaiFoodTrendsReport2026() {
         <div className="absolute inset-0 bg-black/55" />
 
         <div className="relative z-10 container-custom text-center max-w-[820px] py-20">
-          <nav className="mb-6 opacity-0 translate-y-4 trends-hero-h1">
+          <nav className="mb-6 trends-hero-h1">
             <ol className="flex items-center justify-center gap-2 font-inter text-body-sm">
               <li><Link to="/" className="text-gray-400 hover:text-gold transition-colors">Home</Link></li>
               <li className="text-gray-400">/</li>
@@ -251,21 +252,21 @@ export default function DubaiFoodTrendsReport2026() {
             </ol>
           </nav>
 
-          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 opacity-0 translate-y-10 trends-hero-h1">
+          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 trends-hero-h1">
             Dubai Food Trends 2026
           </h1>
-          <p className="font-inter text-lg text-white/90 max-w-[680px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 trends-hero-sub">
+          <p className="font-inter text-lg text-white/90 max-w-[680px] mx-auto mb-8 leading-relaxed trends-hero-sub">
             Menu and service ideas for Dubai hosts in 2026, including seasonal produce, inclusive menus, live cooking and thoughtful alcohol-free drinks. This is an editorial guide rather than a statistical market survey.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary opacity-0 translate-y-4 trends-hero-cta">
+            <Link to={inquiryHref('/dubai-food-trends-report-2026')} className="btn-primary trends-hero-cta">
               Request a Custom Menu
             </Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-secondary opacity-0 translate-y-4 trends-hero-cta"
+              className="btn-secondary trends-hero-cta"
             >
               <Phone size={16} className="mr-2" />
               Chat on WhatsApp
@@ -366,7 +367,7 @@ export default function DubaiFoodTrendsReport2026() {
           </div>
 
           <div className="mt-10 text-center">
-            <Link to={`/inquiry`} className="btn-primary inline-flex items-center gap-2">
+            <Link to={inquiryHref('/dubai-food-trends-report-2026')} className="btn-primary inline-flex items-center gap-2">
               Plan a Trend-Forward Menu <ArrowRight size={16} />
             </Link>
           </div>
@@ -390,7 +391,7 @@ export default function DubaiFoodTrendsReport2026() {
                 to={link.link}
                 className="trends-link-item group flex items-start gap-4 p-5 border border-gray-200 hover:border-gold transition-colors opacity-0 translate-y-6"
               >
-                <ArrowRight size={18} className="text-gold mt-1 flex-shrink-0 group-hover:translate-x-1 transition-transform" />
+                <ArrowRight size={18} className="text-gold-ink mt-1 flex-shrink-0 group-hover:translate-x-1 transition-transform" />
                 <div>
                   <h3 className="font-playfair text-h3 text-black group-hover:text-gold transition-colors">{link.title}</h3>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{link.description}</p>
@@ -426,7 +427,7 @@ export default function DubaiFoodTrendsReport2026() {
             Tell us about your event and we will design a menu that feels current, personal, and unmistakably Dubai.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary">
+            <Link to={inquiryHref('/dubai-food-trends-report-2026')} className="btn-primary">
               Request a Custom Proposal
             </Link>
             <a

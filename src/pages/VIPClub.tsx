@@ -24,6 +24,7 @@ import TrustSignalStrip from '../components/TrustSignalStrip'
 import LocationStrip from '../components/LocationStrip'
 import FaqAccordion from '../components/FaqAccordion'
 import { SectionLabel } from '../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 
 const WHATSAPP_NUMBER = '971551744849'
@@ -283,7 +284,7 @@ export default function VIPClub() {
         <div className="absolute inset-0 bg-black/50" />
 
         <div className="relative z-10 container-custom text-center max-w-[800px] py-20">
-          <nav className="mb-6 opacity-0 translate-y-4 vip-hero-h1">
+          <nav className="mb-6 vip-hero-h1">
             <ol className="flex items-center justify-center gap-2 font-inter text-body-sm">
               <li><Link to="/" className="text-gray-400 hover:text-gold transition-colors">Home</Link></li>
               <li className="text-gray-400">/</li>
@@ -291,19 +292,19 @@ export default function VIPClub() {
             </ol>
           </nav>
 
-          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 opacity-0 translate-y-10 vip-hero-h1">
+          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 vip-hero-h1">
             myCHEF VIP Club
           </h1>
-          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 vip-hero-sub">
+          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed vip-hero-sub">
             Gold and Platinum membership for regular hosts, with priority booking consideration, member rates and a dedicated contact. Each dining experience is quoted separately.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 vip-hero-cta">Ask about membership</Link>
+            <Link to={inquiryHref('/vip-club')} className="btn-primary vip-hero-cta">Ask about membership</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-secondary opacity-0 translate-y-4 vip-hero-cta"
+              className="btn-secondary vip-hero-cta"
             >
               <Phone size={16} className="mr-2" />
               Chat on WhatsApp
@@ -322,10 +323,10 @@ export default function VIPClub() {
             myCHEF VIP Club is a priority line, not a restaurant
           </h2>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
-            Gold offers 5% off the quoted service; Platinum offers 10% and a dedicated account manager. Membership does not include chefs, groceries or events, which remain separately quoted bookings. Explore <Link to="/villas-private-residences" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">villa dinners</Link>, <Link to="/yachts" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">yacht catering</Link> or <Link to="/corporate" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">company nights</Link>.
+            Gold offers 5% off the quoted service; Platinum offers 10% and a dedicated account manager. Membership does not include chefs, groceries or events, which remain separately quoted bookings. Explore <Link to="/villas-private-residences" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">villa dinners</Link>, <Link to="/yachts" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">yacht catering</Link> or <Link to="/corporate" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">company nights</Link>.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            If you host once a year, membership is the wrong product. If you book often and want the date held first, send how many nights you actually run. Also see <Link to="/private-chef-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private chef</Link> and <Link to="/mychef-membership" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">membership</Link>.
+            If you host once a year, membership is the wrong product. If you book often and want the date held first, send how many nights you actually run. Also see <Link to="/private-chef-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">private chef</Link> and <Link to="/mychef-membership" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">membership</Link>.
           </p>
         </div>
       </section>
@@ -376,7 +377,7 @@ export default function VIPClub() {
           <div className="vip-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="vip-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Gem size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Gem size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -422,7 +423,9 @@ export default function VIPClub() {
                   src={img.src}
                   alt={img.alt}
                   className="w-full h-full object-cover transition-transform duration-300 hover:scale-[1.03]"
-                  loading="lazy" decoding="async"/>
+                  loading="lazy" decoding="async"
+                  width={1344}
+                  height={752}/>
               </div>
             ))}
           </div>
@@ -481,7 +484,9 @@ export default function VIPClub() {
                     src={svc.image}
                     alt={svc.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    loading="lazy" decoding="async"/>
+                    loading="lazy" decoding="async"
+                  width={1344}
+                  height={752}/>
                 </div>
                 <div className="p-6">
                   <h4 className="font-playfair text-h4 text-white mb-2">{svc.title}</h4>
@@ -508,7 +513,7 @@ export default function VIPClub() {
             Apply for myCHEF VIP membership today and enjoy priority private chef access, exclusive menus, and member-only perks across Dubai.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Apply for VIP Membership</Link>
+            <Link to={inquiryHref('/vip-club')} className="btn-primary">Apply for VIP Membership</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

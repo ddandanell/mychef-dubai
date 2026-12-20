@@ -3,6 +3,7 @@ import EditorialHero from './private-chef/EditorialHero'
 import { isChefDesignPage } from '@/content/privateChefDesign'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router'
+import { inquiryHref } from '@/lib/inquiry'
 import { Phone, ArrowRight } from 'lucide-react'
 import SEO from './SEO'
 import TrustSignalStrip from './TrustSignalStrip'
@@ -336,7 +337,7 @@ export default function HandoffPage({ initialData }: { initialData?: SeoPage } =
               <ul className="space-y-3 font-inter text-body-sm">
                 {data.references.map((source) => (
                   <li key={source.url}>
-                    <a href={source.url} className="text-gold-ink underline underline-offset-4 hover:text-black">
+                    <a href={source.url === '/inquiry' ? inquiryHref(pathname) : source.url} className="text-gold-ink underline underline-offset-4 hover:text-black">
                       {source.label}
                     </a>
                   </li>
@@ -359,7 +360,7 @@ export default function HandoffPage({ initialData }: { initialData?: SeoPage } =
             Share your date, guest count and venue. We will review your requirements and prepare a tailored written proposal.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request a Proposal</Link>
+            <Link to={inquiryHref(pathname)} className="btn-primary">Request a Proposal</Link>
             <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="btn-secondary">
               <Phone size={16} className="mr-2" />
               Chat on WhatsApp

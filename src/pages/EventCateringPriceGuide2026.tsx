@@ -27,6 +27,7 @@ import TrustSignalStrip from '../components/TrustSignalStrip'
 import FaqAccordion from '../components/FaqAccordion'
 import { SectionLabel } from '../components/system'
 import { CATERING_FORMATS, CATERING_FORMAT_BY_ID, EVENT_PACKAGES, formatTypicalCell, formatAed } from '@/content/cateringPricing'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent("Hi myCHEF Dubai, I read your Dubai event catering price guide and would like a custom quote for my event.")
@@ -340,7 +341,7 @@ export default function EventCateringPriceGuide2026() {
             Our Dubai event catering price guide for 2026 brings together myCHEF starting prices and clearly identified market ranges, helping you compare formats and prepare a realistic event brief.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary opacity-0 translate-y-4 event-price-hero-cta">Request your quote</Link>
+            <Link to={inquiryHref('/dubai-event-catering-price-guide-2026')} className="btn-primary event-price-hero-cta">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -370,7 +371,7 @@ export default function EventCateringPriceGuide2026() {
             Package totals are separate: Date Night from AED 2,400, Family from AED 4,800, Birthday from AED 6,000, Corporate Dinner AED 4,500. Those are not multiplied by headcount. 5% VAT is a separate line. Regular household chef visits are priced separately.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            The wider per-person list, including indicative market bands, lives on <Link to="/dubai-catering-prices-guide" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering prices</Link>. Use the format prices as a starting point for your 2026 event budget. When you are ready to brief a hosted occasion, start with <Link to="/events" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">event catering in Dubai</Link>.
+            The wider per-person list, including indicative market bands, lives on <Link to="/dubai-catering-prices-guide" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering prices</Link>. Use the format prices as a starting point for your 2026 event budget. When you are ready to brief a hosted occasion, start with <Link to="/events" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">event catering in Dubai</Link>.
           </p>
         </div>
       </section>
@@ -413,7 +414,7 @@ export default function EventCateringPriceGuide2026() {
                 'VAT and service charges',
               ].map((item, i) => (
                 <div key={i} className="flex items-start gap-3">
-                  <Check size={18} className="text-gold flex-shrink-0 mt-0.5" />
+                  <Check size={18} className="text-gold-ink flex-shrink-0 mt-0.5" />
                   <span className="font-inter text-body text-gray-500">{item}</span>
                 </div>
               ))}
@@ -534,9 +535,9 @@ export default function EventCateringPriceGuide2026() {
           <div className="event-price-corporate grid md:grid-cols-3 gap-6">
             {corporatePackages.map((c, i) => (
               <div key={i} className="event-price-corporate-card bg-white p-8 opacity-0 translate-y-12">
-                <span className="font-inter text-caption uppercase tracking-wider text-gold mb-2 block">{c.guests}</span>
+                <span className="font-inter text-caption uppercase tracking-wider text-gold-ink mb-2 block">{c.guests}</span>
                 <h3 className="font-playfair text-h3 text-black mb-3">{c.label}</h3>
-                <p className="font-playfair text-xl text-gold mb-4">{c.price}</p>
+                <p className="font-playfair text-xl text-gold-ink mb-4">{c.price}</p>
                 <p className="font-inter text-body-sm text-gray-500 mb-3"><strong className="text-black">Includes:</strong> {c.includes}</p>
                 <p className="font-inter text-body-sm text-gray-500"><strong className="text-black">Best for:</strong> {c.bestFor}</p>
               </div>
@@ -588,7 +589,7 @@ export default function EventCateringPriceGuide2026() {
               <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-6">
                 To receive a realistic quote quickly, share the following with your caterer. The more detail you provide, the more accurate and useful the proposal will be.
               </p>
-              <Link to={`/inquiry`} className="btn-primary">Request a Custom Quote</Link>
+              <Link to={inquiryHref('/dubai-event-catering-price-guide-2026')} className="btn-primary">Request a Custom Quote</Link>
             </div>
 
             <div className="event-price-quote space-y-4">
@@ -628,7 +629,7 @@ export default function EventCateringPriceGuide2026() {
               </ul>
             </div>
             <Link
-              to={`/inquiry`}
+              to={inquiryHref('/dubai-event-catering-price-guide-2026')}
               className="btn-primary whitespace-nowrap"
             >
               Request the PDF
@@ -686,7 +687,7 @@ export default function EventCateringPriceGuide2026() {
             We typically acknowledge enquiries within 15 minutes during business hours. Your itemised proposal follows after we review the brief: food, chefs, staff, hire and 5% VAT on separate lines.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary">Request your quote</Link>
+            <Link to={inquiryHref('/dubai-event-catering-price-guide-2026')} className="btn-primary">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

@@ -12,6 +12,7 @@ import LocationStrip from './LocationStrip'
 import { breadcrumbSchema, faqPageSchema, offerSchema, serviceSchema } from '@/utils/schema'
 import { useWhatsAppMessage } from '@/context/WhatsAppMessageContext'
 import { SectionLabel } from '@/components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 
 const WHATSAPP_NUMBER = '971551744849'
@@ -219,7 +220,7 @@ export default function PackagePageTemplate({
                 ))}
               </ul>
               <Link
-                to={`/inquiry`}
+                to={inquiryHref(canonicalPath)}
                 className="btn-secondary w-full text-center mt-8"
               >
                 Customise My Package
@@ -290,7 +291,7 @@ export default function PackagePageTemplate({
               <Phone size={16} />
               {ctaLabel}
             </a>
-            <Link to={`/inquiry`} className="btn-secondary">
+            <Link to={inquiryHref(canonicalPath)} className="btn-secondary">
               Send an Inquiry
             </Link>
           </div>

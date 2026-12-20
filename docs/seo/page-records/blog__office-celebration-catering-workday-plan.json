@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/office-celebration-catering-workday-plan",
+  "path": "/blog/office-celebration-catering-workday-plan",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Plan an office celebration around the workday: choose the service window first, pick a format that fits the space and brief dietary needs in one pass.",
+  "keywords": {
+    "primary": "office celebration catering planning",
+    "secondary": [],
+    "primary_owner": "/blog/office-celebration-catering-workday-plan",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Office Celebration Catering Without Disruption | myCHEF",
+    "description": "Plan an office celebration around the workday: choose the service window first, pick a format that fits the space and brief dietary needs in one pass.",
+    "h1": [
+      "How do you plan catering for an office celebration without disrupting the workday?"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/office-celebration-catering-workday-plan",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/office-celebration-catering-workday-plan.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/office-celebration-catering-workday-plan.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 763,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Choose the service window before the menu"
+      },
+      {
+        "level": "h2",
+        "text": "Format and space"
+      },
+      {
+        "level": "h2",
+        "text": "Numbers and dietary needs in one pass"
+      },
+      {
+        "level": "h2",
+        "text": "Keep the workday intact"
+      },
+      {
+        "level": "h2",
+        "text": "A worked example (hypothetical)"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "Office Breakfast Planning in Dubai"
+      },
+      {
+        "level": "h3",
+        "text": "How should facilities teams coordinate office lunch catering?"
+      },
+      {
+        "level": "h3",
+        "text": "Planning Office Lunches: Delivery, Diets and Billing"
+      },
+      {
+        "level": "h2",
+        "text": "Plan our corporate catering in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "Find the menu for your next event."
+      },
+      {
+        "level": "h3",
+        "text": "Corporate menus & prices"
+      },
+      {
+        "level": "h2",
+        "text": "From our buffets and breakfast events."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/topic/corporate",
+        "anchor": "Corporate & Team Catering"
+      },
+      {
+        "url": "/blog/office-celebration-catering-workday-plan",
+        "anchor": "How do you plan catering for an office celebration without disrupting the workday?",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/corporate",
+      "anchor": "our corporate catering in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/corporate",
+        "anchor": "our corporate catering in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

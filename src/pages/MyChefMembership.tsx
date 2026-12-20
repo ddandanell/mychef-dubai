@@ -23,6 +23,7 @@ import TrustSignalStrip from '../components/TrustSignalStrip'
 import { breadcrumbSchema, faqPageSchema, serviceSchema } from '../utils/schema'
 import FaqAccordion from '../components/FaqAccordion'
 import { SectionLabel } from '../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I\'d like to learn about myCHEF Membership (via mychef.ae/membership)')
@@ -208,7 +209,7 @@ export default function MyChefMembership() {
         <div className="absolute inset-0 bg-black/50" />
 
         <div className="relative z-10 container-custom text-center max-w-[800px] py-20">
-          <nav className="mb-6 opacity-0 translate-y-4 mem-hero-h1">
+          <nav className="mb-6 mem-hero-h1">
             <ol className="flex items-center justify-center gap-2 font-inter text-body-sm">
               <li><Link to="/" className="text-gray-400 hover:text-gold transition-colors">Home</Link></li>
               <li className="text-gray-400">/</li>
@@ -216,19 +217,19 @@ export default function MyChefMembership() {
             </ol>
           </nav>
 
-          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 opacity-0 translate-y-10 mem-hero-h1">
+          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 mem-hero-h1">
             myCHEF Membership
           </h1>
-          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 mem-hero-sub">
+          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed mem-hero-sub">
             Choose Lite at AED 99 per month or Premium at AED 199, with priority booking consideration and quarterly dining credits. Chefs, ingredients and events are quoted separately.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary opacity-0 translate-y-4 mem-hero-cta">Join MyChef Membership</Link>
+            <Link to={inquiryHref('/mychef-membership')} className="btn-primary mem-hero-cta">Join MyChef Membership</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-secondary opacity-0 translate-y-4 mem-hero-cta"
+              className="btn-secondary mem-hero-cta"
             >
               <Phone size={16} className="mr-2" />
               Join via WhatsApp
@@ -254,7 +255,7 @@ export default function MyChefMembership() {
               Membership is designed for regular hosts who value priority booking and ongoing support. Credits alone do not cover the subscription fee: compare the benefits with your expected bookings before joining. Cancel before the next billing date under the membership terms.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-              Also see <Link to="/weekly-meal-prep-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">weekly meal prep</Link>, the <Link to="/vip-club" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">VIP Club</Link>, or <Link to="/private-chef-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private chef</Link>.
+              Also see <Link to="/weekly-meal-prep-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">weekly meal prep</Link>, the <Link to="/vip-club" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">VIP Club</Link>, or <Link to="/private-chef-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">private chef</Link>.
             </p>
           </div>
         </div>
@@ -284,7 +285,7 @@ export default function MyChefMembership() {
                     </span>
                   )}
                   <div className="flex items-center gap-3 mb-4">
-                    <Icon size={28} className="text-gold" />
+                    <Icon size={28} className="text-gold-ink" />
                     <h3 className="font-playfair text-h3">{tier.name}</h3>
                   </div>
                   <div className="flex items-baseline gap-1 mb-4">
@@ -300,7 +301,7 @@ export default function MyChefMembership() {
                   <ul className="space-y-3 mb-8">
                     {tier.features.map((feature, fi) => (
                       <li key={fi} className="flex items-start gap-3">
-                        <Check size={18} className="text-gold flex-shrink-0 mt-0.5" />
+                        <Check size={18} className="text-gold-ink flex-shrink-0 mt-0.5" />
                         <span className="font-inter text-body-sm text-gray-500">{feature}</span>
                       </li>
                     ))}
@@ -382,7 +383,9 @@ export default function MyChefMembership() {
                     src={svc.image}
                     alt={svc.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    loading="lazy" decoding="async"/>
+                    loading="lazy" decoding="async"
+                  width={1344}
+                  height={752}/>
                 </div>
                 <div className="p-6">
                   <h4 className="font-playfair text-h4 text-white mb-2">{svc.title}</h4>
@@ -408,7 +411,7 @@ export default function MyChefMembership() {
             Get priority access, quarterly credits, and member-only pricing for private chef and catering experiences in Dubai.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary">Join MyChef Membership</Link>
+            <Link to={inquiryHref('/mychef-membership')} className="btn-primary">Join MyChef Membership</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

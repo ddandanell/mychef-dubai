@@ -18,10 +18,10 @@
     "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
   },
   "metadata": {
-    "title": "Event Gallery | Previous Work & Dining Inspiration | myCHEF",
-    "description": "Browse dining, household and celebration ideas from myCHEF, with links to our yacht portfolio and services for planning your next occasion in Dubai.",
+    "title": "Previous Work | Event & Catering Photo Gallery | myCHEF",
+    "description": "Explore previous myCHEF work: private dining, yacht tables, BBQs, live stations, buffets and festive events. Filter photos and plan your own occasion.",
     "h1": [
-      "Good food. Thoughtful settings. Memorable moments."
+      "Previous Work"
     ]
   },
   "metadata_source": "local production prerender",
@@ -32,107 +32,57 @@
     "redirect_to": null
   },
   "source_files": [
-    "src/components/PageHero.tsx",
     "src/components/SEO.tsx",
     "src/components/blog/BlogProse.tsx",
     "src/components/blog/BlogReadingLink.tsx",
     "src/components/catering/CateringEditorial.tsx",
     "src/components/catering/CateringPlanningArticle.tsx",
-    "src/components/private-chef/ChefSections.tsx",
-    "src/components/private-chef/EditorialHero.tsx",
-    "src/components/private-chef/PortfolioPage.tsx",
-    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/previous-work/WorkLightbox.tsx",
+    "src/components/previous-work/WorkPhotoCard.tsx",
     "src/content/blogLinkRules.json",
     "src/content/blogMedia.json",
     "src/content/blogReadingLinks.json",
     "src/content/cateringDesign.json",
     "src/content/cateringDesign.ts",
     "src/content/cateringDesignIndex.json",
-    "src/content/chefEnquiryCopy.ts",
     "src/content/pageAuthority.json",
     "src/content/pageAuthority.ts",
     "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
     "src/content/privateChefDesign.ts",
-    "src/content/privateChefPricing.ts",
     "src/content/serviceLinkRules.json",
     "src/content/siloMap.ts",
+    "src/lib/analytics.ts",
     "src/lib/blogEditorial.ts",
     "src/lib/blogImages.ts",
-    "src/lib/deferNonCritical.ts",
     "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
     "src/lib/jsonld.ts",
     "src/lib/lazyPreloadable.tsx",
     "src/lib/organizationSchema.ts",
     "src/lib/serviceAreas.ts",
-    "src/lib/utils.ts",
-    "src/lib/whatsapp.ts",
     "src/pages/Gallery.tsx",
-    "src/styles/catering-editorial.css"
+    "src/pages/PreviousWork.tsx",
+    "src/styles/catering-editorial.css",
+    "src/styles/previous-work.css"
   ],
   "content_review": {
     "baseline_observed": true,
     "baseline_word_count": 255,
-    "current_word_count": 1818,
+    "current_word_count": 2212,
     "headings": [
       {
         "level": "h2",
-        "text": "Details that make the occasion."
-      },
-      {
-        "level": "h3",
-        "text": "A table set on deck"
-      },
-      {
-        "level": "h3",
-        "text": "Food with attention to detail"
-      },
-      {
-        "level": "h3",
-        "text": "The service behind the occasion"
+        "text": "Take a closer look."
       },
       {
         "level": "h2",
-        "text": "Make the inspiration your own."
-      },
-      {
-        "level": "h3",
-        "text": "An evening at home"
-      },
-      {
-        "level": "h3",
-        "text": "Just the two of you"
-      },
-      {
-        "level": "h3",
-        "text": "A generous family table"
-      },
-      {
-        "level": "h3",
-        "text": "Middle Eastern flavours"
-      },
-      {
-        "level": "h3",
-        "text": "A prepared week"
-      },
-      {
-        "level": "h3",
-        "text": "A slower morning"
-      },
-      {
-        "level": "h3",
-        "text": "A front-row seat to dinner"
-      },
-      {
-        "level": "h3",
-        "text": "A thoughtful final course"
-      },
-      {
-        "level": "h3",
-        "text": "Something new to learn"
+        "text": "Client reviews"
       },
       {
         "level": "h2",
-        "text": "What would you like to create?"
+        "text": "Seen a detail you love?"
       },
       {
         "level": "h2",
@@ -169,10 +119,6 @@
       {
         "level": "h2",
         "text": "Let’s shape the details around you."
-      },
-      {
-        "level": "h2",
-        "text": "Client reviews"
       }
     ],
     "baseline_findings": [],
@@ -186,12 +132,8 @@
         "anchor": "Home"
       },
       {
-        "url": "/faq",
-        "anchor": "FAQ"
-      },
-      {
         "url": "/gallery",
-        "anchor": "Gallery",
+        "anchor": "Previous Work",
         "current": true
       }
     ],
@@ -222,13 +164,10 @@
     "do_not_link": [
       "/private-chef-dubai/our-chefs",
       "/chefs/sofia-pastry-chef",
-      "/staff-meals-catering-dubai",
-      "/private-party-catering-dubai",
       "/canape-catering-dubai",
       "/production-catering-dubai",
       "/corporate-catering-dubai",
       "/healthcare-catering-dubai",
-      "/school-catering-dubai",
       "/nursery-catering-dubai",
       "/university-catering-dubai",
       "/government-event-catering-dubai",
@@ -265,7 +204,55 @@
       "/event-catering-prices-2026",
       "/guides/event-catering-prices-2026",
       "/jbr",
-      "/luxury-catering-dubai"
+      "/luxury-catering-dubai",
+      "/apartment-private-dining-dubai",
+      "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
+      "/blog/best-catering-companies-for-schools-in-dubai",
+      "/blog/best-catering-companies-in-abu-dhabi",
+      "/blog/best-private-chefs-in-abu-dhabi",
+      "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
+      "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
+      "/blog/catering-for-facilities-management-firms-complete-guide",
+      "/blog/catering-for-international-schools-in-dubai-complete-guide",
+      "/blog/cateringdubai-ae-alternatives-in",
+      "/blog/cateringindubai-alternatives-in",
+      "/blog/cedar-tree-catering-alternatives-in",
+      "/blog/chef-maison-alternatives-in",
+      "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
+      "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
+      "/blog/dinner-party-menu-ideas-dubai",
+      "/blog/dish-ae-alternatives-in",
+      "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
+      "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
+      "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
+      "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
+      "/blog/how-to-choose-school-meals-catering-dubai",
+      "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
+      "/blog/monchef-alternatives-in",
+      "/blog/mychef-vs-cateringindubai-which-is-better-in",
+      "/blog/mychef-vs-chef-maison-which-is-better-in",
+      "/blog/mychef-vs-dish-ae-which-is-better-in",
+      "/blog/mychef-vs-monchef-which-is-better-in",
+      "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
+      "/blog/mychef-vs-taste-studio-which-is-better-in",
+      "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
+      "/blog/pinch-gourmet-alternatives-in",
+      "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
+      "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
+      "/blog/smart-catering-alternatives-in",
+      "/blog/take-a-chef-alternatives-in",
+      "/blog/taste-studio-alternatives-in",
+      "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
+      "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
+      "/corporate-catering-checklist-dubai",
+      "/corporate-retainer-dubai",
+      "/festive-catering-dubai",
+      "/guide/private-dining-dubai",
+      "/how-to-choose-caterer-dubai",
+      "/iftar-catering-dubai",
+      "/ramadan-catering-guide-dubai",
+      "/wedding-catering-menu-planning-dubai",
+      "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in"
     ]
   }
 }

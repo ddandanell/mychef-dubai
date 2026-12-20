@@ -403,7 +403,7 @@ export default function DropOffCatering() {
           <div className="grid md:grid-cols-2 gap-6">
             {includedItems.map((item) => (
               <div key={item.title} className="flex gap-3">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" aria-hidden />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" aria-hidden />
                 <div>
                   <h3 className="font-inter text-base font-medium text-black mb-1">{item.title}</h3>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.body}</p>

@@ -1,4 +1,5 @@
 import PageHero from '@/components/PageHero'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /romantic-dinner-dubai
 //     primary:     "romantic dinner dubai"
@@ -307,7 +308,7 @@ export default function RomanticDinner() {
             chef once you say yes.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link to="/inquiry" className="btn-primary">Plan Our Dinner for Two</Link>
+            <Link to={inquiryHref('/romantic-dinner-dubai')} className="btn-primary">Plan Our Dinner for Two</Link>
             <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="btn-secondary">WhatsApp the Date</a>
           </div>
         </div>

@@ -7,12 +7,15 @@ import ServiceImage from './ServiceImage'
 import { blogImageSrcSet } from '@/lib/blogImages'
 import { pageWorkHero } from '@/content/previousWork'
 import WorkImage from '@/components/previous-work/WorkImage'
+import { inquiryHref } from '@/lib/inquiry'
 
 type Action = { label: string; href: string; external?: boolean; track?: string; ctaLocation?: string }
 export function ChefAction({ action, secondary = false }: { action: Action; secondary?: boolean }) {
+  const { pathname } = useLocation()
+  const resolvedHref = action.href === '/inquiry' ? inquiryHref(pathname === '/inquiry' ? undefined : pathname) : action.href
   const props = { className: secondary ? 'pc-link' : 'pc-button', 'data-track': action.track, 'data-cta-location': action.ctaLocation }
   const content = <>{action.label}<ArrowUpRight size={17} aria-hidden="true" /></>
-  return action.external || action.href.startsWith('#') ? <a {...props} href={action.href} {...(action.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{content}</a> : <Link {...props} to={action.href}>{content}</Link>
+  return action.external || resolvedHref.startsWith('#') ? <a {...props} href={resolvedHref} {...(action.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{content}</a> : <Link {...props} to={resolvedHref}>{content}</Link>
 }
 export default function EditorialHero({ title, eyebrow, subtitle, image, imageAlt, cta, secondaryCta, children }: { title: ReactNode; eyebrow?: string; subtitle?: string; image?: string; imageAlt?: string; cta?: Action; secondaryCta?: Action; children?: ReactNode }) {
   const { pathname } = useLocation()

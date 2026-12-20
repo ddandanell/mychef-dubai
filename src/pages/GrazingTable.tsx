@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /grazing-table-dubai
 //     primary:     "grazing table dubai"
@@ -329,7 +330,7 @@ export default function GrazingTable() {
             A grazing table in Dubai, beautifully arranged for a baby shower, wedding reception, villa gathering or office occasion. Choose cheeses, breads, fruit, dips and agreed charcuterie, with quantities and setup planned for your guests.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 graz-hero-cta">Get a Grazing Table Quote</Link>
+            <Link to={inquiryHref('/grazing-table-dubai')} className="btn-primary opacity-0 translate-y-4 graz-hero-cta">Get a Grazing Table Quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -359,7 +360,7 @@ export default function GrazingTable() {
             Guest count, how long people stay, and whether you want a compact grazing platter or a full-length table move the quote. Dietary notes go into the first layout. The written proposal itemises food, styling, staffing and 5% VAT.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Bridal showers, baby showers, villa gatherings and office receptions all use the same job: a table guests come back to. The chef builds it at your venue and packs it down. See how it sits inside <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering in Dubai</Link>.
+            Bridal showers, baby showers, villa gatherings and office receptions all use the same job: a table guests come back to. The chef builds it at your venue and packs it down. See how it sits inside <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering in Dubai</Link>.
           </p>
         </div>
       </section>
@@ -429,7 +430,7 @@ export default function GrazingTable() {
           <div className="graz-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="graz-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -540,7 +541,7 @@ export default function GrazingTable() {
             Shower, villa, drinks hour or office. Tell us how many people and how long they stay. We send an itemised proposal for the table.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Get a Grazing Table Quote</Link>
+            <Link to={inquiryHref('/grazing-table-dubai')} className="btn-primary">Get a Grazing Table Quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

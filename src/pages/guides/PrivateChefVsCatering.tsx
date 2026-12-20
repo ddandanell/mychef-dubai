@@ -21,6 +21,7 @@ import SEO from '../../components/SEO'
 import TrustSignalStrip from '../../components/TrustSignalStrip'
 import FaqAccordion from '../../components/FaqAccordion'
 import { SectionLabel } from '../../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 
 const WHATSAPP_NUMBER = '971551744849'
@@ -220,7 +221,7 @@ export default function PrivateChefVsCatering() {
         <div className="absolute inset-0 bg-black/50" />
 
         <div className="relative z-10 container-custom text-center max-w-[800px] py-20">
-          <nav className="mb-6 opacity-0 translate-y-4 pvc-hero-h1">
+          <nav className="mb-6 pvc-hero-h1">
             <ol className="flex items-center justify-center gap-2 font-inter text-body-sm">
               <li><Link to="/" className="text-gray-400 hover:text-gold transition-colors">Home</Link></li>
               <li className="text-gray-400">/</li>
@@ -230,19 +231,19 @@ export default function PrivateChefVsCatering() {
             </ol>
           </nav>
 
-          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 opacity-0 translate-y-10 pvc-hero-h1">
+          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 pvc-hero-h1">
             Private Chef vs Catering Dubai
           </h1>
-          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 pvc-hero-sub">
+          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed pvc-hero-sub">
             Compare chef visits for household cooking with catering for an occasion. Book a single visit or a regular cooking routine, or choose an event menu and service team for your guests.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 pvc-hero-cta">Request your quote</Link>
+            <Link to={inquiryHref('/private-chef-vs-catering-dubai')} className="btn-primary pvc-hero-cta">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-secondary opacity-0 translate-y-4 pvc-hero-cta"
+              className="btn-secondary pvc-hero-cta"
             >
               <Phone size={16} className="mr-2" />
               Chat on WhatsApp
@@ -318,13 +319,13 @@ export default function PrivateChefVsCatering() {
           <div className="pvc-best grid md:grid-cols-2 gap-6">
             <div className="pvc-best-card bg-white p-8 opacity-0 translate-y-10">
               <div className="flex items-center gap-3 mb-6">
-                <ChefHat size={28} className="text-gold" />
+                <ChefHat size={28} className="text-gold-ink" />
                 <h3 className="font-playfair text-h3 text-black">Choose a Private Chef</h3>
               </div>
               <ul className="space-y-3">
                 {privateChefBest.map((item, i) => (
                   <li key={i} className="flex gap-3">
-                    <Check size={18} className="text-gold flex-shrink-0 mt-0.5" />
+                    <Check size={18} className="text-gold-ink flex-shrink-0 mt-0.5" />
                     <span className="font-inter text-body text-gray-500 leading-relaxed">{item}</span>
                   </li>
                 ))}
@@ -332,13 +333,13 @@ export default function PrivateChefVsCatering() {
             </div>
             <div className="pvc-best-card bg-white p-8 opacity-0 translate-y-10">
               <div className="flex items-center gap-3 mb-6">
-                <Users size={28} className="text-gold" />
+                <Users size={28} className="text-gold-ink" />
                 <h3 className="font-playfair text-h3 text-black">Choose Catering</h3>
               </div>
               <ul className="space-y-3">
                 {cateringBest.map((item, i) => (
                   <li key={i} className="flex gap-3">
-                    <Check size={18} className="text-gold flex-shrink-0 mt-0.5" />
+                    <Check size={18} className="text-gold-ink flex-shrink-0 mt-0.5" />
                     <span className="font-inter text-body text-gray-500 leading-relaxed">{item}</span>
                   </li>
                 ))}
@@ -439,7 +440,7 @@ export default function PrivateChefVsCatering() {
             Tell us about your guest count, venue, and the experience you want. We will recommend the right service and send a tailored quote.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request your quote</Link>
+            <Link to={inquiryHref('/private-chef-vs-catering-dubai')} className="btn-primary">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

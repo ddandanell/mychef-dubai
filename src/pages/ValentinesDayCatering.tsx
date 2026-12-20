@@ -13,7 +13,7 @@ const config: OccasionPageConfig = {
   breadcrumbLabel: "Valentine's Day Catering Dubai",
   h1: "Valentine's Day Catering in Dubai",
   heroSub:
-    "An intimate, candlelit Valentine's dinner crafted by a private chef in your Dubai home, villa or venue — bespoke menus, roses, champagne service and seamless cleanup.",
+    "An intimate, candlelit Valentine's dinner crafted by a private chef in your Dubai home, villa or venue — tailored menus, roses, licensed champagne service and full kitchen cleanup.",
   heroImage: '/images/valentines-day-catering-dubai-hero.webp',
   whatsappMessage:
     "Hi myCHEF Dubai, I'd like to plan Valentine's Day private dining in Dubai (via mychef.ae/valentines-day-catering-dubai)",
@@ -107,7 +107,7 @@ const config: OccasionPageConfig = {
     { title: 'Champagne & Wine Service', description: 'Optional pairing menus and dedicated service for wine, champagne or crafted mocktails.' },
     { title: 'Private Chef & Server', description: 'A discreet chef and attentive server who deliver professional hospitality without intrusion.' },
     { title: 'Dietary Accommodation', description: 'Halal, vegetarian, vegan, gluten-free and allergy-aware menus available on request.' },
-    { title: 'Proposal Coordination', description: 'We time courses and service around your plan so the moment unfolds seamlessly.' },
+    { title: 'Proposal Coordination', description: 'We time each course and server cue around your plan so the moment lands on schedule.' },
     { title: 'Full Setup & Cleanup', description: 'We arrive early to prepare, serve throughout the evening, and leave your space spotless.' },
     { title: 'Flexible Locations', description: 'Service at villas, apartments, yachts, venues and hotel suites across Dubai.' },
   ],

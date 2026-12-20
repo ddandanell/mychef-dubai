@@ -25,6 +25,7 @@ import { breadcrumbSchema, faqPageSchema, serviceSchema } from '../utils/schema'
 import FaqAccordion from '../components/FaqAccordion'
 import { useWhatsAppMessage } from '@/context/WhatsAppMessageContext'
 import { SectionLabel } from '../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I\'d like to discuss allergy-safe catering (via mychef.ae/allergy-safe-catering-dubai)')
@@ -233,7 +234,7 @@ export default function AllergySafeCatering() {
             Allergy-aware catering in Dubai starts with a detailed dietary brief and an assessment of what the kitchen can accommodate. We explain preparation controls and any remaining cross-contact risk before you book.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary opacity-0 translate-y-4 asc-hero-cta">Request your quote</Link>
+            <Link to={inquiryHref('/allergy-safe-catering-dubai')} className="btn-primary asc-hero-cta">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -264,7 +265,7 @@ export default function AllergySafeCatering() {
               Your quote reflects the menu, guest count, service style and venue requirements. We set out the food, staffing and other inclusions in writing, with dietary needs considered from the first menu draft.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-              Gluten, dairy and nut lines are written on this brief. See <Link to="/allergy-safe-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">gluten-free</Link>, <Link to="/allergy-safe-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">dairy-free</Link>, and <Link to="/allergy-safe-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">nut-free</Link> notes here, or the wider <Link to="/cuisines-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">cuisine collection</Link> when the table also wants a cuisine, not only a restriction.
+              Gluten, dairy and nut lines are written on this brief. See <Link to="/allergy-safe-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">gluten-free</Link>, <Link to="/allergy-safe-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">dairy-free</Link>, and <Link to="/allergy-safe-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">nut-free</Link> notes here, or the wider <Link to="/cuisines-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">cuisine collection</Link> when the table also wants a cuisine, not only a restriction.
             </p>
           </div>
         </div>
@@ -285,7 +286,7 @@ export default function AllergySafeCatering() {
               const Icon = item.icon
               return (
                 <div key={i} className="asc-protocol-card bg-white p-8 opacity-0 translate-y-10">
-                  <Icon size={32} className="text-gold mb-4" />
+                  <Icon size={32} className="text-gold-ink mb-4" />
                   <h3 className="font-playfair text-h3 text-black mb-3">{item.title}</h3>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
                 </div>
@@ -396,7 +397,7 @@ export default function AllergySafeCatering() {
             Name the guests, the severity, and the kitchen you have. We put that on the first menu draft and quote the night as an itemised figure.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary">Request your quote</Link>
+            <Link to={inquiryHref('/allergy-safe-catering-dubai')} className="btn-primary">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

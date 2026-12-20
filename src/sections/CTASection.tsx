@@ -3,6 +3,7 @@ import { Link } from 'react-router'
 import gsap from 'gsap'
 import { useScrollTrigger } from '@/hooks/useScrollTrigger'
 import { buildWhatsAppLink } from '@/lib/whatsapp'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_LINK = buildWhatsAppLink(
   "Hi myCHEF, I'd like a quote. My date, guest count and area are:",
@@ -56,7 +57,7 @@ export default function CTASection() {
 
           <div className="lg:col-span-5 lg:pl-16 lg:border-l lg:border-white/10">
             <div className="flex flex-col sm:flex-row lg:flex-col gap-4">
-              <Link to="/inquiry" className="btn-primary focus-visible:ring-offset-[#1A1A1A]">
+              <Link to={inquiryHref('/')} className="btn-primary focus-visible:ring-offset-[#1A1A1A]">
                 Request your quote
               </Link>
               <a

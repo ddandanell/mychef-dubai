@@ -164,7 +164,7 @@ export const PARTNER_CARDS: HubCard[] = [
 export const trustAndProgramsSeo = {
   title: 'Trust & Programs | Standards, Protection and Membership | myCHEF',
   description:
-    'How myCHEF works behind the booking: chef certification, quality guarantee, written booking terms, membership, loyalty and referral programmes, and how to join us.',
+    'How myCHEF works behind the booking: chef certification, quality guarantee, booking protection, membership, loyalty, referrals and how to join.',
   h1: 'Trust and Programs',
   canonical: '/trust-and-programs',
 } as const

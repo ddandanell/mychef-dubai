@@ -208,7 +208,7 @@ export default function CateringPackages() {
               <ul className="space-y-4">
                 {includedItems.map((item) => (
                   <li key={item} className="flex items-start gap-3">
-                    <Check size={18} className="text-gold flex-shrink-0 mt-1" aria-hidden />
+                    <Check size={18} className="text-gold-ink flex-shrink-0 mt-1" aria-hidden />
                     <span className="font-inter text-body text-gray-600">{item}</span>
                   </li>
                 ))}

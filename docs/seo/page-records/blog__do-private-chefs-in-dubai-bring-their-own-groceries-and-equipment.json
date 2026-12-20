@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/do-private-chefs-in-dubai-bring-their-own-groceries-and-equipment",
+  "path": "/blog/do-private-chefs-in-dubai-bring-their-own-groceries-and-equipment",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Agree who buys groceries, which tools the chef brings and what your Dubai kitchen needs. Use this checklist before confirming your cooking visit.",
+  "keywords": {
+    "primary": "do private chefs bring their own ingredients",
+    "secondary": [],
+    "primary_owner": "/blog/do-private-chefs-in-dubai-bring-their-own-groceries-and-equipment",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Chef Ingredients & Equipment: What to Agree | myCHEF",
+    "description": "Agree who buys groceries, which tools the chef brings and what your Dubai kitchen needs. Use this checklist before confirming your cooking visit.",
+    "h1": [
+      "Do private chefs in Dubai bring their own groceries and equipment?"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/do-private-chefs-in-dubai-bring-their-own-groceries-and-equipment",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/do-private-chefs-in-dubai-bring-their-own-groceries-and-equipment.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/do-private-chefs-in-dubai-bring-their-own-groceries-and-equipment.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 2364,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Do private chefs in Dubai bring their own groceries and equipment?"
+      },
+      {
+        "level": "h2",
+        "text": "What should ‘ingredients included’ actually cover?"
+      },
+      {
+        "level": "h2",
+        "text": "Can you buy the ingredients yourself?"
+      },
+      {
+        "level": "h2",
+        "text": "What cooking equipment should you confirm?"
+      },
+      {
+        "level": "h2",
+        "text": "How do you prepare the kitchen before the visit?"
+      },
+      {
+        "level": "h2",
+        "text": "Why do grocery and equipment arrangements vary?"
+      },
+      {
+        "level": "h2",
+        "text": "What changes for weekly meal preparation or a dinner party?"
+      },
+      {
+        "level": "h2",
+        "text": "Are groceries and equipment part of the quotation?"
+      },
+      {
+        "level": "h2",
+        "text": "How should you explain allergies and dietary requirements?"
+      },
+      {
+        "level": "h2",
+        "text": "FAQ"
+      },
+      {
+        "level": "h2",
+        "text": "One last check before you enquire"
+      },
+      {
+        "level": "h2",
+        "text": "Related guides"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "How much does a private cooking class at home cost in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does weekly meal prep cost in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does a part-time private chef cost in Dubai?"
+      },
+      {
+        "level": "h2",
+        "text": "Plan private chef services in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "A closer look at our previous tables."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/do-private-chefs-in-dubai-bring-their-own-groceries-and-equipment",
+        "anchor": "Do private chefs in Dubai bring their own groceries and equipment?",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/private-chef-dubai",
+      "anchor": "private chef services in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/private-chef-dubai",
+        "anchor": "private chef services in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

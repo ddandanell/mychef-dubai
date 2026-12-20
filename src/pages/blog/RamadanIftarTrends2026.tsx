@@ -21,12 +21,13 @@ import KeyFactsBox from '../../components/KeyFactsBox'
 import SourcesBlock from '../../components/SourcesBlock'
 import ArticleToc from '../../components/ArticleToc'
 import BlogFigure from '../../components/BlogFigure'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I read your Ramadan Iftar trends blog and would like a custom Iftar proposal (via mychef.ae/blog/ramadan-iftar-catering-trends-2026)')
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`
 
-const CTA_HREF = '/inquiry'
+const CTA_HREF = inquiryHref('/blog/ramadan-iftar-catering-trends-2026')
 const SLUG = 'ramadan-iftar-catering-trends-2026'
 
 const articleSchema = {

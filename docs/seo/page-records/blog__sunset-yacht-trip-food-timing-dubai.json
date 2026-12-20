@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/sunset-yacht-trip-food-timing-dubai",
+  "path": "/blog/sunset-yacht-trip-food-timing-dubai",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Plan when food is served on a sunset yacht trip in Dubai: a three-window service outline, marina timing and what to confirm before boarding.",
+  "keywords": {
+    "primary": "sunset yacht trip food timing",
+    "secondary": [],
+    "primary_owner": "/blog/sunset-yacht-trip-food-timing-dubai",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Sunset Yacht Trip Food Timing in Dubai | myCHEF",
+    "description": "Plan when food is served on a sunset yacht trip in Dubai: a three-window service outline, marina timing and what to confirm before boarding.",
+    "h1": [
+      "When should food be served on a sunset yacht trip in Dubai?"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/sunset-yacht-trip-food-timing-dubai",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/sunset-yacht-trip-food-timing-dubai.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/sunset-yacht-trip-food-timing-dubai.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 813,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Three service windows to plan around"
+      },
+      {
+        "level": "h2",
+        "text": "What changes the timing"
+      },
+      {
+        "level": "h2",
+        "text": "Menu choices that suit a short evening"
+      },
+      {
+        "level": "h2",
+        "text": "Confirm before boarding"
+      },
+      {
+        "level": "h2",
+        "text": "A worked outline (hypothetical)"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "A Yacht Party Food Timeline for Three Hours in Dubai"
+      },
+      {
+        "level": "h3",
+        "text": "Yacht Party Menu Ideas in Dubai"
+      },
+      {
+        "level": "h3",
+        "text": "What galley details does a yacht chef need before boarding?"
+      },
+      {
+        "level": "h2",
+        "text": "Plan our yacht catering service with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "Choose the menu for your occasion."
+      },
+      {
+        "level": "h3",
+        "text": "Corporate menus & prices"
+      },
+      {
+        "level": "h3",
+        "text": "Private dinner menus & prices"
+      },
+      {
+        "level": "h2",
+        "text": "Yacht tables and catering details."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/topic/outdoor",
+        "anchor": "Outdoor & Destination Dining"
+      },
+      {
+        "url": "/blog/sunset-yacht-trip-food-timing-dubai",
+        "anchor": "When should food be served on a sunset yacht trip in Dubai?",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/yachts",
+      "anchor": "our yacht catering service",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/yachts",
+        "anchor": "our yacht catering service",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

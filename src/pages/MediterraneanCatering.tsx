@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /mediterranean-catering-dubai
 //     primary:     "mediterranean catering dubai"
@@ -178,7 +179,7 @@ const faqs = [
   { q: "Can you cater a Mediterranean menu on a yacht?", a: "Yes, fresh, light Mediterranean food is a natural fit for a day on the water, seafood platters, mezze, salads, and chilled dishes that travel and serve beautifully at sea. We plan the menu and logistics around your charter's galley space and guest count so everything arrives fresh and ready. See our [yacht catering](/yachts) page for how we handle events afloat." },
   { q: "How far in advance should I book Mediterranean catering in Dubai?", a: "For smaller gatherings, one to two weeks is usually enough, while larger or fully styled events are best booked two to four weeks ahead. During peak season from November to March, dates fill quickly, so earlier is always safer. If your event is soon, message us anyway, we'll always try to make it work." },
   { q: "How quickly will I hear back after I send an enquiry?", a: "We typically reply during business hours, so you can plan your Mediterranean event without waiting days for a quote. Send us your date, guest count, and venue and we'll come back with menu ideas and a clear proposal. Start on our [inquiry page](/inquiry) or message us on WhatsApp for the fastest response." },
-  { q: "What's the difference between hiring you and booking a restaurant's Mediterranean catering?", a: "With us, your chef cooks fresh on-site at your venue, so seafood and grills are served straight from the flame rather than reheated after transport. A restaurant delivers pre-made trays, while we bring menu design, live cooking, plating, service, and cleanup as one seamless experience. It's the difference between food dropped off and a proper Mediterranean event hosted for you." },
+  { q: "What's the difference between hiring you and booking a restaurant's Mediterranean catering?", a: "With us, your chef cooks fresh on-site at your venue, so seafood and grills are served straight from the flame rather than reheated after transport. A restaurant delivers pre-made trays, while we handle menu design, live cooking, plating, service and cleanup under one booking. It's the difference between food dropped off and a proper Mediterranean event hosted for you." },
   { q: "Is Mediterranean catering suitable for a corporate lunch or company event?", a: "Yes, Mediterranean menus work beautifully for corporate dining, light, healthy, and broadly appealing across mixed teams and dietary preferences. We can serve an elegant plated lunch, a shared mezze spread, or a live grill station depending on the tone of your event. See our [corporate event catering Dubai](/corporate-event-catering-dubai) options for the full range." },
 ]
 
@@ -331,7 +332,7 @@ export default function MediterraneanCatering() {
             Mediterranean catering in Dubai, inspired by Greek mezze, grilled fish, seasonal vegetables and bright, generous sharing plates. Menus and service are planned around your venue and occasion.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 med-hero-cta">Request your quote</Link>
+            <Link to={inquiryHref('/mediterranean-catering-dubai')} className="btn-primary opacity-0 translate-y-4 med-hero-cta">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -354,13 +355,13 @@ export default function MediterraneanCatering() {
             Fresh, regional dishes inspired by Mediterranean cooking
           </h2>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
-            Mediterranean catering in Dubai combines olive oil, seasonal salads, Greek mezze and grilled fish in a fresh, balanced menu. We confirm cooking facilities and any restrictions on outdoor grills before planning the service. For Levantine grills, ouzi and Arabic coffee, explore <Link to="/arabic-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Arabic catering</Link>. We do not pretend those are the same kitchen.
+            Mediterranean catering in Dubai combines olive oil, seasonal salads, Greek mezze and grilled fish in a fresh, balanced menu. We confirm cooking facilities and any restrictions on outdoor grills before planning the service. For Levantine grills, ouzi and Arabic coffee, explore <Link to="/arabic-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">Arabic catering</Link>. We do not pretend those are the same kitchen.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
             The quote moves with guest count, the menu, and how much of the work happens in the room. We start from a published format and adjust it to your date. What to check: the named chef, an itemised quote, and who buys the ingredients. Dietary notes go into the first menu draft.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Pasta and risotto belong on <Link to="/italian-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Italian catering Dubai</Link>. A fish-led table without red meat sits with <Link to="/cuisines-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">pescatarian catering</Link>. Formats sit on <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering in Dubai</Link>. Halal meat is the default. Pork is not assumed.
+            Pasta and risotto belong on <Link to="/italian-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">Italian catering Dubai</Link>. A fish-led table without red meat sits with <Link to="/cuisines-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">pescatarian catering</Link>. Formats sit on <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering in Dubai</Link>. Halal meat is the default. Pork is not assumed.
           </p>
         </div>
       </section>
@@ -430,7 +431,7 @@ export default function MediterraneanCatering() {
           <div className="med-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="med-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -541,7 +542,7 @@ export default function MediterraneanCatering() {
             Name fish-led or vegetable-forward, and whether the room can take a grill. We put dietary notes on the first menu draft and quote the night as an itemised figure.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request your quote</Link>
+            <Link to={inquiryHref('/mediterranean-catering-dubai')} className="btn-primary">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

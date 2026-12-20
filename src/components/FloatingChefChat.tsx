@@ -4,6 +4,7 @@ import { ArrowUpRight, Clock3, Mail, MessageCircle, Sparkles, X } from 'lucide-r
 import { isChefServiceSource } from '@/lib/householdInquiry'
 import { chefEnquiryCopy } from '@/content/chefEnquiryCopy'
 import { buildWhatsAppLink } from '@/lib/whatsapp'
+import { inquiryHref } from '@/lib/inquiry'
 import '@/styles/contact-chat.css'
 import '@/styles/festive-concierge.css'
 
@@ -71,13 +72,14 @@ export default function FloatingChefChat() {
   const householdPage = isChefServiceSource(path)
   const festiveHome = path === '/'
   const raised = path === '/private-chef-dubai/pricing' ? 'mc-contact--pricing' : path === '/yachts' ? 'mc-contact--yacht' : ''
+  const quoteLink = inquiryHref(path === '/inquiry' ? undefined : path)
 
   useEffect(() => {
     setBubbleOpen(false)
     if (festiveHome) {
       if (festiveDismissed || readFlag(FESTIVE_DISMISSED_KEY) || readFlag(FESTIVE_SHOWN_KEY)) return
       const timer = window.setTimeout(() => {
-        if (interacted.current || document.hidden || document.querySelector('[role="dialog"]') || document.activeElement?.matches('input, textarea, select, [contenteditable="true"]')) return
+        if (window.matchMedia('(max-width: 767px)').matches || interacted.current || document.hidden || document.querySelector('[role="dialog"]') || document.activeElement?.matches('input, textarea, select, [contenteditable="true"]')) return
         saveFlag(FESTIVE_SHOWN_KEY)
         setBubbleOpen(true)
       }, 2500)
@@ -161,6 +163,9 @@ export default function FloatingChefChat() {
                 <Link to="/new-year-catering-dubai" className="mc-festive-action" onClick={close}>
                   View New Year&apos;s Eve Menu (Dec 31)
                 </Link>
+                <Link to={quoteLink} className="mc-festive-action" onClick={close}>
+                  Request a written quote
+                </Link>
                 <a
                   className="mc-festive-whatsapp"
                   data-placement="sticky"
@@ -210,6 +215,7 @@ export default function FloatingChefChat() {
         <p className="mc-contact-hours">9am–9pm Dubai time</p>
         <p className="mc-contact-invitation">{householdPage ? 'Tell us your Dubai area, household size and preferred cooking days. We will help you find the right service.' : 'A chef at home or an occasion to celebrate? Tell us what you have in mind.'}</p>
         <a className="mc-contact-whatsapp" data-placement="sticky" data-cta-location="contact_chat" href={whatsapp} target="_blank" rel="noopener noreferrer"><MessageCircle size={19} aria-hidden="true" />Chat on WhatsApp<ArrowUpRight size={18} aria-hidden="true" /></a>
+        <Link className="mc-contact-quote" data-placement="sticky" data-cta-location="contact_chat" to={quoteLink} onClick={close}>Request a written quote<ArrowUpRight size={16} aria-hidden="true" /></Link>
         <a className="mc-contact-email" data-placement="sticky" data-cta-location="contact_chat" href="mailto:info@mychef.ae?subject=myCHEF%20enquiry"><Mail size={18} aria-hidden="true" />Prefer email? Write to us</a>
         <p className="mc-contact-note">Clear, itemised pricing before you book.</p>
       </div>

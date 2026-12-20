@@ -1,0 +1,228 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/how-much-does-small-party-catering-cost-in-dubai",
+  "path": "/blog/how-much-does-small-party-catering-cost-in-dubai",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Small party catering cost Dubai: compare complete quotes, not food alone. Check menus, staffing, equipment and exclusions before planning your party.",
+  "keywords": {
+    "primary": "small party catering cost dubai",
+    "secondary": [],
+    "primary_owner": "/blog/how-much-does-small-party-catering-cost-in-dubai",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Small Party Catering Cost Dubai: Compare Quotes | myCHEF",
+    "description": "Small party catering cost Dubai: compare complete quotes, not food alone. Check menus, staffing, equipment and exclusions before planning your party.",
+    "h1": [
+      "How much does small party catering cost in Dubai?"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/how-much-does-small-party-catering-cost-in-dubai",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/how-much-does-small-party-catering-cost-in-dubai.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/how-much-does-small-party-catering-cost-in-dubai.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 2393,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "How much does small party catering cost in Dubai?"
+      },
+      {
+        "level": "h2",
+        "text": "Why small party catering quotations vary"
+      },
+      {
+        "level": "h2",
+        "text": "Which service format fits your party?"
+      },
+      {
+        "level": "h3",
+        "text": "Drop-off catering: best for hands-on hosts"
+      },
+      {
+        "level": "h3",
+        "text": "Buffet with service: best for a flexible meal"
+      },
+      {
+        "level": "h3",
+        "text": "Plated dining: best for a seated occasion"
+      },
+      {
+        "level": "h2",
+        "text": "What should a catering quotation include?"
+      },
+      {
+        "level": "h3",
+        "text": "Menu and food quantities"
+      },
+      {
+        "level": "h3",
+        "text": "People and service duties"
+      },
+      {
+        "level": "h3",
+        "text": "Equipment and presentation"
+      },
+      {
+        "level": "h3",
+        "text": "Logistics and exclusions"
+      },
+      {
+        "level": "h2",
+        "text": "How do you compare catering proposals fairly?"
+      },
+      {
+        "level": "h2",
+        "text": "How can you adjust the brief without losing the occasion?"
+      },
+      {
+        "level": "h2",
+        "text": "What practical Dubai details should you share?"
+      },
+      {
+        "level": "h2",
+        "text": "How should you brief dietary requirements and children's meals?"
+      },
+      {
+        "level": "h2",
+        "text": "FAQ"
+      },
+      {
+        "level": "h2",
+        "text": "Related guides"
+      },
+      {
+        "level": "h2",
+        "text": "Before you request your quotation"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "How much does wedding catering cost per head in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does canapé catering cost per guest in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does a grazing table cost in Dubai?"
+      },
+      {
+        "level": "h2",
+        "text": "Plan event catering in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "Find the menu for your next event."
+      },
+      {
+        "level": "h3",
+        "text": "Corporate menus & prices"
+      },
+      {
+        "level": "h2",
+        "text": "See the details. Picture your occasion."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/topic/celebrations",
+        "anchor": "Weddings, Parties & Celebrations"
+      },
+      {
+        "url": "/blog/how-much-does-small-party-catering-cost-in-dubai",
+        "anchor": "How much does small party catering cost in Dubai?",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/events",
+      "anchor": "event catering in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/events",
+        "anchor": "event catering in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

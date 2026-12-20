@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/how-far-in-advance-should-you-book-birthday-catering-in-dubai",
+  "path": "/blog/how-far-in-advance-should-you-book-birthday-catering-in-dubai",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Birthday catering booking lead time Dubai: enquire once your date and venue are set. Learn what to confirm about menus, staffing and guest deadlines.",
+  "keywords": {
+    "primary": "birthday catering booking lead time dubai",
+    "secondary": [],
+    "primary_owner": "/blog/how-far-in-advance-should-you-book-birthday-catering-in-dubai",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "When to Book Birthday Catering in Dubai | myCHEF",
+    "description": "Birthday catering booking lead time Dubai: enquire once your date and venue are set. Learn what to confirm about menus, staffing and guest deadlines.",
+    "h1": [
+      "How far in advance should you book birthday catering in Dubai?"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/how-far-in-advance-should-you-book-birthday-catering-in-dubai",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/how-far-in-advance-should-you-book-birthday-catering-in-dubai.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/how-far-in-advance-should-you-book-birthday-catering-in-dubai.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 2461,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "How far in advance should you book birthday catering in Dubai?"
+      },
+      {
+        "level": "h2",
+        "text": "Why the booking sequence matters"
+      },
+      {
+        "level": "h2",
+        "text": "Which birthday catering format are you planning?"
+      },
+      {
+        "level": "h3",
+        "text": "Food delivery: clarify the handover"
+      },
+      {
+        "level": "h3",
+        "text": "Cooking on site: check the kitchen first"
+      },
+      {
+        "level": "h3",
+        "text": "Staffed service: define the jobs"
+      },
+      {
+        "level": "h2",
+        "text": "Why birthday catering planning time varies"
+      },
+      {
+        "level": "h2",
+        "text": "What should you send with your first enquiry?"
+      },
+      {
+        "level": "h2",
+        "text": "What needs confirming before you accept a proposal?"
+      },
+      {
+        "level": "h2",
+        "text": "Can you arrange birthday catering at short notice?"
+      },
+      {
+        "level": "h2",
+        "text": "Do you need final guest numbers before booking?"
+      },
+      {
+        "level": "h2",
+        "text": "When should you confirm the birthday cake and serving time?"
+      },
+      {
+        "level": "h2",
+        "text": "FAQ"
+      },
+      {
+        "level": "h2",
+        "text": "Related guides"
+      },
+      {
+        "level": "h2",
+        "text": "Before you send your birthday brief"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "How much does wedding catering cost per head in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does canapé catering cost per guest in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does a grazing table cost in Dubai?"
+      },
+      {
+        "level": "h2",
+        "text": "Plan event catering in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "Find the menu for your next event."
+      },
+      {
+        "level": "h3",
+        "text": "Corporate menus & prices"
+      },
+      {
+        "level": "h2",
+        "text": "A closer look at our previous tables."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/topic/celebrations",
+        "anchor": "Weddings, Parties & Celebrations"
+      },
+      {
+        "url": "/blog/how-far-in-advance-should-you-book-birthday-catering-in-dubai",
+        "anchor": "How far in advance should you book birthday catering in Dubai?",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/events",
+      "anchor": "event catering in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/events",
+        "anchor": "event catering in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

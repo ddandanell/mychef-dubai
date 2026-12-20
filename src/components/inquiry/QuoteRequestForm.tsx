@@ -144,11 +144,23 @@ function StandardQuoteRequestForm({ sourcePage }: Props) {
 
   if (status === 'sent') {
     return (
-      <div className="border border-gray-200 bg-white p-8">
+      <div className="border border-gray-200 bg-white p-8" role="status" aria-live="polite">
         <p className="font-playfair text-h3 text-[#1B2A4A] mb-2">Request sent</p>
-        <p className="font-inter text-body text-gray-600 leading-relaxed">
-          We have your brief. We typically send a first reply during business hours within 15 minutes; a written proposal follows after we confirm your requirements. We will reply by {contactBy === 'whatsapp' ? 'WhatsApp' : 'email'}.
+        <p className="font-inter text-body text-gray-600 leading-relaxed mb-5">
+          We have your brief. We typically send a first reply during business hours within 15 minutes (9am–9pm Dubai time); a written proposal follows after we confirm your requirements. We will reply by {contactBy === 'whatsapp' ? 'WhatsApp' : 'email'}.
         </p>
+        <div className="flex flex-wrap gap-3">
+          <a href={waHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 border border-gray-300 px-5 py-3 font-inter text-sm text-black hover:border-gold transition-colors">
+            <MessageCircle size={16} aria-hidden />
+            Follow up on WhatsApp
+          </a>
+          <a href="/private-chef-dubai/pricing" className="inline-flex items-center justify-center px-5 py-3 font-inter text-sm text-gold-ink underline underline-offset-4 hover:text-gold transition-colors">
+            View private chef rates
+          </a>
+          <a href="/menus" className="inline-flex items-center justify-center px-5 py-3 font-inter text-sm text-gold-ink underline underline-offset-4 hover:text-gold transition-colors">
+            Browse menus
+          </a>
+        </div>
       </div>
     )
   }
@@ -195,7 +207,24 @@ function StandardQuoteRequestForm({ sourcePage }: Props) {
       </label>
       <label className="block sm:col-span-2">
         <span className="block font-inter text-caption uppercase tracking-[0.1em] text-gray-500 mb-2">Area in Dubai</span>
-        <input name="location" required className={field} value={fields.area} onChange={update('area')} placeholder="e.g. Palm Jumeirah" />
+        <input name="location" required list="dubai-areas" className={field} value={fields.area} onChange={update('area')} placeholder="e.g. Palm Jumeirah" />
+        <datalist id="dubai-areas">
+          <option value="Dubai Marina" />
+          <option value="Downtown Dubai" />
+          <option value="Palm Jumeirah" />
+          <option value="Jumeirah" />
+          <option value="JBR" />
+          <option value="Business Bay" />
+          <option value="DIFC" />
+          <option value="Emirates Hills" />
+          <option value="Arabian Ranches" />
+          <option value="Dubai Hills" />
+          <option value="JVC" />
+          <option value="JLT" />
+          <option value="Bluewaters" />
+          <option value="Umm Suqeim" />
+          <option value="Al Barsha" />
+        </datalist>
       </label>
       {!household.active && !['/inquiry', '/contact'].includes(sourcePath) && (
         <label className="block sm:col-span-2">
@@ -254,8 +283,14 @@ function StandardQuoteRequestForm({ sourcePage }: Props) {
           {contactBy === 'whatsapp' ? <MessageCircle size={16} aria-hidden /> : <Mail size={16} aria-hidden />}
           {status === 'sending' ? 'Sending…' : household.active ? 'Request my household consultation' : 'Send my brief'}
         </button>
-        {household.active && <a href={waHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 border border-gray-300 px-5 py-3 font-inter text-sm text-black"><MessageCircle size={16} aria-hidden/>Send on WhatsApp</a>}
+        <a href={waHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 border border-gray-300 px-5 py-3 font-inter text-sm text-black hover:border-gold transition-colors">
+          <MessageCircle size={16} aria-hidden />
+          Send on WhatsApp
+        </a>
       </div>
+      <p className="sm:col-span-2 font-inter text-xs text-gray-500 leading-relaxed">
+        No payment required · 97.4% of enquiries answered within 15 minutes (9am–9pm Dubai time) · Written itemised quote
+      </p>
       {household.active && <p className="sm:col-span-2 font-inter text-xs text-gray-500 leading-relaxed">This is an initial enquiry, with no payment taken. Your detailed Household Brief follows our suitability review. Share only what is useful at this stage. See our <a className="underline" href="/privacy-policy">privacy policy</a>.</p>}
       {status === 'error' ? (
         <p className="sm:col-span-2 font-inter text-body-sm text-red-700" role="alert">

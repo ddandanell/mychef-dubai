@@ -48,28 +48,128 @@
     "src/content/pageAuthority.json",
     "src/content/pageAuthority.ts",
     "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
     "src/content/privateChefDesign.ts",
     "src/content/serviceLinkRules.json",
     "src/content/siloMap.ts",
     "src/lib/blogEditorial.ts",
     "src/lib/blogImages.ts",
     "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
     "src/lib/jsonld.ts",
     "src/lib/lazyPreloadable.tsx",
     "src/lib/organizationSchema.ts",
     "src/lib/serviceAreas.ts",
     "src/lib/utils.ts",
+    "src/lib/whatsapp.ts",
     "src/pages/BlogCategoryHub.tsx",
     "src/styles/catering-editorial.css"
   ],
   "content_review": {
     "baseline_observed": true,
     "baseline_word_count": 202,
-    "current_word_count": 679,
+    "current_word_count": 1891,
     "headings": [
       {
         "level": "h2",
         "text": "Guides in this topic"
+      },
+      {
+        "level": "h3",
+        "text": "Dinner Party Timeline in Dubai: A Host’s Guide"
+      },
+      {
+        "level": "h3",
+        "text": "Planning Children’s Party Food: Ages, Portions and Timing"
+      },
+      {
+        "level": "h3",
+        "text": "Dinner Party Menu Ideas Dubai"
+      },
+      {
+        "level": "h3",
+        "text": "How much does wedding catering cost per head in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does canapé catering cost per guest in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does a grazing table cost in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does a birthday dinner chef cost in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "Catering services for wedding planners: complete 2026 guide"
+      },
+      {
+        "level": "h3",
+        "text": "Can a Dubai caterer add a mocktail or drinks station?"
+      },
+      {
+        "level": "h3",
+        "text": "Can a dessert table be added to a catering package in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does small party catering cost in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How far in advance should you book birthday catering in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "Bachelor and bachelorette party catering in Dubai"
+      },
+      {
+        "level": "h3",
+        "text": "Indoor or outdoor catering in Dubai: how to choose"
+      },
+      {
+        "level": "h3",
+        "text": "Housewarming party food Dubai: what works in a new home"
+      },
+      {
+        "level": "h3",
+        "text": "Engagement party food planning in Dubai: a guide for two families"
+      },
+      {
+        "level": "h3",
+        "text": "Party food portions per guest: planning a home buffet in Dubai"
+      },
+      {
+        "level": "h3",
+        "text": "How many guests can a Dubai caterer serve for one event?"
+      },
+      {
+        "level": "h3",
+        "text": "How do you plan an anniversary dinner at home in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "Can catering companies in Dubai provide serving staff and cleanup?"
+      },
+      {
+        "level": "h3",
+        "text": "What happens to leftover food after a catered event in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How to plan seating and service flow for a private dinner at home"
+      },
+      {
+        "level": "h3",
+        "text": "A Surprise Dinner Plan for Arrivals and Deliveries"
+      },
+      {
+        "level": "h3",
+        "text": "Can a private chef serve both Arabic and international dishes?"
       },
       {
         "level": "h3",
@@ -93,10 +193,6 @@
       },
       {
         "level": "h3",
-        "text": "Dinner Party Timeline in Dubai: A Host’s Guide"
-      },
-      {
-        "level": "h3",
         "text": "Kids and Adults Party Menu Planning in Dubai"
       },
       {
@@ -113,19 +209,19 @@
       },
       {
         "level": "h3",
-        "text": "Planning Children’s Party Food: Ages, Portions and Timing"
-      },
-      {
-        "level": "h3",
         "text": "Questions to Ask Before Shortlisting a Wedding Caterer"
       },
       {
         "level": "h3",
-        "text": "Wedding Catering Cost Dubai: Planning Estimates for 2026"
+        "text": "NYE Party Catering Dubai: Planning Guide"
       },
       {
         "level": "h3",
         "text": "Grazing Table vs Buffet Dubai: How to Choose"
+      },
+      {
+        "level": "h3",
+        "text": "Wedding Catering Cost Dubai: Planning Estimates for 2026"
       },
       {
         "level": "h3",
@@ -137,7 +233,15 @@
       },
       {
         "level": "h2",
-        "text": "Client reviews"
+        "text": "Find the menu for your next event."
+      },
+      {
+        "level": "h3",
+        "text": "Corporate menus & prices"
+      },
+      {
+        "level": "h2",
+        "text": "A closer look at our previous tables."
       }
     ],
     "baseline_findings": [
@@ -151,6 +255,55 @@
       "/events"
     ],
     "uplink_hub": "/events",
-    "do_not_link": []
+    "do_not_link": [
+      "/apartment-private-dining-dubai",
+      "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
+      "/blog/best-catering-companies-for-schools-in-dubai",
+      "/blog/best-catering-companies-in-abu-dhabi",
+      "/blog/best-private-chefs-in-abu-dhabi",
+      "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
+      "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
+      "/blog/catering-for-facilities-management-firms-complete-guide",
+      "/blog/catering-for-international-schools-in-dubai-complete-guide",
+      "/blog/cateringdubai-ae-alternatives-in",
+      "/blog/cateringindubai-alternatives-in",
+      "/blog/cedar-tree-catering-alternatives-in",
+      "/blog/chef-maison-alternatives-in",
+      "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
+      "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
+      "/blog/dinner-party-menu-ideas-dubai",
+      "/blog/dish-ae-alternatives-in",
+      "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
+      "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
+      "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
+      "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
+      "/blog/how-to-choose-school-meals-catering-dubai",
+      "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
+      "/blog/monchef-alternatives-in",
+      "/blog/mychef-vs-cateringindubai-which-is-better-in",
+      "/blog/mychef-vs-chef-maison-which-is-better-in",
+      "/blog/mychef-vs-dish-ae-which-is-better-in",
+      "/blog/mychef-vs-monchef-which-is-better-in",
+      "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
+      "/blog/mychef-vs-taste-studio-which-is-better-in",
+      "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
+      "/blog/pinch-gourmet-alternatives-in",
+      "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
+      "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
+      "/blog/smart-catering-alternatives-in",
+      "/blog/take-a-chef-alternatives-in",
+      "/blog/taste-studio-alternatives-in",
+      "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
+      "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
+      "/corporate-catering-checklist-dubai",
+      "/corporate-retainer-dubai",
+      "/festive-catering-dubai",
+      "/guide/private-dining-dubai",
+      "/how-to-choose-caterer-dubai",
+      "/iftar-catering-dubai",
+      "/ramadan-catering-guide-dubai",
+      "/wedding-catering-menu-planning-dubai",
+      "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in"
+    ]
   }
 }

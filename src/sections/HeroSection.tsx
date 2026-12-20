@@ -4,6 +4,8 @@ import gsap from 'gsap'
 import { deferNonCritical } from '../lib/deferNonCritical'
 import { buildWhatsAppLink } from '../lib/whatsapp'
 
+import { inquiryHref } from '../lib/inquiry'
+
 const WHATSAPP_LINK = buildWhatsAppLink(
   "Hi myCHEF, I'd like a quote. My date, guest count and area are:",
   { source: 'mychef.ae', medium: 'cta_button', campaign: 'home_whatsapp' }
@@ -29,7 +31,7 @@ export default function HeroSection() {
     const reduced = prefersReducedMotion()
     if (reduced) {
       gsap.set([eyebrowRef.current, headlineRef.current, subtextRef.current, ctaRef.current, statsRef.current], {
-        opacity: 1, y: 0,
+        y: 0,
       })
       return
     }
@@ -38,31 +40,12 @@ export default function HeroSection() {
     deferNonCritical(() => {
       ctx = gsap.context(() => {
         const tl = gsap.timeline({ defaults: { ease: 'power3.out' } })
-
-        tl.fromTo(eyebrowRef.current,
-          { opacity: 0, y: 12 },
-          { opacity: 1, y: 0, duration: 0.45 }
-        )
-        .fromTo(headlineRef.current,
-          { opacity: 0, y: 30 },
-          { opacity: 1, y: 0, duration: 0.7 },
-          '-=0.2'
-        )
-        .fromTo(subtextRef.current,
-          { opacity: 0, y: 16 },
-          { opacity: 1, y: 0, duration: 0.5 },
-          '-=0.3'
-        )
-        .fromTo(ctaRef.current?.children || [],
-          { opacity: 0, y: 12 },
-          { opacity: 1, y: 0, duration: 0.4, stagger: 0.08 },
-          '-=0.2'
-        )
-        .fromTo(statsRef.current,
-          { opacity: 0, y: 16 },
-          { opacity: 1, y: 0, duration: 0.5 },
-          '-=0.2'
-        )
+        // Text is already visible at opacity: 1 in prerendered HTML; animate transform only so LCP never stalls.
+        tl.fromTo(eyebrowRef.current, { y: 10 }, { y: 0, duration: 0.4 })
+          .fromTo(headlineRef.current, { y: 14 }, { y: 0, duration: 0.55 }, '-=0.2')
+          .fromTo(subtextRef.current, { y: 10 }, { y: 0, duration: 0.45 }, '-=0.3')
+          .fromTo(ctaRef.current?.children || [], { y: 8 }, { y: 0, duration: 0.35, stagger: 0.06 }, '-=0.2')
+          .fromTo(statsRef.current, { y: 10 }, { y: 0, duration: 0.4 }, '-=0.2')
       }, sectionRef)
     })
 
@@ -147,21 +130,21 @@ export default function HeroSection() {
       >
         <p
           ref={eyebrowRef}
-          className="mb-3 md:mb-5 inline-flex max-w-full items-center self-start border border-gold/50 bg-black/45 px-3 py-1.5 font-inter text-[10px] md:text-caption font-medium uppercase tracking-[0.12em] md:tracking-[0.14em] text-gold opacity-0"
+          className="mb-3 md:mb-5 inline-flex max-w-full items-center self-start border border-gold/50 bg-black/45 px-3 py-1.5 font-inter text-[10px] md:text-caption font-medium uppercase tracking-[0.12em] md:tracking-[0.14em] text-gold"
         >
           Now booking · Christmas (24–25 Dec) &amp; New Year&apos;s Eve (31 Dec)
         </p>
 
         <h1
           ref={headlineRef}
-          className="hero-title text-white opacity-0 max-w-[34rem] lg:max-w-[40rem] text-left text-[2rem] leading-[1.12] md:text-[length:var(--hero-title-size)] [text-shadow:0_2px_22px_rgba(0,0,0,0.72)]"
+          className="hero-title text-white max-w-[34rem] lg:max-w-[40rem] text-left text-[2rem] leading-[1.12] md:text-[length:var(--hero-title-size)] [text-shadow:0_2px_22px_rgba(0,0,0,0.72)]"
         >
           Catering and chefs at home in Dubai, designed around you.
         </h1>
 
         <p
           ref={subtextRef}
-          className="hero-copy mt-3 md:mt-5 text-white max-w-[34rem] opacity-0 text-left text-[0.98rem] leading-snug md:text-[length:var(--hero-body-size)] md:leading-[var(--hero-body-line)] [text-shadow:0_1px_16px_rgba(0,0,0,0.7)]"
+          className="hero-copy mt-3 md:mt-5 text-white max-w-[34rem] text-left text-[0.98rem] leading-snug md:text-[length:var(--hero-body-size)] md:leading-[var(--hero-body-line)] [text-shadow:0_1px_16px_rgba(0,0,0,0.7)]"
         >
           Bespoke Christmas &amp; New Year&apos;s Eve menus, cooked and served in your Dubai villa, penthouse or yacht, with private chef dining and full-service catering.
         </p>
@@ -177,7 +160,7 @@ export default function HeroSection() {
             </Link>
           </p>
           <div className="grid w-full grid-cols-2 gap-2 sm:flex sm:w-auto sm:flex-row sm:flex-wrap">
-            <Link to="/inquiry" className="btn-primary px-3 text-center text-[11px] sm:w-auto sm:px-8 sm:text-button">
+            <Link to={inquiryHref('/')} className="btn-primary px-3 text-center text-[11px] sm:w-auto sm:px-8 sm:text-button">
               Get a tailored quote
             </Link>
             <a
@@ -190,43 +173,43 @@ export default function HeroSection() {
               WhatsApp
             </a>
           </div>
-          <div className="grid w-full grid-cols-2 gap-2 sm:flex sm:w-auto sm:flex-row sm:flex-wrap">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2 pt-0.5 font-inter text-[11px] md:text-caption uppercase tracking-[0.1em] text-white/90 [text-shadow:0_1px_12px_rgba(0,0,0,0.75)]">
             <Link
               to="/christmas-catering-dubai"
-              className="btn-secondary bg-black/70 px-3 text-center text-[11px] sm:w-auto sm:px-6 sm:text-button"
+              className="inline-flex min-h-9 items-center border-b border-gold/60 pb-0.5 hover:border-gold hover:text-gold transition-colors"
             >
-              Christmas Menu
+              Christmas Menu →
             </Link>
             <Link
               to="/new-year-catering-dubai"
-              className="btn-secondary bg-black/70 px-3 text-center text-[11px] sm:w-auto sm:px-6 sm:text-button"
+              className="inline-flex min-h-9 items-center border-b border-gold/60 pb-0.5 hover:border-gold hover:text-gold transition-colors"
             >
-              New Year&apos;s Eve Menu
+              New Year&apos;s Eve Menu →
             </Link>
           </div>
         </div>
 
-        <p className="mt-2.5 hidden md:mt-3 md:flex font-inter text-body-sm text-white/80 items-center gap-2 justify-start [text-shadow:0_1px_12px_rgba(0,0,0,0.65)]">
-          <span className="inline-block w-1.5 h-1.5 rounded-full bg-gold" aria-hidden="true" />
-          Typical reply within 15 min during business hours, 9am to 9pm · No obligation
+        <p className="mt-2.5 flex md:mt-3 font-inter text-[12px] md:text-body-sm text-white/85 items-center gap-2 justify-start [text-shadow:0_1px_12px_rgba(0,0,0,0.65)]">
+          <span className="inline-block w-1.5 h-1.5 shrink-0 rounded-full bg-gold" aria-hidden="true" />
+          <span>Typical reply within 15 min, 9am–9pm Dubai time · No obligation</span>
         </p>
 
         <div
           ref={statsRef}
-          className="mt-4 hidden md:mt-9 md:block opacity-0"
+          className="mt-3 md:mt-9"
         >
-          <dl className="grid grid-cols-3 gap-3 sm:gap-0 max-w-[36rem] sm:divide-x sm:divide-white/15">
+          <dl className="grid grid-cols-3 gap-2.5 sm:gap-0 max-w-[36rem] sm:divide-x sm:divide-white/15">
             <div className="text-left sm:px-6 sm:first:pl-0">
               <dt className="font-inter text-[10px] md:text-caption text-white/70 uppercase tracking-wider">Where we cook</dt>
-              <dd className="stat-number font-playfair text-base md:text-3xl text-white mt-1 leading-tight [text-shadow:0_1px_12px_rgba(0,0,0,0.65)]">Villas, yachts &amp; homes</dd>
+              <dd className="stat-number font-playfair text-[13px] sm:text-base md:text-3xl text-white mt-0.5 md:mt-1 leading-tight [text-shadow:0_1px_12px_rgba(0,0,0,0.65)]">Villas, yachts &amp; homes</dd>
             </div>
             <div className="text-left sm:px-6">
               <dt className="font-inter text-[10px] md:text-caption text-white/70 uppercase tracking-wider">Guests</dt>
-              <dd className="stat-number font-playfair text-base md:text-3xl text-white mt-1 leading-tight [text-shadow:0_1px_12px_rgba(0,0,0,0.65)]">2 to 500+</dd>
+              <dd className="stat-number font-playfair text-[13px] sm:text-base md:text-3xl text-white mt-0.5 md:mt-1 leading-tight [text-shadow:0_1px_12px_rgba(0,0,0,0.65)]">2 to 500+</dd>
             </div>
             <div className="text-left sm:px-6">
               <dt className="font-inter text-[10px] md:text-caption text-white/70 uppercase tracking-wider">Kitchen</dt>
-              <dd className="stat-number font-playfair text-base md:text-3xl text-white mt-1 leading-tight [text-shadow:0_1px_12px_rgba(0,0,0,0.65)]">Halal-first</dd>
+              <dd className="stat-number font-playfair text-[13px] sm:text-base md:text-3xl text-white mt-0.5 md:mt-1 leading-tight [text-shadow:0_1px_12px_rgba(0,0,0,0.65)]">Halal-first</dd>
             </div>
           </dl>
         </div>

@@ -3,14 +3,14 @@
   "reviewed_at": "2026-10-05",
   "url": "https://www.mychef.ae/guide/private-dining-dubai",
   "path": "/guide/private-dining-dubai",
-  "role": "indexable page",
+  "role": "redirect",
   "page_type": "Guide / comparison",
   "silo": "Blog and Guides",
-  "purpose": "Help a host plan budgets, formats, menus and logistics.",
+  "purpose": "Redirect visitors to /luxury-dining-experiences",
   "keywords": {
-    "primary": "a host’s guide to planning a private dinner in dubai",
+    "primary": null,
     "secondary": [],
-    "primary_owner": "/guide/private-dining-dubai",
+    "primary_owner": null,
     "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
     "search_volume": null,
     "volume_status": "Keyword research retained in the private audit; account metrics are not published",
@@ -19,201 +19,28 @@
   },
   "metadata": {
     "title": "How to Plan a Private Dinner at Home in Dubai | myCHEF",
-    "description": "Start a private dinner plan with the people at the table, the space available and the pace of the evening.",
+    "description": "Start a private dinner plan with the people at the table, the space available and the pace of the evening. Confirm the menu, staffing and price in writing.",
     "h1": [
       "A Host’s Guide to Planning a Private Dinner in Dubai"
     ]
   },
-  "metadata_source": "local production prerender",
+  "metadata_source": "SEO contract; alias or route not prerendered",
   "indexation": {
-    "canonical": "https://www.mychef.ae/guide/private-dining-dubai",
-    "robots": "index, follow",
-    "in_sitemap": true,
-    "redirect_to": null
+    "canonical": "https://www.mychef.ae/luxury-dining-experiences",
+    "robots": {
+      "index": false,
+      "follow": true,
+      "googlebot": "noindex, follow"
+    },
+    "in_sitemap": false,
+    "redirect_to": "/luxury-dining-experiences"
   },
-  "source_files": [
-    "src/components/PageHero.tsx",
-    "src/components/SEO.tsx",
-    "src/components/TrustSignalStrip.tsx",
-    "src/components/blog/BlogProse.tsx",
-    "src/components/blog/BlogReadingLink.tsx",
-    "src/components/catering/CateringEditorial.tsx",
-    "src/components/catering/CateringPlanningArticle.tsx",
-    "src/components/private-chef/EditorialHero.tsx",
-    "src/components/private-chef/ServiceImage.tsx",
-    "src/components/system/index.tsx",
-    "src/content/blogLinkRules.json",
-    "src/content/blogMedia.json",
-    "src/content/blogReadingLinks.json",
-    "src/content/cateringDesign.json",
-    "src/content/cateringDesign.ts",
-    "src/content/cateringDesignIndex.json",
-    "src/content/pageAuthority.json",
-    "src/content/pageAuthority.ts",
-    "src/content/parkedUrls.ts",
-    "src/content/privateChefDesign.ts",
-    "src/content/serviceLinkRules.json",
-    "src/content/siloMap.ts",
-    "src/context/WhatsAppMessageContext.tsx",
-    "src/hooks/useScrollTrigger.ts",
-    "src/lib/blogEditorial.ts",
-    "src/lib/blogImages.ts",
-    "src/lib/deferNonCritical.ts",
-    "src/lib/imageAssetUrl.ts",
-    "src/lib/jsonld.ts",
-    "src/lib/lazyPreloadable.tsx",
-    "src/lib/organizationSchema.ts",
-    "src/lib/serviceAreas.ts",
-    "src/lib/utils.ts",
-    "src/pages/guides/PrivateDiningGuide.tsx",
-    "src/styles/catering-editorial.css"
-  ],
+  "source_files": [],
   "content_review": {
     "baseline_observed": true,
     "baseline_word_count": 1434,
-    "current_word_count": 2960,
-    "headings": [
-      {
-        "level": "h2",
-        "text": "Start With the Setting and Guest List"
-      },
-      {
-        "level": "h2",
-        "text": "What Is Private Dining in Dubai?"
-      },
-      {
-        "level": "h2",
-        "text": "Types of Private Dining Experiences"
-      },
-      {
-        "level": "h3",
-        "text": "Chef's-Table Dinners"
-      },
-      {
-        "level": "h3",
-        "text": "Family-Style Celebrations"
-      },
-      {
-        "level": "h3",
-        "text": "Canapé Receptions"
-      },
-      {
-        "level": "h3",
-        "text": "BBQ and Poolside Dining"
-      },
-      {
-        "level": "h3",
-        "text": "Yacht and Offshore Dining"
-      },
-      {
-        "level": "h3",
-        "text": "Themed Cultural Menus"
-      },
-      {
-        "level": "h2",
-        "text": "How to Choose a Private Chef in Dubai"
-      },
-      {
-        "level": "h3",
-        "text": "Culinary Background and Specialisation"
-      },
-      {
-        "level": "h3",
-        "text": "Menu Flexibility and Tastings"
-      },
-      {
-        "level": "h3",
-        "text": "Front-of-House Support"
-      },
-      {
-        "level": "h3",
-        "text": "Licensing, Hygiene, and Insurance"
-      },
-      {
-        "level": "h3",
-        "text": "Communication and Reliability"
-      },
-      {
-        "level": "h2",
-        "text": "What to Expect From the Process"
-      },
-      {
-        "level": "h3",
-        "text": "Dietary Accommodations"
-      },
-      {
-        "level": "h2",
-        "text": "What Affects Private Dining Pricing"
-      },
-      {
-        "level": "h2",
-        "text": "Best Occasions for Private Dining"
-      },
-      {
-        "level": "h2",
-        "text": "Which Service Do You Need?"
-      },
-      {
-        "level": "h2",
-        "text": "Related Services & Guides"
-      },
-      {
-        "level": "h2",
-        "text": "Private Dining FAQ"
-      },
-      {
-        "level": "h2",
-        "text": "Private Dining Dubai: Plan Your Private Dining Experience"
-      },
-      {
-        "level": "h2",
-        "text": "A practical guide to hosting a private dinner in Dubai"
-      },
-      {
-        "level": "h2",
-        "text": "Use three decisions to give the brief direction"
-      },
-      {
-        "level": "h2",
-        "text": "Match the service to the way your guests gather"
-      },
-      {
-        "level": "h2",
-        "text": "Choose courses that belong together"
-      },
-      {
-        "level": "h2",
-        "text": "Make the table work as well as it looks"
-      },
-      {
-        "level": "h2",
-        "text": "Keep dietary variations manageable and well briefed"
-      },
-      {
-        "level": "h2",
-        "text": "Give every person in the service a clear role"
-      },
-      {
-        "level": "h2",
-        "text": "Confirm the practical details before the date is secured"
-      },
-      {
-        "level": "h2",
-        "text": "Let’s shape the details around you."
-      },
-      {
-        "level": "h2",
-        "text": "Client reviews"
-      },
-      {
-        "level": "h2",
-        "text": "Helpful guides for your next booking"
-      },
-      {
-        "level": "h3",
-        "text": "Dinner Party Timeline in Dubai: A Host’s Guide"
-      }
-    ],
+    "current_word_count": null,
+    "headings": [],
     "baseline_findings": [],
     "log": "docs/editorial-audit/2026-10-05/README.md",
     "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
@@ -285,13 +112,10 @@
     "do_not_link": [
       "/private-chef-dubai/our-chefs",
       "/chefs/sofia-pastry-chef",
-      "/staff-meals-catering-dubai",
-      "/private-party-catering-dubai",
       "/canape-catering-dubai",
       "/production-catering-dubai",
       "/corporate-catering-dubai",
       "/healthcare-catering-dubai",
-      "/school-catering-dubai",
       "/nursery-catering-dubai",
       "/university-catering-dubai",
       "/government-event-catering-dubai",
@@ -328,7 +152,54 @@
       "/event-catering-prices-2026",
       "/guides/event-catering-prices-2026",
       "/jbr",
-      "/luxury-catering-dubai"
+      "/luxury-catering-dubai",
+      "/apartment-private-dining-dubai",
+      "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
+      "/blog/best-catering-companies-for-schools-in-dubai",
+      "/blog/best-catering-companies-in-abu-dhabi",
+      "/blog/best-private-chefs-in-abu-dhabi",
+      "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
+      "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
+      "/blog/catering-for-facilities-management-firms-complete-guide",
+      "/blog/catering-for-international-schools-in-dubai-complete-guide",
+      "/blog/cateringdubai-ae-alternatives-in",
+      "/blog/cateringindubai-alternatives-in",
+      "/blog/cedar-tree-catering-alternatives-in",
+      "/blog/chef-maison-alternatives-in",
+      "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
+      "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
+      "/blog/dinner-party-menu-ideas-dubai",
+      "/blog/dish-ae-alternatives-in",
+      "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
+      "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
+      "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
+      "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
+      "/blog/how-to-choose-school-meals-catering-dubai",
+      "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
+      "/blog/monchef-alternatives-in",
+      "/blog/mychef-vs-cateringindubai-which-is-better-in",
+      "/blog/mychef-vs-chef-maison-which-is-better-in",
+      "/blog/mychef-vs-dish-ae-which-is-better-in",
+      "/blog/mychef-vs-monchef-which-is-better-in",
+      "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
+      "/blog/mychef-vs-taste-studio-which-is-better-in",
+      "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
+      "/blog/pinch-gourmet-alternatives-in",
+      "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
+      "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
+      "/blog/smart-catering-alternatives-in",
+      "/blog/take-a-chef-alternatives-in",
+      "/blog/taste-studio-alternatives-in",
+      "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
+      "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
+      "/corporate-catering-checklist-dubai",
+      "/corporate-retainer-dubai",
+      "/festive-catering-dubai",
+      "/how-to-choose-caterer-dubai",
+      "/iftar-catering-dubai",
+      "/ramadan-catering-guide-dubai",
+      "/wedding-catering-menu-planning-dubai",
+      "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in"
     ]
   }
 }

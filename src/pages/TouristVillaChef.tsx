@@ -23,6 +23,7 @@ import { breadcrumbSchema, faqPageSchema, serviceSchema } from '../utils/schema'
 import FaqAccordion from '../components/FaqAccordion'
 import { useWhatsAppMessage } from '@/context/WhatsAppMessageContext'
 import { SectionLabel } from '../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I\'d like to book a tourist villa chef package (via mychef.ae/tourist-villa-chef-dubai)')
@@ -221,7 +222,7 @@ export default function TouristVillaChef() {
         <div className="absolute inset-0 bg-black/50" />
 
         <div className="relative z-10 container-custom text-center max-w-[800px] py-20">
-          <nav className="mb-6 opacity-0 translate-y-4 tvc-hero-h1">
+          <nav className="mb-6 tvc-hero-h1">
             <ol className="flex items-center justify-center gap-2 font-inter text-body-sm">
               <li><Link to="/" className="text-gray-400 hover:text-gold transition-colors">Home</Link></li>
               <li className="text-gray-400">/</li>
@@ -229,19 +230,19 @@ export default function TouristVillaChef() {
             </ol>
           </nav>
 
-          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 opacity-0 translate-y-10 tvc-hero-h1">
+          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 tvc-hero-h1">
             Holiday Villa Chef Dubai
           </h1>
-          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 tvc-hero-sub">
+          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed tvc-hero-sub">
             Holiday villa chef Dubai: multi-day dinners in a rental villa. The chef shops, cooks, serves and clears. Themed dinners and an Arabic feast if you want one. This is a stay of days, not a monthly household plan.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary opacity-0 translate-y-4 tvc-hero-cta">Plan My Villa Chef Package</Link>
+            <Link to={inquiryHref('/tourist-villa-chef-dubai')} className="btn-primary tvc-hero-cta">Plan My Villa Chef Package</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-secondary opacity-0 translate-y-4 tvc-hero-cta"
+              className="btn-secondary tvc-hero-cta"
             >
               <Phone size={16} className="mr-2" />
               Chat on WhatsApp
@@ -270,7 +271,7 @@ export default function TouristVillaChef() {
               Menus can rotate through Mediterranean, Asian, Indian and Arabic cooking, and can end with an Arabic feast. We coordinate with villa rental agencies, concierges and property managers on access and timing.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-              Looking for more ways to dine? Explore <Link to="/villas-private-residences" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">villa dining</Link>, <Link to="/yachts" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">yacht catering</Link>, or our full <Link to="/private-chef-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private chef service</Link> while you are in Dubai.
+              Looking for more ways to dine? Explore <Link to="/villas-private-residences" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">villa dining</Link>, <Link to="/yachts" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">yacht catering</Link>, or our full <Link to="/private-chef-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">private chef service</Link> while you are in Dubai.
             </p>
           </div>
         </div>
@@ -298,24 +299,24 @@ export default function TouristVillaChef() {
                   </span>
                 )}
                 <div className="flex items-center gap-2 mb-3">
-                  <CalendarDays size={20} className="text-gold" />
-                  <span className="font-inter text-caption uppercase tracking-wider text-gray-500">{pkg.duration}</span>
+                  <CalendarDays size={20} className={pkg.highlighted ? 'text-gold' : 'text-gold-ink'} />
+                  <span className={`font-inter text-caption uppercase tracking-wider ${pkg.highlighted ? 'text-gray-300' : 'text-gray-500'}`}>{pkg.duration}</span>
                 </div>
                 <h3 className="font-playfair text-h3 mb-2">{pkg.name}</h3>
                 <p className={`font-playfair text-2xl font-semibold mb-4 ${pkg.highlighted ? 'text-white' : 'text-black'}`}>{pkg.price}</p>
-                <p className="font-inter text-body-sm text-gray-500 mb-6 leading-relaxed">
+                <p className={`font-inter text-body-sm mb-6 leading-relaxed ${pkg.highlighted ? 'text-gray-300' : 'text-gray-600'}`}>
                   {pkg.description}
                 </p>
                 <ul className="space-y-3 mb-8">
                   {pkg.features.map((feature, fi) => (
                     <li key={fi} className="flex items-start gap-3">
-                      <Check size={18} className="text-gold flex-shrink-0 mt-0.5" />
-                      <span className="font-inter text-body-sm text-gray-500">{feature}</span>
+                      <Check size={18} className={`flex-shrink-0 mt-0.5 ${pkg.highlighted ? 'text-gold' : 'text-gold-ink'}`} />
+                      <span className={`font-inter text-body-sm ${pkg.highlighted ? 'text-gray-300' : 'text-gray-600'}`}>{feature}</span>
                     </li>
                   ))}
                 </ul>
                 <Link
-                  to={`/inquiry`}
+                  to={inquiryHref('/tourist-villa-chef-dubai')}
                   className={`block text-center w-full py-3 font-inter text-sm uppercase tracking-wider transition-colors ${pkg.highlighted ? 'bg-gold text-black hover:bg-gold-light' : 'bg-black text-white hover:bg-charcoal'}`}
                 >
                   Request This Package
@@ -388,7 +389,9 @@ export default function TouristVillaChef() {
                     src={svc.image}
                     alt={svc.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    loading="lazy" decoding="async"/>
+                    loading="lazy" decoding="async"
+                  width={1344}
+                  height={752}/>
                 </div>
                 <div className="p-6">
                   <h4 className="font-playfair text-h4 text-white mb-2">{svc.title}</h4>
@@ -414,7 +417,7 @@ export default function TouristVillaChef() {
             Share the villa location, dates and group size. We will send a multi-day chef plan for the nights you are in Dubai.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary">Plan My Villa Chef Package</Link>
+            <Link to={inquiryHref('/tourist-villa-chef-dubai')} className="btn-primary">Plan My Villa Chef Package</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

@@ -21,7 +21,7 @@ const config: OccasionPageConfig = {
   introNodes: (
     <>
       <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
-        Halloween in Dubai has grown into one of the most anticipated nights of the year, with families, friends and brands hosting everything at home. Whether you are planning an intimate adults dinner, a fun kids party or a large costume event, our Halloween catering service delivers dramatic presentation, themed flavours and seamless service that matches the mood of the night.
+        Halloween in Dubai has grown into one of the most anticipated nights of the year, with families, friends and brands hosting everything at home. Whether you are planning an intimate adults dinner, a fun kids party or a large costume event, our Halloween catering service delivers dramatic presentation, themed menus and staffed service timed to the running order.
       </p>
       <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
         our chefs design menus around the occasion: black and gold grazing tables, spiderweb desserts, pumpkin-inspired dishes, themed mocktails and creative canapes that surprise guests before the first bite. We take care of the food, styling, service and cleanup, so you can focus on costumes, music and making memories.

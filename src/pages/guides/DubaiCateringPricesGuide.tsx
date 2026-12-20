@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /dubai-catering-prices-guide
 //     primary:     "catering prices dubai"
@@ -299,7 +300,7 @@ export default function DubaiCateringPricesGuide() {
             A practical breakdown of Dubai catering costs per person, the factors that move the price, and how to request a custom quote that fits your event.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 price-hero-cta">Request your quote</Link>
+            <Link to={inquiryHref('/dubai-catering-prices-guide')} className="btn-primary opacity-0 translate-y-4 price-hero-cta">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -429,12 +430,12 @@ export default function DubaiCateringPricesGuide() {
               <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-6">
                 Fixed packages can look simple, but they often force you into a predetermined menu, guest count band, or service style that does not match your event. A custom quote starts from your brief and builds outward.
               </p>
-              <Link to="/inquiry" className="btn-primary">Request your quote</Link>
+              <Link to={inquiryHref('/dubai-catering-prices-guide')} className="btn-primary">Request your quote</Link>
             </div>
             <div className="space-y-4">
               {whyCustom.map((item, i) => (
                 <div key={i} className="flex gap-3">
-                  <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                  <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                   <p className="font-inter text-body text-gray-500 leading-relaxed">{item}</p>
                 </div>
               ))}
@@ -510,7 +511,7 @@ export default function DubaiCateringPricesGuide() {
             Tell us about your event and we will send an itemised custom proposal that matches your menu, guest count, and venue.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request your quote</Link>
+            <Link to={inquiryHref('/dubai-catering-prices-guide')} className="btn-primary">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

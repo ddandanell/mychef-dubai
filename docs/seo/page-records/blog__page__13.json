@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/page/13",
+  "path": "/blog/page/13",
+  "role": "indexable page",
+  "page_type": "Blog archive",
+  "silo": "Blog and Guides",
+  "purpose": "Page 13 of the myCHEF Dubai blog: private chef visits, catering guides, published AED prices, and how a dinner or office lunch in Dubai is planned.",
+  "keywords": {
+    "primary": null,
+    "secondary": [],
+    "primary_owner": null,
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Dubai Private Chef & Catering Blog, Page 13 | myCHEF",
+    "description": "Page 13 of the myCHEF Dubai blog: private chef visits, catering guides, published AED prices, and how a dinner or office lunch in Dubai is planned.",
+    "h1": [
+      "Blog – Page 13"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/page/13",
+    "robots": "index, follow",
+    "in_sitemap": false,
+    "redirect_to": null
+  },
+  "source_files": [],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 736,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Explore Our Guides by Theme"
+      },
+      {
+        "level": "h3",
+        "text": "Private Chef Guides"
+      },
+      {
+        "level": "h3",
+        "text": "Nurseries, Schools & Canteens"
+      },
+      {
+        "level": "h3",
+        "text": "Corporate & Team Catering"
+      },
+      {
+        "level": "h3",
+        "text": "Weddings, Parties & Celebrations"
+      },
+      {
+        "level": "h3",
+        "text": "Ramadan & Seasonal Dining"
+      },
+      {
+        "level": "h3",
+        "text": "Outdoor & Destination Dining"
+      },
+      {
+        "level": "h3",
+        "text": "Menus, Brunch & Dietary"
+      },
+      {
+        "level": "h2",
+        "text": "Insights for Dubai Hosts"
+      },
+      {
+        "level": "h3",
+        "text": "Brunch at Home Dubai: A Hosting Guide"
+      },
+      {
+        "level": "h3",
+        "text": "Corporate Event Catering Ideas Dubai"
+      },
+      {
+        "level": "h3",
+        "text": "Iftar at Home Dubai: Menu and Planning Guide"
+      },
+      {
+        "level": "h3",
+        "text": "NYE Party Catering Dubai: Planning Guide"
+      },
+      {
+        "level": "h3",
+        "text": "Grazing Table vs Buffet Dubai: How to Choose"
+      },
+      {
+        "level": "h3",
+        "text": "How Far in Advance to Book a Caterer Dubai"
+      },
+      {
+        "level": "h3",
+        "text": "Desert Dinner Party Dubai: Planning Guide"
+      },
+      {
+        "level": "h3",
+        "text": "Wedding Catering Cost Dubai: Planning Estimates for 2026"
+      },
+      {
+        "level": "h3",
+        "text": "Ramadan Iftar Catering Trends for 2026"
+      },
+      {
+        "level": "h3",
+        "text": "Yacht Party Menu Ideas in Dubai"
+      },
+      {
+        "level": "h3",
+        "text": "Private Chef Quotes Explained: Time, Food and Service"
+      },
+      {
+        "level": "h3",
+        "text": "Corporate Catering: Full-Service vs Drop-Off"
+      },
+      {
+        "level": "h2",
+        "text": "Want a Bespoke Menu?"
+      },
+      {
+        "level": "h2",
+        "text": "See the details. Picture your occasion."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/page/13",
+        "anchor": "Page 13",
+        "current": true
+      }
+    ]
+  }
+}

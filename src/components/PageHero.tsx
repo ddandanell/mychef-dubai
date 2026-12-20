@@ -8,6 +8,7 @@ import EditorialHero from './private-chef/EditorialHero'
 import { isChefDesignPage } from '@/content/privateChefDesign'
 import { pageAuthorityFor } from '@/content/pageAuthority'
 import { inquiryLinkRel } from '@/lib/inquiryRel'
+import { inquiryHref } from '@/lib/inquiry'
 
 type OverlayName = 'dark' | 'medium' | 'light' | 'left' | 'cinematic'
 
@@ -33,13 +34,15 @@ function HeroAction({
   cta: HeroCta
   className: string
 }) {
-  const isHash = cta.href.startsWith('#')
+  const { pathname } = useLocation()
+  const resolvedHref = cta.href === '/inquiry' ? inquiryHref(pathname === '/inquiry' ? undefined : pathname) : cta.href
+  const isHash = resolvedHref.startsWith('#')
   const trackAttrs = heroTrackAttrs(cta)
   if (cta.external || isHash) {
     return (
       <a
-        href={cta.href}
-        {...(cta.external ? { target: '_blank', rel: 'noopener noreferrer' } : { rel: inquiryLinkRel(cta.href) })}
+        href={resolvedHref}
+        {...(cta.external ? { target: '_blank', rel: 'noopener noreferrer' } : { rel: inquiryLinkRel(resolvedHref) })}
         className={className}
         {...trackAttrs}
       >
@@ -48,7 +51,7 @@ function HeroAction({
     )
   }
   return (
-    <Link to={cta.href} className={className} rel={inquiryLinkRel(cta.href)} {...trackAttrs}>
+    <Link to={resolvedHref} className={className} rel={inquiryLinkRel(resolvedHref)} {...trackAttrs}>
       {cta.label}
     </Link>
   )

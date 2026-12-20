@@ -3,9 +3,9 @@ import { ArrowRight, Phone } from 'lucide-react'
 import SEO from '../components/SEO'
 import { getHub, postsInHub } from '../content/blogTaxonomy'
 import { SectionLabel } from '../components/system'
+import { inquiryHref } from '@/lib/inquiry'
+import { buildWhatsAppLink } from '@/lib/whatsapp'
 
-
-const WHATSAPP_LINK = 'https://wa.me/971551744849'
 const SITE = 'https://www.mychef.ae'
 
 /**
@@ -126,7 +126,7 @@ export default function BlogCategoryHub() {
                 </div>
                 <div className="p-6">
                   <p className="font-inter text-xs text-gray-500 mb-2">{post.date}</p>
-                  <span className="font-inter text-xs uppercase tracking-wider text-gold font-medium block mb-2">
+                  <span className="font-inter text-xs uppercase tracking-wider text-gold-ink font-medium block mb-2">
                     {post.category}
                   </span>
                   <h3 className="font-playfair text-h3 text-black mb-3 group-hover:text-gold transition-colors">
@@ -135,7 +135,7 @@ export default function BlogCategoryHub() {
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed mb-4">
                     {post.excerpt}
                   </p>
-                  <span className="inline-flex items-center gap-1 font-inter text-body-sm uppercase tracking-wider text-gold group-hover:text-gold-light transition-colors">
+                  <span className="inline-flex items-center gap-1 font-inter text-body-sm uppercase tracking-wider text-gold-ink group-hover:text-gold transition-colors">
                     Read More <ArrowRight size={14} />
                   </span>
                 </div>
@@ -144,7 +144,7 @@ export default function BlogCategoryHub() {
           </div>
 
           <div className="text-center mt-12">
-            <Link to="/blog" className="font-inter text-body-sm uppercase tracking-wider text-gold hover:text-gold-light transition-colors inline-flex items-center gap-1">
+            <Link to="/blog" className="font-inter text-body-sm uppercase tracking-wider text-gold-ink hover:text-gold transition-colors inline-flex items-center gap-1">
               All blog topics <ArrowRight size={14} />
             </Link>
           </div>
@@ -159,8 +159,16 @@ export default function BlogCategoryHub() {
             Tell us the date, the guest count and the venue — you&apos;ll have a written proposal back promptly.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request your quote</Link>
-            <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="btn-secondary">
+            <Link to={inquiryHref(`/blog/topic/${hub.slug}`)} className="btn-primary">Request your quote</Link>
+            <a
+              href={buildWhatsAppLink(
+                `Hi myCHEF Dubai, I found your ${hub.title} guides and would like a quote.`,
+                { source: 'mychef.ae', medium: 'cta_button', campaign: `blog_topic_${hub.slug}` },
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-secondary"
+            >
               <Phone size={16} className="mr-2" />
               Chat on WhatsApp
             </a>

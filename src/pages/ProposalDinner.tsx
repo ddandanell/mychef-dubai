@@ -27,6 +27,7 @@ import { breadcrumbSchema, faqPageSchema, serviceSchema } from '../utils/schema'
 import FaqAccordion from '../components/FaqAccordion'
 import { useWhatsAppMessage } from '@/context/WhatsAppMessageContext'
 import { SectionLabel } from '../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I\'d like to plan a proposal dinner (via mychef.ae/proposal-dinner-dubai)')
@@ -239,7 +240,7 @@ export default function ProposalDinner() {
               From the first course to the moment you ask, we manage pacing, styling and coordination with photographers and florists you have booked, or with partners we introduce. You arrive as a guest. We do not replace a full event planner.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-              Browse <Link to="/romantic-dinner-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">romantic dinners</Link>, <Link to="/luxury-dining-experiences" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">luxury dining experiences</Link>, <Link to="/private-chef-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private chef service</Link>, or <Link to="/villas-private-residences" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">villa dining</Link> for more private celebration ideas.
+              Browse <Link to="/romantic-dinner-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">romantic dinners</Link>, <Link to="/luxury-dining-experiences" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">luxury dining experiences</Link>, <Link to="/private-chef-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">private chef service</Link>, or <Link to="/villas-private-residences" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">villa dining</Link> for more private celebration ideas.
             </p>
           </div>
         </div>
@@ -260,7 +261,7 @@ export default function ProposalDinner() {
               const Icon = item.icon
               return (
                 <div key={i} className="pd-inclusion-card bg-white p-8 opacity-0 translate-y-10">
-                  <Icon size={32} className="text-gold mb-4" />
+                  <Icon size={32} className="text-gold-ink mb-4" />
                   <h3 className="font-playfair text-h3 text-black mb-3">{item.title}</h3>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
                 </div>
@@ -306,7 +307,7 @@ export default function ProposalDinner() {
                   ))}
                 </ul>
                 <Link
-                  to={`/inquiry`}
+                  to={inquiryHref('/proposal-dinner-dubai')}
                   className="block text-center w-full py-3 font-inter text-sm uppercase tracking-wider bg-gold text-black hover:bg-gold-light transition-colors"
                 >
                   Enquire Now
@@ -373,7 +374,7 @@ export default function ProposalDinner() {
             Tell us the venue, your partner's tastes and the timing for the question. We will send a menu and a service plan for the dinner.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary">Plan Proposal Dinner</Link>
+            <Link to={inquiryHref('/proposal-dinner-dubai')} className="btn-primary">Plan Proposal Dinner</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

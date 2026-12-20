@@ -349,13 +349,13 @@ export default function BachelorettePartyCatering() {
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
             Canapés start from AED 150 per person. A staffed buffet from AED 120. Drop-off from AED 90. All before 5% VAT. Alcohol at a private residence is sourced by the host. A standing drinks brief sits on{' '}
-            <Link to="/cocktail-party-catering-dubai" className="text-gold hover:text-gold-light transition-colors underline underline-offset-2">cocktail party catering</Link>
+            <Link to="/cocktail-party-catering-dubai" className="text-gold-ink hover:text-gold transition-colors underline underline-offset-2">cocktail party catering</Link>
             . A boat you have chartered sits on{' '}
-            <Link to="/yachts" className="text-gold hover:text-gold-light transition-colors underline underline-offset-2">yacht catering</Link>
+            <Link to="/yachts" className="text-gold-ink hover:text-gold transition-colors underline underline-offset-2">yacht catering</Link>
             . This URL redirects into{' '}
-            <Link to="/private-party-catering-dubai" className="text-gold hover:text-gold-light transition-colors underline underline-offset-2">party catering Dubai</Link>
+            <Link to="/private-party-catering-dubai" className="text-gold-ink hover:text-gold transition-colors underline underline-offset-2">party catering Dubai</Link>
             . Send the date through{' '}
-            <Link to="/inquiry" className="text-gold hover:text-gold-light transition-colors underline underline-offset-2">inquiry</Link>.
+            <Link to="/inquiry" className="text-gold-ink hover:text-gold transition-colors underline underline-offset-2">inquiry</Link>.
           </p>
         </div>
       </section>
@@ -410,9 +410,9 @@ export default function BachelorettePartyCatering() {
           </div>
           <p className="font-inter text-body-sm text-gray-500 text-center max-w-[680px] mx-auto mt-10 leading-relaxed">
             Prefer a seated dinner to close the celebration? A{' '}
-            <Link to="/private-chef-dubai" className="text-gold hover:text-gold-dark transition-colors underline underline-offset-2">private chef</Link>{' '}
+            <Link to="/private-chef-dubai" className="text-gold-ink hover:text-gold-dark transition-colors underline underline-offset-2">private chef</Link>{' '}
             can plate a refined menu at the villa, or step up to a full{' '}
-            <Link to="/luxury-dining-experiences" className="text-gold hover:text-gold-dark transition-colors underline underline-offset-2">luxury dining experience</Link>.
+            <Link to="/luxury-dining-experiences" className="text-gold-ink hover:text-gold-dark transition-colors underline underline-offset-2">luxury dining experience</Link>.
           </p>
         </div>
       </section>
@@ -427,7 +427,7 @@ export default function BachelorettePartyCatering() {
           <div className="bt-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="bt-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>

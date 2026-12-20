@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /gala-dinner-catering-dubai
 //     primary:     "gala dinner catering dubai"
@@ -309,7 +310,7 @@ export default function GalaDinnerCatering() {
             Gala dinner catering for awards and banquets, with service timed around speeches and presentations. Staffed buffets start from AED 120 per person; bespoke plated dining is AED 700–950 per person.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 gala-hero-cta">Request a corporate catering quote</Link>
+            <Link to={inquiryHref('/gala-dinner-catering-dubai')} className="btn-primary opacity-0 translate-y-4 gala-hero-cta">Request a corporate catering quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -336,16 +337,16 @@ export default function GalaDinnerCatering() {
             Gala dinner catering in Dubai pairs a considered menu with coordinated table service. Choose a staffed buffet from AED 120 per person or bespoke plated dining at AED 700–950, with courses scheduled around speeches. Any wine service is subject to the venue’s permissions and written confirmation.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
-            Choose the format that matches the room. Buffet suits a larger banquet. Plated service suits a formal awards table. A 10 to 15 guest board dinner is the <Link to="/corporate-dinner-package-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate dinner package</Link>.
+            Choose the format that matches the room. Buffet suits a larger banquet. Plated service suits a formal awards table. A 10 to 15 guest board dinner is the <Link to="/corporate-dinner-package-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">corporate dinner package</Link>.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
             Whether you are planning an awards ceremony, charity ball, or corporate anniversary gala, we work behind the scenes so the evening flows flawlessly. Explore our gala formats below, or see how we complement formal occasions through our{' '}
-            <Link to="/corporate" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate catering</Link>,{' '}
-            <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">luxury catering in Dubai</Link>,{' '}
-            <Link to="/canape-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">canapé catering</Link>,{' '}
-            <Link to="/corporate-event-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate event catering Dubai</Link>,{' '}
+            <Link to="/corporate" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">corporate catering</Link>,{' '}
+            <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">luxury catering in Dubai</Link>,{' '}
+            <Link to="/canape-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">canapé catering</Link>,{' '}
+            <Link to="/corporate-event-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">corporate event catering Dubai</Link>,{' '}
             and{' '}
-            <Link to="/bar-services-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">bar service for galas</Link>.
+            <Link to="/bar-services-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">bar service for galas</Link>.
           </p>
         </div>
       </section>
@@ -429,7 +430,7 @@ export default function GalaDinnerCatering() {
           <div className="gala-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="gala-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -549,7 +550,7 @@ export default function GalaDinnerCatering() {
             Tell us about your awards night, charity ball, or formal celebration and we will design a gala menu and service plan worthy of the occasion.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request a corporate catering quote</Link>
+            <Link to={inquiryHref('/gala-dinner-catering-dubai')} className="btn-primary">Request a corporate catering quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

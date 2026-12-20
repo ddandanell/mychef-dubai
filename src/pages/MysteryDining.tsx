@@ -24,6 +24,7 @@ import TrustSignalStrip from '../components/TrustSignalStrip'
 import { breadcrumbSchema, faqPageSchema, serviceSchema } from '../utils/schema'
 import FaqAccordion from '../components/FaqAccordion'
 import { SectionLabel } from '../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I\'d like to book a mystery dining experience (via mychef.ae/mystery-dining-dubai)')
@@ -211,7 +212,7 @@ export default function MysteryDining() {
         <div className="absolute inset-0 bg-black/50" />
 
         <div className="relative z-10 container-custom text-center max-w-[800px] py-20">
-          <nav className="mb-6 opacity-0 translate-y-4 md-hero-h1">
+          <nav className="mb-6 md-hero-h1">
             <ol className="flex items-center justify-center gap-2 font-inter text-body-sm">
               <li><Link to="/" className="text-gray-400 hover:text-gold transition-colors">Home</Link></li>
               <li className="text-gray-400">/</li>
@@ -219,19 +220,19 @@ export default function MysteryDining() {
             </ol>
           </nav>
 
-          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 opacity-0 translate-y-10 md-hero-h1">
+          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 md-hero-h1">
             Surprise Dinner Experience Dubai: courses revealed at the table
           </h1>
-          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 md-hero-sub">
+          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed md-hero-sub">
             You send the boundaries. The chef writes the night. Guests see each course when it lands. Date Night from AED 2,400 for two. One night, not a standing chef.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary opacity-0 translate-y-4 md-hero-cta">Plan My Mystery Dinner</Link>
+            <Link to={inquiryHref('/mystery-dining-dubai')} className="btn-primary md-hero-cta">Plan My Mystery Dinner</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-secondary opacity-0 translate-y-4 md-hero-cta"
+              className="btn-secondary md-hero-cta"
             >
               <Phone size={16} className="mr-2" />
               Chat on WhatsApp
@@ -257,7 +258,7 @@ export default function MysteryDining() {
               People search mystery dinner Dubai for this format. Fine dining experience Dubai and unique dining experience Dubai are not slogans here: it is a private dinner experience Dubai in your kitchen, then clear-down. A chef dining experience Dubai with a surprise cake delivery in Dubai is quoted if you asked for it. VAT at 5%.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-              See <Link to="/romantic-dinner-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">dinner for two</Link>, <Link to="/luxury-dining-experiences" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">tasting menus</Link>, or a standing <Link to="/private-chef-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">household chef</Link> if the cook should come back.
+              See <Link to="/romantic-dinner-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">dinner for two</Link>, <Link to="/luxury-dining-experiences" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">tasting menus</Link>, or a standing <Link to="/private-chef-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">household chef</Link> if the cook should come back.
             </p>
           </div>
         </div>
@@ -278,7 +279,7 @@ export default function MysteryDining() {
               const Icon = item.icon
               return (
                 <div key={i} className="md-inclusion-card bg-white p-8 opacity-0 translate-y-10">
-                  <Icon size={32} className="text-gold mb-4" />
+                  <Icon size={32} className="text-gold-ink mb-4" />
                   <h3 className="font-playfair text-h3 text-black mb-3">{item.title}</h3>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
                 </div>
@@ -326,7 +327,7 @@ export default function MysteryDining() {
                   ))}
                 </ul>
                 <Link
-                  to={`/inquiry`}
+                  to={inquiryHref('/mystery-dining-dubai')}
                   className="block text-center w-full py-3 font-inter text-sm uppercase tracking-wider bg-gold text-black hover:bg-gold-light transition-colors"
                 >
                   Get Your Quote
@@ -367,7 +368,9 @@ export default function MysteryDining() {
                     src={svc.image}
                     alt={svc.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    loading="lazy" decoding="async"/>
+                    loading="lazy" decoding="async"
+                  width={1344}
+                  height={752}/>
                 </div>
                 <div className="p-6">
                   <h4 className="font-playfair text-h4 text-white mb-2">{svc.title}</h4>
@@ -393,7 +396,7 @@ export default function MysteryDining() {
             Date, guest count, likes, dislikes and allergies. Date Night is from AED 2,400 for two. Plated dining starts from AED 700 a person. The figure is in writing first.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary">Plan My Mystery Dinner</Link>
+            <Link to={inquiryHref('/mystery-dining-dubai')} className="btn-primary">Plan My Mystery Dinner</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

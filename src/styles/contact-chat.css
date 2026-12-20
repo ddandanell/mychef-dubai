@@ -12,14 +12,14 @@
 .mc-contact-reply p { font-size: 14px; line-height: 1.6; margin: 0; }
 .mc-contact-hours { margin: 6px 0 0 30px; font-size: 11px; color: #6a6a60; }
 .mc-contact-invitation { font-size: 13px; line-height: 1.6; margin: 17px 0; color: #55594f; }
-.mc-contact-whatsapp, .mc-contact-email { display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px; border-radius: 10px; font-size: 13px; font-weight: 600; text-decoration: none; }
+.mc-contact-whatsapp, .mc-contact-email, .mc-contact-quote { display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px; border-radius: 10px; font-size: 13px; font-weight: 600; text-decoration: none; }
 .mc-contact-whatsapp { background: #146c46; color: #fff; box-shadow: 0 4px 12px #146c461c; }
 .mc-contact-whatsapp:hover { background: #105737; color: #fff; }
 .mc-contact-whatsapp svg:last-child { margin-left: auto; }
 .mc-contact-whatsapp svg:first-child { margin-left: 15px; }
 .mc-contact-whatsapp svg:last-child { margin-right: 15px; }
-.mc-contact-email { margin-top: 9px; color: #333b30; border: 1px solid #d7d6ca; background: #fff; }
-.mc-contact-email:hover { background: #f3f1e8; color: #191916; }
+.mc-contact-email, .mc-contact-quote { margin-top: 9px; color: #333b30; border: 1px solid #d7d6ca; background: #fff; }
+.mc-contact-email:hover, .mc-contact-quote:hover { background: #f3f1e8; color: #191916; }
 .mc-contact-note { font-size: 10px; text-align: center; color: #6a6a60; margin: 14px 0 0; }
 .mc-contact-launcher { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 0 20px; background: #181b18; color: #fff; border: 1px solid #c7a55e; border-radius: 999px; box-shadow: 0 6px 24px #0003; font-size: 13px; font-weight: 600; }
 .mc-contact-launcher svg { color: #ddbc79; }

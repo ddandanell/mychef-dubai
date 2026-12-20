@@ -1,54 +1,65 @@
 # myCHEF Dubai
 
-myCHEF Dubai is a premium private chef and luxury catering experience coordinator based in Dubai, UAE. We design bespoke dining experiences for homes, villas, yachts, and corporate venues, then match each booking with an independent, vetted chef or catering team to execute the menu and service.
+> myCHEF Dubai coordinates private chefs, recurring household cooking and event catering in Dubai, UAE. We are a service-area coordinator with no walk-in dining room: licensed, vetted independent culinary partners cook and serve at the client's villa, apartment, office or chartered yacht.
 
-## What we do
+Legal entity: Numini FZC (Business Centre, Sharjah Publishing City Free Zone, Sharjah, UAE).
 
-- Recurring household chef visits and meal preparation; one-off dinners and tasting menus use a separate event catering brief
-- Luxury catering for weddings, birthdays, corporate events, and celebrations
-- Yacht catering, chefs and onboard dining service for a yacht the client already owns or has chartered; myCHEF does not provide, rent or operate the yacht
-- Corporate drop-off and full-service catering, including meal-prep retainers
-- Weekly meal prep and part-time / full-time private chef placements
-- Halal-first, allergen-aware, and dietary-specific menus
-- Live cooking stations, buffets, canapé receptions, and grazing tables
+## Services
 
-## How it works
+- **Short-term & recurring household visits**: Fridge Reset (4-hour minimum) and Chef by the Day (10-hour) cooked in the client's kitchen.
+- **Weekly meal prep packs**: 15, 30 or 45 individual meals cooked on site, labelled and stored.
+- **Managed Household (full-time live-in or live-out private chef)**: Personal matching, a paid cooking trial, a 30-day Learning Month and ongoing myCHEF coordination.
+- **Event catering**: Drop-off platters, staffed buffets, BBQ, canapé receptions, live cooking stations and plated private dining for villas, homes, weddings and birthdays.
+- **Corporate & institutional catering**: Office lunches, boardroom dining, conferences, staff meals, nurseries, schools, hospitals and film/TV productions.
+- **Yacht catering**: Food, chefs, waiters and marina loading for a yacht the client already owns or has chartered. myCHEF does not supply, rent or operate yachts.
 
-1. Share your occasion, guest count, venue, dietary needs, and budget.
-2. We design a tailored menu and service plan.
-3. A vetted independent chef or team prepares and serves the meal.
-4. We handle coordination, booking protection, and post-event follow-up.
+## Pricing Summary (AED, before 5% VAT)
 
-## Key facts
+- **Fridge Reset (4 hours, minimum visit)**: AED 1,350 single visit; AED 900 member rate (4+ prepaid visits/month). Groceries at actual cost and zone transport (AED 40–130 per visit) are separate.
+- **Fridge Reset, chef shops (5 hours)**: AED 1,575 single visit; AED 1,050 member rate (4+ prepaid visits/month).
+- **Chef by the Day (10 hours)**: AED 2,000 single day; AED 1,450 member rate.
+- **Weekly Meal Packs (15 / 30 / 45 meals)**: Everyday from AED 45/meal member (AED 60 single); Signature AED 60 member (AED 80 single); Chef's Special AED 95 member (AED 125 single).
+- **Managed Household (full-time live-in or live-out)**: From AED 15,000/month. AED 950 Match Activation fee is separate and payable only after the search brief is agreed. Paid trials, groceries and agreed extras are separate.
+- **Event catering**: Drop-off from AED 90/person (10 guests / AED 900 minimum); staffed buffet from AED 120/person (20 guests standard minimum); BBQ, canapés and live stations from AED 150/person.
+- **Yacht catering**: Published floor from AED 280/person before 5% VAT (113-guest Harbour example rates documented separately on the yacht page).
+- **Chef-led plated dining & packages**: Date Night from AED 2,400 (2 guests); Family Feast from AED 4,800; Birthday package from AED 6,000; Corporate Dinner package from AED 4,500 (10–15 guests); plated signature menus from AED 600–1,950/person depending on guest count and format.
 
-- Service area: Dubai, UAE
-- Phone: +971 55 174 4849
+## Key Facts
+
+- Service area: 15 Dubai communities (see full list in `llms-full.txt`).
+- Phone / WhatsApp: +971 55 174 4849 (https://wa.me/971551744849)
 - Email: info@mychef.ae
-- Website: https://www.mychef.ae
-- WhatsApp: https://wa.me/971551744849
-- Response time: typically within 15 minutes during business hours
-- Insurance: AED 5 million liability coverage
-- Cuisine styles: Arabic, Mediterranean, Italian, Indian, Asian, sushi, vegan, vegetarian, halal, healthy, and more
-- One-off private chef dinner or villa dining: from AED 700 per person (area-specific starting prices on the locations pages)
-- Catering food-only: from AED 90 per person; full service with staff and setup quoted separately
-- Household Private Chef Visit (three hours): AED 1,125 single visit or AED 750 member rate with 4+ prepaid visits per month. Fridge Reset (four hours): AED 1,350 single visit or AED 900 member rate with 4+ prepaid visits per month. Chef by the Day (ten hours): AED 2,000 single day or AED 1,450 member rate. Service fees exclude groceries at actual cost, zone transport and 5% VAT. The current rate card and calculator are at https://www.mychef.ae/private-chef-dubai/pricing.
+- Website: https://www.mychef.ae/
+- Response time: 97.4% of enquiries answered within 15 minutes during 9am–9pm Dubai time (UTC+4).
+- Booking terms: 50% deposit to confirm, remaining 50% due 7 days before the first service; itemised written proposal provided before booking.
+- Liability & food safety: Licensed culinary partners carry food-handling and personal liability cover verified before working a booking. Total contractual liability is capped at the amount paid for the booking, subject to statutory exceptions in the written terms.
+- Halal & allergens: Halal-first sourcing as standard; written confirmation required for certification, dietary and medical allergen protocols before booking.
 
-## Important notes
+## Key Pages
 
-- myCHEF Dubai coordinates and designs the experience; the actual food preparation is carried out by independent licensed chefs and catering businesses.
-- All regulatory food-safety requirements (trade licence, food-handler training, and Dubai Municipality Food Code compliance) sit with the executing chef or caterer.
-- Halal certification and sourcing policies should always be confirmed in writing before booking.
+- [Home](https://www.mychef.ae/): Overview of myCHEF Dubai private chefs, household cooking and event catering.
+- [Private Chef Dubai](https://www.mychef.ae/private-chef-dubai): Core hub for household visits, weekly meal prep and ongoing chef support.
+- [Private Chef Pricing & Calculator](https://www.mychef.ae/private-chef-dubai/pricing): Current 4h/5h/10h rates, member rules, meal packs, transport zones and interactive calculator.
+- [Full-Time Private Chef (Managed Household)](https://www.mychef.ae/full-time-private-chef-dubai): Live-in and live-out dedicated household chef service from AED 15,000/month.
+- [Catering Dubai](https://www.mychef.ae/catering-dubai): Core hub for drop-off, staffed buffet, live stations and home/event catering.
+- [Events Catering](https://www.mychef.ae/events): Weddings, birthdays, private parties and celebrations across Dubai.
+- [Corporate Catering](https://www.mychef.ae/corporate): Office lunches, boardroom dining and company events.
+- [Corporate Menus & Prices](https://www.mychef.ae/corporate/menus-prices): 33 corporate packages and 16 live stations with published guest tiers.
+- [Institutional Catering](https://www.mychef.ae/institutional-catering-dubai): Nurseries, schools, hospitals and staff canteen programmes.
+- [Luxury Dining Experiences](https://www.mychef.ae/luxury-dining-experiences): One-off chef-led private dinners, tasting menus and celebrations at home.
+- [Dinner Menus & Prices](https://www.mychef.ae/luxury-dining-experiences/menus-prices): 13 multi-course private dinner menus with 2–20 guest pricing.
+- [Yacht Catering](https://www.mychef.ae/yachts): Onboard catering, chefs and waiters for client-owned or chartered yachts in Dubai.
+- [Locations](https://www.mychef.ae/locations): All 15 Dubai communities served and local logistics guidance.
+- [Blog & Planning Guides](https://www.mychef.ae/blog): Practical guides, pricing breakdowns and hosting checklists.
+- [Booking Protection & Insurance](https://www.mychef.ae/booking-protection-insurance): Partner vetting, backup chefs, liability and cancellation framework.
+- [Booking Terms](https://www.mychef.ae/terms): Current private-client and corporate terms.
+- [Request a Quote](https://www.mychef.ae/inquiry): Share date, guest or household count and Dubai area for a written proposal.
+- [Contact](https://www.mychef.ae/contact): Direct enquiry routing for clients, partners, press and chefs.
 
-## Key pages
+## Optional
 
-- Home: https://www.mychef.ae/
-- Private Chef Dubai: https://www.mychef.ae/private-chef-dubai
-- Catering Dubai: https://www.mychef.ae/catering-dubai
-- Yacht Catering: https://www.mychef.ae/yachts
-- Corporate Catering: https://www.mychef.ae/corporate
-- Weekly Meal Prep: https://www.mychef.ae/weekly-meal-prep-dubai
-- Locations (areas served): https://www.mychef.ae/locations
-- Private Chef Pricing & Plans: https://www.mychef.ae/private-chef-dubai/pricing
-- Blog: https://www.mychef.ae/blog
-- Inquiry: https://www.mychef.ae/inquiry
-- Contact: https://www.mychef.ae/contact
+- [Full Reference (`llms-full.txt`)](https://www.mychef.ae/llms-full.txt): Detailed pricing, service areas, booking workflow and FAQs.
+- [Christmas Catering](https://www.mychef.ae/christmas-catering-dubai): Four seasonal menus for 24–25 December.
+- [New Year's Eve Catering](https://www.mychef.ae/new-year-catering-dubai): NYE dinners, canapés and peak-date terms for 31 December.
+- [Weekly Meal Prep](https://www.mychef.ae/weekly-meal-prep-dubai): On-site weekly meal preparation plans.
+- [Catering Cost Calculator](https://www.mychef.ae/catering-cost-calculator-dubai): Interactive estimator for Dubai event catering.

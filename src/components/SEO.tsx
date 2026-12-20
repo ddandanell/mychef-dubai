@@ -71,7 +71,11 @@ export default function SEO({
     description: effectiveDescription,
   })
 
-  const canonicalUrl = `${SITE_URL}${canonicalPath}`
+  const normalizedCanonicalPath = !canonicalPath || canonicalPath === '/'
+    ? '/'
+    : canonicalPath.startsWith('/') ? canonicalPath : `/${canonicalPath}`
+  const canonicalUrl = `${SITE_URL}${normalizedCanonicalPath}`
+  const resolvedOgImage = ogImage.startsWith('http') ? ogImage : `${SITE_URL}${ogImage}`
 
   // NOTE: there used to be a useEffect here that deleted duplicate <title>
   // elements from document.head. It was the cause of the "navigation needs two
@@ -116,9 +120,11 @@ export default function SEO({
       <link rel="manifest" href="/site.webmanifest" />
 
       {/* Open Graph */}
+      <meta property="og:url" content={canonicalUrl} />
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={effectiveDescription} />
-      <meta property="og:image" content={ogImage.startsWith('http') ? ogImage : `${SITE_URL}${ogImage}`} />
+      <meta property="og:image" content={resolvedOgImage} />
+      <meta property="og:image:alt" content={fullTitle} />
       <meta property="og:type" content={schema?.['@type'] === 'Article' || schema?.['@type'] === 'BlogPosting' ? 'article' : 'website'} />
       <meta property="og:locale" content="en_AE" />
       <meta property="og:site_name" content={SITE_NAME} />
@@ -128,7 +134,8 @@ export default function SEO({
       <meta name="twitter:site" content="@mychefdubai" />
       <meta name="twitter:title" content={fullTitle} />
       <meta name="twitter:description" content={effectiveDescription} />
-      <meta name="twitter:image" content={ogImage.startsWith('http') ? ogImage : `${SITE_URL}${ogImage}`} />
+      <meta name="twitter:image" content={resolvedOgImage} />
+      <meta name="twitter:image:alt" content={fullTitle} />
 
       {jsonLd && (
         <script

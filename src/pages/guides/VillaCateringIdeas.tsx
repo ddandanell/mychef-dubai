@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /villa-catering-ideas-dubai
 //     primary:     "villa party ideas: match the menu to your space"
@@ -273,7 +274,7 @@ export default function VillaCateringIdeas() {
             Menu formats, setup tips and staffing guidance for villa parties across Dubai, from poolside BBQs to seated dinners.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 villa-hero-cta">Request your quote</Link>
+            <Link to={inquiryHref('/villa-catering-ideas-dubai')} className="btn-primary opacity-0 translate-y-4 villa-hero-cta">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -349,7 +350,7 @@ export default function VillaCateringIdeas() {
             <div className="space-y-4">
               {setupTips.map((tip, i) => (
                 <div key={i} className="villa-tip-item flex gap-3 bg-white p-5 opacity-0 -translate-x-5">
-                  <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                  <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                   <p className="font-inter text-body text-gray-500 leading-relaxed">{tip}</p>
                 </div>
               ))}
@@ -372,8 +373,8 @@ export default function VillaCateringIdeas() {
             <table className="w-full min-w-[600px] border-collapse">
               <thead>
                 <tr className="border-b border-gray-200">
-                  <th className="text-left font-inter text-sm uppercase tracking-wider text-gold py-4 px-4">Role</th>
-                  <th className="text-left font-inter text-sm uppercase tracking-wider text-gold py-4 px-4">Responsibility</th>
+                  <th className="text-left font-inter text-sm uppercase tracking-wider text-gold-ink py-4 px-4">Role</th>
+                  <th className="text-left font-inter text-sm uppercase tracking-wider text-gold-ink py-4 px-4">Responsibility</th>
                 </tr>
               </thead>
               <tbody>
@@ -483,7 +484,7 @@ export default function VillaCateringIdeas() {
             Tell us about your villa, guest count, and preferred format. We will design a menu and setup plan that fits your space and your occasion.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request your quote</Link>
+            <Link to={inquiryHref('/villa-catering-ideas-dubai')} className="btn-primary">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

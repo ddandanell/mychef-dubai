@@ -354,7 +354,7 @@ export default function NewYearCatering() {
             The quote moves with guest count, the menu, and how much of the work happens in the room. We start from a published format and adjust it to your date. What to check: the named chef, an itemised quote, and who buys the ingredients. Dietary notes go into the first menu draft.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Chefs in our network and the event team write menus from a plated gala dinner to canapés and live stations, with staffing, bar service and a structured midnight toast. You share the brief; we send the plan. See how this sits with our wider <Link to="/events" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">event catering in Dubai</Link>.
+            Chefs in our network and the event team write menus from a plated gala dinner to canapés and live stations, with staffing, bar service and a structured midnight toast. You share the brief; we send the plan. See how this sits with our wider <Link to="/events" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">event catering in Dubai</Link>.
           </p>
         </div>
       </section>
@@ -416,7 +416,7 @@ export default function NewYearCatering() {
           <div className="nye-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="nye-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -519,9 +519,9 @@ export default function NewYearCatering() {
             Celebrate the festive season across Dubai with these related catering services.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
-            <Link to="/christmas-catering-dubai" className="px-5 py-2.5 border border-gold/30 text-gold font-inter text-sm hover:bg-gold hover:text-black transition-colors rounded-sm">Christmas Catering Dubai</Link>
-            <Link to="/cocktail-party-catering-dubai" className="px-5 py-2.5 border border-gold/30 text-gold font-inter text-sm hover:bg-gold hover:text-black transition-colors rounded-sm">Cocktail Party Catering Dubai</Link>
-            <Link to="/brunch-catering-dubai" className="px-5 py-2.5 border border-gold/30 text-gold font-inter text-sm hover:bg-gold hover:text-black transition-colors rounded-sm">Brunch Catering Dubai</Link>
+            <Link to="/christmas-catering-dubai" className="px-5 py-2.5 border border-gold/30 text-gold-ink font-inter text-sm hover:bg-gold hover:text-black transition-colors rounded-sm">Christmas Catering Dubai</Link>
+            <Link to="/cocktail-party-catering-dubai" className="px-5 py-2.5 border border-gold/30 text-gold-ink font-inter text-sm hover:bg-gold hover:text-black transition-colors rounded-sm">Cocktail Party Catering Dubai</Link>
+            <Link to="/brunch-catering-dubai" className="px-5 py-2.5 border border-gold/30 text-gold-ink font-inter text-sm hover:bg-gold hover:text-black transition-colors rounded-sm">Brunch Catering Dubai</Link>
           </div>
         </div>
       </section>

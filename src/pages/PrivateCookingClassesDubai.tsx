@@ -1,4 +1,5 @@
 import ServiceImage from '@/components/private-chef/ServiceImage'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /private-cooking-classes-dubai
 //     primary:     "private cooking classes dubai"
@@ -341,7 +342,7 @@ export default function PrivateCookingClassesDubai() {
         <div className="absolute inset-0 bg-black/50" />
 
         <div className="relative z-10 container-custom text-center max-w-[800px] py-20">
-          <nav className="mb-6 opacity-0 translate-y-4 pcc-hero-h1">
+          <nav className="mb-6 pcc-hero-h1">
             <ol className="flex items-center justify-center gap-2 font-inter text-body-sm">
               <li><Link to="/" className="text-gray-400 hover:text-gold transition-colors">Home</Link></li>
               <li className="text-gray-400">/</li>
@@ -349,19 +350,19 @@ export default function PrivateCookingClassesDubai() {
             </ol>
           </nav>
 
-          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 opacity-0 translate-y-10 pcc-hero-h1">
+          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 pcc-hero-h1">
             Private Cooking Classes Dubai: Chef-Led Lessons at Home
           </h1>
-          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 pcc-hero-sub">
+          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed pcc-hero-sub">
             Private cooking classes in Dubai, hosted in your own kitchen. Learn from a professional chef, prepare a menu together and sit down to enjoy it. Ingredients, agreed equipment and kitchen clear-down are included.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 pcc-hero-cta">Get a cooking class quote</Link>
+            <Link to={inquiryHref('/private-cooking-classes-dubai')} className="btn-primary pcc-hero-cta">Get a cooking class quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-secondary opacity-0 translate-y-4 pcc-hero-cta"
+              className="btn-secondary pcc-hero-cta"
             >
               <Phone size={16} className="mr-2" />
               Chat on WhatsApp
@@ -387,7 +388,7 @@ export default function PrivateCookingClassesDubai() {
           </p>
           <p className="font-inter text-body text-gray-500 leading-relaxed mt-5">For help comparing teaching formats, read our <Link to="/blog/best-private-cooking-class-experiences-in-dubai" className="text-gold-ink underline underline-offset-4">private cooking class comparison guide</Link> and choose the group size, cuisine and amount of hands-on cooking that suit you.</p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Pasta, sushi and mezze are common starting points. Pair a class with a <Link to="/romantic-dinner-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">romantic dinner</Link> only if you want two different nights. Book it <Link to="/gift-cards" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">in their name</Link> if they should still choose the cuisine. A standing household chef is a different product: see <Link to="/private-chef-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private chef</Link>.
+            Pasta, sushi and mezze are common starting points. Pair a class with a <Link to="/romantic-dinner-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">romantic dinner</Link> only if you want two different nights. Book it <Link to="/gift-cards" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">in their name</Link> if they should still choose the cuisine. A standing household chef is a different product: see <Link to="/private-chef-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">private chef</Link>.
           </p>
         </div>
       </section>
@@ -485,7 +486,7 @@ export default function PrivateCookingClassesDubai() {
           <div className="pcc-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="pcc-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -594,7 +595,7 @@ export default function PrivateCookingClassesDubai() {
             Couples, family or a team. Tell us the kitchen and what you want to learn. We match a chef who teaches that subject, then send an itemised proposal.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Get a cooking class quote</Link>
+            <Link to={inquiryHref('/private-cooking-classes-dubai')} className="btn-primary">Get a cooking class quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

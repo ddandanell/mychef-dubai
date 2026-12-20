@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/page/4",
+  "path": "/blog/page/4",
+  "role": "indexable page",
+  "page_type": "Blog archive",
+  "silo": "Blog and Guides",
+  "purpose": "Page 4 of the myCHEF Dubai blog: private chef visits, catering guides, published AED prices, and how a dinner or office lunch in Dubai is planned.",
+  "keywords": {
+    "primary": null,
+    "secondary": [],
+    "primary_owner": null,
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Dubai Private Chef & Catering Blog, Page 4 | myCHEF",
+    "description": "Page 4 of the myCHEF Dubai blog: private chef visits, catering guides, published AED prices, and how a dinner or office lunch in Dubai is planned.",
+    "h1": [
+      "Blog – Page 4"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/page/4",
+    "robots": "index, follow",
+    "in_sitemap": false,
+    "redirect_to": null
+  },
+  "source_files": [],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 757,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Explore Our Guides by Theme"
+      },
+      {
+        "level": "h3",
+        "text": "Private Chef Guides"
+      },
+      {
+        "level": "h3",
+        "text": "Nurseries, Schools & Canteens"
+      },
+      {
+        "level": "h3",
+        "text": "Corporate & Team Catering"
+      },
+      {
+        "level": "h3",
+        "text": "Weddings, Parties & Celebrations"
+      },
+      {
+        "level": "h3",
+        "text": "Ramadan & Seasonal Dining"
+      },
+      {
+        "level": "h3",
+        "text": "Outdoor & Destination Dining"
+      },
+      {
+        "level": "h3",
+        "text": "Menus, Brunch & Dietary"
+      },
+      {
+        "level": "h2",
+        "text": "Insights for Dubai Hosts"
+      },
+      {
+        "level": "h3",
+        "text": "Can you host a private dining experience in a Dubai apartment?"
+      },
+      {
+        "level": "h3",
+        "text": "How many meals can a private chef cook in one visit?"
+      },
+      {
+        "level": "h3",
+        "text": "Part-time or full-time private chef: how many hours?"
+      },
+      {
+        "level": "h3",
+        "text": "Private dining at home or a private room: which to choose?"
+      },
+      {
+        "level": "h3",
+        "text": "When to confirm final guest numbers for catering"
+      },
+      {
+        "level": "h3",
+        "text": "Can a private chef prepare recovery meals at home in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "Custom yacht catering menus for dietary needs in Dubai"
+      },
+      {
+        "level": "h3",
+        "text": "Bachelor and bachelorette party catering in Dubai"
+      },
+      {
+        "level": "h3",
+        "text": "How far ahead to book corporate catering in Dubai"
+      },
+      {
+        "level": "h3",
+        "text": "Indoor or outdoor catering in Dubai: how to choose"
+      },
+      {
+        "level": "h3",
+        "text": "Do private chefs in Dubai clean the kitchen after cooking?"
+      },
+      {
+        "level": "h3",
+        "text": "Fine dining tableware at home: what to provide and what to rent"
+      },
+      {
+        "level": "h2",
+        "text": "Want a Bespoke Menu?"
+      },
+      {
+        "level": "h2",
+        "text": "See the details. Picture your occasion."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/page/4",
+        "anchor": "Page 4",
+        "current": true
+      }
+    ]
+  }
+}

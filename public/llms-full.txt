@@ -1,0 +1,129 @@
+# myCHEF Dubai — Full Reference for AI Search & Assistants
+
+> myCHEF Dubai (operated by Numini FZC, Sharjah Publishing City Free Zone, Sharjah, UAE) coordinates private chefs, recurring household cooking and full-service event catering across Dubai, UAE. It is a service-area business with no restaurant or walk-in dining room.
+
+Last reconciled against repository sources: 20 December 2026.
+
+## Brand Identity & Contact (NAP)
+
+- **Public name**: myCHEF / myCHEF Dubai
+- **Legal entity**: Numini FZC
+- **Registered address**: Business Centre, Sharjah Publishing City Free Zone, Sharjah, United Arab Emirates
+- **Service area**: Dubai, UAE (homes, villas, apartments, offices, licensed event venues, and client-chartered yachts)
+- **Telephone / WhatsApp**: +971 55 174 4849 (`https://wa.me/971551744849`)
+- **Email**: `info@mychef.ae`
+- **Website**: `https://www.mychef.ae/`
+- **Business hours / reply window**: 9am–9pm Dubai time (UTC+4), daily. 97.4% of enquiries receive an initial reply within 15 minutes during business hours; overnight messages are answered the next morning.
+- **Languages**: English and Arabic
+- **Sister operations**: Bali (`https://mychef.id/`), Hawaii (`https://mychef-hawaii.com/`), South Africa (`https://mychefs.co.za/`)
+
+## Distinctions & Operating Boundaries
+
+1. **Coordinator model**: myCHEF designs the experience, prepares written proposals and coordinates bookings; food preparation and service are executed by independent, licensed and vetted chefs and catering partners complying with Dubai Municipality food-safety requirements.
+2. **Household cooking vs one-off events**: Recurring visits (Fridge Reset, Chef by the Day, Weekly Meal Packs) and Managed Household (full-time live-in/live-out) are separate from one-off event catering, plated private dining and yacht charters.
+3. **Yacht catering only**: myCHEF provides food, chefs, service staff and marina loading for yachts the client already owns or has chartered. myCHEF does not supply, broker or rent yachts.
+4. **Halal & allergen controls**: Menus are halal-first by default. Written confirmation is required before booking for specific halal certification requirements, medical diets, nut-free/institutional rules and severe allergen controls.
+5. **No invented guarantees**: All chef profiles, menus, pricing, availability and venue permissions are confirmed in the written proposal.
+
+## Current Rates (All in AED, before 5% VAT)
+
+### 1. Household Private Chef Visits (4-Hour Minimum)
+Source: `/private-chef-dubai/pricing` (`src/content/privateChefPricing.ts`)
+
+| Service | Duration | Single Visit | Member Rate (4+ prepaid/month) | Groceries |
+| --- | --- | ---: | ---: | --- |
+| Fridge Reset | 4 hours | AED 1,350 | AED 900 | Separate at actual cost (client shops or add-on) |
+| Fridge Reset, chef shops | 5 hours | AED 1,575 | AED 1,050 | Separate at actual cost, no markup |
+| Chef by the Day | 10 hours | AED 2,000 | AED 1,450 | Separate at actual cost, no markup |
+
+- **Grocery management add-on (on 4h visit)**: +1 hour, AED 225 single / AED 150 member.
+- **Zone transport per visit**: Central Dubai AED 40 (Downtown, DIFC, Business Bay, Jumeirah); Mid Dubai AED 65 (Umm Suqeim, Al Barsha, Dubai Hills); Marina & Palm AED 95 (Marina, JBR, JLT, Bluewaters, Palm, Emirates Hills, JVC); Outer Dubai AED 130 (Arabian Ranches and beyond).
+- **Assistants**: 1–8 guests no assistant; 9–19 +1 assistant; 20–29 +2 assistants; 30–39 +3 assistants; 40+ custom review. Assistant fees: AED 350 short visit, AED 550 full day, AED 90 extra hour.
+- **Chef levels**: Published rates apply to Signature. Reserve and Private Office are quoted individually.
+
+### 2. Weekly Meal Packs (15, 30 or 45 Meals)
+Cooked in the client's kitchen as one pricing method (not charged on top of a visit rate).
+
+| Complexity | Examples | Member Rate / Meal | Single Rate / Meal |
+| --- | --- | ---: | ---: |
+| Everyday | Dal, chicken adobo, shish tawook, bolognese | AED 45 | AED 60 |
+| Signature | Butter chicken, lasagne, kare-kare, beef bourguignon | AED 60 | AED 80 |
+| Chef's Special | Dum biryani, handmade pasta, kibbeh | AED 95 | AED 125 |
+
+Example: 30 meals (15 Everyday + 10 Signature + 5 Chef's Special) = AED 1,750 member / AED 2,325 single before 5% VAT, groceries and zone transport.
+
+### 3. Managed Household (Full-Time Live-In or Live-Out Chef)
+Source: `/full-time-private-chef-dubai` (`src/content/householdChefs.ts`)
+
+- **Managed Household Chef**: From AED 15,000/month before 5% VAT (dedicated full-time arrangement including ongoing myCHEF management).
+- **Premium Managed Household**: Approximately AED 24,000–30,000/month.
+- **Executive / Estate Chef**: Individually quoted.
+- **Match Activation fee**: AED 950 before 5% VAT, separate and payable only after the personal search brief and realistic budget are agreed. First matching stage typically takes 3–5 working days.
+- **Separate items**: Paid home trials, groceries, accommodation (live-in), transport, travel and temporary cover.
+- **Learning Month**: First 30 days focus on learning tastes, kitchen and routine with check-ins and Food Profile refinement.
+
+### 4. Event Catering & Packages
+Sources: `/catering-dubai`, `/catering-packages-dubai`, `/corporate/menus-prices`, `/luxury-dining-experiences/menus-prices`, `/yachts`
+
+- **Drop-off catering (food only)**: From AED 90/person (10 guests and AED 900 minimum order).
+- **Staffed buffet**: From AED 120/person (standard event buffet starts from 20 guests).
+- **BBQ, canapés & live cooking stations**: From AED 150/person.
+- **Yacht catering**: Published floor from AED 280/person before 5% VAT (113-guest Harbour example documented on `/yachts`). Optional bartender AED 1,200; bartender with full bar station AED 1,800 (licensed/operator-permitted charters only).
+- **Published fixed packages**:
+  - Date Night Package: AED 2,400 (2 guests)
+  - Corporate Dinner Package: AED 4,500 (10–15 guests)
+  - Family Feast Package: AED 4,800
+  - Full Experience (6–10 guests): AED 5,500
+  - Birthday Catering Package: AED 6,000
+- **Signature plated private dinners**: 13 curated multi-course menus (2–20 guests), priced from AED 600 to AED 1,950/person depending on menu and guest count.
+- **Corporate catalogue**: 33 corporate packages and 16 live stations with exact guest tiers published on `/corporate/menus-prices`.
+- **Festive peak dates**: New Year's Eve (31 Dec) may carry a 50% peak surcharge confirmed in the written quote.
+
+## Booking Workflow & Terms
+
+1. **Enquiry**: Share date (or preferred schedule), guest or household size, Dubai area and service type via `/inquiry` or WhatsApp. No payment is required to enquire.
+2. **Written proposal**: Scope, menu, staffing, equipment, transport, VAT and deposit terms are itemised in writing before confirmation.
+3. **Deposit & balance**: 50% deposit confirms the booking; remaining 50% is due 7 days before the first service (Dubai calendar dates, UTC+4).
+4. **Liability & protection**: Licensed culinary partners carry food-handling and personal liability cover verified prior to service. Contractual liability is capped at the amount paid for the booking, excluding liability that cannot lawfully be limited (death/personal injury from negligence, fraud or responsible food-safety failure). See `/terms` and `/booking-protection-insurance`.
+
+## Dubai Service Areas (15 Communities)
+
+- [Dubai Marina](https://www.mychef.ae/locations/dubai-marina)
+- [Downtown Dubai](https://www.mychef.ae/locations/downtown-dubai)
+- [Palm Jumeirah](https://www.mychef.ae/locations/palm-jumeirah)
+- [Jumeirah](https://www.mychef.ae/locations/jumeirah)
+- [JBR](https://www.mychef.ae/locations/jbr)
+- [Business Bay](https://www.mychef.ae/locations/business-bay)
+- [DIFC](https://www.mychef.ae/locations/difc)
+- [Emirates Hills](https://www.mychef.ae/locations/emirates-hills)
+- [Arabian Ranches](https://www.mychef.ae/locations/arabian-ranches)
+- [Dubai Hills](https://www.mychef.ae/locations/dubai-hills)
+- [JVC](https://www.mychef.ae/locations/jvc)
+- [JLT](https://www.mychef.ae/locations/jlt)
+- [Bluewaters](https://www.mychef.ae/locations/bluewaters-island)
+- [Umm Suqeim](https://www.mychef.ae/locations/umm-suqeim)
+- [Al Barsha](https://www.mychef.ae/locations/al-barsha)
+
+## Core Money Pages & Essential Links
+
+- [Home](https://www.mychef.ae/)
+- [Private Chef Dubai](https://www.mychef.ae/private-chef-dubai)
+- [Full-Time Private Chef Dubai](https://www.mychef.ae/full-time-private-chef-dubai)
+- [Catering Dubai](https://www.mychef.ae/catering-dubai)
+- [Events](https://www.mychef.ae/events)
+- [Corporate Catering](https://www.mychef.ae/corporate)
+- [Institutional Catering](https://www.mychef.ae/institutional-catering-dubai)
+- [Luxury Dining Experiences](https://www.mychef.ae/luxury-dining-experiences)
+- [Yacht Catering](https://www.mychef.ae/yachts)
+- [Private Chef Pricing & Calculator](https://www.mychef.ae/private-chef-dubai/pricing)
+- [Corporate Menus & Prices](https://www.mychef.ae/corporate/menus-prices)
+- [Dinner Menus & Prices](https://www.mychef.ae/luxury-dining-experiences/menus-prices)
+- [Catering Cost Calculator](https://www.mychef.ae/catering-cost-calculator-dubai)
+- [FAQ](https://www.mychef.ae/faq)
+- [About myCHEF](https://www.mychef.ae/about)
+- [Booking Protection & Insurance](https://www.mychef.ae/booking-protection-insurance)
+- [Terms](https://www.mychef.ae/terms)
+- [Privacy Policy](https://www.mychef.ae/privacy-policy)
+- [Blog & Guides](https://www.mychef.ae/blog)
+- [Request a Quote](https://www.mychef.ae/inquiry)
+- [Contact](https://www.mychef.ae/contact)

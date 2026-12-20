@@ -24,6 +24,7 @@ import TrustSignalStrip from '../components/TrustSignalStrip'
 import { breadcrumbSchema, faqPageSchema, serviceSchema } from '../utils/schema'
 import FaqAccordion from '../components/FaqAccordion'
 import { SectionLabel } from '../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I\'d like to learn more about the Chef Training Academy (via mychef.ae/chef-training-academy)')
@@ -220,7 +221,7 @@ export default function ChefTrainingAcademy() {
         <div className="absolute inset-0 bg-black/50" />
 
         <div className="relative z-10 container-custom text-center max-w-[800px] py-20">
-          <nav className="mb-6 opacity-0 translate-y-4 ct-hero-h1">
+          <nav className="mb-6 ct-hero-h1">
             <ol className="flex items-center justify-center gap-2 font-inter text-body-sm">
               <li><Link to="/" className="text-gray-400 hover:text-gold transition-colors">Home</Link></li>
               <li className="text-gray-400">/</li>
@@ -228,19 +229,19 @@ export default function ChefTrainingAcademy() {
             </ol>
           </nav>
 
-          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 opacity-0 translate-y-10 ct-hero-h1">
+          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 ct-hero-h1">
             Chef Training Dubai
           </h1>
-          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 ct-hero-sub">
+          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed ct-hero-sub">
             Develop the culinary and service skills required for private dining. Foundation courses start from AED 2,500, Professional from AED 6,500 and Master from AED 12,000. Course completion does not guarantee a place in the myCHEF network.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary opacity-0 translate-y-4 ct-hero-cta">Apply to the Academy</Link>
+            <Link to={inquiryHref('/chef-training-academy')} className="btn-primary ct-hero-cta">Apply to the Academy</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-secondary opacity-0 translate-y-4 ct-hero-cta"
+              className="btn-secondary ct-hero-cta"
             >
               <Phone size={16} className="mr-2" />
               Chat on WhatsApp
@@ -263,10 +264,10 @@ export default function ChefTrainingAcademy() {
               Cooking in a private home calls for adaptable technique, careful planning and respect for the household. These courses focus on the practical and service skills that help chefs work confidently in that setting.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
-              Foundation is two days from AED 2,500. Professional is five days from AED 6,500. Master is ten days from AED 12,000. Completing a course does not guarantee work. Graduates who meet the checks may apply to <Link to="/become-a-mychef" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">join the network</Link>.
+              Foundation is two days from AED 2,500. Professional is five days from AED 6,500. Master is ten days from AED 12,000. Completing a course does not guarantee work. Graduates who meet the checks may apply to <Link to="/become-a-mychef" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">join the network</Link>.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-              Also read <Link to="/how-we-vet-our-chefs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">how chefs are checked</Link>, what <Link to="/mychef-certified" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">myCHEF certified</Link> actually means, and <Link to="/how-we-vet-our-chefs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">how academy training leads to a kitchen placement</Link>.
+              Also read <Link to="/how-we-vet-our-chefs" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">how chefs are checked</Link>, what <Link to="/mychef-certified" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">myCHEF certified</Link> actually means, and <Link to="/how-we-vet-our-chefs" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">how academy training leads to a kitchen placement</Link>.
             </p>
           </div>
         </div>
@@ -287,7 +288,7 @@ export default function ChefTrainingAcademy() {
               const Icon = item.icon
               return (
                 <div key={i} className="ct-inclusion-card bg-white p-8 opacity-0 translate-y-10">
-                  <Icon size={32} className="text-gold mb-4" />
+                  <Icon size={32} className="text-gold-ink mb-4" />
                   <h3 className="font-playfair text-h3 text-black mb-3">{item.title}</h3>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
                 </div>
@@ -378,7 +379,9 @@ export default function ChefTrainingAcademy() {
                     src={svc.image}
                     alt={svc.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    loading="lazy" decoding="async"/>
+                    loading="lazy" decoding="async"
+                  width={1344}
+                  height={752}/>
                 </div>
                 <div className="p-6">
                   <h4 className="font-playfair text-h4 text-white mb-2">{svc.title}</h4>
@@ -404,7 +407,7 @@ export default function ChefTrainingAcademy() {
             Applications are open for the next intake. Tell us about your experience and goals, and we will recommend the right programme.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary">Apply to the Academy</Link>
+            <Link to={inquiryHref('/chef-training-academy')} className="btn-primary">Apply to the Academy</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

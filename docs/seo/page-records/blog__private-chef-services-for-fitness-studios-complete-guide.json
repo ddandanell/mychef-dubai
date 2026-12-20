@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/private-chef-services-for-fitness-studios-complete-guide",
+  "path": "/blog/private-chef-services-for-fitness-studios-complete-guide",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Need a private chef for fitness studios in Dubai? Choose between drop-off, staffed catering and a chef-led event, then prepare a brief for your quote.",
+  "keywords": {
+    "primary": "private chef for fitness studios dubai",
+    "secondary": [],
+    "primary_owner": "/blog/private-chef-services-for-fitness-studios-complete-guide",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "When a Fitness Studio Books a Private Chef | myCHEF",
+    "description": "Need a private chef for fitness studios in Dubai? Choose between drop-off, staffed catering and a chef-led event, then prepare a brief for your quote.",
+    "h1": [
+      "Private chef services for fitness studios: complete 2026 guide"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/private-chef-services-for-fitness-studios-complete-guide",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/private-chef-services-for-fitness-studios-complete-guide.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/private-chef-services-for-fitness-studios-complete-guide.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 2419,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Why food service matters for fitness studios"
+      },
+      {
+        "level": "h2",
+        "text": "How to brief a chef or caterer for your studio"
+      },
+      {
+        "level": "h3",
+        "text": "Map food service against the class timetable"
+      },
+      {
+        "level": "h3",
+        "text": "Match the service format to the job"
+      },
+      {
+        "level": "h3",
+        "text": "Check the room before choosing the menu"
+      },
+      {
+        "level": "h3",
+        "text": "Build the menu around how members will eat"
+      },
+      {
+        "level": "h3",
+        "text": "Compare proposals against the same brief"
+      },
+      {
+        "level": "h3",
+        "text": "Assign the handover before event day"
+      },
+      {
+        "level": "h2",
+        "text": "Which service format fits your studio?"
+      },
+      {
+        "level": "h2",
+        "text": "Common mistakes fitness studios make"
+      },
+      {
+        "level": "h2",
+        "text": "FAQ"
+      },
+      {
+        "level": "h2",
+        "text": "One last thing"
+      },
+      {
+        "level": "h2",
+        "text": "Related guides"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "How much does a private cooking class at home cost in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does weekly meal prep cost in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does a part-time private chef cost in Dubai?"
+      },
+      {
+        "level": "h2",
+        "text": "Plan private chef services in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "A closer look at our previous tables."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/topic/private-chef",
+        "anchor": "Private Chef Guides"
+      },
+      {
+        "url": "/blog/private-chef-services-for-fitness-studios-complete-guide",
+        "anchor": "Private chef services for fitness studios: complete 2026 guide",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/private-chef-dubai",
+      "anchor": "private chef services in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/private-chef-dubai",
+        "anchor": "private chef services in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

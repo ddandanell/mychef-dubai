@@ -26,6 +26,7 @@ import TrustSignalStrip from '../components/TrustSignalStrip'
 import { breadcrumbSchema, faqPageSchema, serviceSchema } from '../utils/schema'
 import FaqAccordion from '../components/FaqAccordion'
 import { SectionLabel } from '../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I\'d like to learn about your quality guarantee (via mychef.ae/quality-guarantee-dubai)')
@@ -211,10 +212,10 @@ export default function QualityGuarantee() {
               We do not promise that every guest will love every dish. We do promise that the service matches what was written, that the chef was checked before they entered, and that a genuine shortfall is handled under the booking terms. Cancellation is a different page of the same document: 15 days or more, 8 to 14 days, 48 hours to 7 days, and under 48 hours.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-              Read <Link to="/how-we-vet-our-chefs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">how chefs are checked</Link>, the <Link to="/booking-protection-insurance" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">cancellation policy</Link>, or start with <Link to="/private-chef-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private chef</Link> if the job is a household, not a night.
+              Read <Link to="/how-we-vet-our-chefs" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">how chefs are checked</Link>, the <Link to="/booking-protection-insurance" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">cancellation policy</Link>, or start with <Link to="/private-chef-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">private chef</Link> if the job is a household, not a night.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed mt-5">
-              The quality process sits with <Link to="/trust-and-programs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">myCHEF trust and programmes</Link>.
+              The quality process sits with <Link to="/trust-and-programs" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">myCHEF trust and programmes</Link>.
             </p>
           </div>
         </div>
@@ -235,12 +236,12 @@ export default function QualityGuarantee() {
               const Icon = item.icon
               return (
                 <div key={i} className="qg-guarantee-card bg-white p-8 opacity-0 translate-y-10">
-                  <Icon size={32} className="text-gold mb-4" />
+                  <Icon size={32} className="text-gold-ink mb-4" />
                   <h3 className="font-playfair text-h3 text-black mb-3">{item.title}</h3>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">
                     {item.description}
                     {i === 0 && (
-                      <> Read more about <Link to="/how-we-vet-our-chefs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">how we vet partner chefs</Link>.</>
+                      <> Read more about <Link to="/how-we-vet-our-chefs" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">how we vet partner chefs</Link>.</>
                     )}
                   </p>
                 </div>
@@ -334,7 +335,7 @@ export default function QualityGuarantee() {
             Date, headcount, venue, and how you want people to eat. The quote is itemised. The terms sit on the booking.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary">Request a quote</Link>
+            <Link to={inquiryHref('/quality-guarantee-dubai')} className="btn-primary">Request a quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

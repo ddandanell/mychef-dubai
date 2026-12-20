@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /brand-activation-catering-dubai
 //     primary:     "brand activation catering dubai"
@@ -301,7 +302,7 @@ export default function BrandActivationCatering() {
             Brand activation catering with signature bites and thoughtful presentation, from AED 150 per person. Food and service are coordinated around your campaign, guest flow and key moments.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 bda-hero-cta">Request a corporate catering quote</Link>
+            <Link to={inquiryHref('/brand-activation-catering-dubai')} className="btn-primary opacity-0 translate-y-4 bda-hero-cta">Request a corporate catering quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -331,7 +332,7 @@ export default function BrandActivationCatering() {
             Live stations, sampling trays and labelled dietary options are planned to the space you actually have. Food supports the product. It does not replace it.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            From product launch catering Dubai to mall pop-ups and influencer events, our brand activation catering turns tastings into talk-of-the-town moments. Explore our formats below, or see how it fits within our <Link to="/corporate" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate catering</Link> and wider <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">luxury catering in Dubai</Link>, and how live chef theatre complements our <Link to="/live-cooking-stations-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">live cooking station hire</Link>.
+            From product launch catering Dubai to mall pop-ups and influencer events, our brand activation catering turns tastings into talk-of-the-town moments. Explore our formats below, or see how it fits within our <Link to="/corporate" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">corporate catering</Link> and wider <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">luxury catering in Dubai</Link>, and how live chef theatre complements our <Link to="/live-cooking-stations-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">live cooking station hire</Link>.
           </p>
         </div>
       </section>
@@ -416,7 +417,7 @@ export default function BrandActivationCatering() {
           <div className="bda-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="bda-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -527,7 +528,7 @@ export default function BrandActivationCatering() {
             Date, venue, headcount and the brand moment. You get an itemised quote for the food and the staff.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request a corporate catering quote</Link>
+            <Link to={inquiryHref('/brand-activation-catering-dubai')} className="btn-primary">Request a corporate catering quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

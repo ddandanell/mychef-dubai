@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /diwali-catering-dubai
 //     primary:     "diwali catering dubai"
@@ -332,7 +333,7 @@ export default function DiwaliCatering() {
             Diwali catering in Dubai, with regional Indian menus, chaat stations and mithai for home, office and villa celebrations. Vegetarian and Jain requirements are planned from the first menu conversation.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 diw-hero-cta">Get a Diwali Quote</Link>
+            <Link to={inquiryHref('/diwali-catering-dubai')} className="btn-primary opacity-0 translate-y-4 diw-hero-cta">Get a Diwali Quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -362,7 +363,7 @@ export default function DiwaliCatering() {
             A staffed buffet starts from AED 120 per person. Live stations from AED 150. Drop-off from AED 90. All before 5% VAT. No chef is guaranteed by name. The written quote itemises food, staff and VAT.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Year-round Indian menus sit on <Link to="/indian-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Indian catering</Link>. Meat-free tables sit on <Link to="/vegetarian-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">vegetarian catering</Link>. Chaat and dosa as a format sit on <Link to="/live-cooking-stations-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">live cooking stations</Link>. This date is one sitting on the <Link to="/christmas-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">festive catering Dubai</Link> calendar. For other hosted celebrations, see <Link to="/events" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">celebration and event catering in Dubai</Link>. Book four to six weeks ahead.
+            Year-round Indian menus sit on <Link to="/indian-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">Indian catering</Link>. Meat-free tables sit on <Link to="/vegetarian-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">vegetarian catering</Link>. Chaat and dosa as a format sit on <Link to="/live-cooking-stations-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">live cooking stations</Link>. This date is one sitting on the <Link to="/christmas-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">festive catering Dubai</Link> calendar. For other hosted celebrations, see <Link to="/events" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">celebration and event catering in Dubai</Link>. Book four to six weeks ahead.
           </p>
         </div>
       </section>
@@ -432,7 +433,7 @@ export default function DiwaliCatering() {
           <div className="diw-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="diw-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -543,7 +544,7 @@ export default function DiwaliCatering() {
             Tell us home, office or villa, whether the table is vegetarian, and if you want a chaat station. We send an itemised Diwali catering Dubai quote. Book four to six weeks ahead.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Get a Diwali Quote</Link>
+            <Link to={inquiryHref('/diwali-catering-dubai')} className="btn-primary">Get a Diwali Quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

@@ -136,6 +136,14 @@ const breadcrumbSchema = {
   ],
 }
 
+const contactSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'ContactPage' },
+    breadcrumbSchema,
+  ],
+}
+
 export default function Contact() {
   return (
     <div>
@@ -146,7 +154,7 @@ export default function Contact() {
         canonicalPath="/contact"
         ogImage="/images/mychef-household-plan-consultation.webp"
         preloadHero="/images/mychef-household-plan-consultation.webp"
-        schema={breadcrumbSchema}
+        schema={contactSchema}
       />
 
       <PageHero

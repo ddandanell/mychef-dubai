@@ -1,6 +1,7 @@
 import { Children, cloneElement, isValidElement, type HTMLAttributes, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router'
 import { blogLinkState, linkBlogText, isPrivateChefOverview, PRIVATE_CHEF_PATH, type BlogLinkState } from '@/lib/blogEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 
 /** Add contextual links in the rendered article, including prerendered HTML.
  * Existing links, headings, navigation and custom components keep their meaning.
@@ -26,7 +27,7 @@ export default function BlogProse({ as: Tag = 'article', children, ...props }: H
     return Children.map(nodes, node => {
       if (typeof node === 'string' && paragraph) {
         return linkBlogText(node, paragraph).map((part, i) => typeof part === 'string' ? part :
-          <Link key={i} to={part.href} className="blog-context-link">{part.text}</Link>)
+          <Link key={i} to={part.href === '/inquiry' ? inquiryHref(pathname) : part.href} className="blog-context-link">{part.text}</Link>)
       }
       if (!isValidElement<{ children?: ReactNode }>(node) || typeof node.type !== 'string') return node
       if (/^(a|nav|aside|script|style|h[1-6]|button|figcaption)$/.test(node.type)) return node

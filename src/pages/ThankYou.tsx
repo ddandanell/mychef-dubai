@@ -125,7 +125,7 @@ export default function ThankYou() {
               <div key={link.title} className="explore-card bg-cream p-6">
                 <h4 className="font-playfair text-h4 text-black mb-2">{link.title}</h4>
                 <p className="font-inter text-body-sm text-gray-500 mb-4" style={{ lineHeight: '1.6' }}>{link.desc}</p>
-                <Link to={link.href} className="inline-flex items-center gap-1 font-inter text-body-sm text-gold hover:underline">
+                <Link to={link.href} className="inline-flex items-center gap-1 font-inter text-body-sm text-gold-ink hover:underline">
                   {link.title} <ChevronRight size={14} />
                 </Link>
               </div>

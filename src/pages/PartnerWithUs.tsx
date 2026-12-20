@@ -13,6 +13,7 @@ import { Phone, Building2, Ship, HeartHandshake, Briefcase, CheckCircle2 } from 
 import SEO from '../components/SEO'
 import PageHero from '../components/PageHero'
 import TrustSignalStrip from '../components/TrustSignalStrip'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I am interested in exploring a partnership (via mychef.ae/partner-with-us)')
@@ -223,7 +224,7 @@ export default function PartnerWithUs() {
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link
-                to="/inquiry"
+                to={inquiryHref('/partner-with-us')}
                 className="btn-primary inline-flex items-center gap-2"
               >
                 Request Partnership Info
@@ -234,11 +235,11 @@ export default function PartnerWithUs() {
               </a>
             </div>
             <p className="font-inter text-sm text-gray-400 mt-6">
-              Or email us at <a href="mailto:info@mychef.ae" className="text-gold hover:text-gold-light underline underline-offset-4">info@mychef.ae</a>
+              Or email us at <a href="mailto:info@mychef.ae" className="text-gold-ink hover:text-gold underline underline-offset-4">info@mychef.ae</a>
             </p>
             <p className="font-inter text-sm text-gray-400 mt-4">
               Need logos, bios, or media assets? Download everything from our{' '}
-              <Link to="/press" className="text-gold hover:text-gold-light underline underline-offset-4">
+              <Link to="/press" className="text-gold-ink hover:text-gold underline underline-offset-4">
                 press kit
               </Link>
               .

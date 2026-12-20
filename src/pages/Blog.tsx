@@ -17,6 +17,7 @@ import { SectionLabel } from '../components/system'
 import BlogPagination from '@/components/BlogPagination'
 import { BLOG_PAGE_COUNT, BLOG_PAGE_SIZE, BLOG_START_HERE, blogPagePath } from '@/content/blogArchive'
 import { blogImageDimensions } from '@/lib/blogImages'
+import { inquiryHref } from '@/lib/inquiry'
 
 
 const WHATSAPP_NUMBER = '971551744849'
@@ -68,7 +69,7 @@ export default function Blog() {
     })
   }, { scope: containerRef })
 
-  if (!valid) return <main className="container-custom py-40 text-black"><SEO title="Blog page not found" canonicalPath="/blog" noindex /><h1>Blog page not found</h1><Link to="/blog">Browse the blog</Link></main>
+  if (!valid) return <section className="container-custom py-40 text-black"><SEO title="Blog page not found" canonicalPath="/blog" noindex /><h1>Blog page not found</h1><Link to="/blog">Browse the blog</Link></section>
 
   return (
     <div ref={containerRef}>
@@ -123,18 +124,18 @@ export default function Blog() {
                 className="group block bg-white border border-gray-200 p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:border-gold"
               >
                 <div className="flex items-center justify-between mb-3">
-                  <h3 className="font-playfair text-h4 text-black group-hover:text-gold transition-colors">
+                  <h3 className="font-playfair text-h4 text-black group-hover:text-gold-ink transition-colors">
                     {hub.title}
                   </h3>
-                  <span className="font-inter text-xs text-gray-400">
+                  <span className="font-inter text-xs text-gray-500">
                     {postsInHub(hub.slug).length}
                   </span>
                 </div>
-                <p className="font-inter text-body-sm text-gray-500 leading-relaxed mb-4">
+                <p className="font-inter text-body-sm text-gray-600 leading-relaxed mb-4">
                   {hub.description}
                 </p>
-                <span className="inline-flex items-center gap-1 font-inter text-body-sm uppercase tracking-wider text-gold group-hover:text-gold-light transition-colors">
-                  View topic <ArrowRight size={14} />
+                <span className="inline-flex items-center gap-1 font-inter text-body-sm uppercase tracking-wider text-gold-ink group-hover:text-gold transition-colors">
+                  View topic <ArrowRight size={14} aria-hidden="true" />
                 </span>
               </Link>
             ))}
@@ -153,7 +154,7 @@ export default function Blog() {
             <div className="text-center mb-10">
               <SectionLabel align="center">Complete index</SectionLabel>
               <h2 className="font-playfair text-h2 text-black">Every published guide</h2>
-              <p className="font-inter text-body text-gray-500 max-w-[640px] mx-auto mt-4">
+              <p className="font-inter text-body text-gray-600 max-w-[640px] mx-auto mt-4">
                 Browse the full myCHEF Dubai journal from this page. Each article is linked here so a reader, or a crawler, can reach it without relying only on later archive pages.
               </p>
             </div>
@@ -164,7 +165,7 @@ export default function Blog() {
                   <ul className="space-y-2">
                     {postsInHub(hub.slug).map((post) => (
                       <li key={post.slug}>
-                        <Link to={post.slug} className="font-inter text-body-sm text-gray-600 hover:text-gold underline-offset-4 hover:underline">
+                        <Link to={post.slug} className="font-inter text-body-sm text-gray-600 hover:text-gold-ink underline-offset-4 hover:underline">
                           {post.title}
                         </Link>
                       </li>
@@ -200,8 +201,8 @@ export default function Blog() {
                     srcSet={blogImageSrcSet(post.image)}
                     sizes="(min-width: 768px) 530px, calc(100vw - 40px)"
                     alt={(media.pages as Record<string, { hero: { alt: string } }>)[post.slug]?.hero.alt || post.title}
-                    width={blogImageDimensions(post.image)?.width}
-                    height={blogImageDimensions(post.image)?.height}
+                    width={blogImageDimensions(post.image)?.width ?? 1200}
+                    height={blogImageDimensions(post.image)?.height ?? 675}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                     loading="lazy"
                     decoding="async"
@@ -209,20 +210,20 @@ export default function Blog() {
                 </div>
                 <div className="p-6">
                   <div className="flex items-center gap-3 mb-3">
-                    <span className="font-inter text-xs uppercase tracking-wider text-gold font-medium">
+                    <span className="font-inter text-xs uppercase tracking-wider text-gold-ink font-medium">
                       {post.category}
                     </span>
                     <span className="text-gray-300">|</span>
-                    <span className="font-inter text-xs text-gray-400">{post.date}</span>
+                    <span className="font-inter text-xs text-gray-500">{post.date}</span>
                   </div>
-                  <h3 className="font-playfair text-h3 text-black mb-3 group-hover:text-gold transition-colors">
+                  <h3 className="font-playfair text-h3 text-black mb-3 group-hover:text-gold-ink transition-colors">
                     {post.title}
                   </h3>
-                  <p className="font-inter text-body-sm text-gray-500 leading-relaxed mb-4">
+                  <p className="font-inter text-body-sm text-gray-600 leading-relaxed mb-4">
                     {post.excerpt}
                   </p>
-                  <span className="inline-flex items-center gap-1 font-inter text-body-sm uppercase tracking-wider text-gold group-hover:text-gold-light transition-colors">
-                    Read More <ArrowRight size={14} />
+                  <span className="inline-flex items-center gap-1 font-inter text-body-sm uppercase tracking-wider text-gold-ink group-hover:text-gold transition-colors">
+                    Read More <ArrowRight size={14} aria-hidden="true" />
                   </span>
                 </div>
               </Link>
@@ -235,7 +236,7 @@ export default function Blog() {
       {/* ═══════════════ Final CTA ═══════════════ */}
       <section className="blog-cta bg-gradient-to-b from-black to-charcoal py-20 opacity-0 translate-y-8">
         <div className="container-custom text-center">
-          <BookOpen size={40} className="text-gold mx-auto mb-6" />
+          <BookOpen size={40} className="text-gold mx-auto mb-6" aria-hidden="true" />
           <h2 className="font-playfair text-h2 text-white mb-4">
             Want a Bespoke Menu?
           </h2>
@@ -243,7 +244,7 @@ export default function Blog() {
             Whether you are planning a villa dinner, yacht cruise, or corporate event, we will design a menu and service plan tailored to your occasion.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">
+            <Link to={inquiryHref(archivePath)} className="btn-primary">
               Request My Custom Quote
             </Link>
             <a

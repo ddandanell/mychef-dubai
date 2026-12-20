@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/switching-school-meal-caterers-dubai",
+  "path": "/blog/switching-school-meal-caterers-dubai",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Plan the handover before switching school meal caterers in Dubai. Confirm records, dietary lists, delivery changes and parent communication for the first term.",
+  "keywords": {
+    "primary": "switching school meal caterers in dubai",
+    "secondary": [],
+    "primary_owner": "/blog/switching-school-meal-caterers-dubai",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Switching School Meal Caterers in Dubai: A Plan | myCHEF",
+    "description": "Plan the handover before switching school meal caterers in Dubai. Confirm records, dietary lists, delivery changes and parent communication for the first term.",
+    "h1": [
+      "Switching school meal caterers in Dubai: a handover plan"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/switching-school-meal-caterers-dubai",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/switching-school-meal-caterers-dubai.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/switching-school-meal-caterers-dubai.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 940,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "A transition plan in four stages"
+      },
+      {
+        "level": "h2",
+        "text": "Records and lists to request"
+      },
+      {
+        "level": "h2",
+        "text": "What the new caterer needs before the first delivery"
+      },
+      {
+        "level": "h2",
+        "text": "Communicating the change"
+      },
+      {
+        "level": "h2",
+        "text": "A worked first week"
+      },
+      {
+        "level": "h2",
+        "text": "FAQ"
+      },
+      {
+        "level": "h3",
+        "text": "How much notice does a caterer switch need?"
+      },
+      {
+        "level": "h3",
+        "text": "Can the switch happen mid-term?"
+      },
+      {
+        "level": "h3",
+        "text": "How should dietary registers be handed over?"
+      },
+      {
+        "level": "h3",
+        "text": "What if the new service slips in the first week?"
+      },
+      {
+        "level": "h2",
+        "text": "Related guides"
+      },
+      {
+        "level": "h2",
+        "text": "Agree the handover in writing"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "Telling parents about school menu changes in Dubai"
+      },
+      {
+        "level": "h3",
+        "text": "What backup plan should a school or nursery ask its caterer for?"
+      },
+      {
+        "level": "h3",
+        "text": "Nursery Meals vs Packed Lunch Dubai"
+      },
+      {
+        "level": "h2",
+        "text": "Plan institutional catering in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "See the details. Picture your occasion."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/topic/institutional",
+        "anchor": "Nurseries, Schools & Canteens"
+      },
+      {
+        "url": "/blog/switching-school-meal-caterers-dubai",
+        "anchor": "Switching school meal caterers in Dubai: a handover plan",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/institutional-catering-dubai",
+      "anchor": "institutional catering in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/institutional-catering-dubai",
+        "anchor": "institutional catering in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

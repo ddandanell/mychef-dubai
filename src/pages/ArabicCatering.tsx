@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /arabic-catering-dubai
 //     primary:     "arabic catering dubai"
@@ -166,7 +167,7 @@ const faqs = [
   },
   { q: "How much does Arabic catering cost per person in Dubai?", a: "Arabic catering in Dubai is priced by custom quote, because the cost depends on your guest count, menu style, and whether you want live grill stations or a carved ouzi centrepiece. Mezze-and-grills menus generally sit in the mid-range compared with simple finger food or premium seafood spreads, and every quote we send is itemised with 5% VAT shown clearly. Share your numbers on our [contact page](/contact) and we typically acknowledge enquiries within 15 minutes during business hours. A transparent proposal follows once the details have been reviewed." },
   { q: "What is included in your Arabic catering price?", a: "Every Arabic catering booking includes menu design, ingredient sourcing and shopping, on-site cooking, plating and serving, and full cleanup afterwards, so you get one all-in price rather than a string of add-ons. That covers your mezze spread, charcoal grills, mains, and Arabic sweets, plus warmers and setup at your venue. Serving staff are optional and easy to add if you'd like waiters for a formal service." },
-  { q: "Do you provide the crockery, cutlery, chafing dishes, and setup for Arabic catering?", a: "Yes, we bring the equipment needed to serve your Arabic feast properly, including warmers, chafing dishes, serving platters, and station setup, then handle full pack-down at the end. Crockery and cutlery hire can be arranged as part of your quote depending on your venue and guest count. Just tell us whether you're hosting at a villa, hotel, or majlis and we'll scope the setup accordingly." },
+  { q: "Do you provide the crockery, cutlery, chafing dishes, and setup for Arabic catering?", a: "Yes, we bring the equipment needed to serve your Arabic feast properly, including warmers, chafing dishes, serving platters, and station setup, then handle full pack-down at the end. Crockery and cutlery hire can be arranged as part of your quote depending on your venue and guest count. Tell us whether the gathering is at a villa, hotel or majlis and we will scope the setup." },
   { q: "Is your Arabic catering fully licensed and food-safety compliant?", a: "myCHEF coordinates services through culinary partners. Food handling, transport and service arrangements are reviewed for the booking. If your venue or organisation requires specific licensing or food-safety documentation, tell us early so the relevant information can be requested and reviewed before confirmation." },
   { q: "Is all the meat in your Arabic menus halal?", a: "Yes, halal meat and poultry are the default across all our Arabic catering in Dubai, sourced from trusted suppliers. Because Arabic cuisine centres on lamb, chicken, and kofta, halal sourcing is built into everything we prepare, and we're always happy to confirm the details when you plan. If you need a fully halal-certified event, explore our dedicated [halal catering](/halal-catering-dubai) menus." },
   { q: "What is the minimum number of guests for Arabic catering?", a: "We cater Arabic menus for a wide range of gatherings, from an intimate family majlis to weddings of several hundred guests, and we'll tailor the spread to your headcount rather than force a fixed minimum. Smaller villa dinners work beautifully with a focused mezze-and-grill selection, while larger celebrations can add ouzi, live stations, and a full sweets table. Give us your guest count and we'll advise the right menu scale." },
@@ -336,7 +337,7 @@ export default function ArabicCatering() {
             Arabic catering in Dubai for majlis gatherings, weddings, villa celebrations and office events. Discover generous mezze, charcoal grills, traditional rice dishes and Arabic sweets, with halal sourcing and service tailored to your occasion.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 arab-hero-cta">Get an Arabic catering quote</Link>
+            <Link to={inquiryHref('/arabic-catering-dubai')} className="btn-primary opacity-0 translate-y-4 arab-hero-cta">Get an Arabic catering quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -365,7 +366,7 @@ export default function ArabicCatering() {
             Choose a mezze table, live grills or a carved ouzi centrepiece. Your proposal itemises the menu, staffing and hire requirements, with dietary notes included from the first draft and 5% VAT shown separately.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Emirati dishes such as machboos and harees, Levantine grills and fatteh, and a whole-lamb ouzi when the table needs a centrepiece. Menus are often shaped with <Link to="/chefs/layla-middle-eastern-chef" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Chef Layla, Middle Eastern chef</Link>. Halal sourcing is the baseline. Vegetarian and vegan mezze are designed in. See how it sits inside <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering in Dubai</Link>, <Link to="/mediterranean-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Mediterranean catering</Link> and <Link to="/halal-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">halal catering</Link>.
+            Emirati dishes such as machboos and harees, Levantine grills and fatteh, and a whole-lamb ouzi when the table needs a centrepiece. Menus are often shaped with <Link to="/chefs/layla-middle-eastern-chef" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">Chef Layla, Middle Eastern chef</Link>. Halal sourcing is the baseline. Vegetarian and vegan mezze are designed in. See how it sits inside <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering in Dubai</Link>, <Link to="/mediterranean-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">Mediterranean catering</Link> and <Link to="/halal-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">halal catering</Link>.
           </p>
         </div>
       </section>
@@ -435,7 +436,7 @@ export default function ArabicCatering() {
           <div className="arab-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="arab-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -546,7 +547,7 @@ export default function ArabicCatering() {
             Majlis, villa, wedding or office. Tell us who is eating and whether you want mezze, grills or an ouzi. We send an itemised proposal.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Get an Arabic catering quote</Link>
+            <Link to={inquiryHref('/arabic-catering-dubai')} className="btn-primary">Get an Arabic catering quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

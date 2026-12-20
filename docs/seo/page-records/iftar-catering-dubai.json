@@ -3,31 +3,18 @@
   "reviewed_at": "2026-10-05",
   "url": "https://www.mychef.ae/iftar-catering-dubai",
   "path": "/iftar-catering-dubai",
-  "role": "indexable page",
+  "role": "redirect",
   "page_type": "Commercial landing",
   "silo": "Seasonal and Occasions",
-  "purpose": "Capture date-sensitive festive enquiries.",
+  "purpose": "Redirect visitors to /ramadan-catering-dubai",
   "keywords": {
-    "primary": "iftar catering dubai",
-    "secondary": [
-      "iftar catering dubai price",
-      "iftar catering cost per person dubai",
-      "best iftar catering dubai",
-      "iftar catering packages dubai",
-      "iftar catering menu dubai",
-      "iftar buffet catering dubai",
-      "corporate iftar catering dubai",
-      "iftar catering at home dubai",
-      "what to eat for iftar",
-      "best iftar buffet dubai 2026 packages",
-      "best iftar buffet dubai offers",
-      "iftar buffet dubai near me"
-    ],
-    "primary_owner": "/iftar-catering-dubai",
+    "primary": null,
+    "secondary": [],
+    "primary_owner": null,
     "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
     "search_volume": null,
     "volume_status": "Keyword research retained in the private audit; account metrics are not published",
-    "intent": "transactional",
+    "intent": "navigational",
     "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
   },
   "metadata": {
@@ -37,304 +24,23 @@
       "Iftar Catering Dubai"
     ]
   },
-  "metadata_source": "local production prerender",
+  "metadata_source": "SEO contract; alias or route not prerendered",
   "indexation": {
-    "canonical": "https://www.mychef.ae/iftar-catering-dubai",
-    "robots": "index, follow",
-    "in_sitemap": true,
-    "redirect_to": null
+    "canonical": "https://www.mychef.ae/ramadan-catering-dubai",
+    "robots": {
+      "index": false,
+      "follow": true,
+      "googlebot": "noindex, follow"
+    },
+    "in_sitemap": false,
+    "redirect_to": "/ramadan-catering-dubai"
   },
-  "source_files": [
-    "src/components/FaqAccordion.tsx",
-    "src/components/SEO.tsx",
-    "src/components/TrustSignalStrip.tsx",
-    "src/components/blog/BlogProse.tsx",
-    "src/components/blog/BlogReadingLink.tsx",
-    "src/components/catering/CateringEditorial.tsx",
-    "src/components/catering/CateringPlanningArticle.tsx",
-    "src/components/private-chef/ServiceImage.tsx",
-    "src/components/system/index.tsx",
-    "src/content/blogLinkRules.json",
-    "src/content/blogMedia.json",
-    "src/content/blogReadingLinks.json",
-    "src/content/cateringDesign.json",
-    "src/content/cateringDesign.ts",
-    "src/content/cateringDesignIndex.json",
-    "src/content/pageAuthority.json",
-    "src/content/pageAuthority.ts",
-    "src/content/parkedUrls.ts",
-    "src/content/privateChefDesign.ts",
-    "src/content/serviceLinkRules.json",
-    "src/content/siloMap.ts",
-    "src/context/WhatsAppMessageContext.tsx",
-    "src/data/locations.ts",
-    "src/hooks/useScrollTrigger.ts",
-    "src/lib/blogEditorial.ts",
-    "src/lib/blogImages.ts",
-    "src/lib/imageAssetUrl.ts",
-    "src/lib/jsonld.ts",
-    "src/lib/lazyPreloadable.tsx",
-    "src/lib/organizationSchema.ts",
-    "src/lib/serviceAreas.ts",
-    "src/lib/utils.ts",
-    "src/pages/RamadanIftar.tsx",
-    "src/styles/catering-editorial.css",
-    "src/utils/schema.ts"
-  ],
+  "source_files": [],
   "content_review": {
     "baseline_observed": true,
     "baseline_word_count": 2611,
-    "current_word_count": 3234,
-    "headings": [
-      {
-        "level": "h2",
-        "text": "Iftar service ready for Maghrib"
-      },
-      {
-        "level": "h2",
-        "text": "Family tables, offices and community Iftars"
-      },
-      {
-        "level": "h3",
-        "text": "Families & Homes"
-      },
-      {
-        "level": "h3",
-        "text": "Companies & Teams"
-      },
-      {
-        "level": "h3",
-        "text": "Communities & Embassies"
-      },
-      {
-        "level": "h2",
-        "text": "Catering for Iftar, Suhoor & Eid"
-      },
-      {
-        "level": "h3",
-        "text": "Private Family Iftar"
-      },
-      {
-        "level": "h3",
-        "text": "Corporate Iftar"
-      },
-      {
-        "level": "h3",
-        "text": "Suhoor Gatherings"
-      },
-      {
-        "level": "h3",
-        "text": "Eid Celebration Dining"
-      },
-      {
-        "level": "h2",
-        "text": "What Our Iftar Catering Includes"
-      },
-      {
-        "level": "h2",
-        "text": "What usually sits on an Iftar table"
-      },
-      {
-        "level": "h2",
-        "text": "How Iftar Catering Works"
-      },
-      {
-        "level": "h3",
-        "text": "Share Your Iftar Plans"
-      },
-      {
-        "level": "h3",
-        "text": "Receive a Custom Proposal"
-      },
-      {
-        "level": "h3",
-        "text": "Confirm Your Booking"
-      },
-      {
-        "level": "h3",
-        "text": "We Source Ingredients"
-      },
-      {
-        "level": "h3",
-        "text": "Arrive & Prepare On-Site"
-      },
-      {
-        "level": "h3",
-        "text": "Serve, Support & Clean"
-      },
-      {
-        "level": "h2",
-        "text": "Dates, soup and service ready at Maghrib"
-      },
-      {
-        "level": "h2",
-        "text": "Iftar Catering for Every Setting"
-      },
-      {
-        "level": "h3",
-        "text": "Family Iftar at Home"
-      },
-      {
-        "level": "h3",
-        "text": "Corporate Iftar Events"
-      },
-      {
-        "level": "h3",
-        "text": "Community & Embassy Iftars"
-      },
-      {
-        "level": "h3",
-        "text": "Suhoor Before Fajr"
-      },
-      {
-        "level": "h2",
-        "text": "Explore More from myCHEF Dubai"
-      },
-      {
-        "level": "h3",
-        "text": "Related Services"
-      },
-      {
-        "level": "h3",
-        "text": "Related Seasonal Services"
-      },
-      {
-        "level": "h3",
-        "text": "Popular Locations"
-      },
-      {
-        "level": "h2",
-        "text": "Iftar Catering Dubai: the questions we get before a booking"
-      },
-      {
-        "level": "h3",
-        "text": "Do you cater Iftar for both small families and large companies?"
-      },
-      {
-        "level": "h3",
-        "text": "Can the menu include traditional Ramadan dishes?"
-      },
-      {
-        "level": "h3",
-        "text": "Do you accommodate halal and dietary requirements?"
-      },
-      {
-        "level": "h3",
-        "text": "Can you provide service staff and equipment?"
-      },
-      {
-        "level": "h3",
-        "text": "How far in advance should I book Ramadan catering?"
-      },
-      {
-        "level": "h3",
-        "text": "Do you also cater Suhoor and Eid celebrations?"
-      },
-      {
-        "level": "h3",
-        "text": "How much does Iftar catering cost per person in Dubai?"
-      },
-      {
-        "level": "h3",
-        "text": "What exactly is included in the price of your Iftar catering?"
-      },
-      {
-        "level": "h3",
-        "text": "What is the difference between Iftar catering and just ordering Iftar boxes?"
-      },
-      {
-        "level": "h3",
-        "text": "Is your Iftar food halal?"
-      },
-      {
-        "level": "h3",
-        "text": "Are you a licensed and food-safe catering company?"
-      },
-      {
-        "level": "h3",
-        "text": "What is the minimum number of guests you cater Iftar for?"
-      },
-      {
-        "level": "h3",
-        "text": "Can you handle very large corporate or labour-camp Iftars?"
-      },
-      {
-        "level": "h3",
-        "text": "Do you provide serving staff and waiters for Iftar?"
-      },
-      {
-        "level": "h3",
-        "text": "Should I choose a buffet or plated Iftar service?"
-      },
-      {
-        "level": "h3",
-        "text": "Can you accommodate vegetarian, vegan, and allergy needs at an Iftar?"
-      },
-      {
-        "level": "h3",
-        "text": "How does the timing work so everything is ready exactly at sunset?"
-      },
-      {
-        "level": "h3",
-        "text": "Can you cater Iftar in my villa, apartment, office, or a hotel venue?"
-      },
-      {
-        "level": "h3",
-        "text": "How far in advance should I book Iftar catering during Ramadan?"
-      },
-      {
-        "level": "h3",
-        "text": "Do you also cater Suhoor and Eid meals, not just Iftar?"
-      },
-      {
-        "level": "h3",
-        "text": "How is a hosted Iftar at home different from a hotel buffet?"
-      },
-      {
-        "level": "h3",
-        "text": "What to eat for iftar?"
-      },
-      {
-        "level": "h2",
-        "text": "Iftar Catering Across Dubai"
-      },
-      {
-        "level": "h3",
-        "text": "You May Also Like"
-      },
-      {
-        "level": "h2",
-        "text": "Send the date, the headcount and the address"
-      },
-      {
-        "level": "h2",
-        "text": "Have the first service ready before guests need it"
-      },
-      {
-        "level": "h2",
-        "text": "Plan around the occasion and the date"
-      },
-      {
-        "level": "h2",
-        "text": "Build the service schedule around your guests"
-      },
-      {
-        "level": "h2",
-        "text": "Review ingredient requirements across the whole menu"
-      },
-      {
-        "level": "h2",
-        "text": "Tell us what you have in mind."
-      },
-      {
-        "level": "h2",
-        "text": "Client reviews"
-      },
-      {
-        "level": "h2",
-        "text": "More in Packages"
-      }
-    ],
+    "current_word_count": null,
+    "headings": [],
     "baseline_findings": [],
     "log": "docs/editorial-audit/2026-10-05/README.md",
     "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
@@ -346,8 +52,8 @@
         "anchor": "Home"
       },
       {
-        "url": "/festive-catering-dubai",
-        "anchor": "Festive catering"
+        "url": "/christmas-catering-dubai",
+        "anchor": "Christmas catering"
       },
       {
         "url": "/iftar-catering-dubai",
@@ -408,13 +114,10 @@
     "do_not_link": [
       "/private-chef-dubai/our-chefs",
       "/chefs/sofia-pastry-chef",
-      "/staff-meals-catering-dubai",
-      "/private-party-catering-dubai",
       "/canape-catering-dubai",
       "/production-catering-dubai",
       "/corporate-catering-dubai",
       "/healthcare-catering-dubai",
-      "/school-catering-dubai",
       "/nursery-catering-dubai",
       "/university-catering-dubai",
       "/government-event-catering-dubai",
@@ -451,7 +154,54 @@
       "/event-catering-prices-2026",
       "/guides/event-catering-prices-2026",
       "/jbr",
-      "/luxury-catering-dubai"
+      "/luxury-catering-dubai",
+      "/apartment-private-dining-dubai",
+      "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
+      "/blog/best-catering-companies-for-schools-in-dubai",
+      "/blog/best-catering-companies-in-abu-dhabi",
+      "/blog/best-private-chefs-in-abu-dhabi",
+      "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
+      "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
+      "/blog/catering-for-facilities-management-firms-complete-guide",
+      "/blog/catering-for-international-schools-in-dubai-complete-guide",
+      "/blog/cateringdubai-ae-alternatives-in",
+      "/blog/cateringindubai-alternatives-in",
+      "/blog/cedar-tree-catering-alternatives-in",
+      "/blog/chef-maison-alternatives-in",
+      "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
+      "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
+      "/blog/dinner-party-menu-ideas-dubai",
+      "/blog/dish-ae-alternatives-in",
+      "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
+      "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
+      "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
+      "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
+      "/blog/how-to-choose-school-meals-catering-dubai",
+      "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
+      "/blog/monchef-alternatives-in",
+      "/blog/mychef-vs-cateringindubai-which-is-better-in",
+      "/blog/mychef-vs-chef-maison-which-is-better-in",
+      "/blog/mychef-vs-dish-ae-which-is-better-in",
+      "/blog/mychef-vs-monchef-which-is-better-in",
+      "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
+      "/blog/mychef-vs-taste-studio-which-is-better-in",
+      "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
+      "/blog/pinch-gourmet-alternatives-in",
+      "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
+      "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
+      "/blog/smart-catering-alternatives-in",
+      "/blog/take-a-chef-alternatives-in",
+      "/blog/taste-studio-alternatives-in",
+      "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
+      "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
+      "/corporate-catering-checklist-dubai",
+      "/corporate-retainer-dubai",
+      "/festive-catering-dubai",
+      "/guide/private-dining-dubai",
+      "/how-to-choose-caterer-dubai",
+      "/ramadan-catering-guide-dubai",
+      "/wedding-catering-menu-planning-dubai",
+      "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in"
     ]
   }
 }

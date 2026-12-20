@@ -119,10 +119,10 @@ export default function ProcessJourney({
                         : 'w-20 h-28 md:w-24 md:h-32 opacity-45 grayscale'
                     }`}
                   >
-                    <img src={chef.src} alt={chef.name} className="w-full h-full object-cover" loading="lazy" decoding="async" />
+                    <img src={chef.src} alt={chef.name} width={848} height={1264} className="w-full h-full object-cover" loading="lazy" decoding="async" />
                   </div>
                   {selected && (
-                    <figcaption className="mt-3 font-inter text-caption uppercase tracking-[0.14em] text-gold">
+                    <figcaption className="mt-3 font-inter text-caption uppercase tracking-[0.14em] text-gold-ink">
                       Matched
                     </figcaption>
                   )}

@@ -2,6 +2,7 @@ import { Link } from 'react-router'
 import { ArrowRight } from 'lucide-react'
 import { SectionLabel } from '@/components/system'
 import { buildWhatsAppLink } from '@/lib/whatsapp'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_LINK = buildWhatsAppLink(
   "Hi myCHEF, I'd like to discuss Christmas or New Year's Eve menus. My date, guest count and area are:",
@@ -81,7 +82,7 @@ export default function FestiveMenusSection() {
         </div>
 
         <div className="mt-8 md:mt-10 flex flex-col sm:flex-row sm:items-center gap-4">
-          <Link to="/inquiry" className="btn-primary text-center">
+          <Link to={inquiryHref('/')} className="btn-primary text-center">
             Enquire about festive menus
           </Link>
           <a

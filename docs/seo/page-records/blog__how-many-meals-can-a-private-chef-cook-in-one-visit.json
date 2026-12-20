@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/how-many-meals-can-a-private-chef-cook-in-one-visit",
+  "path": "/blog/how-many-meals-can-a-private-chef-cook-in-one-visit",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "How many meals a private chef can prepare in one home visit in Dubai: what changes the count, a worked day plan, and how to brief the kitchen.",
+  "keywords": {
+    "primary": "private chef meals per visit dubai",
+    "secondary": [],
+    "primary_owner": "/blog/how-many-meals-can-a-private-chef-cook-in-one-visit",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Private Chef Meals Per Visit: How Many Fit? | myCHEF",
+    "description": "How many meals a private chef can prepare in one home visit in Dubai: what changes the count, a worked day plan, and how to brief the kitchen.",
+    "h1": [
+      "How many meals can a private chef cook in one visit?"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/how-many-meals-can-a-private-chef-cook-in-one-visit",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/how-many-meals-can-a-private-chef-cook-in-one-visit.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/how-many-meals-can-a-private-chef-cook-in-one-visit.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 628,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "What decides how many meals one visit can cover"
+      },
+      {
+        "level": "h2",
+        "text": "A worked one-visit plan (hypothetical)"
+      },
+      {
+        "level": "h2",
+        "text": "Two meals or four: how to choose"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "How long does a private chef home visit take in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "Do private chefs in Dubai clean the kitchen after cooking?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does a private cooking class at home cost in Dubai?"
+      },
+      {
+        "level": "h2",
+        "text": "Plan private chef service in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "A closer look at our previous tables."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/topic/private-chef",
+        "anchor": "Private Chef Guides"
+      },
+      {
+        "url": "/blog/how-many-meals-can-a-private-chef-cook-in-one-visit",
+        "anchor": "How many meals can a private chef cook in one visit?",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/private-chef-dubai",
+      "anchor": "private chef service in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/private-chef-dubai",
+        "anchor": "private chef service in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

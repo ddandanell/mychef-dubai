@@ -348,12 +348,12 @@ export default function BachelorPartyCatering() {
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
             We lean into bold, carnivore-forward menus: dry-aged steaks, wagyu sliders, slow-smoked brisket, and lamb chops seared over live flame. Pair them with signature cocktails poured by professional bartenders and you have a setup designed for a long night with a great group. Every detail is planned with you in advance and available for Dubai events of all sizes. Browse our{' '}
-            <Link to="/yachts" className="text-gold hover:text-gold-light transition-colors underline underline-offset-2">yacht catering</Link>,{' '}
-            <Link to="/cocktail-party-catering-dubai" className="text-gold hover:text-gold-light transition-colors underline underline-offset-2">cocktail party catering</Link>,{' '}
+            <Link to="/yachts" className="text-gold-ink hover:text-gold transition-colors underline underline-offset-2">yacht catering</Link>,{' '}
+            <Link to="/cocktail-party-catering-dubai" className="text-gold-ink hover:text-gold transition-colors underline underline-offset-2">cocktail party catering</Link>,{' '}
             or full{' '}
-            <Link to="/private-party-catering-dubai" className="text-gold hover:text-gold-light transition-colors underline underline-offset-2">party catering Dubai</Link>{' '}
+            <Link to="/private-party-catering-dubai" className="text-gold-ink hover:text-gold transition-colors underline underline-offset-2">party catering Dubai</Link>{' '}
             range, or jump straight to a{' '}
-            <Link to="/inquiry" className="text-gold hover:text-gold-light transition-colors underline underline-offset-2">Plan My Bachelor Party</Link>.
+            <Link to="/inquiry" className="text-gold-ink hover:text-gold transition-colors underline underline-offset-2">Plan My Bachelor Party</Link>.
           </p>
         </div>
       </section>
@@ -408,9 +408,9 @@ export default function BachelorPartyCatering() {
           </div>
           <p className="font-inter text-body-sm text-gray-500 text-center max-w-[680px] mx-auto mt-10 leading-relaxed">
             Planning something on the water? Our{' '}
-            <Link to="/yachts" className="text-gold hover:text-gold-dark transition-colors underline underline-offset-2">yacht catering</Link>{' '}
+            <Link to="/yachts" className="text-gold-ink hover:text-gold-dark transition-colors underline underline-offset-2">yacht catering</Link>{' '}
             covers the full charter, and for a steakhouse-style dinner at the villa, a{' '}
-            <Link to="/private-chef-dubai" className="text-gold hover:text-gold-dark transition-colors underline underline-offset-2">private chef</Link>{' '}
+            <Link to="/private-chef-dubai" className="text-gold-ink hover:text-gold-dark transition-colors underline underline-offset-2">private chef</Link>{' '}
             comes to you fully equipped.
           </p>
         </div>
@@ -426,7 +426,7 @@ export default function BachelorPartyCatering() {
           <div className="bp-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="bp-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>

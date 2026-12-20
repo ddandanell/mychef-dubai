@@ -27,6 +27,7 @@ import FaqAccordion from '../components/FaqAccordion'
 import { useWhatsAppMessage } from '@/context/WhatsAppMessageContext'
 import { SectionLabel } from '../components/system'
 import { CATERING_FORMAT_BY_ID } from '@/content/cateringPricing'
+import { inquiryHref } from '@/lib/inquiry'
 
 const PLATED = CATERING_FORMAT_BY_ID['plated-chef']
 
@@ -205,7 +206,7 @@ export default function ChefsTable() {
               The named chef, the menu and who buys the ingredients sit on the quote. Dietary notes go into the first draft. Wine pairing only where licensed. Omakase only when we can match a sushi chef for that date.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-              A quieter tasting without narration lives on <Link to="/luxury-dining-experiences" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private chef tasting menu</Link>. Sushi platters without a chef’s table sit on <Link to="/sushi-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">sushi catering</Link>. A standing household chef is <Link to="/private-chef-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private chef</Link>.
+              A quieter tasting without narration lives on <Link to="/luxury-dining-experiences" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">private chef tasting menu</Link>. Sushi platters without a chef’s table sit on <Link to="/sushi-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">sushi catering</Link>. A standing household chef is <Link to="/private-chef-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">private chef</Link>.
             </p>
           </div>
         </div>
@@ -225,7 +226,7 @@ export default function ChefsTable() {
               const Icon = item.icon
               return (
                 <div key={i} className="ct-format-card bg-white p-8 opacity-0 translate-y-10">
-                  <Icon size={32} className="text-gold mb-4" />
+                  <Icon size={32} className="text-gold-ink mb-4" />
                   <h3 className="font-playfair text-h3 text-black mb-3">{item.title}</h3>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
                 </div>
@@ -318,7 +319,7 @@ export default function ChefsTable() {
             Two to twelve guests, what you want cooked, and whether you want narration. We typically reply within 15 minutes during business hours.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary">Plan My Chef's Table</Link>
+            <Link to={inquiryHref('/chefs-table-dubai')} className="btn-primary">Plan My Chef's Table</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

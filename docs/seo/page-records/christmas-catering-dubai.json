@@ -31,10 +31,10 @@
     "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
   },
   "metadata": {
-    "title": "Christmas Catering Dubai | Christmas Dinner at Home | myCHEF",
-    "description": "Christmas catering in Dubai for lunch or dinner at home. Plan roast dishes, seasonal sides and desserts, with private chefs, staff and optional décor quoted.",
+    "title": "Christmas Catering Dubai | Christmas Dinner & Turkey | myCHEF",
+    "description": "Compare four Christmas menus in Dubai, book a staffed buffet, request a private-chef quote or order roast turkey delivery. See prices, minimums and extras.",
     "h1": [
-      "Christmas Catering Dubai: Private Chefs & Christmas Dinner at Home"
+      "Christmas Catering Dubai"
     ]
   },
   "metadata_source": "local production prerender",
@@ -48,7 +48,6 @@
     "src/components/FaqAccordion.tsx",
     "src/components/LocationStrip.tsx",
     "src/components/SEO.tsx",
-    "src/components/TrustSignalStrip.tsx",
     "src/components/blog/BlogProse.tsx",
     "src/components/blog/BlogReadingLink.tsx",
     "src/components/catering/CateringEditorial.tsx",
@@ -62,299 +61,55 @@
     "src/content/cateringDesign.ts",
     "src/content/cateringDesignIndex.json",
     "src/content/christmasMenus.ts",
-    "src/content/christmasWork.ts",
+    "src/content/christmasPhotos.json",
     "src/content/pageAuthority.json",
     "src/content/pageAuthority.ts",
     "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
     "src/content/privateChefDesign.ts",
     "src/content/serviceLinkRules.json",
     "src/content/siloMap.ts",
     "src/context/WhatsAppMessageContext.tsx",
     "src/data/locations.ts",
-    "src/hooks/useScrollTrigger.ts",
     "src/lib/blogEditorial.ts",
     "src/lib/blogImages.ts",
     "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
     "src/lib/jsonld.ts",
     "src/lib/lazyPreloadable.tsx",
     "src/lib/organizationSchema.ts",
     "src/lib/serviceAreas.ts",
     "src/lib/utils.ts",
     "src/pages/ChristmasCatering.tsx",
-    "src/styles/catering-editorial.css"
+    "src/styles/catering-editorial.css",
+    "src/styles/christmas-catering.css"
   ],
   "content_review": {
     "baseline_observed": true,
     "baseline_word_count": 3988,
-    "current_word_count": 4707,
+    "current_word_count": 2315,
     "headings": [
       {
         "level": "h2",
-        "text": "Christmas dinner prepared while you enjoy the celebration"
-      },
-      {
-        "level": "h2",
-        "text": "A Christmas table we already set"
-      },
-      {
-        "level": "h2",
-        "text": "From the first message to the last cleared plate"
+        "text": "Christmas Catering Dubai Menus & Prices"
       },
       {
         "level": "h3",
-        "text": "Share your plans"
+        "text": "Classic Christmas Buffet"
       },
       {
         "level": "h3",
-        "text": "Choose a menu direction"
+        "text": "Deluxe Christmas Buffet"
       },
       {
         "level": "h3",
-        "text": "Receive a written proposal"
+        "text": "Premium Christmas Buffet"
       },
       {
         "level": "h3",
-        "text": "Confirm the date"
-      },
-      {
-        "level": "h3",
-        "text": "The chef and team arrive"
-      },
-      {
-        "level": "h3",
-        "text": "Serve, celebrate, clear down"
-      },
-      {
-        "level": "h2",
-        "text": "What every Christmas booking covers, and what you add only if the room needs it"
-      },
-      {
-        "level": "h3",
-        "text": "Part of every Christmas booking"
-      },
-      {
-        "level": "h3",
-        "text": "Add when the room needs it"
-      },
-      {
-        "level": "h2",
-        "text": "Choose Your Christmas Menu"
-      },
-      {
-        "level": "h3",
-        "text": "British Christmas"
-      },
-      {
-        "level": "h3",
-        "text": "French Christmas"
-      },
-      {
-        "level": "h3",
-        "text": "Italian Christmas"
-      },
-      {
-        "level": "h3",
-        "text": "German Christmas"
-      },
-      {
-        "level": "h3",
-        "text": "Russian Christmas"
-      },
-      {
-        "level": "h3",
-        "text": "Swiss Christmas"
-      },
-      {
-        "level": "h3",
-        "text": "American Christmas"
-      },
-      {
-        "level": "h3",
-        "text": "Something else entirely?"
-      },
-      {
-        "level": "h2",
-        "text": "British Christmas Dinner Catering in Dubai"
-      },
-      {
-        "level": "h3",
-        "text": "British Christmas Menu"
-      },
-      {
-        "level": "h2",
-        "text": "French Christmas Dinner & Réveillon Catering in Dubai"
-      },
-      {
-        "level": "h3",
-        "text": "French Réveillon Menu"
-      },
-      {
-        "level": "h2",
-        "text": "Italian Christmas Dinner Catering in Dubai"
-      },
-      {
-        "level": "h3",
-        "text": "Italian Christmas Menu"
-      },
-      {
-        "level": "h2",
-        "text": "German Christmas Dinner Catering in Dubai"
-      },
-      {
-        "level": "h3",
-        "text": "German Christmas Menu"
-      },
-      {
-        "level": "h2",
-        "text": "Russian Christmas Dinner Catering in Dubai"
-      },
-      {
-        "level": "h3",
-        "text": "Russian Christmas Menu"
-      },
-      {
-        "level": "h2",
-        "text": "Swiss Christmas Dinner Catering in Dubai"
-      },
-      {
-        "level": "h3",
-        "text": "Swiss Christmas Menu"
-      },
-      {
-        "level": "h2",
-        "text": "American Christmas Dinner Catering in Dubai"
-      },
-      {
-        "level": "h3",
-        "text": "American Christmas Menu"
-      },
-      {
-        "level": "h2",
-        "text": "Prefer to Build Your Own Christmas Menu?"
-      },
-      {
-        "level": "h2",
-        "text": "More Than Christmas Dinner"
-      },
-      {
-        "level": "h3",
-        "text": "Villa Christmas dinner"
-      },
-      {
-        "level": "h3",
-        "text": "Christmas Day in an apartment"
-      },
-      {
-        "level": "h3",
-        "text": "Corporate Christmas party"
-      },
-      {
-        "level": "h3",
-        "text": "Christmas on a chartered yacht"
-      },
-      {
-        "level": "h2",
-        "text": "Related pages"
-      },
-      {
-        "level": "h2",
-        "text": "Christmas Catering Dubai FAQs"
-      },
-      {
-        "level": "h3",
-        "text": "Do you provide Christmas catering in Dubai on Christmas Day?"
-      },
-      {
-        "level": "h3",
-        "text": "Do you cater Christmas Eve as well as Christmas Day?"
-      },
-      {
-        "level": "h3",
-        "text": "Can a private chef cook Christmas dinner in our villa?"
-      },
-      {
-        "level": "h3",
-        "text": "Can we order a traditional British Christmas dinner in Dubai?"
-      },
-      {
-        "level": "h3",
-        "text": "Can you prepare Christmas turkey with all the trimmings?"
-      },
-      {
-        "level": "h3",
-        "text": "Do you offer French, Italian, German or Russian Christmas menus?"
-      },
-      {
-        "level": "h3",
-        "text": "Can you cater for Orthodox Christmas in Dubai?"
-      },
-      {
-        "level": "h3",
-        "text": "Can we combine dishes from different Christmas menus?"
-      },
-      {
-        "level": "h3",
-        "text": "Can you cater for dietary requirements?"
-      },
-      {
-        "level": "h3",
-        "text": "Is your Christmas food halal?"
-      },
-      {
-        "level": "h3",
-        "text": "Do you provide waiters and bartenders?"
-      },
-      {
-        "level": "h3",
-        "text": "Can you cater a corporate Christmas party?"
-      },
-      {
-        "level": "h3",
-        "text": "How early should we book Christmas catering in Dubai?"
-      },
-      {
-        "level": "h3",
-        "text": "How much does a full Christmas dinner cost?"
-      },
-      {
-        "level": "h3",
-        "text": "Do you deliver Christmas dinner, or does a chef have to come?"
-      },
-      {
-        "level": "h3",
-        "text": "Which areas of Dubai do you cover for Christmas catering?"
-      },
-      {
-        "level": "h3",
-        "text": "Are your chefs and kitchens licensed and food-safe?"
-      },
-      {
-        "level": "h3",
-        "text": "Christmas catering across Dubai"
-      },
-      {
-        "level": "h2",
-        "text": "Christmas Dinner, Without Spending Christmas in the Kitchen"
-      },
-      {
-        "level": "h2",
-        "text": "Make room for the traditions your guests enjoy"
-      },
-      {
-        "level": "h2",
-        "text": "Plan Christmas around the time you want to sit down"
-      },
-      {
-        "level": "h2",
-        "text": "Give the menu a clear direction"
-      },
-      {
-        "level": "h2",
-        "text": "Build the service schedule around your guests"
-      },
-      {
-        "level": "h2",
-        "text": "Tell us what you have in mind."
+        "text": "Traditional Christmas Menu"
       },
       {
         "level": "h2",
@@ -362,7 +117,203 @@
       },
       {
         "level": "h2",
+        "text": "Classic Christmas Buffet"
+      },
+      {
+        "level": "h3",
+        "text": "Salads"
+      },
+      {
+        "level": "h3",
+        "text": "Starters"
+      },
+      {
+        "level": "h3",
+        "text": "Main courses"
+      },
+      {
+        "level": "h3",
+        "text": "Desserts"
+      },
+      {
+        "level": "h3",
+        "text": "Beverages"
+      },
+      {
+        "level": "h2",
+        "text": "Deluxe Christmas Buffet"
+      },
+      {
+        "level": "h3",
+        "text": "Cold salads"
+      },
+      {
+        "level": "h3",
+        "text": "Cold starters"
+      },
+      {
+        "level": "h3",
+        "text": "Main courses"
+      },
+      {
+        "level": "h3",
+        "text": "Choose three desserts"
+      },
+      {
+        "level": "h3",
+        "text": "Beverages"
+      },
+      {
+        "level": "h3",
+        "text": "Choose one festive non-alcoholic punch"
+      },
+      {
+        "level": "h2",
+        "text": "Premium Christmas Buffet"
+      },
+      {
+        "level": "h3",
+        "text": "Salads"
+      },
+      {
+        "level": "h3",
+        "text": "Seafood bar · choose three"
+      },
+      {
+        "level": "h3",
+        "text": "Cold starters · choose three"
+      },
+      {
+        "level": "h3",
+        "text": "Live carving station with a chef · choose one"
+      },
+      {
+        "level": "h3",
+        "text": "Main courses"
+      },
+      {
+        "level": "h3",
+        "text": "Choose three desserts"
+      },
+      {
+        "level": "h3",
+        "text": "Beverages"
+      },
+      {
+        "level": "h3",
+        "text": "Choose two festive non-alcoholic punches"
+      },
+      {
+        "level": "h2",
+        "text": "Traditional Christmas Menu"
+      },
+      {
+        "level": "h3",
+        "text": "Welcome canapés"
+      },
+      {
+        "level": "h3",
+        "text": "Christmas centrepieces — family-style"
+      },
+      {
+        "level": "h3",
+        "text": "Sides"
+      },
+      {
+        "level": "h3",
+        "text": "Vegetarian for one"
+      },
+      {
+        "level": "h3",
+        "text": "Desserts"
+      },
+      {
+        "level": "h3",
+        "text": "Cheese and charcuterie"
+      },
+      {
+        "level": "h2",
+        "text": "Private chef for Christmas dinner"
+      },
+      {
+        "level": "h2",
+        "text": "Christmas roast turkey delivery"
+      },
+      {
+        "level": "h2",
+        "text": "Photos from myCHEF Christmas events"
+      },
+      {
+        "level": "h2",
+        "text": "Optional extras for Christmas catering"
+      },
+      {
+        "level": "h2",
+        "text": "Christmas catering booking terms"
+      },
+      {
+        "level": "h3",
+        "text": "Event and guest count"
+      },
+      {
+        "level": "h3",
+        "text": "Confirmation and payment"
+      },
+      {
+        "level": "h3",
+        "text": "Cancellation"
+      },
+      {
+        "level": "h2",
+        "text": "Christmas catering questions"
+      },
+      {
+        "level": "h3",
+        "text": "How much does a full Christmas dinner cost in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "What is included in the Christmas buffets?"
+      },
+      {
+        "level": "h3",
+        "text": "Can a private chef cook Christmas dinner at our home or villa?"
+      },
+      {
+        "level": "h3",
+        "text": "Can you deliver a roast turkey for Christmas?"
+      },
+      {
+        "level": "h3",
+        "text": "Can you accommodate vegetarian guests or halal requirements?"
+      },
+      {
+        "level": "h3",
+        "text": "Can I book Christmas Eve or Christmas Day?"
+      },
+      {
+        "level": "h3",
+        "text": "Christmas catering across Dubai"
+      },
+      {
+        "level": "h2",
+        "text": "Plan your Christmas dinner"
+      },
+      {
+        "level": "h2",
+        "text": "Find the menu for your next event."
+      },
+      {
+        "level": "h3",
+        "text": "Corporate menus & prices"
+      },
+      {
+        "level": "h2",
         "text": "Helpful guides for your next booking"
+      },
+      {
+        "level": "h3",
+        "text": "How much does Christmas catering cost in Dubai?"
       },
       {
         "level": "h3",
@@ -384,10 +335,6 @@
         "anchor": "Home"
       },
       {
-        "url": "/festive-catering-dubai",
-        "anchor": "Festive catering"
-      },
-      {
         "url": "/christmas-catering-dubai",
         "anchor": "Christmas catering",
         "current": true
@@ -402,11 +349,6 @@
       {
         "url": "/new-year-catering-dubai",
         "anchor": "New year catering",
-        "alt_anchors": []
-      },
-      {
-        "url": "/festive-catering-dubai",
-        "anchor": "Festive catering",
         "alt_anchors": []
       }
     ],
@@ -452,13 +394,10 @@
     "do_not_link": [
       "/private-chef-dubai/our-chefs",
       "/chefs/sofia-pastry-chef",
-      "/staff-meals-catering-dubai",
-      "/private-party-catering-dubai",
       "/canape-catering-dubai",
       "/production-catering-dubai",
       "/corporate-catering-dubai",
       "/healthcare-catering-dubai",
-      "/school-catering-dubai",
       "/nursery-catering-dubai",
       "/university-catering-dubai",
       "/government-event-catering-dubai",
@@ -495,7 +434,55 @@
       "/event-catering-prices-2026",
       "/guides/event-catering-prices-2026",
       "/jbr",
-      "/luxury-catering-dubai"
+      "/luxury-catering-dubai",
+      "/apartment-private-dining-dubai",
+      "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
+      "/blog/best-catering-companies-for-schools-in-dubai",
+      "/blog/best-catering-companies-in-abu-dhabi",
+      "/blog/best-private-chefs-in-abu-dhabi",
+      "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
+      "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
+      "/blog/catering-for-facilities-management-firms-complete-guide",
+      "/blog/catering-for-international-schools-in-dubai-complete-guide",
+      "/blog/cateringdubai-ae-alternatives-in",
+      "/blog/cateringindubai-alternatives-in",
+      "/blog/cedar-tree-catering-alternatives-in",
+      "/blog/chef-maison-alternatives-in",
+      "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
+      "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
+      "/blog/dinner-party-menu-ideas-dubai",
+      "/blog/dish-ae-alternatives-in",
+      "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
+      "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
+      "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
+      "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
+      "/blog/how-to-choose-school-meals-catering-dubai",
+      "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
+      "/blog/monchef-alternatives-in",
+      "/blog/mychef-vs-cateringindubai-which-is-better-in",
+      "/blog/mychef-vs-chef-maison-which-is-better-in",
+      "/blog/mychef-vs-dish-ae-which-is-better-in",
+      "/blog/mychef-vs-monchef-which-is-better-in",
+      "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
+      "/blog/mychef-vs-taste-studio-which-is-better-in",
+      "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
+      "/blog/pinch-gourmet-alternatives-in",
+      "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
+      "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
+      "/blog/smart-catering-alternatives-in",
+      "/blog/take-a-chef-alternatives-in",
+      "/blog/taste-studio-alternatives-in",
+      "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
+      "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
+      "/corporate-catering-checklist-dubai",
+      "/corporate-retainer-dubai",
+      "/festive-catering-dubai",
+      "/guide/private-dining-dubai",
+      "/how-to-choose-caterer-dubai",
+      "/iftar-catering-dubai",
+      "/ramadan-catering-guide-dubai",
+      "/wedding-catering-menu-planning-dubai",
+      "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in"
     ]
   }
 }

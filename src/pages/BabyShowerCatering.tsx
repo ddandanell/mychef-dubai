@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /baby-shower-catering-dubai
 //     primary:     "baby shower catering dubai"
@@ -339,7 +340,7 @@ export default function BabyShowerCatering() {
             Baby shower catering in Dubai, with grazing tables, delicate canapés, afternoon tea and dessert displays coordinated with your theme. Alcohol-free drinks and thoughtful service complete the celebration.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 bsc-hero-cta">Plan My Baby Shower</Link>
+            <Link to={inquiryHref('/baby-shower-catering-dubai')} className="btn-primary opacity-0 translate-y-4 bsc-hero-cta">Plan My Baby Shower</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -369,7 +370,7 @@ export default function BabyShowerCatering() {
             The quote moves with guest count, the menu, and how much of the work happens in the room. We start from a published format and adjust it to your date. What to check: the named chef, an itemised quote, and who buys the ingredients. Dietary notes go into the first menu draft.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Drinks are alcohol-free by default, with a mocktail bar if you want one. Chefs in our network handle styling, service and cleanup, so the mum-to-be stays with her guests. Baby shower catering sits in our wider <Link to="/private-party-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">party catering in Dubai</Link>, next to <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">luxury catering service</Link> and a styled <Link to="/grazing-table-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">grazing table</Link>.
+            Drinks are alcohol-free by default, with a mocktail bar if you want one. Chefs in our network handle styling, service and cleanup, so the mum-to-be stays with her guests. Baby shower catering sits in our wider <Link to="/private-party-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">party catering in Dubai</Link>, next to <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">luxury catering service</Link> and a styled <Link to="/grazing-table-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">grazing table</Link>.
           </p>
         </div>
       </section>
@@ -435,7 +436,7 @@ export default function BabyShowerCatering() {
           <div className="bsc-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="bsc-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -546,7 +547,7 @@ export default function BabyShowerCatering() {
             Share the theme, palette and guest count. We will send a grazing, dessert and mocktail plan for the sitting.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Plan My Baby Shower</Link>
+            <Link to={inquiryHref('/baby-shower-catering-dubai')} className="btn-primary">Plan My Baby Shower</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

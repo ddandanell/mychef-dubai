@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/can-i-pause-or-skip-a-week-of-meal-prep-delivery",
+  "path": "/blog/can-i-pause-or-skip-a-week-of-meal-prep-delivery",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Changing a meal-prep chef visit? Confirm dates, groceries, charges and the next appointment in writing before updating your household schedule.",
+  "keywords": {
+    "primary": "change scheduled meal prep chef visit",
+    "secondary": [],
+    "primary_owner": "/blog/can-i-pause-or-skip-a-week-of-meal-prep-delivery",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Changing a Meal-Prep Chef Visit: What to Confirm | myCHEF",
+    "description": "Changing a meal-prep chef visit? Confirm dates, groceries, charges and the next appointment in writing before updating your household schedule.",
+    "h1": [
+      "How do you change a scheduled meal-prep chef visit?"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/can-i-pause-or-skip-a-week-of-meal-prep-delivery",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/can-i-pause-or-skip-a-week-of-meal-prep-delivery.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/can-i-pause-or-skip-a-week-of-meal-prep-delivery.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 2340,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "How do you change a scheduled meal-prep chef visit?"
+      },
+      {
+        "level": "h2",
+        "text": "Should you reschedule, skip or pause the visit?"
+      },
+      {
+        "level": "h2",
+        "text": "How do you reschedule a visit without disrupting your meals?"
+      },
+      {
+        "level": "h2",
+        "text": "How do you skip a visit or pause recurring cooking?"
+      },
+      {
+        "level": "h2",
+        "text": "Why do meal-prep visit changes need different arrangements?"
+      },
+      {
+        "level": "h2",
+        "text": "What should you include in the change request?"
+      },
+      {
+        "level": "h2",
+        "text": "What should you check about ingredients and the kitchen?"
+      },
+      {
+        "level": "h2",
+        "text": "What happens if the proposed replacement does not work?"
+      },
+      {
+        "level": "h2",
+        "text": "How do you keep later visits unchanged?"
+      },
+      {
+        "level": "h2",
+        "text": "FAQ"
+      },
+      {
+        "level": "h2",
+        "text": "One last check before you update your calendar"
+      },
+      {
+        "level": "h2",
+        "text": "Related guides"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "How much does a private cooking class at home cost in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does weekly meal prep cost in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does a part-time private chef cost in Dubai?"
+      },
+      {
+        "level": "h2",
+        "text": "Plan private chef services in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "See the details. Picture your occasion."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/can-i-pause-or-skip-a-week-of-meal-prep-delivery",
+        "anchor": "How do you change a scheduled meal-prep chef visit?",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/private-chef-dubai",
+      "anchor": "private chef services in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/private-chef-dubai",
+        "anchor": "private chef services in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

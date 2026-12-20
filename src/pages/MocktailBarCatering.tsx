@@ -170,7 +170,7 @@ const faqs = [
   { q: "Where can you set up the mocktail bar: villas, offices or yachts?", a: "Villas, private residences, offices, venues and yachts, subject to the operator. We confirm the footprint before the night." },
   { q: "How long do you need to set up and pack down the bar?", a: "We arrive early to build and style the bar before your guests, and we handle full pack-down and clean-up afterwards so the space is left spotless. Exact timings depend on the size of the bar and your venue, and we confirm the schedule with you ahead of the day. Set-up and clear-down are always included in your quote, never charged as extras." },
   { q: "What is the difference between your mocktail bar and a cocktail bar?", a: "The craft, theatre, glassware, and presentation are the same; the only difference is that our mocktail bar is entirely alcohol-free. Our bartenders use the same mixology techniques with fresh fruit, herbs, and house syrups to create sophisticated zero-proof drinks that non-drinkers and drinkers alike genuinely enjoy. If you would like both, explore our [cocktail party catering in Dubai](/cocktail-party-catering-dubai)." },
-  { q: "Can you add food or a full menu alongside the mocktail bar?", a: "Yes. The mocktail bar pairs beautifully with canapés, grazing tables, live stations, or a full catered menu, and we can arrange all of it as one seamless booking. Because we handle catering end to end, you deal with one team for food and drinks rather than juggling separate suppliers. Browse our [catering packages in Dubai](/catering-packages-dubai) to build the full experience." },
+  { q: "Can you add food or a full menu alongside the mocktail bar?", a: "Yes. The mocktail bar pairs beautifully with canapés, grazing tables, live stations, or a full catered menu, and we can quote and coordinate all of it on one booking. Because we handle catering end to end, you deal with one team for food and drinks rather than juggling separate suppliers. Browse our [catering packages in Dubai](/catering-packages-dubai) to build the full experience." },
   { q: "How do I book a mocktail bar and how quickly will you reply?", a: "Send us your date, guest count, and venue through our website or WhatsApp, and we typically acknowledge enquiries within 15 minutes during business hours, then prepare a tailored proposal. From there we refine the menu and details together before you confirm. The easiest way to start is our [contact](/contact) page or a quick message on WhatsApp." },
 ]
 
@@ -347,10 +347,10 @@ export default function MocktailBarCatering() {
             Why this is not a second product
           </h2>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
-            A mocktail bar uses the same bartenders, glassware and counter as <Link to="/bar-services-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">bar services Dubai</Link>. No alcohol in the drinks, the syrups or the garnishes. There is no published starting price per person for the bar alone. It is quoted with the catering.
+            A mocktail bar uses the same bartenders, glassware and counter as <Link to="/bar-services-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">bar services Dubai</Link>. No alcohol in the drinks, the syrups or the garnishes. There is no published starting price per person for the bar alone. It is quoted with the catering.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Iftar, family birthdays, corporate launches and baby showers use this format when the room is dry. If you also want a licensed pour, that sits on the same proposal, only where the venue allows it. See <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering in Dubai</Link> for the food.
+            Iftar, family birthdays, corporate launches and baby showers use this format when the room is dry. If you also want a licensed pour, that sits on the same proposal, only where the venue allows it. See <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering in Dubai</Link> for the food.
           </p>
         </div>
       </section>
@@ -420,7 +420,7 @@ export default function MocktailBarCatering() {
           <div className="moc-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="moc-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
