@@ -228,7 +228,7 @@ export default function Privacy() {
             </p>
             <a
               href="mailto:info@mychef.ae"
-              className="inline-flex items-center gap-2 font-inter text-body-sm font-medium text-gold hover:text-gold-dark transition-colors"
+              className="inline-flex items-center gap-2 font-inter text-body-sm font-medium text-gold-ink hover:text-gold-dark transition-colors"
             >
               <Mail size={16} />
               info@mychef.ae

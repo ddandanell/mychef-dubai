@@ -16,6 +16,7 @@ import PageHero from '../components/PageHero'
 import TrustSignalStrip from '../components/TrustSignalStrip'
 import { breadcrumbSchema } from '../utils/schema'
 import { SectionLabel } from '../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 
 const WHATSAPP_NUMBER = '971551744849'
@@ -122,8 +123,8 @@ export default function ReferralProgramme() {
               const Icon = item.icon
               return (
                 <div key={i} className="ref-card opacity-0 translate-y-8 bg-white p-8 border-t-[3px] border-gold text-center">
-                  <Icon size={36} className="text-gold mx-auto mb-4" />
-                  <span className="font-inter text-caption text-gold uppercase tracking-wider">Step {item.step}</span>
+                  <Icon size={36} className="text-gold-ink mx-auto mb-4" />
+                  <span className="font-inter text-caption text-gold-ink uppercase tracking-wider">Step {item.step}</span>
                   <h3 className="font-playfair text-h3 text-black mt-2 mb-3">{item.title}</h3>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
                 </div>
@@ -179,13 +180,13 @@ export default function ReferralProgramme() {
           <div className="ref-fade opacity-0 translate-y-8 space-y-4">
             {terms.map((t, i) => (
               <div key={i} className="flex items-start gap-3 p-5 bg-cream">
-                <Check size={18} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={18} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <span className="font-inter text-body text-gray-600">{t}</span>
               </div>
             ))}
           </div>
           <p className="ref-fade opacity-0 translate-y-8 mt-8 text-center font-inter text-body text-gray-600">
-            Referral credit sits alongside <Link to="/trust-and-programs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">myCHEF trust and programmes</Link>.
+            Referral credit sits alongside <Link to="/trust-and-programs" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">myCHEF trust and programmes</Link>.
           </p>
         </div>
       </section>
@@ -202,7 +203,7 @@ export default function ReferralProgramme() {
               <Phone size={16} />
               Join on WhatsApp
             </a>
-            <Link to="/inquiry" className="btn-secondary">
+            <Link to={inquiryHref('/referral-programme')} className="btn-secondary">
               Send an Inquiry
             </Link>
           </div>

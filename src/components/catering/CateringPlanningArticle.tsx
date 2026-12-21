@@ -1,4 +1,5 @@
 import { Link, useLocation } from 'react-router'
+import { inquiryHref } from '@/lib/inquiry'
 import { ArrowUpRight } from 'lucide-react'
 import BlogProse from '@/components/blog/BlogProse'
 import BlogReadingLink from '@/components/blog/BlogReadingLink'
@@ -31,6 +32,6 @@ export default function PlanningArticle({page}: {page: CateringDetailPage}) {
         {page.links.length>0 && <nav className="ct-context-links" aria-label="Related planning resources"><p className="ct-eyebrow">Continue planning</p>{page.links.map(link=><Link key={link.href} to={link.href}>{link.label}<ArrowUpRight size={16}/></Link>)}</nav>}
       </div>
     </div>
-    <div className="ct-planning-close"><div className="ct-container"><p className="ct-eyebrow">{operational || flight || production ? 'Your service, thoughtfully planned' : 'Your occasion, thoughtfully planned'}</p><h2>{operational ? 'Tell us about your organisation.' : 'Tell us what you have in mind.'}</h2><p>{closingCopy}</p><Link className="ct-button" to="/inquiry">Start your catering enquiry <ArrowUpRight size={18}/></Link></div></div>
+    <div className="ct-planning-close"><div className="ct-container"><p className="ct-eyebrow">{operational || flight || production ? 'Your service, thoughtfully planned' : 'Your occasion, thoughtfully planned'}</p><h2>{operational ? 'Tell us about your organisation.' : 'Tell us what you have in mind.'}</h2><p>{closingCopy}</p><Link className="ct-button" to={inquiryHref(pathname)}>Start your catering enquiry <ArrowUpRight size={18}/></Link></div></div>
   </BlogProse>
 }

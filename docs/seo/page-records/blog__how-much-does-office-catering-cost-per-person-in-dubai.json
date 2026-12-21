@@ -1,0 +1,212 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/how-much-does-office-catering-cost-per-person-in-dubai",
+  "path": "/blog/how-much-does-office-catering-cost-per-person-in-dubai",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Compare office catering cost per person in Dubai using the full quote. Check food, delivery, staffing and minimums before you set your office budget.",
+  "keywords": {
+    "primary": "office catering cost per person dubai",
+    "secondary": [],
+    "primary_owner": "/blog/how-much-does-office-catering-cost-per-person-in-dubai",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Office Catering Cost per Person in Dubai | myCHEF",
+    "description": "Compare office catering cost per person in Dubai using the full quote. Check food, delivery, staffing and minimums before you set your office budget.",
+    "h1": [
+      "How much does office catering cost per person in Dubai?"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/how-much-does-office-catering-cost-per-person-in-dubai",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/how-much-does-office-catering-cost-per-person-in-dubai.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/how-much-does-office-catering-cost-per-person-in-dubai.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 2193,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "How much does office catering cost per person in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "Why the payable total matters"
+      },
+      {
+        "level": "h2",
+        "text": "What are you paying for in each catering format?"
+      },
+      {
+        "level": "h3",
+        "text": "Individually packed meals: pay for the meal and check the handover"
+      },
+      {
+        "level": "h3",
+        "text": "Shared drop-off trays: check where delivery ends"
+      },
+      {
+        "level": "h3",
+        "text": "Staffed buffet: compare the work, not just the menu"
+      },
+      {
+        "level": "h2",
+        "text": "Why does office catering cost per person vary?"
+      },
+      {
+        "level": "h2",
+        "text": "How do you compare two office catering quotes fairly?"
+      },
+      {
+        "level": "h2",
+        "text": "Is drop-off catering better value for an office lunch?"
+      },
+      {
+        "level": "h2",
+        "text": "Should I budget for confirmed guests or everyone invited?"
+      },
+      {
+        "level": "h2",
+        "text": "Can I use a one-off lunch quote to budget for weekly catering?"
+      },
+      {
+        "level": "h2",
+        "text": "FAQ"
+      },
+      {
+        "level": "h2",
+        "text": "Related guides"
+      },
+      {
+        "level": "h2",
+        "text": "Request an office catering quote you can compare"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "How much does corporate lunch catering cost in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "Corporate catering for tech startups: complete 2026 guide"
+      },
+      {
+        "level": "h3",
+        "text": "How to brief a caterer for a retail launch in Dubai"
+      },
+      {
+        "level": "h2",
+        "text": "Plan corporate catering in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "Find the menu for your next event."
+      },
+      {
+        "level": "h3",
+        "text": "Corporate menus & prices"
+      },
+      {
+        "level": "h2",
+        "text": "From our buffets and breakfast events."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/topic/corporate",
+        "anchor": "Corporate & Team Catering"
+      },
+      {
+        "url": "/blog/how-much-does-office-catering-cost-per-person-in-dubai",
+        "anchor": "How much does office catering cost per person in Dubai?",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/corporate",
+      "anchor": "corporate catering in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/corporate",
+        "anchor": "corporate catering in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

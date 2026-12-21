@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /menus
 //     primary:     "catering menus dubai"
@@ -295,7 +296,7 @@ export default function Menus() {
                 <h3 className="font-playfair text-h4 text-black mb-2">{tier.name}</h3>
                 <div className="mb-5">
                   <span className="font-inter text-caption text-gray-500 uppercase tracking-wider">from</span>
-                  <p className="font-playfair text-3xl text-gold">
+                  <p className="font-playfair text-3xl text-gold-ink">
                     AED {tier.from}
                     <span className="font-inter text-sm text-gray-500 ml-1">/ person</span>
                   </p>
@@ -306,13 +307,13 @@ export default function Menus() {
                 <ul className="flex-1 space-y-3 mb-8">
                   {tier.features.map((feature) => (
                     <li key={feature} className="flex items-start gap-2 font-inter text-body-sm text-gray-500">
-                      <Check size={16} className="text-gold flex-shrink-0 mt-0.5" />
+                      <Check size={16} className="text-gold-ink flex-shrink-0 mt-0.5" />
                       {feature}
                     </li>
                   ))}
                 </ul>
                 <Link
-                  to="/inquiry"
+                  to={inquiryHref('/menus')}
                   className="btn-primary text-center w-full"
                 >
                   Request Custom Quote
@@ -412,7 +413,7 @@ export default function Menus() {
             Sample only. The dishes you confirm are the ones on the proposal.
           </p>
           <div className="text-center">
-            <Link to="/inquiry" className="btn-primary">
+            <Link to={inquiryHref('/menus')} className="btn-primary">
               Request Your Custom Menu
             </Link>
           </div>
@@ -433,7 +434,7 @@ export default function Menus() {
                 key={tag}
                 className="dietary-tag inline-flex items-center gap-2 bg-white border border-gray-200 px-6 py-3 font-inter text-body-sm text-black"
               >
-                <Check size={16} className="text-gold flex-shrink-0" />
+                <Check size={16} className="text-gold-ink flex-shrink-0" />
                 {tag}
               </span>
             ))}
@@ -488,7 +489,7 @@ export default function Menus() {
                   <span className="font-inter text-base font-medium text-black pr-4">{faq.q}</span>
                   <ChevronRight
                     size={18}
-                    className={`text-gold flex-shrink-0 transition-transform duration-300 ${openFaq === i ? 'rotate-90' : ''}`}
+                    className={`text-gold-ink flex-shrink-0 transition-transform duration-300 ${openFaq === i ? 'rotate-90' : ''}`}
                   />
                 </button>
                 <div
@@ -521,7 +522,7 @@ export default function Menus() {
               We rewrite the sample into a menu for that table and send an itemised quote. We typically reply within 15 minutes during business hours.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link to="/inquiry" className="btn-primary">
+              <Link to={inquiryHref('/menus')} className="btn-primary">
                 Request My Custom Quote
               </Link>
               <a

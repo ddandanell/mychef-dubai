@@ -29,6 +29,7 @@ import allLocations from '../data/locations.ts'
 import FaqAccordion from '../components/FaqAccordion'
 import { useWhatsAppMessage } from '@/context/WhatsAppMessageContext'
 import { SectionLabel } from '../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 
 const WHATSAPP_NUMBER = '971551744849'
@@ -298,7 +299,7 @@ export default function LocationDetail() {
           <div className="loc-cards grid md:grid-cols-2 gap-5">
             {loc.serviceInclusions.items.map((item, i) => (
               <div key={i} className="loc-card flex gap-3 opacity-0 translate-y-6">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <p className="font-inter text-body text-black leading-relaxed">{item}</p>
               </div>
             ))}
@@ -347,7 +348,7 @@ export default function LocationDetail() {
                 key={i}
                 className="loc-card bg-cream p-8 opacity-0 translate-y-6"
               >
-                <span className="font-playfair text-[48px] text-gold/30 leading-none block mb-4">
+                <span className="font-playfair text-[48px] text-gold-ink/30 leading-none block mb-4">
                   {String(i + 1).padStart(2, '0')}
                 </span>
                 <h3 className="font-inter text-base font-semibold text-black mb-2">{step.title}</h3>
@@ -430,7 +431,7 @@ export default function LocationDetail() {
                   <h3 className="font-playfair text-h4 text-black group-hover:text-white transition-colors">
                     {nearby.name}
                   </h3>
-                  <ArrowRight size={18} className="text-gold" />
+                  <ArrowRight size={18} className="text-gold-ink group-hover:text-gold transition-colors" />
                 </div>
                 <p className="font-inter text-body-sm text-gray-500 group-hover:text-gray-400 transition-colors">
                   {nearby.description}
@@ -574,7 +575,7 @@ export default function LocationDetail() {
             {loc.callToAction.subtitle}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary">
+            <Link to={inquiryHref(locationPath(loc.slug))} className="btn-primary">
               Explore private chef services
             </Link>
             <a

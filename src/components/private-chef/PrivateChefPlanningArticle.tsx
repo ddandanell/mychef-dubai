@@ -5,6 +5,7 @@ import BlogProse from '@/components/blog/BlogProse'
 import BlogReadingLink from '@/components/blog/BlogReadingLink'
 import { blogImageSrcSet } from '@/lib/blogImages'
 import { imageAssetUrl } from '@/lib/imageAssetUrl'
+import { inquiryHref } from '@/lib/inquiry'
 
 interface DetailSection {
   id: string
@@ -84,7 +85,7 @@ export default function ExpansionArticle({ page }: { page: DetailPage }) {
             <h2 id={`chef-detail-heading-${section.id}`}>{section.title}</h2>
             {section.paragraphs.map((paragraph, i) => <p key={i}>{paragraph}</p>)}
             <BlogReadingLink section={`chef-detail-${section.id}`}/>
-            {section.link && <Link className="pc-reading-link" to={section.link.href}>{section.link.label}<ArrowUpRight size={17} aria-hidden="true"/></Link>}
+            {section.link && <Link className="pc-reading-link" to={section.link.href === '/inquiry' ? inquiryHref(pathname) : section.link.href}>{section.link.label}<ArrowUpRight size={17} aria-hidden="true"/></Link>}
           </div>
         </div>
       </section>
@@ -92,7 +93,7 @@ export default function ExpansionArticle({ page }: { page: DetailPage }) {
     <section className="pc-section pc-tone-ink" aria-labelledby="chef-details-enquiry">
       <div className="pc-container pc-reading-close"><p className="pc-eyebrow">Your next step</p>
         <h2 id="chef-details-enquiry">{page.cta.title}</h2><p>{page.cta.body}</p>
-        <Link className="pc-button pc-reading-button" to={page.cta.href}>{page.cta.label}<ArrowUpRight size={18} aria-hidden="true"/></Link>
+        <Link className="pc-button pc-reading-button" to={page.cta.href === '/inquiry' ? inquiryHref(pathname) : page.cta.href}>{page.cta.label}<ArrowUpRight size={18} aria-hidden="true"/></Link>
         <a className="pc-reading-back" href="#chef-planning-guide">Back to the guide</a>
       </div>
     </section>

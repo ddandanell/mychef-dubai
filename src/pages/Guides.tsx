@@ -15,6 +15,7 @@ import SEO from '../components/SEO'
 import PageHero from '../components/PageHero'
 import FaqAccordion from '../components/FaqAccordion'
 import { SectionLabel } from '../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 
 const WHATSAPP_NUMBER = '971551744849'
@@ -251,7 +252,7 @@ export default function Guides() {
                     <p className="font-inter text-body-sm text-gray-500 leading-relaxed mb-3">
                       {guide.description}
                     </p>
-                    <span className="inline-flex items-center gap-1 font-inter text-body-sm uppercase tracking-wider text-gold group-hover:text-gold-light transition-colors">
+                    <span className="inline-flex items-center gap-1 font-inter text-body-sm uppercase tracking-wider text-gold-ink group-hover:text-gold transition-colors">
                       Read Guide <ArrowRight size={14} />
                     </span>
                   </div>
@@ -309,7 +310,7 @@ export default function Guides() {
             Read the guides, then request a custom proposal. We design menus and service plans for villas, offices, yachts and event spaces across Dubai.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">
+            <Link to={inquiryHref('/guides')} className="btn-primary">
               Request My Custom Quote
             </Link>
             <a

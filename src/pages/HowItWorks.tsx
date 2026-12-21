@@ -1,4 +1,5 @@
 import ServiceImage from '@/components/private-chef/ServiceImage'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /how-it-works
 //     primary:     "how to book a private chef dubai"
@@ -170,7 +171,7 @@ export default function HowItWorks() {
 
                   {/* Content */}
                   <div className={`ml-12 lg:ml-0 lg:w-[calc(50%-32px)] ${i % 2 === 0 ? 'lg:pr-8 lg:text-right' : 'lg:pl-8'}`}>
-                    <span className="font-playfair text-[72px] text-gold leading-none opacity-15 block mb-2">{step.num}</span>
+                    <span className="font-playfair text-[72px] text-gold-ink leading-none opacity-15 block mb-2">{step.num}</span>
                     <ServiceImage src={step.image} alt={step.title} width={640} height={400} className="w-full aspect-[16/10] object-cover mb-4" loading="lazy" decoding="async"/>
                     <h3 className="font-playfair text-h3 text-black mb-3">{step.title}</h3>
                     <p className="font-inter text-body text-gray-500" style={{ lineHeight: '1.7' }}>{step.desc}</p>
@@ -219,7 +220,7 @@ export default function HowItWorks() {
                   aria-expanded={openFaq === i}
                 >
                   <span className="font-inter text-body font-medium text-black pr-4">{faq.q}</span>
-                  <span className="flex-shrink-0 text-gold transition-transform duration-300" style={{ transform: openFaq === i ? 'rotate(45deg)' : 'rotate(0deg)' }}>
+                  <span className="flex-shrink-0 text-gold-ink transition-transform duration-300" style={{ transform: openFaq === i ? 'rotate(45deg)' : 'rotate(0deg)' }}>
                     {openFaq === i ? <Minus size={20} /> : <Plus size={20} />}
                   </span>
                 </button>
@@ -262,7 +263,7 @@ export default function HowItWorks() {
             Date, guest count and area are enough to start. We reply with a written plan.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request your quote</Link>
+            <Link to={inquiryHref('/how-it-works')} className="btn-primary">Request your quote</Link>
             <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="btn-secondary">Chat on WhatsApp</a>
           </div>
         </div>

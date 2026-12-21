@@ -50,6 +50,8 @@
     "src/content/pageAuthority.json",
     "src/content/pageAuthority.ts",
     "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
     "src/content/privateChefDesign.ts",
     "src/content/serviceLinkRules.json",
     "src/content/siloMap.ts",
@@ -58,6 +60,7 @@
     "src/lib/blogEditorial.ts",
     "src/lib/blogImages.ts",
     "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
     "src/lib/jsonld.ts",
     "src/lib/lazyPreloadable.tsx",
     "src/lib/organizationSchema.ts",
@@ -189,6 +192,10 @@
       },
       {
         "level": "h2",
+        "text": "Client reviews"
+      },
+      {
+        "level": "h2",
         "text": "Service details & booking"
       },
       {
@@ -201,7 +208,7 @@
       },
       {
         "level": "h2",
-        "text": "Client reviews"
+        "text": "A closer look at our previous tables."
       }
     ],
     "baseline_findings": [],

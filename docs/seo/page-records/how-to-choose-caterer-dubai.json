@@ -3,26 +3,14 @@
   "reviewed_at": "2026-10-05",
   "url": "https://www.mychef.ae/how-to-choose-caterer-dubai",
   "path": "/how-to-choose-caterer-dubai",
-  "role": "indexable page",
+  "role": "redirect",
   "page_type": "Commercial landing",
   "silo": "Blog and Guides",
-  "purpose": "Help a host plan budgets, formats, menus and logistics.",
+  "purpose": "Redirect visitors to /best-catering-companies-dubai",
   "keywords": {
-    "primary": "how to choose a caterer dubai",
-    "secondary": [
-      "how to pick a caterer dubai",
-      "questions to ask a caterer dubai",
-      "what to look for in a catering company",
-      "how to compare catering quotes dubai",
-      "how to find a good caterer in dubai",
-      "how far ahead to book a caterer dubai",
-      "best catering companies in dubai",
-      "when to hire a caterer",
-      "how to choose birthday caterer dubai",
-      "best caterers in dubai",
-      "preferred caterer list"
-    ],
-    "primary_owner": "/how-to-choose-caterer-dubai",
+    "primary": null,
+    "secondary": [],
+    "primary_owner": null,
     "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
     "search_volume": null,
     "volume_status": "Keyword research retained in the private audit; account metrics are not published",
@@ -36,187 +24,23 @@
       "How to Choose a Caterer Dubai"
     ]
   },
-  "metadata_source": "local production prerender",
+  "metadata_source": "SEO contract; alias or route not prerendered",
   "indexation": {
-    "canonical": "https://www.mychef.ae/how-to-choose-caterer-dubai",
-    "robots": "index, follow",
-    "in_sitemap": true,
-    "redirect_to": null
+    "canonical": "https://www.mychef.ae/best-catering-companies-dubai",
+    "robots": {
+      "index": false,
+      "follow": true,
+      "googlebot": "noindex, follow"
+    },
+    "in_sitemap": false,
+    "redirect_to": "/best-catering-companies-dubai"
   },
-  "source_files": [
-    "src/components/FaqAccordion.tsx",
-    "src/components/SEO.tsx",
-    "src/components/TrustSignalStrip.tsx",
-    "src/components/blog/BlogProse.tsx",
-    "src/components/blog/BlogReadingLink.tsx",
-    "src/components/catering/CateringEditorial.tsx",
-    "src/components/catering/CateringPlanningArticle.tsx",
-    "src/components/private-chef/ServiceImage.tsx",
-    "src/components/system/index.tsx",
-    "src/content/blogLinkRules.json",
-    "src/content/blogMedia.json",
-    "src/content/blogReadingLinks.json",
-    "src/content/cateringDesign.json",
-    "src/content/cateringDesign.ts",
-    "src/content/cateringDesignIndex.json",
-    "src/content/pageAuthority.json",
-    "src/content/pageAuthority.ts",
-    "src/content/parkedUrls.ts",
-    "src/content/privateChefDesign.ts",
-    "src/content/serviceLinkRules.json",
-    "src/content/siloMap.ts",
-    "src/context/WhatsAppMessageContext.tsx",
-    "src/hooks/useScrollTrigger.ts",
-    "src/lib/blogEditorial.ts",
-    "src/lib/blogImages.ts",
-    "src/lib/imageAssetUrl.ts",
-    "src/lib/jsonld.ts",
-    "src/lib/lazyPreloadable.tsx",
-    "src/lib/organizationSchema.ts",
-    "src/lib/serviceAreas.ts",
-    "src/lib/utils.ts",
-    "src/pages/guides/HowToChooseCatererDubai.tsx",
-    "src/styles/catering-editorial.css",
-    "src/utils/schema.ts"
-  ],
+  "source_files": [],
   "content_review": {
     "baseline_observed": true,
     "baseline_word_count": 1138,
-    "current_word_count": 1860,
-    "headings": [
-      {
-        "level": "h2",
-        "text": "Make Your Decision With Confidence"
-      },
-      {
-        "level": "h2",
-        "text": "What to Check Before You Book"
-      },
-      {
-        "level": "h3",
-        "text": "Menu flexibility"
-      },
-      {
-        "level": "h3",
-        "text": "Tasting policy"
-      },
-      {
-        "level": "h3",
-        "text": "Staffing & service style"
-      },
-      {
-        "level": "h3",
-        "text": "Licenses & insurance"
-      },
-      {
-        "level": "h3",
-        "text": "References & track record"
-      },
-      {
-        "level": "h3",
-        "text": "Dietary handling"
-      },
-      {
-        "level": "h3",
-        "text": "Transparent quoting"
-      },
-      {
-        "level": "h3",
-        "text": "Venue familiarity"
-      },
-      {
-        "level": "h3",
-        "text": "Backup plans"
-      },
-      {
-        "level": "h3",
-        "text": "Communication"
-      },
-      {
-        "level": "h2",
-        "text": "Red Flags to Avoid"
-      },
-      {
-        "level": "h2",
-        "text": "Questions to Ask Every Caterer"
-      },
-      {
-        "level": "h2",
-        "text": "Why Hosts Choose myCHEF Dubai"
-      },
-      {
-        "level": "h2",
-        "text": "Related Services & Guides"
-      },
-      {
-        "level": "h2",
-        "text": "How to Choose a Caterer Dubai: the questions we get before a booking"
-      },
-      {
-        "level": "h3",
-        "text": "What should I look for first when choosing a caterer in Dubai?"
-      },
-      {
-        "level": "h3",
-        "text": "How important is a tasting before booking?"
-      },
-      {
-        "level": "h3",
-        "text": "Should a caterer have insurance and licenses?"
-      },
-      {
-        "level": "h3",
-        "text": "How do I compare catering quotes fairly?"
-      },
-      {
-        "level": "h3",
-        "text": "What are the biggest red flags when hiring a caterer?"
-      },
-      {
-        "level": "h3",
-        "text": "How far in advance should I book a caterer in Dubai?"
-      },
-      {
-        "level": "h3",
-        "text": "When to hire a caterer?"
-      },
-      {
-        "level": "h3",
-        "text": "What to look for in a catering company?"
-      },
-      {
-        "level": "h2",
-        "text": "Compare Caterers With Confidence"
-      },
-      {
-        "level": "h2",
-        "text": "Turn a shortlist into a confident decision"
-      },
-      {
-        "level": "h2",
-        "text": "Use the same questions for every provider"
-      },
-      {
-        "level": "h2",
-        "text": "Compare the complete proposal"
-      },
-      {
-        "level": "h2",
-        "text": "A clear brief gives the menu a better starting point"
-      },
-      {
-        "level": "h2",
-        "text": "Tell us what you have in mind."
-      },
-      {
-        "level": "h2",
-        "text": "Client reviews"
-      },
-      {
-        "level": "h2",
-        "text": "More in Blog and Guides"
-      }
-    ],
+    "current_word_count": null,
+    "headings": [],
     "baseline_findings": [],
     "log": "docs/editorial-audit/2026-10-05/README.md",
     "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
@@ -287,13 +111,10 @@
     "do_not_link": [
       "/private-chef-dubai/our-chefs",
       "/chefs/sofia-pastry-chef",
-      "/staff-meals-catering-dubai",
-      "/private-party-catering-dubai",
       "/canape-catering-dubai",
       "/production-catering-dubai",
       "/corporate-catering-dubai",
       "/healthcare-catering-dubai",
-      "/school-catering-dubai",
       "/nursery-catering-dubai",
       "/university-catering-dubai",
       "/government-event-catering-dubai",
@@ -330,7 +151,54 @@
       "/event-catering-prices-2026",
       "/guides/event-catering-prices-2026",
       "/jbr",
-      "/luxury-catering-dubai"
+      "/luxury-catering-dubai",
+      "/apartment-private-dining-dubai",
+      "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
+      "/blog/best-catering-companies-for-schools-in-dubai",
+      "/blog/best-catering-companies-in-abu-dhabi",
+      "/blog/best-private-chefs-in-abu-dhabi",
+      "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
+      "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
+      "/blog/catering-for-facilities-management-firms-complete-guide",
+      "/blog/catering-for-international-schools-in-dubai-complete-guide",
+      "/blog/cateringdubai-ae-alternatives-in",
+      "/blog/cateringindubai-alternatives-in",
+      "/blog/cedar-tree-catering-alternatives-in",
+      "/blog/chef-maison-alternatives-in",
+      "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
+      "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
+      "/blog/dinner-party-menu-ideas-dubai",
+      "/blog/dish-ae-alternatives-in",
+      "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
+      "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
+      "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
+      "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
+      "/blog/how-to-choose-school-meals-catering-dubai",
+      "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
+      "/blog/monchef-alternatives-in",
+      "/blog/mychef-vs-cateringindubai-which-is-better-in",
+      "/blog/mychef-vs-chef-maison-which-is-better-in",
+      "/blog/mychef-vs-dish-ae-which-is-better-in",
+      "/blog/mychef-vs-monchef-which-is-better-in",
+      "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
+      "/blog/mychef-vs-taste-studio-which-is-better-in",
+      "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
+      "/blog/pinch-gourmet-alternatives-in",
+      "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
+      "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
+      "/blog/smart-catering-alternatives-in",
+      "/blog/take-a-chef-alternatives-in",
+      "/blog/taste-studio-alternatives-in",
+      "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
+      "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
+      "/corporate-catering-checklist-dubai",
+      "/corporate-retainer-dubai",
+      "/festive-catering-dubai",
+      "/guide/private-dining-dubai",
+      "/iftar-catering-dubai",
+      "/ramadan-catering-guide-dubai",
+      "/wedding-catering-menu-planning-dubai",
+      "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in"
     ]
   }
 }

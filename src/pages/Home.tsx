@@ -4,6 +4,7 @@
 //     subkeywords: "my chef dubai" · "fine dining at home dubai"
 //   Rule: primary in title, H1, first 100 words and one H2. Subkeywords inside sentences only. Never target another page's primary.
 // END KEYWORD LOCK
+import { Helmet } from 'react-helmet-async'
 import { HouseholdCallout } from '@/components/household/HouseholdSections'
 import { Link } from 'react-router'
 import SEO from '@/components/SEO'
@@ -36,6 +37,24 @@ export default function Home() {
         hideSiteName
         schema={homepageGraph()}
       />
+      <Helmet>
+        <link
+          rel="preload"
+          as="image"
+          type="image/webp"
+          href="/images/home-festive-hero-christmas-2026-mobile.webp"
+          media="(max-width: 767px)"
+          fetchPriority="high"
+        />
+        <link
+          rel="preload"
+          as="image"
+          type="image/webp"
+          href="/images/home-festive-hero-christmas-2026.webp"
+          media="(min-width: 768px)"
+          fetchPriority="high"
+        />
+      </Helmet>
       <HeroSection />
       <FestiveMenusSection />
       <TrustSignalStrip />
@@ -58,21 +77,19 @@ export default function Home() {
       {/* Experience links */}
       <section className="bg-white py-12">
         <div className="container-custom max-w-[900px] text-center">
-          <p className="font-inter text-body text-gray-500 leading-relaxed">
-            Book a{' '}
-            <Link to="/private-chef-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private chef Dubai</Link>
-            {' services for cooking visits or a long-term household arrangement. For the full offer, see '}
-            <Link to="/private-chef-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private chef Dubai</Link>
-            {'. Explore '}
-            <Link to="/our-chefs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">our chefs and cooking styles</Link>
+          <p className="font-inter text-body text-gray-600 leading-relaxed">
+            Book{' '}
+            <Link to="/private-chef-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">private chef Dubai</Link>
+            {' services for cooking visits or a long-term household arrangement. Explore '}
+            <Link to="/our-chefs" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">our chefs and cooking styles</Link>
             {' to see who could cook for you, or choose '}
-            <Link to="/weekly-meal-prep-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">weekly meal prep</Link>
+            <Link to="/weekly-meal-prep-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">weekly meal prep</Link>
             {' for meals prepared for later. For a gathering, compare our '}
-            <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering services in Dubai</Link>
+            <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering services in Dubai</Link>
             {' and choose the food and staffing your venue needs. Our '}
-            <Link to="/events" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">event catering options</Link>
+            <Link to="/events" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">event catering options</Link>
             {' cover celebrations at home and larger gatherings. If you already have a yacht booked, explore '}
-            <Link to="/yachts" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">yacht catering</Link>
+            <Link to="/yachts" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">yacht catering</Link>
             {' for the food and onboard service; yacht hire is separate.'}
           </p>
         </div>

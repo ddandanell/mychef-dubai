@@ -228,12 +228,12 @@ export default function Inquiry() {
                   href={WHATSAPP_LINK}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors"
+                  className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors"
                 >
 send the essentials directly on WhatsApp
                 </a>
                 . You can also write to{' '}
-                <a href="mailto:info@mychef.ae" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">
+                <a href="mailto:info@mychef.ae" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">
                   info@mychef.ae
                 </a>
                 .
@@ -314,32 +314,32 @@ Ask us a quick question on WhatsApp. We will confirm availability after checking
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
             <a
               href="tel:+971551744849"
-              className="flex items-center gap-2 font-inter text-body-sm text-gray-500 hover:text-gold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-cream rounded-sm"
+              className="flex items-center gap-2 font-inter text-body-sm text-gray-600 hover:text-gold-ink transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-cream rounded-sm"
             >
-              <Phone size={16} className="text-gold" aria-hidden="true" />
+              <Phone size={16} className="text-gold-ink" aria-hidden="true" />
               +971 55 174 4849
             </a>
             <a
               href="mailto:info@mychef.ae"
-              className="flex items-center gap-2 font-inter text-body-sm text-gray-500 hover:text-gold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-cream rounded-sm"
+              className="flex items-center gap-2 font-inter text-body-sm text-gray-600 hover:text-gold-ink transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-cream rounded-sm"
             >
-              <Mail size={16} className="text-gold" aria-hidden="true" />
+              <Mail size={16} className="text-gold-ink" aria-hidden="true" />
               info@mychef.ae
             </a>
-            <span className="flex items-center gap-2 font-inter text-body-sm text-gray-500">
-              <MapPin size={16} className="text-gold" aria-hidden="true" />
+            <span className="flex items-center gap-2 font-inter text-body-sm text-gray-600">
+              <MapPin size={16} className="text-gold-ink" aria-hidden="true" />
               Dubai, UAE
             </span>
           </div>
 
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-4 font-inter text-body-sm text-gray-400">
-            <Link to="/privacy-policy" className="hover:text-gold transition-colors underline underline-offset-4">Privacy Policy</Link>
-            <span className="hidden sm:inline">·</span>
-            <Link to="/private-client-booking-terms" className="hover:text-gold transition-colors underline underline-offset-4">Private booking terms</Link>
-            <span className="hidden sm:inline">·</span>
-            <Link to="/corporate-booking-terms" className="hover:text-gold transition-colors underline underline-offset-4">Corporate booking terms</Link>
-            <span className="hidden sm:inline">·</span>
-            <Link to="/terms" className="hover:text-gold transition-colors underline underline-offset-4">Terms of Service</Link>
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-4 font-inter text-body-sm text-gray-600">
+            <Link to="/privacy-policy" className="hover:text-gold-ink transition-colors underline underline-offset-4">Privacy Policy</Link>
+            <span className="hidden sm:inline" aria-hidden="true">·</span>
+            <Link to="/private-client-booking-terms" className="hover:text-gold-ink transition-colors underline underline-offset-4">Private booking terms</Link>
+            <span className="hidden sm:inline" aria-hidden="true">·</span>
+            <Link to="/corporate-booking-terms" className="hover:text-gold-ink transition-colors underline underline-offset-4">Corporate booking terms</Link>
+            <span className="hidden sm:inline" aria-hidden="true">·</span>
+            <Link to="/terms" className="hover:text-gold-ink transition-colors underline underline-offset-4">Terms of Service</Link>
           </div>
         </div>
       </section>

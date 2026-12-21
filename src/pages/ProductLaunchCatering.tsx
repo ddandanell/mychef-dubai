@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /product-launch-catering-dubai
 //     primary:     "product launch catering dubai"
@@ -305,7 +306,7 @@ export default function ProductLaunchCatering() {
             Product launch catering with canapés and service planned around your reveal. Receptions start from AED 150 per person, with timings adapted to speeches, demonstrations and guest conversations.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 plc-hero-cta">Request a corporate catering quote</Link>
+            <Link to={inquiryHref('/product-launch-catering-dubai')} className="btn-primary opacity-0 translate-y-4 plc-hero-cta">Request a corporate catering quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -335,7 +336,7 @@ export default function ProductLaunchCatering() {
             From investor rooms in DIFC to larger unveilings in Downtown Dubai, menus are planned for the tone of the event: canapés, a press lunch, or a dessert station. Dietary notes are labelled. Presentation is considered, without competing with the product.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Explore our launch formats below, or see how we support wider <Link to="/corporate" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate catering in Dubai</Link>, <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">luxury catering</Link>, <Link to="/corporate-event-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate event catering</Link>, and <Link to="/canape-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">canapé catering</Link>.
+            Explore our launch formats below, or see how we support wider <Link to="/corporate" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">corporate catering in Dubai</Link>, <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">luxury catering</Link>, <Link to="/corporate-event-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">corporate event catering</Link>, and <Link to="/canape-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">canapé catering</Link>.
           </p>
         </div>
       </section>
@@ -422,7 +423,7 @@ export default function ProductLaunchCatering() {
           <div className="plc-check-grid grid md:grid-cols-2 gap-6">
             {planningChecklist.map((item, i) => (
               <div key={i} className="plc-check-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <p className="font-inter text-body-lg text-black">{item}</p>
               </div>
             ))}
@@ -440,7 +441,7 @@ export default function ProductLaunchCatering() {
           <div className="plc-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="plc-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -558,7 +559,7 @@ export default function ProductLaunchCatering() {
             Send the date, the room, the headcount and the reveal time. You get an itemised proposal. Dietary notes can follow.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request a corporate catering quote</Link>
+            <Link to={inquiryHref('/product-launch-catering-dubai')} className="btn-primary">Request a corporate catering quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

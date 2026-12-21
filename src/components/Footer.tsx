@@ -2,6 +2,7 @@ import { Link } from 'react-router'
 import { Phone, Mail, MapPin } from 'lucide-react'
 import TrustBar from '@/components/TrustBar'
 import SocialLinks from '@/components/SocialLinks'
+import { buildWhatsAppLink } from '@/lib/whatsapp'
 
 /**
  * Sitewide services list. The six /private-chef-dubai/* modules are deliberately
@@ -33,10 +34,7 @@ const serviceLinks = [
 
 const guideLinks = [
   { label: 'FAQ', href: '/faq' },
-  { label: 'How It Works', href: '/how-it-works' },
   { label: 'Menus', href: '/menus' },
-  { label: 'Our Chefs', href: '/our-chefs' },
-  { label: 'Previous Work', href: '/gallery' },
   { label: 'Venue Partners', href: '/venue-partners' },
   { label: 'Catering Prices Guide', href: '/dubai-catering-prices-guide' },
   { label: 'Private Chef Prices', href: '/private-chef-dubai/pricing' },
@@ -47,7 +45,6 @@ const guideLinks = [
   { label: 'Choose a Caterer', href: '/best-catering-companies-dubai' },
   { label: 'Villa Catering Ideas', href: '/villa-catering-ideas-dubai' },
   { label: 'Wedding Checklist', href: '/wedding-catering-checklist-dubai' },
-  { label: 'Wedding Catering', href: '/wedding-catering-dubai' },
   { label: 'Wedding Catering Cost', href: '/blog/wedding-catering-cost-dubai' },
   { label: 'Corporate Catering', href: '/corporate' },
   { label: 'Private Chef vs Catering', href: '/private-chef-vs-catering-dubai' },
@@ -64,7 +61,6 @@ const companyLinks = [
   { label: 'Case Studies', href: '/case-studies' },
   { label: 'Previous Work', href: '/gallery' },
   { label: 'Press & Media', href: '/press' },
-  { label: 'Leave a Review', href: '/review' },
 ]
 
 const locationLinks = [
@@ -74,9 +70,10 @@ const locationLinks = [
   { label: 'Al Barsha', href: '/locations/al-barsha' },
 ]
 
-const WHATSAPP_NUMBER = '971551744849'
-const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF, I\'d like a quote — here is what I am planning:')
-const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`
+const WHATSAPP_LINK = buildWhatsAppLink(
+  "Hi myCHEF, I'd like a quote — here is what I am planning:",
+  { source: 'mychef.ae', medium: 'footer', campaign: 'global_footer' },
+)
 
 const worldSites = [
   { place: 'Dubai, UAE', href: 'https://www.mychef.ae/', host: 'mychef.ae' },
@@ -111,10 +108,10 @@ export default function Footer() {
           </div>
 
           {/* Col 2: Services */}
-          <div>
-            <h4 className="font-inter text-caption font-medium uppercase tracking-wider text-white mb-5 md:mb-6">
+          <nav aria-label="Footer services">
+            <p className="font-inter text-caption font-medium uppercase tracking-wider text-white mb-5 md:mb-6">
               Services
-            </h4>
+            </p>
             <ul className="space-y-3">
               {serviceLinks.map((link) => (
                 <li key={link.href}>
@@ -127,13 +124,13 @@ export default function Footer() {
                 </li>
               ))}
             </ul>
-          </div>
+          </nav>
 
           {/* Col 3: Planning */}
-          <div>
-            <h4 className="font-inter text-caption font-medium uppercase tracking-wider text-white mb-5 md:mb-6">
+          <nav aria-label="Footer planning">
+            <p className="font-inter text-caption font-medium uppercase tracking-wider text-white mb-5 md:mb-6">
               Planning
-            </h4>
+            </p>
             <ul className="space-y-3">
               {guideLinks.map((link, idx) => (
                 <li key={link.href} className={idx >= 5 ? 'hidden sm:block' : ''}>
@@ -154,13 +151,13 @@ export default function Footer() {
                 </Link>
               </li>
             </ul>
-          </div>
+          </nav>
 
           {/* Col 4: Company */}
-          <div>
-            <h4 className="font-inter text-caption font-medium uppercase tracking-wider text-white mb-5 md:mb-6">
+          <nav aria-label="Footer company">
+            <p className="font-inter text-caption font-medium uppercase tracking-wider text-white mb-5 md:mb-6">
               Company
-            </h4>
+            </p>
             <ul className="space-y-3">
               {companyLinks.map((link) => (
                 <li key={link.href}>
@@ -173,13 +170,13 @@ export default function Footer() {
                 </li>
               ))}
             </ul>
-          </div>
+          </nav>
 
           {/* Col 5: Locations */}
-          <div>
-            <h4 className="font-inter text-caption font-medium uppercase tracking-wider text-white mb-5 md:mb-6">
+          <nav aria-label="Footer locations">
+            <p className="font-inter text-caption font-medium uppercase tracking-wider text-white mb-5 md:mb-6">
               Locations
-            </h4>
+            </p>
             <ul className="space-y-3">
               {locationLinks.map((link, idx) => (
                 <li key={link.href} className={idx >= 5 ? 'hidden sm:block' : ''}>
@@ -200,13 +197,13 @@ export default function Footer() {
                 </Link>
               </li>
             </ul>
-          </div>
+          </nav>
 
           {/* Col 6: Trust & Contact */}
           <div>
-            <h4 className="font-inter text-caption font-medium uppercase tracking-wider text-white mb-5 md:mb-6">
-              Trust & Contact
-            </h4>
+            <p className="font-inter text-caption font-medium uppercase tracking-wider text-white mb-5 md:mb-6">
+              Trust &amp; Contact
+            </p>
             <ul className="space-y-3 mb-6">
               <li>
                 <Link to="/how-we-vet-our-chefs" className="font-inter text-body-sm text-gray-400 hover:text-gold transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-black rounded-sm">

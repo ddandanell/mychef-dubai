@@ -1,9 +1,11 @@
+import { Link } from 'react-router'
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
 import {
   CORPORATE_INVENTORY_INTRO,
   CORPORATE_INVENTORY_PILLARS,
   inventoryForPath,
 } from '@/content/corporateInventory'
+import { inquiryHref } from '@/lib/inquiry'
 
 type Props = {
   path: string
@@ -11,6 +13,7 @@ type Props = {
 }
 
 export default function CorporateInventory({ path, quoteHref = '#quote' }: Props) {
+  const resolvedQuoteHref = quoteHref === '/inquiry' ? inquiryHref(path) : quoteHref
   const sections = inventoryForPath(path)
   if (sections.length === 0) return null
   const isHub = path === '/corporate'
@@ -100,12 +103,21 @@ export default function CorporateInventory({ path, quoteHref = '#quote' }: Props
                 ))}
               </div>
               <p className="mt-8">
-                <a
-                  href={quoteHref}
-                  className="font-inter text-body-sm text-gold-ink underline underline-offset-4 hover:text-gold"
-                >
-                  Add this to a corporate proposal
-                </a>
+                {resolvedQuoteHref.startsWith('/') ? (
+                  <Link
+                    to={resolvedQuoteHref}
+                    className="font-inter text-body-sm text-gold-ink underline underline-offset-4 hover:text-gold"
+                  >
+                    Add this to a corporate proposal
+                  </Link>
+                ) : (
+                  <a
+                    href={resolvedQuoteHref}
+                    className="font-inter text-body-sm text-gold-ink underline underline-offset-4 hover:text-gold"
+                  >
+                    Add this to a corporate proposal
+                  </a>
+                )}
               </p>
             </div>
           </div>

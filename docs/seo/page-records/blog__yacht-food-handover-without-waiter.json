@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/yacht-food-handover-without-waiter",
+  "path": "/blog/yacht-food-handover-without-waiter",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Plan a yacht food delivery without onboard waiting staff: receiving contact, menu suitability, storage instructions, serving responsibility and returns.",
+  "keywords": {
+    "primary": "yacht food handover without waiter",
+    "secondary": [],
+    "primary_owner": "/blog/yacht-food-handover-without-waiter",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Yacht Food Handover Without a Waiter | myCHEF",
+    "description": "Plan a yacht food delivery without onboard waiting staff: receiving contact, menu suitability, storage instructions, serving responsibility and returns.",
+    "h1": [
+      "A Yacht Food Handover When No Waiter Is Boarding"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/yacht-food-handover-without-waiter",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/yacht-food-handover-without-waiter.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/yacht-food-handover-without-waiter.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 1042,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Confirm the arrangement with the operator first"
+      },
+      {
+        "level": "h2",
+        "text": "Choose food around the actual onboard tasks"
+      },
+      {
+        "level": "h2",
+        "text": "Name the person accepting the delivery"
+      },
+      {
+        "level": "h2",
+        "text": "Assign serving and clearing before departure"
+      },
+      {
+        "level": "h2",
+        "text": "Send one complete food brief"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "What galley details does a yacht chef need before boarding?"
+      },
+      {
+        "level": "h3",
+        "text": "A Yacht Party Food Timeline for Three Hours in Dubai"
+      },
+      {
+        "level": "h3",
+        "text": "How much does yacht catering cost in Dubai?"
+      },
+      {
+        "level": "h2",
+        "text": "Plan yacht catering arrangements in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "Choose the menu for your occasion."
+      },
+      {
+        "level": "h3",
+        "text": "Corporate menus & prices"
+      },
+      {
+        "level": "h3",
+        "text": "Private dinner menus & prices"
+      },
+      {
+        "level": "h2",
+        "text": "Yacht tables and catering details."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/topic/outdoor",
+        "anchor": "Outdoor & Destination Dining"
+      },
+      {
+        "url": "/blog/yacht-food-handover-without-waiter",
+        "anchor": "A Yacht Food Handover When No Waiter Is Boarding",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/yachts",
+      "anchor": "yacht catering arrangements in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/yachts",
+        "anchor": "yacht catering arrangements in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

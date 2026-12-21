@@ -14,14 +14,14 @@
       "food catering dubai",
       "home catering dubai",
       "catering dubai party",
-      "catering service in dubai",
-      "catering services in dubai",
+      "catering in dubai",
+      "dubai catering",
       "small catering dubai party",
       "full service catering dubai",
       "private catering dubai",
       "bespoke catering dubai",
       "outdoor catering dubai",
-      "party food catering dubai"
+      "catering near me"
     ],
     "primary_owner": "/catering-dubai",
     "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
@@ -31,10 +31,10 @@
     "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
   },
   "metadata": {
-    "title": "Catering Dubai | Menus, Prices & Event Service | myCHEF",
-    "description": "Catering in Dubai for homes, offices and events. Compare delivery, canapés, buffets and staffed service. Food delivery from AED 90pp for 10 guests, before VAT.",
+    "title": "Catering Dubai | Drop-Off From AED 90 | myCHEF",
+    "description": "Catering Dubai from AED 90 per person drop-off and AED 120 staffed buffet, before 5% VAT. Homes, offices and parties, with waiters when needed.",
     "h1": [
-      "Catering Dubai, made for your occasion."
+      "Catering Dubai for homes, offices and events."
     ]
   },
   "metadata_source": "local production prerender",
@@ -53,6 +53,7 @@
     "src/components/catering/CateringHub.tsx",
     "src/components/catering/CateringPlanningArticle.tsx",
     "src/components/catering/CateringPreviousWork.tsx",
+    "src/components/previous-work/WorkImage.tsx",
     "src/content/blogLinkRules.json",
     "src/content/blogMedia.json",
     "src/content/blogReadingLinks.json",
@@ -66,6 +67,8 @@
     "src/content/pageAuthority.json",
     "src/content/pageAuthority.ts",
     "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
     "src/content/privateChefDesign.ts",
     "src/content/serviceLinkRules.json",
     "src/content/siloMap.ts",
@@ -74,6 +77,8 @@
     "src/lib/blogEditorial.ts",
     "src/lib/blogImages.ts",
     "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
     "src/lib/jsonld.ts",
     "src/lib/lazyPreloadable.tsx",
     "src/lib/organizationSchema.ts",
@@ -86,7 +91,7 @@
   "content_review": {
     "baseline_observed": true,
     "baseline_word_count": 4399,
-    "current_word_count": 2732,
+    "current_word_count": 2439,
     "headings": [
       {
         "level": "h2",
@@ -110,6 +115,10 @@
       },
       {
         "level": "h2",
+        "text": "Client reviews"
+      },
+      {
+        "level": "h2",
         "text": "A little help. Or the whole catering team."
       },
       {
@@ -118,7 +127,7 @@
       },
       {
         "level": "h2",
-        "text": "Home catering in Dubai. Food delivered, hosting your way."
+        "text": "Food delivered. Hosting your way."
       },
       {
         "level": "h2",
@@ -210,18 +219,6 @@
       },
       {
         "level": "h3",
-        "text": "Do I need to know the format before I contact you?"
-      },
-      {
-        "level": "h3",
-        "text": "Can you do food only, without staff or setup?"
-      },
-      {
-        "level": "h3",
-        "text": "How is myCHEF different from a traditional catering company?"
-      },
-      {
-        "level": "h3",
         "text": "What is the minimum number of guests?"
       },
       {
@@ -246,35 +243,11 @@
       },
       {
         "level": "h3",
-        "text": "Do you cater small parties of 10 to 20 guests at home?"
-      },
-      {
-        "level": "h3",
-        "text": "Do you provide grazing tables, live stations, gala dinners and waiters?"
-      },
-      {
-        "level": "h3",
-        "text": "How do I compare catering companies in Dubai?"
-      },
-      {
-        "level": "h3",
         "text": "What is the cancellation window?"
       },
       {
         "level": "h3",
-        "text": "What happens if the party runs late?"
-      },
-      {
-        "level": "h3",
-        "text": "Is there a tasting?"
-      },
-      {
-        "level": "h3",
         "text": "Who is on the invoice, and when is the deposit due?"
-      },
-      {
-        "level": "h3",
-        "text": "I already have a planner, florist or rental company. Can you still help?"
       },
       {
         "level": "h2",
@@ -282,11 +255,19 @@
       },
       {
         "level": "h2",
-        "text": "Client reviews"
+        "text": "Choose the menu for your occasion."
+      },
+      {
+        "level": "h3",
+        "text": "Corporate menus & prices"
+      },
+      {
+        "level": "h3",
+        "text": "Private dinner menus & prices"
       },
       {
         "level": "h2",
-        "text": "See the dishes. See the prices."
+        "text": "See the details. Picture your occasion."
       }
     ],
     "baseline_findings": [
@@ -452,8 +433,8 @@
         "alt_anchors": []
       },
       {
-        "url": "/how-to-choose-caterer-dubai",
-        "anchor": "How to choose a caterer",
+        "url": "/best-catering-companies-dubai",
+        "anchor": "Best catering companies",
         "alt_anchors": []
       },
       {
@@ -491,13 +472,11 @@
     "do_not_link": [
       "/private-chef-dubai/our-chefs",
       "/chefs/sofia-pastry-chef",
-      "/staff-meals-catering-dubai",
       "/party-catering-dubai",
       "/finger-food-catering-dubai",
       "/film-crew-catering-dubai",
       "/corporate-catering-dubai",
       "/healthcare-catering-dubai",
-      "/school-catering-dubai",
       "/nursery-catering-dubai",
       "/university-catering-dubai",
       "/government-event-catering-dubai",
@@ -534,7 +513,55 @@
       "/event-catering-prices-2026",
       "/guides/event-catering-prices-2026",
       "/jbr",
-      "/luxury-catering-dubai"
+      "/luxury-catering-dubai",
+      "/apartment-private-dining-dubai",
+      "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
+      "/blog/best-catering-companies-for-schools-in-dubai",
+      "/blog/best-catering-companies-in-abu-dhabi",
+      "/blog/best-private-chefs-in-abu-dhabi",
+      "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
+      "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
+      "/blog/catering-for-facilities-management-firms-complete-guide",
+      "/blog/catering-for-international-schools-in-dubai-complete-guide",
+      "/blog/cateringdubai-ae-alternatives-in",
+      "/blog/cateringindubai-alternatives-in",
+      "/blog/cedar-tree-catering-alternatives-in",
+      "/blog/chef-maison-alternatives-in",
+      "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
+      "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
+      "/blog/dinner-party-menu-ideas-dubai",
+      "/blog/dish-ae-alternatives-in",
+      "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
+      "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
+      "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
+      "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
+      "/blog/how-to-choose-school-meals-catering-dubai",
+      "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
+      "/blog/monchef-alternatives-in",
+      "/blog/mychef-vs-cateringindubai-which-is-better-in",
+      "/blog/mychef-vs-chef-maison-which-is-better-in",
+      "/blog/mychef-vs-dish-ae-which-is-better-in",
+      "/blog/mychef-vs-monchef-which-is-better-in",
+      "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
+      "/blog/mychef-vs-taste-studio-which-is-better-in",
+      "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
+      "/blog/pinch-gourmet-alternatives-in",
+      "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
+      "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
+      "/blog/smart-catering-alternatives-in",
+      "/blog/take-a-chef-alternatives-in",
+      "/blog/taste-studio-alternatives-in",
+      "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
+      "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
+      "/corporate-catering-checklist-dubai",
+      "/corporate-retainer-dubai",
+      "/festive-catering-dubai",
+      "/guide/private-dining-dubai",
+      "/how-to-choose-caterer-dubai",
+      "/iftar-catering-dubai",
+      "/ramadan-catering-guide-dubai",
+      "/wedding-catering-menu-planning-dubai",
+      "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in"
     ]
   }
 }

@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /bar-services-dubai
 //     primary:     "bar services dubai"
@@ -322,7 +323,7 @@ export default function BarServices() {
             Bar services in Dubai, with professional bartenders, a mobile bar, glassware and a tailored drinks list. Alcohol-free options are available as standard; alcohol service requires a permitted venue and written confirmation.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 bar-hero-cta">Get My Bar Services Quote</Link>
+            <Link to={inquiryHref('/bar-services-dubai')} className="btn-primary opacity-0 translate-y-4 bar-hero-cta">Get My Bar Services Quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -352,7 +353,7 @@ export default function BarServices() {
             Bar service is quoted around the drinks menu, guest count, service hours and venue requirements. Your proposal identifies the bartending team, equipment and any additional arrangements, with 5% VAT shown separately. When booked with food, the bar forms part of one coordinated catering quote.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Pair the bar with <Link to="/cocktail-party-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">cocktail party catering</Link> when the food is passed canapés. A dedicated mocktail bar can provide a considered alcohol-free drinks service. For what a caterer can add beside the food, read <Link to="/blog/can-a-dubai-caterer-add-a-mocktail-or-drinks-station" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">mocktail and drinks stations</Link>.
+            Pair the bar with <Link to="/cocktail-party-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">cocktail party catering</Link> when the food is passed canapés. A dedicated mocktail bar can provide a considered alcohol-free drinks service. For what a caterer can add beside the food, read <Link to="/blog/can-a-dubai-caterer-add-a-mocktail-or-drinks-station" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">mocktail and drinks stations</Link>.
           </p>
         </div>
       </section>
@@ -455,7 +456,7 @@ export default function BarServices() {
           <div className="bar-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="bar-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -564,7 +565,7 @@ export default function BarServices() {
             Date, guest count, area and drinks brief. We typically reply within 15 minutes during business hours.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Get My Bar Services Quote</Link>
+            <Link to={inquiryHref('/bar-services-dubai')} className="btn-primary">Get My Bar Services Quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

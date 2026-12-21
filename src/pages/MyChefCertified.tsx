@@ -24,6 +24,7 @@ import TrustSignalStrip from '../components/TrustSignalStrip'
 import { breadcrumbSchema, faqPageSchema, serviceSchema } from '../utils/schema'
 import FaqAccordion from '../components/FaqAccordion'
 import { SectionLabel } from '../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I\'d like to know more about MyChef Certified (via mychef.ae/mychef-certified)')
@@ -220,7 +221,7 @@ export default function MyChefCertified() {
         <div className="absolute inset-0 bg-black/50" />
 
         <div className="relative z-10 container-custom text-center max-w-[800px] py-20">
-          <nav className="mb-6 opacity-0 translate-y-4 mc-hero-h1">
+          <nav className="mb-6 mc-hero-h1">
             <ol className="flex items-center justify-center gap-2 font-inter text-body-sm">
               <li><Link to="/" className="text-gray-400 hover:text-gold transition-colors">Home</Link></li>
               <li className="text-gray-400">/</li>
@@ -228,19 +229,19 @@ export default function MyChefCertified() {
             </ol>
           </nav>
 
-          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 opacity-0 translate-y-10 mc-hero-h1">
+          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 mc-hero-h1">
             myCHEF Certified Chefs
           </h1>
-          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 mc-hero-sub">
+          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed mc-hero-sub">
             The myCHEF selection standard covers identity, right to work, practical cooking, references and an initial supervised visit. It is our internal assessment process, with household service priced separately.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary opacity-0 translate-y-4 mc-hero-cta">Book a Certified Chef</Link>
+            <Link to={inquiryHref('/mychef-certified')} className="btn-primary mc-hero-cta">Book a Certified Chef</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-secondary opacity-0 translate-y-4 mc-hero-cta"
+              className="btn-secondary mc-hero-cta"
             >
               <Phone size={16} className="mr-2" />
               Chat on WhatsApp
@@ -263,13 +264,13 @@ export default function MyChefCertified() {
               myCHEF Certified is an internal selection standard, not a government licence. It includes document checks, a practical cooking assessment, references and supervised or smaller initial assignments. PIC certification is preferred; individual credentials are confirmed during assessment.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
-              The designation sits with <Link to="/trust-and-programs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">myCHEF trust and programmes</Link>.
+              The designation sits with <Link to="/trust-and-programs" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">myCHEF trust and programmes</Link>.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
               The house pays the published rate for the job. Quality extra is paid to the cook. Level 1 is starting. Level 2 is a month of consistently strong scores. Level 3 is that standard held for three months. Safety is a stop, not a score.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-              Read <Link to="/how-we-vet-our-chefs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">how chefs are checked</Link>, <Link to="/become-a-mychef" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">how chefs apply</Link>, or <Link to="/private-chef-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">private chef</Link> if the job is a household.
+              Read <Link to="/how-we-vet-our-chefs" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">how chefs are checked</Link>, <Link to="/become-a-mychef" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">how chefs apply</Link>, or <Link to="/private-chef-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">private chef</Link> if the job is a household.
             </p>
           <p className="font-inter text-body text-gray-500 leading-relaxed mt-5">Chefs preparing for an assessment can review our <Link to="/chef-training-academy" className="text-gold-ink underline underline-offset-4">chef training programme</Link> and ask which skills would benefit from further practice.</p>
           </div>
@@ -291,7 +292,7 @@ export default function MyChefCertified() {
               const Icon = item.icon
               return (
                 <div key={i} className="mc-inclusion-card bg-white p-8 opacity-0 translate-y-10">
-                  <Icon size={32} className="text-gold mb-4" />
+                  <Icon size={32} className="text-gold-ink mb-4" />
                   <h3 className="font-playfair text-h3 text-black mb-3">{item.title}</h3>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
                 </div>
@@ -382,7 +383,9 @@ export default function MyChefCertified() {
                     src={svc.image}
                     alt={svc.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    loading="lazy" decoding="async"/>
+                    loading="lazy" decoding="async"
+                  width={1344}
+                  height={752}/>
                 </div>
                 <div className="p-6">
                   <h4 className="font-playfair text-h4 text-white mb-2">{svc.title}</h4>
@@ -408,7 +411,7 @@ export default function MyChefCertified() {
             Every myCHEF Dubai chef is MyChef Certified. Tell us about your event and we will bring you a chef who has already earned our trust.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary">Book a Certified Chef</Link>
+            <Link to={inquiryHref('/mychef-certified')} className="btn-primary">Book a Certified Chef</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

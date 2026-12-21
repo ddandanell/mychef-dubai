@@ -136,7 +136,7 @@ export default function WeddingCateringCost() {
               <div className="grid sm:grid-cols-2 gap-4">
                 {costFacts.facts.map((fact) => (
                   <div key={fact.label} className="bg-white border border-gray-100 p-4">
-                    <span className="block font-inter text-xs uppercase tracking-wider text-gold mb-1">{fact.label}</span>
+                    <span className="block font-inter text-xs uppercase tracking-wider text-gold-ink mb-1">{fact.label}</span>
                     <span className="block font-inter text-body text-black font-medium">{fact.value}</span>
                   </div>
                 ))}

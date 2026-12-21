@@ -4129,7 +4129,6 @@ export const TRAILS: Record<string, Crumb[]> = {
 
 /** Routes whose own hero already draws a breadcrumb — the shared bar stays out of their way. */
 export const HERO_ROUTES: string[] = [
- "/",
  "/about",
  "/allergy-safe-catering-dubai",
  "/arabic-catering-dubai",

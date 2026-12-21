@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/page/7",
+  "path": "/blog/page/7",
+  "role": "indexable page",
+  "page_type": "Blog archive",
+  "silo": "Blog and Guides",
+  "purpose": "Page 7 of the myCHEF Dubai blog: private chef visits, catering guides, published AED prices, and how a dinner or office lunch in Dubai is planned.",
+  "keywords": {
+    "primary": null,
+    "secondary": [],
+    "primary_owner": null,
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Dubai Private Chef & Catering Blog, Page 7 | myCHEF",
+    "description": "Page 7 of the myCHEF Dubai blog: private chef visits, catering guides, published AED prices, and how a dinner or office lunch in Dubai is planned.",
+    "h1": [
+      "Blog – Page 7"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/page/7",
+    "robots": "index, follow",
+    "in_sitemap": false,
+    "redirect_to": null
+  },
+  "source_files": [],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 780,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Explore Our Guides by Theme"
+      },
+      {
+        "level": "h3",
+        "text": "Private Chef Guides"
+      },
+      {
+        "level": "h3",
+        "text": "Nurseries, Schools & Canteens"
+      },
+      {
+        "level": "h3",
+        "text": "Corporate & Team Catering"
+      },
+      {
+        "level": "h3",
+        "text": "Weddings, Parties & Celebrations"
+      },
+      {
+        "level": "h3",
+        "text": "Ramadan & Seasonal Dining"
+      },
+      {
+        "level": "h3",
+        "text": "Outdoor & Destination Dining"
+      },
+      {
+        "level": "h3",
+        "text": "Menus, Brunch & Dietary"
+      },
+      {
+        "level": "h2",
+        "text": "Insights for Dubai Hosts"
+      },
+      {
+        "level": "h3",
+        "text": "Family Dinner When Everyone Arrives at Different Times"
+      },
+      {
+        "level": "h3",
+        "text": "Catering Numbers for a Hybrid Workshop"
+      },
+      {
+        "level": "h3",
+        "text": "A Surprise Dinner Plan for Arrivals and Deliveries"
+      },
+      {
+        "level": "h3",
+        "text": "A Yacht Food Handover When No Waiter Is Boarding"
+      },
+      {
+        "level": "h3",
+        "text": "How long does meal prep stay fresh in the fridge?"
+      },
+      {
+        "level": "h3",
+        "text": "How do you change a scheduled meal-prep chef visit?"
+      },
+      {
+        "level": "h3",
+        "text": "How do you choose cooking days for a monthly chef plan?"
+      },
+      {
+        "level": "h3",
+        "text": "How long does a private chef home visit take in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "Can a private chef serve both Arabic and international dishes?"
+      },
+      {
+        "level": "h3",
+        "text": "Do private chefs in Dubai bring their own groceries and equipment?"
+      },
+      {
+        "level": "h3",
+        "text": "Is it safe to let a private chef cook in my home in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How to brief a chef for keto and gluten-free meals"
+      },
+      {
+        "level": "h2",
+        "text": "Want a Bespoke Menu?"
+      },
+      {
+        "level": "h2",
+        "text": "See the details. Picture your occasion."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/page/7",
+        "anchor": "Page 7",
+        "current": true
+      }
+    ]
+  }
+}

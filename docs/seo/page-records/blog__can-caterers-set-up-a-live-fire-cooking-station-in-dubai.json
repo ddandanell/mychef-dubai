@@ -1,0 +1,224 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/can-caterers-set-up-a-live-fire-cooking-station-in-dubai",
+  "path": "/blog/can-caterers-set-up-a-live-fire-cooking-station-in-dubai",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Planning live-fire catering Dubai? Check venue permission, fuel, equipment, staffing and clear-down before choosing a cooking station for your event.",
+  "keywords": {
+    "primary": "live-fire catering dubai",
+    "secondary": [],
+    "primary_owner": "/blog/can-caterers-set-up-a-live-fire-cooking-station-in-dubai",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Live-fire catering Dubai: Check venue suitability | myCHEF",
+    "description": "Planning live-fire catering Dubai? Check venue permission, fuel, equipment, staffing and clear-down before choosing a cooking station for your event.",
+    "h1": [
+      "Can caterers set up a live-fire cooking station in Dubai?"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/can-caterers-set-up-a-live-fire-cooking-station-in-dubai",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/can-caterers-set-up-a-live-fire-cooking-station-in-dubai.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/can-caterers-set-up-a-live-fire-cooking-station-in-dubai.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 2553,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Can caterers set up a live-fire cooking station in Dubai?"
+      },
+      {
+        "level": "h2",
+        "text": "Which cooking format fits your event?"
+      },
+      {
+        "level": "h3",
+        "text": "Charcoal cooking: confirm the full fuel cycle"
+      },
+      {
+        "level": "h3",
+        "text": "Wood-fired cooking: specify the equipment"
+      },
+      {
+        "level": "h2",
+        "text": "What makes a venue suitable for live-fire catering?"
+      },
+      {
+        "level": "h2",
+        "text": "Why does the scope of live-fire catering vary?"
+      },
+      {
+        "level": "h2",
+        "text": "What should the catering proposal include?"
+      },
+      {
+        "level": "h3",
+        "text": "Food and service"
+      },
+      {
+        "level": "h3",
+        "text": "Equipment and staffing"
+      },
+      {
+        "level": "h3",
+        "text": "Setup and departure"
+      },
+      {
+        "level": "h2",
+        "text": "How do you plan a menu around the station?"
+      },
+      {
+        "level": "h2",
+        "text": "Can you have live-fire catering on a balcony or rooftop?"
+      },
+      {
+        "level": "h2",
+        "text": "Does a live-fire chef also serve and clean up?"
+      },
+      {
+        "level": "h2",
+        "text": "What should you send before requesting a quote?"
+      },
+      {
+        "level": "h2",
+        "text": "FAQ"
+      },
+      {
+        "level": "h2",
+        "text": "One last check: plan backwards from departure"
+      },
+      {
+        "level": "h2",
+        "text": "Related guides"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "How much does yacht catering cost in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does BBQ catering cost in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "Custom yacht catering menus for dietary needs in Dubai"
+      },
+      {
+        "level": "h2",
+        "text": "Plan catering services in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "Find the menu for your next event."
+      },
+      {
+        "level": "h3",
+        "text": "Corporate menus & prices"
+      },
+      {
+        "level": "h2",
+        "text": "See the details. Picture your occasion."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/topic/outdoor",
+        "anchor": "Outdoor & Destination Dining"
+      },
+      {
+        "url": "/blog/can-caterers-set-up-a-live-fire-cooking-station-in-dubai",
+        "anchor": "Can caterers set up a live-fire cooking station in Dubai?",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/catering-dubai",
+      "anchor": "catering services in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/catering-dubai",
+        "anchor": "catering services in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

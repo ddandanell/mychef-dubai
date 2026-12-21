@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/weight-loss-meal-prep-dubai-chef-cooked-vs-packaged",
+  "path": "/blog/weight-loss-meal-prep-dubai-chef-cooked-vs-packaged",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Compare weight loss meal prep in Dubai: chef-cooked meals in your kitchen or packaged delivery. Check portions, nutrition information and kitchen access.",
+  "keywords": {
+    "primary": "weight loss meal prep in dubai",
+    "secondary": [],
+    "primary_owner": "/blog/weight-loss-meal-prep-dubai-chef-cooked-vs-packaged",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Weight Loss Meal Prep in Dubai: Chef or Packaged? | myCHEF",
+    "description": "Compare weight loss meal prep in Dubai: chef-cooked meals in your kitchen or packaged delivery. Check portions, nutrition information and kitchen access.",
+    "h1": [
+      "Weight loss meal prep in Dubai: chef or packaged meals?"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/weight-loss-meal-prep-dubai-chef-cooked-vs-packaged",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/weight-loss-meal-prep-dubai-chef-cooked-vs-packaged.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/weight-loss-meal-prep-dubai-chef-cooked-vs-packaged.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 1156,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "What each format actually requires"
+      },
+      {
+        "level": "h2",
+        "text": "When chef-cooked meal prep fits"
+      },
+      {
+        "level": "h2",
+        "text": "When packaged delivery fits"
+      },
+      {
+        "level": "h2",
+        "text": "What a weight-management brief should include"
+      },
+      {
+        "level": "h2",
+        "text": "A one-day worked example"
+      },
+      {
+        "level": "h2",
+        "text": "Questions to settle before committing"
+      },
+      {
+        "level": "h2",
+        "text": "FAQ"
+      },
+      {
+        "level": "h3",
+        "text": "Does chef-cooked meal prep include calorie counts?"
+      },
+      {
+        "level": "h3",
+        "text": "Can a chef follow a plan from my dietitian?"
+      },
+      {
+        "level": "h3",
+        "text": "Will a weight loss meal plan in Dubai guarantee results?"
+      },
+      {
+        "level": "h3",
+        "text": "Can my family eat the same food?"
+      },
+      {
+        "level": "h2",
+        "text": "Related guides"
+      },
+      {
+        "level": "h2",
+        "text": "Start with one working day"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "How do you brief a meal-prep chef on a nutrition plan?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does weekly meal prep cost in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How long does meal prep stay fresh in the fridge?"
+      },
+      {
+        "level": "h2",
+        "text": "Plan private chef services in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "See the details. Picture your occasion."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/topic/menus-dietary",
+        "anchor": "Menus, Brunch & Dietary"
+      },
+      {
+        "url": "/blog/weight-loss-meal-prep-dubai-chef-cooked-vs-packaged",
+        "anchor": "Weight loss meal prep in Dubai: chef or packaged meals?",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/private-chef-dubai",
+      "anchor": "private chef services in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/private-chef-dubai",
+        "anchor": "private chef services in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

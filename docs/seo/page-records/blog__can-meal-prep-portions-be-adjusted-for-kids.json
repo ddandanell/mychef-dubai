@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/can-meal-prep-portions-be-adjusted-for-kids",
+  "path": "/blog/can-meal-prep-portions-be-adjusted-for-kids",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Yes — agree children's meal-prep portions by appetite and routine, not age. A briefing table, packing options and a review method for Dubai households.",
+  "keywords": {
+    "primary": "meal prep portions for kids",
+    "secondary": [],
+    "primary_owner": "/blog/can-meal-prep-portions-be-adjusted-for-kids",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Meal Prep Portions for Kids: What to Agree | myCHEF",
+    "description": "Yes — agree children's meal-prep portions by appetite and routine, not age. A briefing table, packing options and a review method for Dubai households.",
+    "h1": [
+      "Can meal prep portions be adjusted for kids?"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/can-meal-prep-portions-be-adjusted-for-kids",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/can-meal-prep-portions-be-adjusted-for-kids.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/can-meal-prep-portions-be-adjusted-for-kids.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 810,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "What to agree before the first cooking session"
+      },
+      {
+        "level": "h2",
+        "text": "Three ways to pack a child's meal"
+      },
+      {
+        "level": "h2",
+        "text": "Preferences, requirements and professional advice"
+      },
+      {
+        "level": "h2",
+        "text": "A worked review after the first week (hypothetical)"
+      },
+      {
+        "level": "h2",
+        "text": "What to send with your enquiry"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "How do you brief a meal-prep chef on a nutrition plan?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does weekly meal prep cost in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How long does meal prep stay fresh in the fridge?"
+      },
+      {
+        "level": "h2",
+        "text": "Plan our private chef service in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "See the details. Picture your occasion."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/topic/private-chef",
+        "anchor": "Private Chef Guides"
+      },
+      {
+        "url": "/blog/can-meal-prep-portions-be-adjusted-for-kids",
+        "anchor": "Can meal prep portions be adjusted for kids?",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/private-chef-dubai",
+      "anchor": "our private chef service in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/private-chef-dubai",
+        "anchor": "our private chef service in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

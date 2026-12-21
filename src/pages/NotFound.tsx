@@ -1,5 +1,6 @@
 import { Link } from 'react-router'
 import SEO from '@/components/SEO'
+import { inquiryHref } from '@/lib/inquiry'
 
 export default function NotFound() {
   return (
@@ -27,7 +28,7 @@ export default function NotFound() {
             <Link to="/" className="btn-primary text-center">
               Back to Home
             </Link>
-            <Link to="/inquiry" className="btn-secondary text-center">
+            <Link to={inquiryHref('/404')} className="btn-secondary text-center">
               Request your quote
             </Link>
           </div>

@@ -159,7 +159,7 @@ const faqs = [
   { q: "What is included in the price, and are there any hidden fees?", a: "Every anniversary booking includes menu design, ingredient sourcing and shopping, on-site cooking, plating and course-by-course service, and full cleanup afterwards, so there are no surprise add-ons. Serving staff are optional and quoted separately if you want them, and 5% VAT is shown clearly on your quote. You can see exactly [how it works](/how-it-works) before you commit to anything." },
   { q: "Is your food halal and prepared to Dubai food-safety standards?", a: "Yes. We source halal ingredients by default and our chefs and kitchens operate to Dubai Municipality food-safety standards, so your anniversary dinner is both compliant and safe. If you have specific requirements around sourcing or preparation, just tell us when we design your menu and we will confirm everything in advance." },
   { q: "When is a chef at home a better brief than a restaurant for an anniversary?", a: "When you want the clock, the guest list and the kitchen to stay yours. We cook in your kitchen, plate, and clear down. Two covers belong on [romantic dinner](/romantic-dinner-dubai). Friends at the table belong on [private party catering](/private-party-catering-dubai). Compare a household visit on [private chef in Dubai](/private-chef-dubai)." },
-  { q: "Can you plan a surprise anniversary dinner for my partner?", a: "Absolutely. Surprise anniversary dinners are one of our most-loved requests, and we plan every detail in advance so the evening is delivered seamlessly while you focus on the moment. We coordinate the arrival timing, menu, and table styling quietly with you, so all your partner sees is a beautifully set table and a chef ready to cook." },
+  { q: "Can you plan a surprise anniversary dinner for my partner?", a: "Absolutely. Surprise anniversary dinners are one of our most-loved requests, and we plan every detail in advance so arrivals, cooking and clearing stay on schedule while you host. We coordinate the arrival timing, menu, and table styling quietly with you, so all your partner sees is a beautifully set table and a chef ready to cook." },
   { q: "How many guests can you cater for an anniversary celebration?", a: "There is no strict minimum, so we cater everything from an intimate dinner for two to a larger milestone gathering for family and close friends. For bigger celebrations we scale the menu, service, and celebration dessert to your guest count, and can add optional serving staff to keep everything flowing smoothly." },
   { q: "Do you bring everything, or do we need to provide anything?", a: "We bring the ingredients and cook in your own kitchen, needing only a standard setup with an oven, hob, and worktop space to work from. If your menu calls for any special tableware, glassware, or equipment, we will confirm the details with you in advance so nothing is left to chance on the night. You simply relax while we handle setup, service, and cleanup." },
   { q: "Can you set a romantic table with candles, flowers, and styling?", a: "Yes. Elegant table setting and styling with linens, tableware, and a considered romantic scene is part of our anniversary service, and we can layer in candles, florals, and personal touches on request. Tell us the mood you want and we will design the setting to match, from soft and intimate to a grander milestone celebration." },
@@ -345,16 +345,16 @@ export default function AnniversaryCatering() {
           </h2>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
             Anniversary catering Dubai is either dinner for two or a house night with friends. Two covers marking a year sit on{' '}
-            <Link to="/romantic-dinner-dubai" className="text-gold hover:text-gold-light transition-colors underline underline-offset-2">romantic dinner Dubai</Link>
+            <Link to="/romantic-dinner-dubai" className="text-gold-ink hover:text-gold transition-colors underline underline-offset-2">romantic dinner Dubai</Link>
             . Friends at the table, a toast, a kitchen that may not plate everyone at once: that is this sitting, and it redirects into private party catering.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
             A staffed buffet starts from AED 120 per person. Chef-led plated dining is AED 700–950. The date-night package for two is from AED 2,400. All before 5% VAT. A proposal dinner is a different brief on{' '}
-            <Link to="/proposal-dinner-dubai" className="text-gold hover:text-gold-light transition-colors underline underline-offset-2">proposal dinner Dubai</Link>
+            <Link to="/proposal-dinner-dubai" className="text-gold-ink hover:text-gold transition-colors underline underline-offset-2">proposal dinner Dubai</Link>
             . A tasting as the product sits on{' '}
-            <Link to="/luxury-dining-experiences" className="text-gold hover:text-gold-light transition-colors underline underline-offset-2">luxury dining experiences</Link>
+            <Link to="/luxury-dining-experiences" className="text-gold-ink hover:text-gold transition-colors underline underline-offset-2">luxury dining experiences</Link>
             . Send the date through{' '}
-            <Link to="/inquiry" className="text-gold hover:text-gold-light transition-colors underline underline-offset-2">inquiry</Link>.
+            <Link to="/inquiry" className="text-gold-ink hover:text-gold transition-colors underline underline-offset-2">inquiry</Link>.
           </p>
         </div>
       </section>
@@ -409,8 +409,8 @@ export default function AnniversaryCatering() {
           </div>
           <p className="font-inter text-body-sm text-gray-500 text-center max-w-[680px] mx-auto mt-10 leading-relaxed">
             For a grander evening, explore our{' '}
-            <Link to="/luxury-dining-experiences" className="text-gold hover:text-gold-dark transition-colors underline underline-offset-2">luxury dining experiences</Link>, or browse our full range of{' '}
-            <Link to="/catering-dubai" className="text-gold hover:text-gold-dark transition-colors underline underline-offset-2">catering in Dubai</Link>.
+            <Link to="/luxury-dining-experiences" className="text-gold-ink hover:text-gold-dark transition-colors underline underline-offset-2">luxury dining experiences</Link>, or browse our full range of{' '}
+            <Link to="/catering-dubai" className="text-gold-ink hover:text-gold-dark transition-colors underline underline-offset-2">catering in Dubai</Link>.
           </p>
         </div>
       </section>
@@ -425,7 +425,7 @@ export default function AnniversaryCatering() {
           <div className="an-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="an-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>

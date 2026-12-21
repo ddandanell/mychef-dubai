@@ -53,6 +53,7 @@ import {
 } from '@/content/navClusters'
 import { cn } from '@/lib/utils'
 import { MENU_NAV_CHILDREN, MENU_NAV_GROUPS } from '@/content/catalogues/menuDiscovery'
+import { buildWhatsAppLink } from '@/lib/whatsapp'
 
 type NavMega =
   | 'private-chef'
@@ -177,9 +178,10 @@ const navLinks: NavItem[] = [
   },
 ]
 
-const WHATSAPP_NUMBER = '971551744849'
-const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF, I would like a quote — here is what I am planning:')
-const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`
+const WHATSAPP_LINK = buildWhatsAppLink(
+  'Hi myCHEF, I would like a quote — here is what I am planning:',
+  { source: 'mychef.ae', medium: 'navbar', campaign: 'global_nav' },
+)
 
 const navLinkClass =
   'relative whitespace-nowrap font-inter text-[11px] font-medium uppercase tracking-[0.07em] 2xl:text-[12px] 2xl:tracking-[0.09em] antialiased text-white/85 transition-colors duration-300 hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded-sm after:absolute after:-bottom-1 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 after:ease-out hover:after:scale-x-100'
@@ -255,6 +257,12 @@ export default function Navbar() {
 
   return (
     <>
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-gold focus:text-black focus:px-4 focus:py-2 focus:font-inter focus:text-sm focus:font-medium focus:outline-none focus:ring-2 focus:ring-white"
+      >
+        Skip to main content
+      </a>
       <NavigationMenu
         value={menu}
         onValueChange={(next) => {

@@ -19,6 +19,7 @@ import SEO from '../../components/SEO'
 import TrustSignalStrip from '../../components/TrustSignalStrip'
 import FaqAccordion from '../../components/FaqAccordion'
 import { SectionLabel } from '../../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 
 const WHATSAPP_NUMBER = '971551744849'
@@ -225,7 +226,7 @@ export default function BuffetVsPlated() {
         <div className="absolute inset-0 bg-black/50" />
 
         <div className="relative z-10 container-custom text-center max-w-[800px] py-20">
-          <nav className="mb-6 opacity-0 translate-y-4 bp-hero-h1">
+          <nav className="mb-6 bp-hero-h1">
             <ol className="flex items-center justify-center gap-2 font-inter text-body-sm">
               <li><Link to="/" className="text-gray-400 hover:text-gold transition-colors">Home</Link></li>
               <li className="text-gray-400">/</li>
@@ -235,19 +236,19 @@ export default function BuffetVsPlated() {
             </ol>
           </nav>
 
-          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 opacity-0 translate-y-10 bp-hero-h1">
+          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 bp-hero-h1">
             Buffet vs Plated Dubai
           </h1>
-          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 bp-hero-sub">
+          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed bp-hero-sub">
             Compare a staffed buffet from AED 120 per person for 20 guests with bespoke plated dining at AED 700–950 per person. Guest flow, service style and venue facilities help determine the right choice.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 bp-hero-cta">Request your quote</Link>
+            <Link to={inquiryHref('/buffet-vs-plated-dubai')} className="btn-primary bp-hero-cta">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-secondary opacity-0 translate-y-4 bp-hero-cta"
+              className="btn-secondary bp-hero-cta"
             >
               <Phone size={16} className="mr-2" />
               Chat on WhatsApp
@@ -325,11 +326,11 @@ export default function BuffetVsPlated() {
               <h3 className="font-playfair text-h3 text-black mb-6">Buffet Service</h3>
               <div className="space-y-4">
                 <div>
-                  <h4 className="font-inter text-sm uppercase tracking-wider text-gold mb-2">Pros</h4>
+                  <h4 className="font-inter text-sm uppercase tracking-wider text-gold-ink mb-2">Pros</h4>
                   <ul className="space-y-2">
                     {buffetPros.map((item, i) => (
                       <li key={i} className="flex gap-3">
-                        <Check size={16} className="text-gold flex-shrink-0 mt-1" />
+                        <Check size={16} className="text-gold-ink flex-shrink-0 mt-1" />
                         <span className="font-inter text-body-sm text-gray-500 leading-relaxed">{item}</span>
                       </li>
                     ))}
@@ -352,11 +353,11 @@ export default function BuffetVsPlated() {
               <h3 className="font-playfair text-h3 text-black mb-6">Plated Service</h3>
               <div className="space-y-4">
                 <div>
-                  <h4 className="font-inter text-sm uppercase tracking-wider text-gold mb-2">Pros</h4>
+                  <h4 className="font-inter text-sm uppercase tracking-wider text-gold-ink mb-2">Pros</h4>
                   <ul className="space-y-2">
                     {platedPros.map((item, i) => (
                       <li key={i} className="flex gap-3">
-                        <Check size={16} className="text-gold flex-shrink-0 mt-1" />
+                        <Check size={16} className="text-gold-ink flex-shrink-0 mt-1" />
                         <span className="font-inter text-body-sm text-gray-500 leading-relaxed">{item}</span>
                       </li>
                     ))}
@@ -446,7 +447,7 @@ export default function BuffetVsPlated() {
             Tell us about your guest count, venue, and occasion. We will recommend a format and build a menu that fits.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request your quote</Link>
+            <Link to={inquiryHref('/buffet-vs-plated-dubai')} className="btn-primary">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

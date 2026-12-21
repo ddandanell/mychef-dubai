@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/page/14",
+  "path": "/blog/page/14",
+  "role": "indexable page",
+  "page_type": "Blog archive",
+  "silo": "Blog and Guides",
+  "purpose": "Page 14 of the myCHEF Dubai blog: private chef visits, catering guides, published AED prices, and how a dinner or office lunch in Dubai is planned.",
+  "keywords": {
+    "primary": null,
+    "secondary": [],
+    "primary_owner": null,
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Dubai Private Chef & Catering Blog, Page 14 | myCHEF",
+    "description": "Page 14 of the myCHEF Dubai blog: private chef visits, catering guides, published AED prices, and how a dinner or office lunch in Dubai is planned.",
+    "h1": [
+      "Blog – Page 14"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/page/14",
+    "robots": "index, follow",
+    "in_sitemap": false,
+    "redirect_to": null
+  },
+  "source_files": [],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 455,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Explore Our Guides by Theme"
+      },
+      {
+        "level": "h3",
+        "text": "Private Chef Guides"
+      },
+      {
+        "level": "h3",
+        "text": "Nurseries, Schools & Canteens"
+      },
+      {
+        "level": "h3",
+        "text": "Corporate & Team Catering"
+      },
+      {
+        "level": "h3",
+        "text": "Weddings, Parties & Celebrations"
+      },
+      {
+        "level": "h3",
+        "text": "Ramadan & Seasonal Dining"
+      },
+      {
+        "level": "h3",
+        "text": "Outdoor & Destination Dining"
+      },
+      {
+        "level": "h3",
+        "text": "Menus, Brunch & Dietary"
+      },
+      {
+        "level": "h2",
+        "text": "Insights for Dubai Hosts"
+      },
+      {
+        "level": "h3",
+        "text": "Weekly Meal Prep vs Hiring a Full-Time Chef in Dubai"
+      },
+      {
+        "level": "h3",
+        "text": "How to Plan a Birthday Dinner at Home in Dubai"
+      },
+      {
+        "level": "h3",
+        "text": "Planning a Dinner in Palm Jumeirah: Kitchen and Access Checklist"
+      },
+      {
+        "level": "h2",
+        "text": "Want a Bespoke Menu?"
+      },
+      {
+        "level": "h2",
+        "text": "See the details. Picture your occasion."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/page/14",
+        "anchor": "Page 14",
+        "current": true
+      }
+    ]
+  }
+}

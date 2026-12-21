@@ -27,6 +27,7 @@ import SEO from '../components/SEO'
 import { breadcrumbSchema, faqPageSchema, serviceSchema } from '../utils/schema'
 import FaqAccordion from '../components/FaqAccordion'
 import { SectionLabel } from '../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I\'d like to learn more about how you vet your chefs (via mychef.ae/how-we-vet-our-chefs)')
@@ -227,7 +228,7 @@ export default function HowWeVetOurChefs() {
               No system removes every risk. No chef is guaranteed work. We match the brief to the person who is available and right for it. If the match is wrong, we change the chef. The Food Profile stays with the household so the next visit is not a restart.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-              Also read <Link to="/booking-protection-insurance" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">how a booking is protected</Link>, <Link to="/our-chefs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">who cooks</Link>, or <Link to="/become-a-mychef" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">how chefs apply</Link>.
+              Also read <Link to="/booking-protection-insurance" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">how a booking is protected</Link>, <Link to="/our-chefs" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">who cooks</Link>, or <Link to="/become-a-mychef" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">how chefs apply</Link>.
             </p>
           </div>
         </div>
@@ -248,7 +249,7 @@ export default function HowWeVetOurChefs() {
               const Icon = step.icon
               return (
                 <div key={i} className="vet-step-item bg-white p-8 opacity-0 translate-y-10">
-                  <Icon size={32} className="text-gold mb-4" />
+                  <Icon size={32} className="text-gold-ink mb-4" />
                   <h3 className="font-playfair text-h3 text-black mb-3">{step.title}</h3>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{step.description}</p>
                 </div>
@@ -349,7 +350,7 @@ export default function HowWeVetOurChefs() {
             Every myCHEF Dubai chef is verified, assessed, and reviewed. Tell us about your event and we will bring you the right chef.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary">Request a quote</Link>
+            <Link to={inquiryHref('/how-we-vet-our-chefs')} className="btn-primary">Request a quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /dessert-table-catering-dubai
 //     primary:     "dessert table catering dubai"
@@ -178,7 +179,7 @@ const faqs = [
   { q: "How long does the dessert table need for set-up on the day?", a: "Our team typically arrives ahead of your guests to build and style the table, with the exact window depending on the size and complexity of the display. When you book, we confirm an arrival time that fits your run sheet, so everything is photographed and perfect before the celebration begins." },
   { q: "Can I add a live dessert or coffee station to the table?", a: "Yes. We can pair your dessert table with live finishes and a barista-style [coffee and tea service](/catering-dubai), which works beautifully to close corporate events and private dinners. Live stations add interaction and a warm final touch alongside the styled sweets." },
   { q: "What's the difference between a dessert table and a grazing table?", a: "A dessert table focuses entirely on sweets, a centrepiece cake, patisserie, and bite-sized treats styled into a display, while a [grazing table](/grazing-table-dubai) leans savoury with cheeses, charcuterie, fruit, and dips. Many hosts book both, or a combined sweet-and-savoury spread, and we style either to match your event." },
-  { q: "Can a dessert table be part of full-service catering for my event?", a: "Yes. Our dessert tables slot seamlessly into full-service catering, so you can have canapés, a plated or buffet meal, and a styled sweet finish all handled by one team. Booking everything together keeps the styling cohesive and the logistics simple. See how it fits within our wider [catering in Dubai](/catering-dubai)." },
+  { q: "Can a dessert table be part of full-service catering for my event?", a: "Yes. Our dessert tables run alongside full-service catering under one schedule, so you can have canapés, a plated or buffet meal, and a styled sweet finish all handled by one team. Booking everything together keeps the styling cohesive and the logistics simple. See how it fits within our wider [catering in Dubai](/catering-dubai)." },
   {
     q: 'What goes into the dessert table catering Dubai price?',
     a: 'Dessert tables are quoted individually. Guest count, cake, patisserie and staffing move the figure. Send the date, headcount and venue for an itemised proposal with 5% VAT on its own line.',
@@ -344,7 +345,7 @@ export default function DessertTableCatering() {
             Dessert table catering in Dubai, with a centrepiece cake, a considered selection of patisserie and a styled display at your venue. The menu, quantities and setup are quoted for your occasion.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 des-hero-cta">Get a Dessert Table Quote</Link>
+            <Link to={inquiryHref('/dessert-table-catering-dubai')} className="btn-primary opacity-0 translate-y-4 des-hero-cta">Get a Dessert Table Quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -368,10 +369,10 @@ export default function DessertTableCatering() {
             What dessert table catering Dubai is
           </h2>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
-            Dessert table catering in Dubai combines a centrepiece cake and individual sweets in a coordinated display. The final price depends on the selection, guest count and styling, quoted as part of your catering or as an agreed addition. <Link to="/chefs/matteo-pastry-chef" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Pastry chef Matteo Moretti</Link> leads pastry when the brief needs that kitchen.
+            Dessert table catering in Dubai combines a centrepiece cake and individual sweets in a coordinated display. The final price depends on the selection, guest count and styling, quoted as part of your catering or as an agreed addition. <Link to="/chefs/matteo-pastry-chef" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">Pastry chef Matteo Moretti</Link> leads pastry when the brief needs that kitchen.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            A <Link to="/wedding-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">wedding</Link> sweet table sits next to the meal, not instead of it. Birthdays, baby showers and a finish after dinner use the same method: guest count, heat, diets, pack-down. A gelato cart can be discussed as a live station alongside your dessert selection. See <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering in Dubai</Link> for the rest of the night. If you are adding sweets to a published package, read <Link to="/blog/can-a-dessert-table-be-added-to-a-catering-package-in-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">whether a dessert table can join a catering package</Link>.
+            A <Link to="/wedding-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">wedding</Link> sweet table sits next to the meal, not instead of it. Birthdays, baby showers and a finish after dinner use the same method: guest count, heat, diets, pack-down. A gelato cart can be discussed as a live station alongside your dessert selection. See <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering in Dubai</Link> for the rest of the night. If you are adding sweets to a published package, read <Link to="/blog/can-a-dessert-table-be-added-to-a-catering-package-in-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">whether a dessert table can join a catering package</Link>.
           </p>
         </div>
       </section>
@@ -441,7 +442,7 @@ export default function DessertTableCatering() {
           <div className="des-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="des-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -552,7 +553,7 @@ export default function DessertTableCatering() {
             Date, guest count and whether this is a table on its own or a finish after the meal. We typically reply within 15 minutes during business hours.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Get a Dessert Table Quote</Link>
+            <Link to={inquiryHref('/dessert-table-catering-dubai')} className="btn-primary">Get a Dessert Table Quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /vegan-catering-dubai
 //     primary:     "vegan catering dubai"
@@ -332,7 +333,7 @@ export default function VeganCatering() {
             Vegan catering in Dubai, with creative menus built around vegetables, grains, pulses and seasonal produce. Every agreed dish excludes animal-derived ingredients, including dairy, eggs, honey and gelatin.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 vgn-hero-cta">Request your quote</Link>
+            <Link to={inquiryHref('/vegan-catering-dubai')} className="btn-primary opacity-0 translate-y-4 vgn-hero-cta">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -361,7 +362,7 @@ export default function VeganCatering() {
             Your proposal sets out the menu, guest count, service team and venue requirements. Review the inclusions, ingredient arrangements and final price before confirming your booking.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            If dairy is allowed, see <Link to="/vegetarian-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">vegetarian catering Dubai</Link>. For dairy-free or nut-free lines that are not fully vegan, start with <Link to="/allergy-safe-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">allergy-safe catering</Link>. Formats sit on <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering in Dubai</Link>.
+            If dairy is allowed, see <Link to="/vegetarian-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">vegetarian catering Dubai</Link>. For dairy-free or nut-free lines that are not fully vegan, start with <Link to="/allergy-safe-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">allergy-safe catering</Link>. Formats sit on <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering in Dubai</Link>.
           </p>
         </div>
       </section>
@@ -431,7 +432,7 @@ export default function VeganCatering() {
           <div className="vgn-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="vgn-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -542,7 +543,7 @@ export default function VeganCatering() {
             Name the headcount, whether the whole table is vegan, and any other allergens. We put that on the first menu draft and quote the night as an itemised figure.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request your quote</Link>
+            <Link to={inquiryHref('/vegan-catering-dubai')} className="btn-primary">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

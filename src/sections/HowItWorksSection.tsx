@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { Link } from 'react-router'
+import { inquiryHref } from '@/lib/inquiry'
 import gsap from 'gsap'
 import { useScrollTrigger } from '@/hooks/useScrollTrigger'
 import { SectionLabel } from '@/components/system'
@@ -91,7 +92,7 @@ export default function HowItWorksSection() {
               <span className="absolute left-0 top-[6px] h-[9px] w-[9px] bg-gold-ink lg:top-0" aria-hidden="true" />
               <p className="flex items-center gap-3 mb-3 font-playfair text-h3 leading-none text-gold-ink" aria-hidden="true">
                 {step.number}
-                {index < steps.length - 1 && <span className="hidden lg:inline font-inter text-body text-gold/60">→</span>}
+                {index < steps.length - 1 && <span className="hidden lg:inline font-inter text-body text-gold-ink/60">→</span>}
               </p>
               <h3 className="font-playfair text-h4 text-black mb-2">
                 <span className="sr-only">Step {index + 1}: </span>
@@ -106,7 +107,7 @@ export default function HowItWorksSection() {
 
         {/* CTA — sits with the argument, not centered beneath it */}
         <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
-          <Link to="/inquiry" className="btn-primary focus-visible:ring-offset-cream">
+          <Link to={inquiryHref('/')} className="btn-primary focus-visible:ring-offset-cream">
             Request your quote
           </Link>
           <p className="font-inter text-body-sm text-gray-500">The price is agreed in your proposal, before the day.</p>

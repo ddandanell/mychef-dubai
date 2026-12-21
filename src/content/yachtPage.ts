@@ -11,7 +11,7 @@ import {
 export const YACHT_SEO = {
   title: 'Yacht Catering Dubai | From AED 280 | myCHEF',
   description:
-    'Yacht catering Dubai from AED 280 per person, before 5% VAT. Canapés, buffets and an onboard chef for a boat you have already booked. Share the marina and guest count.',
+    'Yacht catering Dubai from AED 280 per person, before 5% VAT. Canapés, buffets and an onboard chef for a boat already booked. Share marina and guests.',
   h1: 'Yacht Catering Dubai',
   ogTitle: 'Yacht Catering Dubai | Menus & Onboard Service',
 } as const
@@ -25,7 +25,7 @@ export const YACHT_HERO = {
   eyebrow: 'Chefs, menus and onboard service',
   h1: YACHT_SEO.h1,
   support:
-    "Canapés, buffets or a private chef on a yacht you already have booked. Boat catering, yacht party catering and yacht catering packages start from AED 280 per person, before 5% VAT. A small yacht and a Dubai Harbour loading window are planned with the captain. Food to bring on a yacht party is finished onboard when the galley allows. Mediterranean menus are a common brief. myCHEF does not supply the boat.",
+    "Canapés, buffets or a private chef for a yacht you have booked. From AED 280/person before VAT. Boat not supplied.",
   priceLine: `Example menus from ${formatYachtAed(YACHT_MENU_FORMATS[1].perGuestAed)} per guest*`,
   priceNote:
     '*113-guest example, before 5% VAT. Your proposal confirms the full service and price.',
@@ -41,7 +41,7 @@ export const YACHT_FULL_SERVICE = {
   label: 'What you get',
   h2: 'Yacht Catering Dubai — one team for the food experience',
   intro:
-    'A successful catered charter brings the menu, preparation and service together. We assess the galley, coordinate loading with the captain and plan staffing around the vessel and itinerary. Your proposal sets out the food, equipment, service and clear-down responsibilities.',
+    'A successful catered charter brings the menu, preparation and service together. Boat catering, yacht party catering and yacht catering packages start from AED 280 per person, before 5% VAT. A small yacht and a Dubai Harbour loading window are planned with the captain, Mediterranean menus are a common brief, and food to bring on a yacht party is finished onboard when the galley allows. myCHEF does not supply the boat; your proposal sets out the food, equipment, service and clear-down responsibilities.',
   items: [
     {
       title: 'Food',

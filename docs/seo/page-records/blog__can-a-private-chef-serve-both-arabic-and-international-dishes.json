@@ -1,0 +1,204 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/can-a-private-chef-serve-both-arabic-and-international-dishes",
+  "path": "/blog/can-a-private-chef-serve-both-arabic-and-international-dishes",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Plan Arabic and international dishes as one meal. Agree the dishes, dietary requirements, serving format and kitchen needs before approving your menu.",
+  "keywords": {
+    "primary": "private chef arabic and international menu",
+    "secondary": [],
+    "primary_owner": "/blog/can-a-private-chef-serve-both-arabic-and-international-dishes",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Arabic & International Dishes: Plan One Menu | myCHEF",
+    "description": "Plan Arabic and international dishes as one meal. Agree the dishes, dietary requirements, serving format and kitchen needs before approving your menu.",
+    "h1": [
+      "Can a private chef serve both Arabic and international dishes?"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/can-a-private-chef-serve-both-arabic-and-international-dishes",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/can-a-private-chef-serve-both-arabic-and-international-dishes.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/can-a-private-chef-serve-both-arabic-and-international-dishes.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 2448,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Can a private chef serve both Arabic and international dishes?"
+      },
+      {
+        "level": "h2",
+        "text": "What does a balanced mixed-cuisine menu look like?"
+      },
+      {
+        "level": "h3",
+        "text": "Illustrative menu: Arabic starters, international main"
+      },
+      {
+        "level": "h3",
+        "text": "Illustrative menu: Arabic main, international supporting dishes"
+      },
+      {
+        "level": "h2",
+        "text": "Should the chef mix cuisines within each dish?"
+      },
+      {
+        "level": "h2",
+        "text": "How should you brief the chef?"
+      },
+      {
+        "level": "h2",
+        "text": "How do you check whether a chef suits both cuisines?"
+      },
+      {
+        "level": "h2",
+        "text": "Why does a mixed-cuisine proposal vary?"
+      },
+      {
+        "level": "h2",
+        "text": "What should you check in a Dubai home or venue?"
+      },
+      {
+        "level": "h2",
+        "text": "Can Arabic and international dishes share dietary requirements?"
+      },
+      {
+        "level": "h2",
+        "text": "Do you need separate menus for children or selective eaters?"
+      },
+      {
+        "level": "h2",
+        "text": "FAQ"
+      },
+      {
+        "level": "h2",
+        "text": "Before you approve the menu"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "How much does wedding catering cost per head in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does canapé catering cost per guest in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does a grazing table cost in Dubai?"
+      },
+      {
+        "level": "h2",
+        "text": "Plan private dining experiences in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "Find the menu for your private dinner."
+      },
+      {
+        "level": "h3",
+        "text": "Private dinner menus & prices"
+      },
+      {
+        "level": "h2",
+        "text": "A closer look at our previous tables."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/can-a-private-chef-serve-both-arabic-and-international-dishes",
+        "anchor": "Can a private chef serve both Arabic and international dishes?",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/luxury-dining-experiences",
+      "anchor": "private dining experiences in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/luxury-dining-experiences",
+        "anchor": "private dining experiences in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /brunch-catering-dubai
 //     primary:     "brunch catering dubai"
@@ -346,7 +347,7 @@ export default function BrunchCatering() {
             Brunch catering in Dubai, with freshly prepared eggs, pastries, fruit and coffee for relaxed villa gatherings, office occasions and celebration mornings. The menu and service are tailored to your guests.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 brunch-hero-cta">Get a Brunch Quote</Link>
+            <Link to={inquiryHref('/brunch-catering-dubai')} className="btn-primary opacity-0 translate-y-4 brunch-hero-cta">Get a Brunch Quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -371,7 +372,7 @@ export default function BrunchCatering() {
           </h2>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
             Brunch catering in Dubai brings a relaxed, generous morning menu to your villa, apartment or office. A chef and service team handle the agreed preparation, presentation and clear-down. For an earlier start to the working day, explore{' '}
-            <Link to="/breakfast-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4">
+            <Link to="/breakfast-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4">
               breakfast catering Dubai
             </Link>
             .
@@ -381,7 +382,7 @@ export default function BrunchCatering() {
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
             Bowls and juice, or eggs Benedict and pastries: the menu follows the morning. A standing breakfast chef for the household is a different product, on{' '}
-            <Link to="/private-chef-dubai" className="text-gold hover:text-gold-light underline underline-offset-4">
+            <Link to="/private-chef-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4">
               private chef
             </Link>
             .
@@ -400,17 +401,17 @@ export default function BrunchCatering() {
           </div>
           <div className="grid md:grid-cols-3 gap-6 text-center">
             <div className="bg-white p-8 border border-gray-200">
-              <Sun className="w-8 h-8 text-gold mx-auto mb-4" />
+              <Sun className="w-8 h-8 text-gold-ink mx-auto mb-4" />
               <h3 className="font-playfair text-h4 text-black mb-2">Villa Residents</h3>
               <p className="font-inter text-body-sm text-gray-500">Weekend brunches at home with family and friends, served poolside or around the dining table.</p>
             </div>
             <div className="bg-white p-8 border border-gray-200">
-              <Users className="w-8 h-8 text-gold mx-auto mb-4" />
+              <Users className="w-8 h-8 text-gold-ink mx-auto mb-4" />
               <h3 className="font-playfair text-h4 text-black mb-2">Companies & Teams</h3>
               <p className="font-inter text-body-sm text-gray-500">Breakfast meetings, team brunches, and corporate morning events with professional service.</p>
             </div>
             <div className="bg-white p-8 border border-gray-200">
-              <Croissant className="w-8 h-8 text-gold mx-auto mb-4" />
+              <Croissant className="w-8 h-8 text-gold-ink mx-auto mb-4" />
               <h3 className="font-playfair text-h4 text-black mb-2">Visitors & Hotels</h3>
               <p className="font-inter text-body-sm text-gray-500">Daily breakfast chef service for villa stays, holiday homes, and extended visits in Dubai.</p>
             </div>
@@ -462,7 +463,7 @@ export default function BrunchCatering() {
           <div className="brunch-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="brunch-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -511,7 +512,7 @@ export default function BrunchCatering() {
           <div className="brunch-steps-grid grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {howItWorks.map((step, i) => (
               <div key={i} className="brunch-step bg-cream p-8 opacity-0 translate-y-8">
-                <span className="font-playfair text-[48px] text-gold/30 leading-none block mb-4">
+                <span className="font-playfair text-[48px] text-gold-ink/30 leading-none block mb-4">
                   {String(i + 1).padStart(2, '0')}
                 </span>
                 <h3 className="font-inter text-base font-semibold text-black mb-2">{step.title}</h3>
@@ -677,7 +678,7 @@ export default function BrunchCatering() {
             Tell us the morning sitting and we will send a brunch menu, service style and staffing plan for your villa, office or event space in Dubai.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Get a Brunch Quote</Link>
+            <Link to={inquiryHref('/brunch-catering-dubai')} className="btn-primary">Get a Brunch Quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

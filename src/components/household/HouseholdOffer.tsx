@@ -9,6 +9,7 @@ import '@/styles/managed-household.css'
 export function HouseholdStartOffer({ from = HOUSEHOLD_PATH, compact = false }: { from?: string; compact?: boolean }) {
   return <section className={`mh-offer ${compact ? 'mh-offer-compact' : ''}`} aria-labelledby="household-start-title">
     <div className="mh-offer-copy"><p className="pc-eyebrow">The myCHEF Household Start</p><h2 id="household-start-title">A chef for your home.<br/><em>A team behind your everyday.</em></h2><p className="mh-offer-intro">Meals to look forward to, a routine that feels easier and someone who keeps listening. Your chef cooks. Your myCHEF contact helps the relationship work.</p>
+      {!compact && <p className="mh-offer-intro">Hire a full time chef in Dubai on Managed Household from AED 15,000/month, or Premium around AED 24,000–30,000/month, before VAT. The full time private chef cost Dubai households compare is the monthly fee, not a placement commission. A monthly private chef Dubai plan and a private chef Dubai monthly visit plan are different products: this page covers the dedicated household arrangement.</p>}
       {!compact && <div className="mh-offer-benefits">{householdStartBenefits.map(([title, body]) => <div key={title}><Check size={19} aria-hidden="true"/><div><h3>{title}</h3><p>{body}</p></div></div>)}</div>}
       {compact && <p className="mh-offer-intro">Chef service, first-month onboarding, your Food Profile, a named contact and ongoing relationship support.</p>}
     </div>

@@ -13,13 +13,13 @@ import LocationStrip from '@/components/LocationStrip'
 import { useWhatsAppMessage } from '@/context/WhatsAppMessageContext'
 import { christmasExtras, christmasMenus, type ChristmasMenu, type ChristmasPhotoId } from '@/content/christmasMenus'
 import photos from '@/content/christmasPhotos.json'
+import { buildWhatsAppLink } from '@/lib/whatsapp'
 import '@/styles/christmas-catering.css'
 
 const PATH = '/christmas-catering-dubai'
 const URL = 'https://www.mychef.ae' + PATH
 const IMAGE_PATH = '/images/christmas-2026'
 const HERO = '3561'
-const WHATSAPP = 'https://wa.me/971551744849'
 const CALL = 'tel:+971551744849'
 const INQUIRY = '/inquiry?from=/christmas-catering-dubai'
 const PHOTO_SIZES = '(min-width: 1080px) 498px, (min-width: 768px) 46vw, calc(100vw - 40px)'
@@ -91,7 +91,7 @@ function ContactButtons({ topic, placement, dark = false }: { topic: string; pla
       <Link to={INQUIRY} data-cta-location={placement} className="christmas-button">
         <Mail size={19} aria-hidden /> Request a quote <span className="sr-only"> about {topic}</span>
       </Link>
-      <a href={WHATSAPP} data-exact-contact data-cta-location={placement} className="christmas-button christmas-button-outline">
+      <a href={buildWhatsAppLink(`Hi myCHEF Dubai, I'd like to enquire about ${topic}.`, { medium: 'christmas_cta', campaign: 'christmas_catering' })} target="_blank" rel="noopener noreferrer" data-cta-location={placement} className="christmas-button christmas-button-outline">
         <MessageCircle size={19} aria-hidden /> WhatsApp myCHEF <span className="sr-only"> about {topic}</span>
       </a>
     </div>

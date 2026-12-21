@@ -134,6 +134,8 @@ export default function Locations() {
                   <img
                     src={loc.image}
                     alt={loc.name}
+                    width={1264}
+                    height={848}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                     loading="lazy" decoding="async"/>
                   <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />

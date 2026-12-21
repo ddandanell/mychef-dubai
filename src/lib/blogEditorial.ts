@@ -2,6 +2,7 @@ import rules from '@/content/blogLinkRules.json'
 import serviceRules from '@/content/serviceLinkRules.json'
 import { isParked } from '@/content/parkedUrls'
 import { blogImageDimensions, blogImageSrcSet } from './blogImages'
+import { inquiryHref } from './inquiry'
 
 type Rule = { phrases: string[]; href: string }
 export const PRIVATE_CHEF_PATH = '/private-chef-dubai'
@@ -87,10 +88,11 @@ export function prepareBlogHtml(html: string, path: string) {
       }
       if (inAnchor) return token
       return linkBlogText(token, paragraph).map(part => typeof part === 'string' ? part :
-        `<a class="blog-context-link" href="${part.href}">${part.text}</a>`).join('')
+        `<a class="blog-context-link" href="${part.href === '/inquiry' ? inquiryHref(path) : part.href}">${part.text}</a>`).join('')
     }).join('')
     return `<p${attrs}>${linked}</p>`
   })
+  result = result.replace(/href=(["'])\/inquiry\1/gi, (_, quote: string) => `href=${quote}${inquiryHref(path)}${quote}`)
   result = result.replace(/<img\b[^>]*?\bsrc="([^"]+)"[^>]*?\/?\s*>/gi, (tag: string, src: string) => {
     const srcSet = blogImageSrcSet(src)
     const dimensions = blogImageDimensions(src)

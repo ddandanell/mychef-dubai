@@ -25,6 +25,7 @@ import { breadcrumbSchema, faqPageSchema, serviceSchema } from '../utils/schema'
 import FaqAccordion from '../components/FaqAccordion'
 import { useWhatsAppMessage } from '@/context/WhatsAppMessageContext'
 import { SectionLabel } from '../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I\'d like to learn about the kids nutrition chef service (via mychef.ae/kids-nutrition-chef-dubai)')
@@ -218,7 +219,7 @@ export default function KidsNutritionChef() {
         <div className="absolute inset-0 bg-black/50" />
 
         <div className="relative z-10 container-custom text-center max-w-[800px] py-20">
-          <nav className="mb-6 opacity-0 translate-y-4 kn-hero-h1">
+          <nav className="mb-6 kn-hero-h1">
             <ol className="flex items-center justify-center gap-2 font-inter text-body-sm">
               <li><Link to="/" className="text-gray-400 hover:text-gold transition-colors">Home</Link></li>
               <li className="text-gray-400">/</li>
@@ -226,19 +227,19 @@ export default function KidsNutritionChef() {
             </ol>
           </nav>
 
-          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 opacity-0 translate-y-10 kn-hero-h1">
+          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 kn-hero-h1">
             Kids Meal Prep Dubai: food children will actually eat
           </h1>
-          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 kn-hero-sub">
+          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed kn-hero-sub">
             Kids meal prep Dubai, shaped around your child’s tastes and your family routine. A four-hour Fridge Reset is AED 1,350 single or AED 900 member with 4+ prepaid visits per month. Before 5% VAT; groceries at actual cost, no markup, and zone transport AED 40–130 per visit are separate.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary opacity-0 translate-y-4 kn-hero-cta">Plan My Family’s Cooking</Link>
+            <Link to={inquiryHref('/kids-nutrition-chef-dubai')} className="btn-primary kn-hero-cta">Plan My Family’s Cooking</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-secondary opacity-0 translate-y-4 kn-hero-cta"
+              className="btn-secondary kn-hero-cta"
             >
               <Phone size={16} className="mr-2" />
               Chat on WhatsApp
@@ -264,7 +265,7 @@ export default function KidsNutritionChef() {
               Start with the foods your child enjoys, the foods they avoid and the practical rhythm of school and home. We discuss allergies and kitchen conditions before confirming menus, and record the useful details in your Food Profile. The visit price covers chef time; the number of meals depends on the agreed dishes and portions.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-              For the whole household without a children’s brief, see <Link to="/weekly-meal-prep-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">weekly meal prep</Link>. For a birthday, that is catering: <Link to="/birthday-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">birthday catering</Link>. Allergen-heavy nights: <Link to="/allergy-safe-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">allergy-safe catering</Link>.
+              For the whole household without a children’s brief, see <Link to="/weekly-meal-prep-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">weekly meal prep</Link>. For a birthday, that is catering: <Link to="/birthday-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">birthday catering</Link>. Allergen-heavy nights: <Link to="/allergy-safe-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">allergy-safe catering</Link>.
             </p>
           </div>
         </div>
@@ -285,7 +286,7 @@ export default function KidsNutritionChef() {
               const Icon = item.icon
               return (
                 <div key={i} className="kn-inclusion-card bg-white p-8 opacity-0 translate-y-10">
-                  <Icon size={32} className="text-gold mb-4" />
+                  <Icon size={32} className="text-gold-ink mb-4" />
                   <h3 className="font-playfair text-h3 text-black mb-3">{item.title}</h3>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
                 </div>
@@ -374,7 +375,9 @@ export default function KidsNutritionChef() {
                     src={svc.image}
                     alt={svc.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    loading="lazy" decoding="async"/>
+                    loading="lazy" decoding="async"
+                  width={1344}
+                  height={752}/>
                 </div>
                 <div className="p-6">
                   <h4 className="font-playfair text-h4 text-white mb-2">{svc.title}</h4>
@@ -400,7 +403,7 @@ export default function KidsNutritionChef() {
             Tell us your children’s ages, allergies, favourite foods and school times. We will agree a menu, check chef availability and confirm the complete price before you book.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary">Plan My Family’s Cooking</Link>
+            <Link to={inquiryHref('/kids-nutrition-chef-dubai')} className="btn-primary">Plan My Family’s Cooking</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

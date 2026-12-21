@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "reviewed_at": "2026-10-05",
   "counts": {
-    "indexable page": 220,
-    "redirect": 91,
-    "noindex support page": 54
+    "indexable page": 295,
+    "redirect": 142,
+    "noindex support page": 47
   },
-  "total": 365,
+  "total": 484,
   "records": [
     {
       "path": "/",
@@ -46,8 +46,8 @@
     {
       "path": "/apartment-private-dining-dubai",
       "file": "apartment-private-dining-dubai.json",
-      "primary_keyword": "private chef for apartment dubai",
-      "role": "indexable page",
+      "primary_keyword": null,
+      "role": "redirect",
       "silo": "Dining Experiences"
     },
     {
@@ -142,6 +142,13 @@
       "silo": "Blog and Guides"
     },
     {
+      "path": "/blog/anniversary-dinner-at-home-dubai",
+      "file": "blog__anniversary-dinner-at-home-dubai.json",
+      "primary_keyword": "anniversary dinner at home dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
       "path": "/blog/automatically-restock-weekly-meal-prep-when-your-kitchen-runs-low",
       "file": "blog__automatically-restock-weekly-meal-prep-when-your-kitchen-runs-low.json",
       "primary_keyword": "grocery planning between weekly chef visits",
@@ -167,6 +174,41 @@
       "file": "blog__best-brunch-catering-services-in-dubai.json",
       "primary_keyword": "how to compare brunch menus for a dubai home gathering",
       "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/best-catering-companies-for-law-firms-in-dubai",
+      "file": "blog__best-catering-companies-for-law-firms-in-dubai.json",
+      "primary_keyword": "law firm catering dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
+      "file": "blog__best-catering-companies-for-real-estate-open-houses-in-dubai.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/best-catering-companies-for-retail-launches-in-dubai",
+      "file": "blog__best-catering-companies-for-retail-launches-in-dubai.json",
+      "primary_keyword": "catering for a retail launch in dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/best-catering-companies-for-schools-in-dubai",
+      "file": "blog__best-catering-companies-for-schools-in-dubai.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/best-catering-companies-in-abu-dhabi",
+      "file": "blog__best-catering-companies-in-abu-dhabi.json",
+      "primary_keyword": null,
+      "role": "redirect",
       "silo": "Blog and Guides"
     },
     {
@@ -289,6 +331,13 @@
       "silo": "Blog and Guides"
     },
     {
+      "path": "/blog/best-private-chefs-in-abu-dhabi",
+      "file": "blog__best-private-chefs-in-abu-dhabi.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": "Blog and Guides"
+    },
+    {
       "path": "/blog/best-private-chefs-in-dubai-for-home-dining",
       "file": "blog__best-private-chefs-in-dubai-for-home-dining.json",
       "primary_keyword": "household chef or event catering",
@@ -338,6 +387,13 @@
       "silo": "Blog and Guides"
     },
     {
+      "path": "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
+      "file": "blog__booking-protection-insurance-claim-to-rescheduled-event-how-it-works.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": "Blog and Guides"
+    },
+    {
       "path": "/blog/brunch-at-home-dubai",
       "file": "blog__brunch-at-home-dubai.json",
       "primary_keyword": "brunch at home dubai",
@@ -352,6 +408,76 @@
       "silo": "Blog and Guides"
     },
     {
+      "path": "/blog/business-meeting-food-arrival-timing-dubai",
+      "file": "blog__business-meeting-food-arrival-timing-dubai.json",
+      "primary_keyword": "business meeting catering timing",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/can-a-dessert-table-be-added-to-a-catering-package-in-dubai",
+      "file": "blog__can-a-dessert-table-be-added-to-a-catering-package-in-dubai.json",
+      "primary_keyword": "dessert table catering add-on dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/can-a-dubai-caterer-add-a-mocktail-or-drinks-station",
+      "file": "blog__can-a-dubai-caterer-add-a-mocktail-or-drinks-station.json",
+      "primary_keyword": "mocktail bar catering dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/can-a-private-chef-cook-keto-or-gluten-free-meals-in-dubai",
+      "file": "blog__can-a-private-chef-cook-keto-or-gluten-free-meals-in-dubai.json",
+      "primary_keyword": "planning keto and gluten free household meals",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/can-a-private-chef-prepare-meals-for-home-recovery-in-dubai",
+      "file": "blog__can-a-private-chef-prepare-meals-for-home-recovery-in-dubai.json",
+      "primary_keyword": "meals for home recovery dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/can-a-private-chef-serve-both-arabic-and-international-dishes",
+      "file": "blog__can-a-private-chef-serve-both-arabic-and-international-dishes.json",
+      "primary_keyword": "private chef arabic and international menu",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/can-breakfast-catering-be-delivered-before-office-hours-in-dubai",
+      "file": "blog__can-breakfast-catering-be-delivered-before-office-hours-in-dubai.json",
+      "primary_keyword": "breakfast catering delivery dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/can-caterers-set-up-a-live-fire-cooking-station-in-dubai",
+      "file": "blog__can-caterers-set-up-a-live-fire-cooking-station-in-dubai.json",
+      "primary_keyword": "live-fire catering dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/can-catering-companies-in-dubai-provide-serving-staff-and-cleanup",
+      "file": "blog__can-catering-companies-in-dubai-provide-serving-staff-and-cleanup.json",
+      "primary_keyword": "catering serving staff and cleanup",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/can-i-book-a-private-chef-in-dubai-on-a-monthly-basis",
+      "file": "blog__can-i-book-a-private-chef-in-dubai-on-a-monthly-basis.json",
+      "primary_keyword": "monthly chef plan cooking days",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
       "path": "/blog/can-i-hire-a-private-chef-for-just-one-dinner-in-dubai",
       "file": "blog__can-i-hire-a-private-chef-for-just-one-dinner-in-dubai.json",
       "primary_keyword": "one dinner at home chef catering",
@@ -359,9 +485,58 @@
       "silo": "Blog and Guides"
     },
     {
+      "path": "/blog/can-i-pause-or-skip-a-week-of-meal-prep-delivery",
+      "file": "blog__can-i-pause-or-skip-a-week-of-meal-prep-delivery.json",
+      "primary_keyword": "change scheduled meal prep chef visit",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/can-meal-prep-portions-be-adjusted-for-kids",
+      "file": "blog__can-meal-prep-portions-be-adjusted-for-kids.json",
+      "primary_keyword": "meal prep portions for kids",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/can-yacht-catering-menus-be-customised-for-dietary-needs",
+      "file": "blog__can-yacht-catering-menus-be-customised-for-dietary-needs.json",
+      "primary_keyword": "yacht catering dietary menu dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
+      "file": "blog__can-you-book-bachelor-or-bachelorette-party-catering-in-dubai.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/can-you-book-bachelor-party-catering-in-dubai",
+      "file": "blog__can-you-book-bachelor-party-catering-in-dubai.json",
+      "primary_keyword": "bachelor or bachelorette party catering dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/can-you-host-a-private-dining-experience-in-a-dubai-apartment",
+      "file": "blog__can-you-host-a-private-dining-experience-in-a-dubai-apartment.json",
+      "primary_keyword": "private dining in a dubai apartment",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
       "path": "/blog/canape-reception-planning-dubai",
       "file": "blog__canape-reception-planning-dubai.json",
       "primary_keyword": "canapé reception planning in dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/catering-access-without-service-lift",
+      "file": "blog__catering-access-without-service-lift.json",
+      "primary_keyword": "catering access without service lift",
       "role": "indexable page",
       "silo": "Blog and Guides"
     },
@@ -380,6 +555,13 @@
       "silo": null
     },
     {
+      "path": "/blog/catering-for-facilities-management-firms-complete-guide",
+      "file": "blog__catering-for-facilities-management-firms-complete-guide.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": "Blog and Guides"
+    },
+    {
       "path": "/blog/catering-for-film-and-tv-productions-in-dubai-complete-guide",
       "file": "blog__catering-for-film-and-tv-productions-in-dubai-complete-guide.json",
       "primary_keyword": null,
@@ -389,8 +571,8 @@
     {
       "path": "/blog/catering-for-international-schools-in-dubai-complete-guide",
       "file": "blog__catering-for-international-schools-in-dubai-complete-guide.json",
-      "primary_keyword": "school event catering brief dubai",
-      "role": "indexable page",
+      "primary_keyword": null,
+      "role": "redirect",
       "silo": "Blog and Guides"
     },
     {
@@ -401,32 +583,53 @@
       "silo": null
     },
     {
+      "path": "/blog/catering-leftovers-plan-dubai",
+      "file": "blog__catering-leftovers-plan-dubai.json",
+      "primary_keyword": "leftover catering food",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/catering-services-for-wedding-planners-complete-guide",
+      "file": "blog__catering-services-for-wedding-planners-complete-guide.json",
+      "primary_keyword": "catering services for wedding planners dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
       "path": "/blog/cateringdubai-ae-alternatives-in",
       "file": "blog__cateringdubai-ae-alternatives-in.json",
       "primary_keyword": null,
-      "role": "indexable page",
+      "role": "redirect",
       "silo": null
     },
     {
       "path": "/blog/cateringindubai-alternatives-in",
       "file": "blog__cateringindubai-alternatives-in.json",
       "primary_keyword": null,
-      "role": "indexable page",
+      "role": "redirect",
       "silo": null
     },
     {
       "path": "/blog/cedar-tree-catering-alternatives-in",
       "file": "blog__cedar-tree-catering-alternatives-in.json",
       "primary_keyword": null,
-      "role": "indexable page",
+      "role": "redirect",
       "silo": null
     },
     {
       "path": "/blog/chef-maison-alternatives-in",
       "file": "blog__chef-maison-alternatives-in.json",
       "primary_keyword": null,
-      "role": "indexable page",
+      "role": "redirect",
       "silo": null
+    },
+    {
+      "path": "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
+      "file": "blog__chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": "Blog and Guides"
     },
     {
       "path": "/blog/christmas-lunch-at-home-planning-dubai",
@@ -439,6 +642,20 @@
       "path": "/blog/compare-catering-quotes-dubai",
       "file": "blog__compare-catering-quotes-dubai.json",
       "primary_keyword": "compare catering quotes in dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/corporate-catering-for-tech-startups-complete-guide",
+      "file": "blog__corporate-catering-for-tech-startups-complete-guide.json",
+      "primary_keyword": "corporate catering for tech startups dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/corporate-catering-for-universities-complete-guide",
+      "file": "blog__corporate-catering-for-universities-complete-guide.json",
+      "primary_keyword": "corporate catering for universities dubai",
       "role": "indexable page",
       "silo": "Blog and Guides"
     },
@@ -457,6 +674,20 @@
       "silo": "Blog and Guides"
     },
     {
+      "path": "/blog/corporate-yacht-catering-charter-dubai",
+      "file": "blog__corporate-yacht-catering-charter-dubai.json",
+      "primary_keyword": "corporate yacht catering",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
+      "file": "blog__cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": "Blog and Guides"
+    },
+    {
       "path": "/blog/desert-dinner-party-dubai",
       "file": "blog__desert-dinner-party-dubai.json",
       "primary_keyword": "desert dinner party dubai",
@@ -466,8 +697,8 @@
     {
       "path": "/blog/dinner-party-menu-ideas-dubai",
       "file": "blog__dinner-party-menu-ideas-dubai.json",
-      "primary_keyword": "dinner party menu ideas dubai",
-      "role": "noindex support page",
+      "primary_keyword": null,
+      "role": "redirect",
       "silo": "Blog and Guides"
     },
     {
@@ -481,7 +712,7 @@
       "path": "/blog/dish-ae-alternatives-in",
       "file": "blog__dish-ae-alternatives-in.json",
       "primary_keyword": null,
-      "role": "indexable page",
+      "role": "redirect",
       "silo": null
     },
     {
@@ -492,9 +723,58 @@
       "silo": "Blog and Guides"
     },
     {
+      "path": "/blog/do-private-chefs-in-dubai-bring-their-own-groceries-and-equipment",
+      "file": "blog__do-private-chefs-in-dubai-bring-their-own-groceries-and-equipment.json",
+      "primary_keyword": "do private chefs bring their own ingredients",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/do-private-chefs-in-dubai-clean-the-kitchen-after-cooking",
+      "file": "blog__do-private-chefs-in-dubai-clean-the-kitchen-after-cooking.json",
+      "primary_keyword": "do private chefs in dubai clean the kitchen after cooking",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
       "path": "/blog/dubai-school-food-rules-2026",
       "file": "blog__dubai-school-food-rules-2026.json",
       "primary_keyword": "dubai school food rules 2026",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/engagement-party-food-planning-dubai",
+      "file": "blog__engagement-party-food-planning-dubai.json",
+      "primary_keyword": "engagement party food planning dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
+      "file": "blog__event-planner-partnership-to-signed-proposal-how-it-works.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/family-dinner-staggered-arrivals",
+      "file": "blog__family-dinner-staggered-arrivals.json",
+      "primary_keyword": "family dinner staggered arrivals",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/fine-dining-tableware-home-dubai",
+      "file": "blog__fine-dining-tableware-home-dubai.json",
+      "primary_keyword": "fine dining tableware at home",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/full-time-private-chef-day-off-cover-plan",
+      "file": "blog__full-time-private-chef-day-off-cover-plan.json",
+      "primary_keyword": "full time private chef day off cover",
       "role": "indexable page",
       "silo": "Blog and Guides"
     },
@@ -527,9 +807,128 @@
       "silo": "Blog and Guides"
     },
     {
+      "path": "/blog/household-staff-meals-dubai",
+      "file": "blog__household-staff-meals-dubai.json",
+      "primary_keyword": "household staff meals",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/housewarming-party-food-dubai",
+      "file": "blog__housewarming-party-food-dubai.json",
+      "primary_keyword": "housewarming party food dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-do-caterers-manage-gluten-free-cross-contact-at-events",
+      "file": "blog__how-do-caterers-manage-gluten-free-cross-contact-at-events.json",
+      "primary_keyword": "gluten-free catering cross-contact dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
+      "file": "blog__how-do-you-choose-indoor-or-outdoor-catering-in-dubai.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
+      "file": "blog__how-do-you-set-up-daily-staff-meal-catering-in-dubai.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": "Blog and Guides"
+    },
+    {
       "path": "/blog/how-far-ahead-book-caterer-dubai",
       "file": "blog__how-far-ahead-book-caterer-dubai.json",
       "primary_keyword": "how far in advance to book a caterer dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-far-in-advance-book-corporate-catering-dubai",
+      "file": "blog__how-far-in-advance-book-corporate-catering-dubai.json",
+      "primary_keyword": "corporate catering booking lead time dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-far-in-advance-should-you-book-birthday-catering-in-dubai",
+      "file": "blog__how-far-in-advance-should-you-book-birthday-catering-in-dubai.json",
+      "primary_keyword": "birthday catering booking lead time dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
+      "file": "blog__how-far-in-advance-should-you-book-corporate-catering-in-dubai.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-long-does-a-private-chef-home-visit-take-in-dubai",
+      "file": "blog__how-long-does-a-private-chef-home-visit-take-in-dubai.json",
+      "primary_keyword": "how long does a private chef visit take",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-long-does-meal-prep-stay-fresh-in-the-fridge",
+      "file": "blog__how-long-does-meal-prep-stay-fresh-in-the-fridge.json",
+      "primary_keyword": "how long does meal prep last in the fridge",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-many-courses-private-dinner-dubai",
+      "file": "blog__how-many-courses-private-dinner-dubai.json",
+      "primary_keyword": "how many courses for a private dinner",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-many-guests-can-a-dubai-caterer-serve",
+      "file": "blog__how-many-guests-can-a-dubai-caterer-serve.json",
+      "primary_keyword": "how many guests can a dubai caterer serve",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-many-meals-can-a-private-chef-cook-in-one-visit",
+      "file": "blog__how-many-meals-can-a-private-chef-cook-in-one-visit.json",
+      "primary_keyword": "private chef meals per visit dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-a-birthday-dinner-chef-cost-in-dubai",
+      "file": "blog__how-much-does-a-birthday-dinner-chef-cost-in-dubai.json",
+      "primary_keyword": "birthday dinner private chef cost dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-a-grazing-table-cost-in-dubai",
+      "file": "blog__how-much-does-a-grazing-table-cost-in-dubai.json",
+      "primary_keyword": "grazing table price dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-a-live-in-private-chef-cost-in-dubai",
+      "file": "blog__how-much-does-a-live-in-private-chef-cost-in-dubai.json",
+      "primary_keyword": "live in private chef dubai cost",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-a-part-time-private-chef-cost-in-dubai",
+      "file": "blog__how-much-does-a-part-time-private-chef-cost-in-dubai.json",
+      "primary_keyword": "part time chef dubai cost",
       "role": "indexable page",
       "silo": "Blog and Guides"
     },
@@ -541,10 +940,150 @@
       "silo": "Blog and Guides"
     },
     {
+      "path": "/blog/how-much-does-a-private-chef-cost-in-dubai-per-month",
+      "file": "blog__how-much-does-a-private-chef-cost-in-dubai-per-month.json",
+      "primary_keyword": "private chef dubai monthly cost",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-a-private-cooking-class-at-home-cost-in-dubai",
+      "file": "blog__how-much-does-a-private-cooking-class-at-home-cost-in-dubai.json",
+      "primary_keyword": "private cooking class at home cost dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-a-sushi-chef-or-platter-service-cost-in-dubai",
+      "file": "blog__how-much-does-a-sushi-chef-or-platter-service-cost-in-dubai.json",
+      "primary_keyword": "sushi catering price dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-afternoon-tea-catering-cost-in-dubai",
+      "file": "blog__how-much-does-afternoon-tea-catering-cost-in-dubai.json",
+      "primary_keyword": "afternoon tea catering price dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-bbq-catering-cost-in-dubai",
+      "file": "blog__how-much-does-bbq-catering-cost-in-dubai.json",
+      "primary_keyword": "bbq catering cost dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-canape-catering-cost-per-guest-in-dubai",
+      "file": "blog__how-much-does-canape-catering-cost-per-guest-in-dubai.json",
+      "primary_keyword": "canape catering price dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-christmas-catering-cost-in-dubai",
+      "file": "blog__how-much-does-christmas-catering-cost-in-dubai.json",
+      "primary_keyword": "christmas catering price dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-corporate-lunch-catering-cost-in-dubai",
+      "file": "blog__how-much-does-corporate-lunch-catering-cost-in-dubai.json",
+      "primary_keyword": "corporate lunch catering cost dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-diwali-catering-cost-in-dubai",
+      "file": "blog__how-much-does-diwali-catering-cost-in-dubai.json",
+      "primary_keyword": "diwali catering cost dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-indian-catering-cost-in-dubai",
+      "file": "blog__how-much-does-indian-catering-cost-in-dubai.json",
+      "primary_keyword": "indian catering cost dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-live-station-catering-cost-in-dubai",
+      "file": "blog__how-much-does-live-station-catering-cost-in-dubai.json",
+      "primary_keyword": "live station catering cost dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-office-catering-cost-per-person-in-dubai",
+      "file": "blog__how-much-does-office-catering-cost-per-person-in-dubai.json",
+      "primary_keyword": "office catering cost per person dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
       "path": "/blog/how-much-does-private-chef-cost-dubai",
       "file": "blog__how-much-does-private-chef-cost-dubai.json",
       "primary_keyword": "private chef quotes explained: time, food and service",
       "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-ramadan-iftar-catering-cost-in-dubai",
+      "file": "blog__how-much-does-ramadan-iftar-catering-cost-in-dubai.json",
+      "primary_keyword": "iftar catering price dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-small-party-catering-cost-in-dubai",
+      "file": "blog__how-much-does-small-party-catering-cost-in-dubai.json",
+      "primary_keyword": "small party catering cost dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-wedding-catering-cost-per-head-in-dubai",
+      "file": "blog__how-much-does-wedding-catering-cost-per-head-in-dubai.json",
+      "primary_keyword": "wedding catering cost per person dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-weekly-meal-prep-cost-in-dubai",
+      "file": "blog__how-much-does-weekly-meal-prep-cost-in-dubai.json",
+      "primary_keyword": "meal prep dubai price",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in",
+      "file": "blog__how-much-does-weekly-meal-prep-cost-in-dubai-in.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-much-does-yacht-catering-cost-in-dubai",
+      "file": "blog__how-much-does-yacht-catering-cost-in-dubai.json",
+      "primary_keyword": "yacht catering cost dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-to-choose-indoor-or-outdoor-catering-in-dubai",
+      "file": "blog__how-to-choose-indoor-or-outdoor-catering-in-dubai.json",
+      "primary_keyword": "indoor or outdoor catering dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/how-to-choose-school-meals-catering-dubai",
+      "file": "blog__how-to-choose-school-meals-catering-dubai.json",
+      "primary_keyword": null,
+      "role": "redirect",
       "silo": "Blog and Guides"
     },
     {
@@ -583,10 +1122,24 @@
       "silo": "Blog and Guides"
     },
     {
+      "path": "/blog/hybrid-workshop-catering-numbers",
+      "file": "blog__hybrid-workshop-catering-numbers.json",
+      "primary_keyword": "hybrid workshop catering numbers",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
       "path": "/blog/iftar-at-home-dubai",
       "file": "blog__iftar-at-home-dubai.json",
       "primary_keyword": "iftar at home dubai",
-      "role": "noindex support page",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
+      "file": "blog__influencer-request-to-styled-shoot-how-mychef-collaborations-work.json",
+      "primary_keyword": null,
+      "role": "redirect",
       "silo": "Blog and Guides"
     },
     {
@@ -597,9 +1150,23 @@
       "silo": "Blog and Guides"
     },
     {
+      "path": "/blog/is-it-safe-to-let-a-private-chef-cook-in-my-home-in-dubai",
+      "file": "blog__is-it-safe-to-let-a-private-chef-cook-in-my-home-in-dubai.json",
+      "primary_keyword": "is it safe to have a private chef at home",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
       "path": "/blog/kids-and-adults-party-menu-dubai",
       "file": "blog__kids-and-adults-party-menu-dubai.json",
       "primary_keyword": "kids and adults party menu",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/live-in-or-live-out-full-time-chef-dubai",
+      "file": "blog__live-in-or-live-out-full-time-chef-dubai.json",
+      "primary_keyword": "live-in or live-out chef at home in dubai",
       "role": "indexable page",
       "silo": "Blog and Guides"
     },
@@ -621,7 +1188,7 @@
       "path": "/blog/monchef-alternatives-in",
       "file": "blog__monchef-alternatives-in.json",
       "primary_keyword": null,
-      "role": "indexable page",
+      "role": "redirect",
       "silo": null
     },
     {
@@ -635,43 +1202,50 @@
       "path": "/blog/mychef-vs-cateringindubai-which-is-better-in",
       "file": "blog__mychef-vs-cateringindubai-which-is-better-in.json",
       "primary_keyword": null,
-      "role": "indexable page",
+      "role": "redirect",
       "silo": null
     },
     {
       "path": "/blog/mychef-vs-chef-maison-which-is-better-in",
       "file": "blog__mychef-vs-chef-maison-which-is-better-in.json",
       "primary_keyword": null,
-      "role": "indexable page",
+      "role": "redirect",
       "silo": null
     },
     {
       "path": "/blog/mychef-vs-dish-ae-which-is-better-in",
       "file": "blog__mychef-vs-dish-ae-which-is-better-in.json",
       "primary_keyword": null,
-      "role": "indexable page",
+      "role": "redirect",
       "silo": null
     },
     {
       "path": "/blog/mychef-vs-monchef-which-is-better-in",
       "file": "blog__mychef-vs-monchef-which-is-better-in.json",
       "primary_keyword": null,
-      "role": "indexable page",
+      "role": "redirect",
       "silo": null
     },
     {
       "path": "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
       "file": "blog__mychef-vs-pinch-gourmet-which-is-better-in.json",
       "primary_keyword": null,
-      "role": "indexable page",
+      "role": "redirect",
       "silo": null
     },
     {
       "path": "/blog/mychef-vs-taste-studio-which-is-better-in",
       "file": "blog__mychef-vs-taste-studio-which-is-better-in.json",
       "primary_keyword": null,
-      "role": "indexable page",
+      "role": "redirect",
       "silo": null
+    },
+    {
+      "path": "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
+      "file": "blog__neighbourhood-enquiry-to-matched-chef-how-location-bookings-work.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": "Blog and Guides"
     },
     {
       "path": "/blog/nursery-meals-vs-packed-lunch-dubai",
@@ -691,13 +1265,20 @@
       "path": "/blog/nye-party-catering-dubai",
       "file": "blog__nye-party-catering-dubai.json",
       "primary_keyword": "nye party catering dubai",
-      "role": "noindex support page",
+      "role": "indexable page",
       "silo": "Blog and Guides"
     },
     {
       "path": "/blog/office-breakfast-planning-dubai",
       "file": "blog__office-breakfast-planning-dubai.json",
       "primary_keyword": "office breakfast planning in dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/office-celebration-catering-workday-plan",
+      "file": "blog__office-celebration-catering-workday-plan.json",
+      "primary_keyword": "office celebration catering planning",
       "role": "indexable page",
       "silo": "Blog and Guides"
     },
@@ -709,11 +1290,123 @@
       "silo": "Blog and Guides"
     },
     {
+      "path": "/blog/page/10",
+      "file": "blog__page__10.json",
+      "primary_keyword": null,
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/page/11",
+      "file": "blog__page__11.json",
+      "primary_keyword": null,
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/page/12",
+      "file": "blog__page__12.json",
+      "primary_keyword": null,
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/page/13",
+      "file": "blog__page__13.json",
+      "primary_keyword": null,
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/page/14",
+      "file": "blog__page__14.json",
+      "primary_keyword": null,
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/page/2",
+      "file": "blog__page__2.json",
+      "primary_keyword": null,
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/page/3",
+      "file": "blog__page__3.json",
+      "primary_keyword": null,
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/page/4",
+      "file": "blog__page__4.json",
+      "primary_keyword": null,
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/page/5",
+      "file": "blog__page__5.json",
+      "primary_keyword": null,
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/page/6",
+      "file": "blog__page__6.json",
+      "primary_keyword": null,
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/page/7",
+      "file": "blog__page__7.json",
+      "primary_keyword": null,
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/page/8",
+      "file": "blog__page__8.json",
+      "primary_keyword": null,
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/page/9",
+      "file": "blog__page__9.json",
+      "primary_keyword": null,
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/part-time-or-full-time-private-chef-dubai",
+      "file": "blog__part-time-or-full-time-private-chef-dubai.json",
+      "primary_keyword": "part time or full time private chef dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/party-food-portions-per-guest-dubai",
+      "file": "blog__party-food-portions-per-guest-dubai.json",
+      "primary_keyword": "party food portions per guest",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
       "path": "/blog/pinch-gourmet-alternatives-in",
       "file": "blog__pinch-gourmet-alternatives-in.json",
       "primary_keyword": null,
-      "role": "indexable page",
+      "role": "redirect",
       "silo": null
+    },
+    {
+      "path": "/blog/private-chef-and-household-helper-kitchen-roles",
+      "file": "blog__private-chef-and-household-helper-kitchen-roles.json",
+      "primary_keyword": "private chef and household helper kitchen roles",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
     },
     {
       "path": "/blog/private-chef-date-night-dubai",
@@ -737,6 +1430,34 @@
       "silo": "Blog and Guides"
     },
     {
+      "path": "/blog/private-chef-services-for-diplomatic-households-complete-guide",
+      "file": "blog__private-chef-services-for-diplomatic-households-complete-guide.json",
+      "primary_keyword": "private chef for diplomatic households dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/private-chef-services-for-fitness-studios-complete-guide",
+      "file": "blog__private-chef-services-for-fitness-studios-complete-guide.json",
+      "primary_keyword": "private chef for fitness studios dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/private-chef-services-for-home-healthcare-complete-guide",
+      "file": "blog__private-chef-services-for-home-healthcare-complete-guide.json",
+      "primary_keyword": "private chef for home healthcare dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/private-chef-services-for-influencers-complete-guide",
+      "file": "blog__private-chef-services-for-influencers-complete-guide.json",
+      "primary_keyword": "private chef for influencers dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
       "path": "/blog/private-chef-trial-dubai",
       "file": "blog__private-chef-trial-dubai.json",
       "primary_keyword": "private chef trial in dubai",
@@ -754,7 +1475,7 @@
       "path": "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
       "file": "blog__private-chefs-for-elderly-care-in-dubai-complete-guide.json",
       "primary_keyword": null,
-      "role": "indexable page",
+      "role": "redirect",
       "silo": null
     },
     {
@@ -772,31 +1493,94 @@
       "silo": null
     },
     {
+      "path": "/blog/private-dining-at-home-vs-restaurant-dubai",
+      "file": "blog__private-dining-at-home-vs-restaurant-dubai.json",
+      "primary_keyword": "private dining at home vs restaurant dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/private-dinner-seating-and-service-flow-dubai",
+      "file": "blog__private-dinner-seating-and-service-flow-dubai.json",
+      "primary_keyword": "private dinner seating and service flow",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
+      "file": "blog__property-handover-to-first-chef-visit-household-onboarding-workflow.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": "Blog and Guides"
+    },
+    {
       "path": "/blog/ramadan-iftar-catering-trends-2026",
       "file": "blog__ramadan-iftar-catering-trends-2026.json",
       "primary_keyword": "ramadan catering trends dubai 2026",
-      "role": "noindex support page",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/same-day-private-chef-dinner-dubai",
+      "file": "blog__same-day-private-chef-dinner-dubai.json",
+      "primary_keyword": "same day private chef dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/school-caterer-backup-plan-missed-delivery",
+      "file": "blog__school-caterer-backup-plan-missed-delivery.json",
+      "primary_keyword": "school caterer backup plan",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/school-menu-changes-parent-communication",
+      "file": "blog__school-menu-changes-parent-communication.json",
+      "primary_keyword": "telling parents about school menu changes",
+      "role": "indexable page",
       "silo": "Blog and Guides"
     },
     {
       "path": "/blog/smart-catering-alternatives-in",
       "file": "blog__smart-catering-alternatives-in.json",
       "primary_keyword": null,
-      "role": "indexable page",
+      "role": "redirect",
       "silo": null
+    },
+    {
+      "path": "/blog/sunset-yacht-trip-food-timing-dubai",
+      "file": "blog__sunset-yacht-trip-food-timing-dubai.json",
+      "primary_keyword": "sunset yacht trip food timing",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/surprise-dinner-arrivals-deliveries",
+      "file": "blog__surprise-dinner-arrivals-deliveries.json",
+      "primary_keyword": "surprise dinner arrivals and deliveries",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/switching-school-meal-caterers-dubai",
+      "file": "blog__switching-school-meal-caterers-dubai.json",
+      "primary_keyword": "switching school meal caterers in dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
     },
     {
       "path": "/blog/take-a-chef-alternatives-in",
       "file": "blog__take-a-chef-alternatives-in.json",
       "primary_keyword": null,
-      "role": "indexable page",
+      "role": "redirect",
       "silo": null
     },
     {
       "path": "/blog/taste-studio-alternatives-in",
       "file": "blog__taste-studio-alternatives-in.json",
       "primary_keyword": null,
-      "role": "indexable page",
+      "role": "redirect",
       "silo": null
     },
     {
@@ -863,6 +1647,13 @@
       "silo": "Blog and Guides"
     },
     {
+      "path": "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
+      "file": "blog__venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": "Blog and Guides"
+    },
+    {
       "path": "/blog/wedding-catering-cost-dubai",
       "file": "blog__wedding-catering-cost-dubai.json",
       "primary_keyword": "wedding catering cost dubai",
@@ -886,9 +1677,23 @@
     {
       "path": "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
       "file": "blog__weekly-meal-prep-vs-full-time-chef-dubai.json",
-      "primary_keyword": "meal prep vs private chef dubai",
-      "role": "noindex support page",
+      "primary_keyword": null,
+      "role": "redirect",
       "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/weight-loss-meal-prep-dubai-chef-cooked-vs-packaged",
+      "file": "blog__weight-loss-meal-prep-dubai-chef-cooked-vs-packaged.json",
+      "primary_keyword": "weight loss meal prep in dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/wellness-event-catering-dubai",
+      "file": "blog__wellness-event-catering-dubai.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": null
     },
     {
       "path": "/blog/whatsapp-inquiry-to-booked-private-chef-complete-workflow",
@@ -898,11 +1703,32 @@
       "silo": "Blog and Guides"
     },
     {
+      "path": "/blog/when-to-confirm-final-guest-numbers-catering-dubai",
+      "file": "blog__when-to-confirm-final-guest-numbers-catering-dubai.json",
+      "primary_keyword": "when to confirm final guest numbers catering dubai",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
+      "path": "/blog/yacht-food-handover-without-waiter",
+      "file": "blog__yacht-food-handover-without-waiter.json",
+      "primary_keyword": "yacht food handover without waiter",
+      "role": "indexable page",
+      "silo": "Blog and Guides"
+    },
+    {
       "path": "/blog/yacht-party-menu-ideas-dubai",
       "file": "blog__yacht-party-menu-ideas-dubai.json",
       "primary_keyword": "yacht party menu ideas dubai",
       "role": "indexable page",
       "silo": "Blog and Guides"
+    },
+    {
+      "path": "/booking-protection",
+      "file": "booking-protection.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": null
     },
     {
       "path": "/booking-protection-insurance",
@@ -1159,8 +1985,8 @@
     {
       "path": "/corporate-catering-checklist-dubai",
       "file": "corporate-catering-checklist-dubai.json",
-      "primary_keyword": "corporate catering checklist dubai",
-      "role": "indexable page",
+      "primary_keyword": null,
+      "role": "redirect",
       "silo": "Blog and Guides"
     },
     {
@@ -1194,8 +2020,8 @@
     {
       "path": "/corporate-retainer-dubai",
       "file": "corporate-retainer-dubai.json",
-      "primary_keyword": "corporate catering contract dubai",
-      "role": "indexable page",
+      "primary_keyword": null,
+      "role": "redirect",
       "silo": "Corporate Catering"
     },
     {
@@ -1376,8 +2202,8 @@
     {
       "path": "/festive-catering-dubai",
       "file": "festive-catering-dubai.json",
-      "primary_keyword": "festive catering dubai",
-      "role": "indexable page",
+      "primary_keyword": null,
+      "role": "redirect",
       "silo": "Seasonal and Occasions"
     },
     {
@@ -1474,8 +2300,8 @@
     {
       "path": "/guide/private-dining-dubai",
       "file": "guide__private-dining-dubai.json",
-      "primary_keyword": "a host’s guide to planning a private dinner in dubai",
-      "role": "indexable page",
+      "primary_keyword": null,
+      "role": "redirect",
       "silo": "Blog and Guides"
     },
     {
@@ -1558,8 +2384,8 @@
     {
       "path": "/how-to-choose-caterer-dubai",
       "file": "how-to-choose-caterer-dubai.json",
-      "primary_keyword": "how to choose a caterer dubai",
-      "role": "indexable page",
+      "primary_keyword": null,
+      "role": "redirect",
       "silo": "Blog and Guides"
     },
     {
@@ -1572,8 +2398,8 @@
     {
       "path": "/iftar-catering-dubai",
       "file": "iftar-catering-dubai.json",
-      "primary_keyword": "iftar catering dubai",
-      "role": "indexable page",
+      "primary_keyword": null,
+      "role": "redirect",
       "silo": "Seasonal and Occasions"
     },
     {
@@ -1775,6 +2601,13 @@
     {
       "path": "/locations/dubai-silicon-oasis",
       "file": "locations__dubai-silicon-oasis.json",
+      "primary_keyword": null,
+      "role": "redirect",
+      "silo": null
+    },
+    {
+      "path": "/locations/dubai-south",
+      "file": "locations__dubai-south.json",
       "primary_keyword": null,
       "role": "redirect",
       "silo": null
@@ -2314,8 +3147,8 @@
     {
       "path": "/ramadan-catering-guide-dubai",
       "file": "ramadan-catering-guide-dubai.json",
-      "primary_keyword": "ramadan catering guide dubai",
-      "role": "noindex support page",
+      "primary_keyword": null,
+      "role": "redirect",
       "silo": "Blog and Guides"
     },
     {
@@ -2420,7 +3253,7 @@
       "path": "/tourist-villa-chef-dubai",
       "file": "tourist-villa-chef-dubai.json",
       "primary_keyword": "holiday villa chef dubai",
-      "role": "noindex support page",
+      "role": "indexable page",
       "silo": "Private Chef"
     },
     {
@@ -2517,8 +3350,8 @@
     {
       "path": "/wedding-catering-menu-planning-dubai",
       "file": "wedding-catering-menu-planning-dubai.json",
-      "primary_keyword": "wedding menu planning dubai",
-      "role": "indexable page",
+      "primary_keyword": null,
+      "role": "redirect",
       "silo": "Blog and Guides"
     },
     {

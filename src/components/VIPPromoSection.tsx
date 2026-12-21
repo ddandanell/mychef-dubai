@@ -38,7 +38,7 @@ export default function VIPPromoSection({ variant = 'dark' }: VIPPromoSectionPro
                 Save on every booking with VIP membership
               </h3>
               <p className={`font-inter text-body ${isDark ? 'text-gray-400' : 'text-gray-500'} leading-relaxed mb-6`}>
-                Join the myCHEF VIP Club for AED 199/year and unlock 10% off private chef and catering bookings, priority scheduling, and members-only menus across Dubai.
+                Join the myCHEF VIP Club for AED 199/year and receive 10% off private chef and catering bookings, priority scheduling, and members-only menus across Dubai.
               </p>
               <div className="flex flex-wrap gap-4 mb-6">
                 {benefits.map((b) => (

@@ -16,16 +16,22 @@ async function page(width=1440){
  p.on('request',r=>r.method()==='GET' && r.url().startsWith(origin)?r.continue():r.abort())
  return p
 }
-async function visit(p,path){await p.goto(origin+path,{waitUntil:'domcontentloaded'});await p.waitForSelector('.mc-contact-launcher');await p.waitForSelector('main h1');}
+async function visit(p,path){
+ await p.goto(origin+path,{waitUntil:'domcontentloaded'})
+ await p.waitForSelector('.mc-festive-launcher, .mc-contact-launcher')
+ await p.waitForSelector('main h1')
+}
 try {
+ // 1. Homepage Festive Concierge: desktop auto-opens, dismisses, persists across SPA nav.
  const p=await page()
- await visit(p,'/');await p.waitForSelector('#mychef-contact-panel',{timeout:8000});await new Promise(r=>setTimeout(r,300))
- await p.screenshot({path:'/tmp/mychef-contact-desktop.png'})
- await p.click('.mc-contact-close')
- assert.equal(await p.$('#mychef-contact-panel'),null)
+ await visit(p,'/');await p.waitForSelector('#mychef-festive-concierge-panel',{timeout:8000});await new Promise(r=>setTimeout(r,300))
+ assert(await p.$('#mychef-festive-concierge-panel a[href="/inquiry?from=%2F"]'),'Festive Concierge includes written quote link')
+ await p.click('.mc-festive-close')
+ assert.equal(await p.$('#mychef-festive-concierge-panel'),null)
  await p.$eval('a[href="/contact"]',a=>a.click());await p.waitForFunction(()=>location.pathname==='/contact')
- await new Promise(r=>setTimeout(r,4800));assert.equal(await p.$('#mychef-contact-panel'),null,'Dismissal persists through SPA navigation')
+ await p.waitForSelector('.mc-contact-launcher')
  await p.click('.mc-contact-launcher');await p.waitForSelector('#mychef-contact-panel');await new Promise(r=>setTimeout(r,300))
+ assert(await p.$('#mychef-contact-panel a[href="/inquiry?from=%2Fcontact"]'),'Contact panel includes written quote link')
  const wa=await p.$eval('.mc-contact-whatsapp',a=>a.href)
  assert(new URL(wa).searchParams.get('text').includes('Page: https://www.mychef.ae/contact'))
  assert(new URL(wa).searchParams.get('text').includes('First visited: https://www.mychef.ae/'))
@@ -40,8 +46,19 @@ try {
  assert.equal(await p.evaluate(()=>window.dataLayer.filter(e=>e[1]==='email_click').at(-1)[2].page_path),'/contact')
  await p.keyboard.press('Escape');assert.equal(await p.$('#mychef-contact-panel'),null)
  await p.close()
- console.log('PASS: automatic greeting, dismiss, reopen, SPA attribution, email and WhatsApp events, Escape')
- for(const route of ['/','/private-chef-dubai/pricing','/yachts','/inquiry','/thank-you']){
+ console.log('PASS: Festive Concierge, dismiss, SPA navigation, quote link, WhatsApp/email attribution & events, Escape')
+
+ // 2. Mobile: homepage stays CLOSED at 3s (no intrusive popup), opens on tap and fits viewport.
+ const mHome=await page(390)
+ await visit(mHome,'/')
+ await new Promise(r=>setTimeout(r,3200))
+ assert.equal(await mHome.$('#mychef-festive-concierge-panel'),null,'Homepage Festive Concierge must stay closed on mobile until tapped')
+ await mHome.click('.mc-festive-launcher');await mHome.waitForSelector('#mychef-festive-concierge-panel');await new Promise(r=>setTimeout(r,200))
+ const hBounds=await mHome.$eval('.mc-festive',el=>{const r=el.getBoundingClientRect();return {x:r.x,right:r.right,top:r.top,bottom:r.bottom,w:innerWidth,h:innerHeight}})
+ assert(hBounds.x>=0 && hBounds.right<=hBounds.w && hBounds.top>=0 && hBounds.bottom<=hBounds.h,'/ festive panel fits mobile')
+ await mHome.close()
+
+ for(const route of ['/private-chef-dubai/pricing','/yachts','/inquiry','/thank-you']){
   const p=await page(390);await visit(p,route);await p.click('.mc-contact-launcher');await p.waitForSelector('#mychef-contact-panel');await new Promise(r=>setTimeout(r,300))
   const bounds=await p.$eval('.mc-contact',el=>{const r=el.getBoundingClientRect();return {x:r.x,right:r.right,top:r.top,bottom:r.bottom,w:innerWidth,h:innerHeight}})
   assert(bounds.x>=0 && bounds.right<=bounds.w && bounds.top>=0 && bounds.bottom<=bounds.h,route+' panel fits mobile')
@@ -49,13 +66,13 @@ try {
    const bar=await p.$eval('.lg\\:hidden.fixed.inset-x-0.bottom-0',el=>el.getBoundingClientRect().top)
    assert(bounds.bottom<=bar,'Pricing bar remains unobstructed')
   }
-  if(route==='/')await p.screenshot({path:'/tmp/mychef-contact-mobile.png'})
   await p.close()
  }
  const privatePage=await page(320)
  await privatePage.evaluateOnNewDocument(()=>{Object.defineProperty(window,'sessionStorage',{get(){throw new Error('Storage blocked')}})})
  await visit(privatePage,'/contact');await privatePage.click('.mc-contact-launcher');await privatePage.click('.mc-contact-close');await privatePage.click('.mc-contact-launcher');assert(await privatePage.$('.mc-contact-email'));await privatePage.close()
- console.log('PASS: mobile panels and storage-blocked browser')
+ console.log('PASS: mobile panels (home stays closed until tapped) and storage-blocked browser')
+
  const source=fs.readFileSync('src/routes.tsx','utf8')
  const redirects=new Set(JSON.parse(fs.readFileSync('vercel.json')).redirects.map(r=>r.source))
  const blogPaths=[...fs.readFileSync('src/content/ryzeBlogPaths.ts','utf8').matchAll(/"(\/blog\/[^"]+)"/g)].map(m=>m[1])
@@ -67,7 +84,7 @@ try {
    await visit(p,path)
    const result=await p.evaluate(()=>{
     const links=[...document.querySelectorAll('a[href]')].filter(a=>/^https:\/\/(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)\//.test(a.href)||a.href.startsWith('mailto:info@mychef.ae'))
-    return {path:location.pathname,links:links.length,unattributed:links.filter(a=>!(new URL(a.href).searchParams.get(a.href.startsWith('mailto:')?'body':'text')||'').includes('Page: https://www.mychef.ae'+location.pathname.replace(/\/$/,'')+(location.pathname==='/'?'/':''))).map(a=>a.textContent.trim()),launcher:!!document.querySelector('.mc-contact-launcher')}
+    return {path:location.pathname,links:links.length,unattributed:links.filter(a=>!(new URL(a.href).searchParams.get(a.href.startsWith('mailto:')?'body':'text')||'').includes('Page: https://www.mychef.ae'+location.pathname.replace(/\/$/,'')+(location.pathname==='/'?'/':''))).map(a=>a.textContent.trim()),launcher:!!document.querySelector('.mc-festive-launcher, .mc-contact-launcher')}
    })
    assert(result.launcher && result.links>0 && result.unattributed.length===0,JSON.stringify(result));results.push(result)
   }catch(e){errors.push(path+': '+e.message)}}

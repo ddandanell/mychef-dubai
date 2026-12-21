@@ -1,6 +1,7 @@
 import { useEffect, useId, useState, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router'
 import { inquiryLinkRel } from '@/lib/inquiryRel'
+import { inquiryHref } from '@/lib/inquiry'
 
 export interface FaqItem {
   q: string
@@ -28,7 +29,7 @@ function slugify(q: string): string {
 }
 
 /** Render an answer, turning [text](/path) into internal links and [text](https://…) into external ones (Step 7). */
-function renderAnswer(a: string): ReactNode {
+function renderAnswer(a: string, pathname: string): ReactNode {
   const parts: ReactNode[] = []
   const re = /\[([^\]]+)\]\(([^)]+)\)/g
   let last = 0
@@ -36,7 +37,8 @@ function renderAnswer(a: string): ReactNode {
   let k = 0
   while ((m = re.exec(a)) !== null) {
     if (m.index > last) parts.push(a.slice(last, m.index))
-    const [, text, href] = m
+    const [, text, rawHref] = m
+    const href = rawHref === '/inquiry' ? inquiryHref(pathname === '/inquiry' ? undefined : pathname) : rawHref
     if (href.startsWith('/')) {
       parts.push(
         <Link key={k++} to={href} rel={inquiryLinkRel(href)} className="text-gold-dark underline decoration-gold/40 underline-offset-2 hover:decoration-gold">
@@ -66,7 +68,7 @@ export default function FaqAccordion({ items, defaultOpen = 0, showJumpNav = fal
   const faqs = (items || []).filter((it) => it.q?.trim() && it.a?.trim())
   const [open, setOpen] = useState<number>(defaultOpen)
   const baseId = useId()
-  const { hash } = useLocation()
+  const { hash, pathname } = useLocation()
 
   const slugs = faqs.map((it) => slugify(it.q))
 
@@ -162,7 +164,7 @@ export default function FaqAccordion({ items, defaultOpen = 0, showJumpNav = fal
               >
                 <div className="overflow-hidden">
                   <p className="px-5 pb-5 md:px-6 md:pb-6 font-inter text-[0.9rem] md:text-body-sm leading-relaxed text-gray-500">
-                    {renderAnswer(item.a)}
+                    {renderAnswer(item.a, pathname)}
                   </p>
                 </div>
               </div>

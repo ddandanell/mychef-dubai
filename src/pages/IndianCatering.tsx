@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /indian-catering-dubai
 //     primary:     "indian catering dubai"
@@ -331,7 +332,7 @@ export default function IndianCatering() {
             Indian catering in Dubai, from fragrant biryanis and tandoor dishes to dosa, regional curries and lively chaat counters. Vegetarian, vegan and Jain menus receive the same care and attention as every other part of the table.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 ind-hero-cta">Request your quote</Link>
+            <Link to={inquiryHref('/indian-catering-dubai')} className="btn-primary opacity-0 translate-y-4 ind-hero-cta">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -360,7 +361,7 @@ export default function IndianCatering() {
             The quote moves with guest count, the menu, and how much of the work happens in the room. We start from a published format and adjust it to your date. What to check: the named chef, an itemised quote, and who buys the ingredients. Dietary notes go into the first menu draft.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Partner chefs, including <Link to="/chefs/ahmed-executive-chef" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Ahmed Al-Rashid</Link> when the match fits, cook at your address. Tandoor and chaat stations need outdoor room. Apartment balconies and yachts have fire limits. We check first. Formats sit on <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering in Dubai</Link>. Festival tables can use a dedicated <Link to="/diwali-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Diwali catering</Link> brief.
+            Partner chefs, including <Link to="/chefs/ahmed-executive-chef" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">Ahmed Al-Rashid</Link> when the match fits, cook at your address. Tandoor and chaat stations need outdoor room. Apartment balconies and yachts have fire limits. We check first. Formats sit on <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering in Dubai</Link>. Festival tables can use a dedicated <Link to="/diwali-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">Diwali catering</Link> brief.
           </p>
         </div>
       </section>
@@ -430,7 +431,7 @@ export default function IndianCatering() {
           <div className="ind-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="ind-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -541,7 +542,7 @@ export default function IndianCatering() {
             Name North, South or mixed, and whether Jain or vegetarian lines apply. We put that on the first menu draft and quote the night as an itemised figure.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request your quote</Link>
+            <Link to={inquiryHref('/indian-catering-dubai')} className="btn-primary">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /production-catering-dubai
 //     primary:     "production catering dubai"
@@ -311,7 +312,7 @@ export default function ProductionCatering() {
             Production catering for film, photography and event crews, planned around the call sheet. Craft services and crew lunches are quoted separately, each starting from AED 90 per person.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 prod-hero-cta">Request a corporate catering quote</Link>
+            <Link to={inquiryHref('/production-catering-dubai')} className="btn-primary opacity-0 translate-y-4 prod-hero-cta">Request a corporate catering quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -338,7 +339,7 @@ export default function ProductionCatering() {
             Production catering in Dubai follows the rhythm of your shoot. Craft services provide snacks, fruit and hot drinks, while crew lunch supplies a complete meal during the agreed break. Each service starts from AED 90 per person and is quoted separately against the call sheet and headcount.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Television, photo, branded content and live event crews use the same operation: a moving team, a call sheet, and food that has to arrive hot at the right moment. For stand hospitality, explore <Link to="/exhibition-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">exhibition catering</Link>. Explore the full range of <Link to="/corporate" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate catering in Dubai</Link>.
+            Television, photo, branded content and live event crews use the same operation: a moving team, a call sheet, and food that has to arrive hot at the right moment. For stand hospitality, explore <Link to="/exhibition-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">exhibition catering</Link>. Explore the full range of <Link to="/corporate" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">corporate catering in Dubai</Link>.
           </p>
           <p className="font-inter text-body text-gray-500 leading-relaxed mt-5">For meals needed on a continuing workplace schedule, compare our <Link to="/staff-meals-catering-dubai" className="text-gold-ink underline underline-offset-4">staff meal catering service</Link> and brief the team on shifts, headcount and delivery times. For the wider event formats behind a shoot or branded day, start with <Link to="/catering-dubai" className="text-gold-ink underline underline-offset-4">catering Dubai</Link>.</p>
         </div>
@@ -423,7 +424,7 @@ export default function ProductionCatering() {
           <div className="prod-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="prod-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -534,7 +535,7 @@ export default function ProductionCatering() {
             Tell us about your shoot: the dates, locations, headcount, and dietary needs: and we'll build a catering plan that keeps your production fed, focused, and on schedule.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request a corporate catering quote</Link>
+            <Link to={inquiryHref('/production-catering-dubai')} className="btn-primary">Request a corporate catering quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

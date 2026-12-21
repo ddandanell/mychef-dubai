@@ -3,27 +3,14 @@
   "reviewed_at": "2026-10-05",
   "url": "https://www.mychef.ae/wedding-catering-menu-planning-dubai",
   "path": "/wedding-catering-menu-planning-dubai",
-  "role": "indexable page",
+  "role": "redirect",
   "page_type": "Commercial landing",
   "silo": "Blog and Guides",
-  "purpose": "Help a host plan budgets, formats, menus and logistics.",
+  "purpose": "Redirect visitors to /wedding-catering-dubai",
   "keywords": {
-    "primary": "wedding menu planning dubai",
-    "secondary": [
-      "how to plan a wedding menu dubai",
-      "wedding food ideas dubai",
-      "wedding menu ideas dubai",
-      "wedding buffet menu ideas dubai",
-      "wedding menu planning dubai checklist",
-      "wedding catering menu planning dubai",
-      "catering menu dubai",
-      "catering menu near me halal",
-      "catering price list for wedding",
-      "catering wedding checklist",
-      "event catering wedding",
-      "finger food catering menu dubai"
-    ],
-    "primary_owner": "/wedding-catering-menu-planning-dubai",
+    "primary": null,
+    "secondary": [],
+    "primary_owner": null,
     "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
     "search_volume": null,
     "volume_status": "Keyword research retained in the private audit; account metrics are not published",
@@ -37,283 +24,23 @@
       "Wedding Menu Planning Dubai"
     ]
   },
-  "metadata_source": "local production prerender",
+  "metadata_source": "SEO contract; alias or route not prerendered",
   "indexation": {
-    "canonical": "https://www.mychef.ae/wedding-catering-menu-planning-dubai",
-    "robots": "index, follow",
-    "in_sitemap": true,
-    "redirect_to": null
+    "canonical": "https://www.mychef.ae/wedding-catering-dubai",
+    "robots": {
+      "index": false,
+      "follow": true,
+      "googlebot": "noindex, follow"
+    },
+    "in_sitemap": false,
+    "redirect_to": "/wedding-catering-dubai"
   },
-  "source_files": [
-    "src/components/FaqAccordion.tsx",
-    "src/components/PageHero.tsx",
-    "src/components/SEO.tsx",
-    "src/components/TrustSignalStrip.tsx",
-    "src/components/blog/BlogProse.tsx",
-    "src/components/blog/BlogReadingLink.tsx",
-    "src/components/catering/CateringEditorial.tsx",
-    "src/components/catering/CateringPlanningArticle.tsx",
-    "src/components/private-chef/EditorialHero.tsx",
-    "src/components/private-chef/ServiceImage.tsx",
-    "src/components/system/index.tsx",
-    "src/content/blogLinkRules.json",
-    "src/content/blogMedia.json",
-    "src/content/blogReadingLinks.json",
-    "src/content/cateringDesign.json",
-    "src/content/cateringDesign.ts",
-    "src/content/cateringDesignIndex.json",
-    "src/content/pageAuthority.json",
-    "src/content/pageAuthority.ts",
-    "src/content/parkedUrls.ts",
-    "src/content/privateChefDesign.ts",
-    "src/content/serviceLinkRules.json",
-    "src/content/siloMap.ts",
-    "src/content/weddingCluster.ts",
-    "src/content/weddingMenuPage.ts",
-    "src/context/WhatsAppMessageContext.tsx",
-    "src/lib/blogEditorial.ts",
-    "src/lib/blogImages.ts",
-    "src/lib/deferNonCritical.ts",
-    "src/lib/imageAssetUrl.ts",
-    "src/lib/jsonld.ts",
-    "src/lib/lazyPreloadable.tsx",
-    "src/lib/organizationSchema.ts",
-    "src/lib/serviceAreas.ts",
-    "src/lib/utils.ts",
-    "src/pages/guides/WeddingMenuPlanningGuide.tsx",
-    "src/styles/catering-editorial.css",
-    "src/utils/schema.ts"
-  ],
+  "source_files": [],
   "content_review": {
     "baseline_observed": true,
     "baseline_word_count": 2478,
-    "current_word_count": 3142,
-    "headings": [
-      {
-        "level": "h2",
-        "text": "Build the menu around your wedding"
-      },
-      {
-        "level": "h2",
-        "text": "The format is the first menu decision"
-      },
-      {
-        "level": "h2",
-        "text": "Plated wedding menu"
-      },
-      {
-        "level": "h2",
-        "text": "Wedding buffet menu"
-      },
-      {
-        "level": "h2",
-        "text": "Family-style sharing"
-      },
-      {
-        "level": "h2",
-        "text": "Live stations"
-      },
-      {
-        "level": "h2",
-        "text": "Canapé reception"
-      },
-      {
-        "level": "h2",
-        "text": "Canapés, dinner, dessert, late-night food"
-      },
-      {
-        "level": "h2",
-        "text": "Welcome drinks and canapés"
-      },
-      {
-        "level": "h2",
-        "text": "The main meal"
-      },
-      {
-        "level": "h2",
-        "text": "Dessert, cake and coffee"
-      },
-      {
-        "level": "h2",
-        "text": "Late-night wedding food"
-      },
-      {
-        "level": "h2",
-        "text": "Bring family traditions together in a balanced menu"
-      },
-      {
-        "level": "h2",
-        "text": "The family is the brief"
-      },
-      {
-        "level": "h2",
-        "text": "Indian wedding catering menu"
-      },
-      {
-        "level": "h2",
-        "text": "Arabic and Lebanese wedding menus"
-      },
-      {
-        "level": "h2",
-        "text": "Fusion wedding menu Dubai"
-      },
-      {
-        "level": "h2",
-        "text": "Multi-day celebrations"
-      },
-      {
-        "level": "h2",
-        "text": "Villa, ballroom, yacht: the menu follows the kitchen"
-      },
-      {
-        "level": "h2",
-        "text": "Villa and garden"
-      },
-      {
-        "level": "h2",
-        "text": "Hotel ballroom"
-      },
-      {
-        "level": "h2",
-        "text": "Yacht"
-      },
-      {
-        "level": "h2",
-        "text": "Halal default. The rest of the list in time."
-      },
-      {
-        "level": "h2",
-        "text": "Taste the meal you will serve"
-      },
-      {
-        "level": "h2",
-        "text": "Three shapes. Not three packages."
-      },
-      {
-        "level": "h2",
-        "text": "Intimate garden wedding — about 30 guests"
-      },
-      {
-        "level": "h2",
-        "text": "Ballroom celebration — about 120 guests"
-      },
-      {
-        "level": "h2",
-        "text": "Yacht wedding reception — about 40 guests"
-      },
-      {
-        "level": "h2",
-        "text": "Five menu mistakes we see in Dubai"
-      },
-      {
-        "level": "h2",
-        "text": "A buffet of greatest hits"
-      },
-      {
-        "level": "h2",
-        "text": "Canapés that are the meal, without saying so"
-      },
-      {
-        "level": "h2",
-        "text": "The generic vegetarian plate"
-      },
-      {
-        "level": "h2",
-        "text": "A cake nobody eats, and no dessert"
-      },
-      {
-        "level": "h2",
-        "text": "Late-night food as an untimed tray"
-      },
-      {
-        "level": "h2",
-        "text": "Children, vendors, drinks"
-      },
-      {
-        "level": "h2",
-        "text": "Children"
-      },
-      {
-        "level": "h2",
-        "text": "Vendors"
-      },
-      {
-        "level": "h2",
-        "text": "Non-alcoholic drinks"
-      },
-      {
-        "level": "h2",
-        "text": "Hire, cost, timeline, kitchens"
-      },
-      {
-        "level": "h2",
-        "text": "Wedding menu questions"
-      },
-      {
-        "level": "h3",
-        "text": "How do we plan a wedding catering menu in Dubai?"
-      },
-      {
-        "level": "h3",
-        "text": "What wedding food menu ideas work for a mixed international guest list?"
-      },
-      {
-        "level": "h3",
-        "text": "Can we have an Indian wedding catering menu and an Arabic wedding menu on the same night?"
-      },
-      {
-        "level": "h3",
-        "text": "When is the wedding menu tasting?"
-      },
-      {
-        "level": "h3",
-        "text": "How many dishes should a wedding buffet menu include?"
-      },
-      {
-        "level": "h3",
-        "text": "Can you plan late-night wedding food in Dubai?"
-      },
-      {
-        "level": "h3",
-        "text": "How do you handle Halal, vegan, Jain and allergies on one wedding menu?"
-      },
-      {
-        "level": "h3",
-        "text": "How is the catering price list for wedding worked out?"
-      },
-      {
-        "level": "h2",
-        "text": "Send the guest list and the room"
-      },
-      {
-        "level": "h2",
-        "text": "Wedding menu planning Dubai: give each stage a purpose"
-      },
-      {
-        "level": "h2",
-        "text": "Connect the wedding meal with the celebration around it"
-      },
-      {
-        "level": "h2",
-        "text": "Give the menu a clear direction"
-      },
-      {
-        "level": "h2",
-        "text": "Plan quantities around the format, not just the headcount"
-      },
-      {
-        "level": "h2",
-        "text": "Tell us what you have in mind."
-      },
-      {
-        "level": "h2",
-        "text": "Client reviews"
-      },
-      {
-        "level": "h2",
-        "text": "More in Blog and Guides"
-      }
-    ],
+    "current_word_count": null,
+    "headings": [],
     "baseline_findings": [],
     "log": "docs/editorial-audit/2026-10-05/README.md",
     "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
@@ -384,13 +111,10 @@
     "do_not_link": [
       "/private-chef-dubai/our-chefs",
       "/chefs/sofia-pastry-chef",
-      "/staff-meals-catering-dubai",
-      "/private-party-catering-dubai",
       "/canape-catering-dubai",
       "/production-catering-dubai",
       "/corporate-catering-dubai",
       "/healthcare-catering-dubai",
-      "/school-catering-dubai",
       "/nursery-catering-dubai",
       "/university-catering-dubai",
       "/government-event-catering-dubai",
@@ -427,7 +151,54 @@
       "/event-catering-prices-2026",
       "/guides/event-catering-prices-2026",
       "/jbr",
-      "/luxury-catering-dubai"
+      "/luxury-catering-dubai",
+      "/apartment-private-dining-dubai",
+      "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
+      "/blog/best-catering-companies-for-schools-in-dubai",
+      "/blog/best-catering-companies-in-abu-dhabi",
+      "/blog/best-private-chefs-in-abu-dhabi",
+      "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
+      "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
+      "/blog/catering-for-facilities-management-firms-complete-guide",
+      "/blog/catering-for-international-schools-in-dubai-complete-guide",
+      "/blog/cateringdubai-ae-alternatives-in",
+      "/blog/cateringindubai-alternatives-in",
+      "/blog/cedar-tree-catering-alternatives-in",
+      "/blog/chef-maison-alternatives-in",
+      "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
+      "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
+      "/blog/dinner-party-menu-ideas-dubai",
+      "/blog/dish-ae-alternatives-in",
+      "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
+      "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
+      "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
+      "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
+      "/blog/how-to-choose-school-meals-catering-dubai",
+      "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
+      "/blog/monchef-alternatives-in",
+      "/blog/mychef-vs-cateringindubai-which-is-better-in",
+      "/blog/mychef-vs-chef-maison-which-is-better-in",
+      "/blog/mychef-vs-dish-ae-which-is-better-in",
+      "/blog/mychef-vs-monchef-which-is-better-in",
+      "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
+      "/blog/mychef-vs-taste-studio-which-is-better-in",
+      "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
+      "/blog/pinch-gourmet-alternatives-in",
+      "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
+      "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
+      "/blog/smart-catering-alternatives-in",
+      "/blog/take-a-chef-alternatives-in",
+      "/blog/taste-studio-alternatives-in",
+      "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
+      "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
+      "/corporate-catering-checklist-dubai",
+      "/corporate-retainer-dubai",
+      "/festive-catering-dubai",
+      "/guide/private-dining-dubai",
+      "/how-to-choose-caterer-dubai",
+      "/iftar-catering-dubai",
+      "/ramadan-catering-guide-dubai",
+      "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in"
     ]
   }
 }

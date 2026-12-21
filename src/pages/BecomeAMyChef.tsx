@@ -242,7 +242,7 @@ export default function BecomeAMyChef() {
         <div className="absolute inset-0 bg-black/50" />
 
         <div className="relative z-10 container-custom text-center max-w-[800px] py-20">
-          <nav className="mb-6 opacity-0 translate-y-4 bmc-hero-h1">
+          <nav className="mb-6 bmc-hero-h1">
             <ol className="flex items-center justify-center gap-2 font-inter text-body-sm">
               <li><Link to="/" className="text-gray-400 hover:text-gold transition-colors">Home</Link></li>
               <li className="text-gray-400">/</li>
@@ -250,10 +250,10 @@ export default function BecomeAMyChef() {
             </ol>
           </nav>
 
-          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 opacity-0 translate-y-10 bmc-hero-h1">
+          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 bmc-hero-h1">
             Private Chef Jobs Dubai
           </h1>
-          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 bmc-hero-sub">
+          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed bmc-hero-sub">
             Work with myCHEF through a licensed culinary partner, with employment and right-to-work arrangements confirmed before assignments. Opportunities depend on suitability and availability; a fixed schedule is not guaranteed.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -261,14 +261,14 @@ export default function BecomeAMyChef() {
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-primary opacity-0 translate-y-4 bmc-hero-cta inline-flex items-center gap-2"
+              className="btn-primary bmc-hero-cta inline-flex items-center gap-2"
             >
               <MessageCircle size={18} />
               Apply on WhatsApp
             </a>
             <a
               href="mailto:info@mychef.ae"
-              className="btn-secondary opacity-0 translate-y-4 bmc-hero-cta inline-flex items-center gap-2"
+              className="btn-secondary bmc-hero-cta inline-flex items-center gap-2"
             >
               Email Instead
             </a>
@@ -293,7 +293,7 @@ export default function BecomeAMyChef() {
               We are not a gig platform. We are a curated network. Every chef is vetted, every menu is bespoke, and every event is supported by a team that understands the standards expected in Dubai's luxury market. In return, you get access to interesting clients, flexible scheduling, clear payment terms, and a brand that promotes your skills professionally.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-              Read on to see our requirements, the application process, and what makes a strong candidate. You can also review <Link to="/how-we-vet-our-chefs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">how we vet our chefs</Link> or explore the <Link to="/our-chefs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">chefs already on our team</Link>.
+              Read on to see our requirements, the application process, and what makes a strong candidate. You can also review <Link to="/how-we-vet-our-chefs" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">how we vet our chefs</Link> or explore the <Link to="/our-chefs" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">chefs already on our team</Link>.
             </p>
           <p className="font-inter text-body text-gray-500 leading-relaxed mt-5">If you are developing your skills for household or event work, explore the <Link to="/chef-training-academy" className="text-gold-ink underline underline-offset-4">chef training academy</Link> and discuss the training that fits your experience.</p>
           </div>
@@ -315,7 +315,7 @@ export default function BecomeAMyChef() {
               const Icon = req.icon
               return (
                 <div key={i} className="bmc-req-card bg-white p-8 opacity-0 translate-y-10">
-                  <Icon size={32} className="text-gold mb-4" />
+                  <Icon size={32} className="text-gold-ink mb-4" />
                   <h3 className="font-playfair text-h3 text-black mb-3">{req.title}</h3>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{req.description}</p>
                 </div>
@@ -367,7 +367,7 @@ export default function BecomeAMyChef() {
             <div className="bmc-why space-y-4">
               {whyJoin.map((item, i) => (
                 <div key={i} className="bmc-why-item flex items-start gap-3 opacity-0 translate-y-5">
-                  <Check size={18} className="text-gold flex-shrink-0 mt-1" />
+                  <Check size={18} className="text-gold-ink flex-shrink-0 mt-1" />
                   <span className="font-inter text-body text-gray-500">{item}</span>
                 </div>
               ))}
@@ -399,16 +399,16 @@ export default function BecomeAMyChef() {
               </a>
               <div className="mt-6 flex flex-col gap-3">
                 <div className="flex items-start gap-3">
-                  <Check size={16} className="text-gold mt-1 flex-shrink-0" />
+                  <Check size={16} className="text-gold-ink mt-1 flex-shrink-0" />
                   <span className="font-inter text-body-sm text-gray-500">Response within 2–3 business days.</span>
                 </div>
                 <div className="flex items-start gap-3">
-                  <Check size={16} className="text-gold mt-1 flex-shrink-0" />
+                  <Check size={16} className="text-gold-ink mt-1 flex-shrink-0" />
                   <span className="font-inter text-body-sm text-gray-500">No account or app download needed: just WhatsApp.</span>
                 </div>
                 <div className="flex items-start gap-3">
-                  <Check size={16} className="text-gold mt-1 flex-shrink-0" />
-                  <span className="font-inter text-body-sm text-gray-500">Prefer email? Send your CV to <a href="mailto:info@mychef.ae" className="text-gold hover:text-gold-light underline underline-offset-4">info@mychef.ae</a>.</span>
+                  <Check size={16} className="text-gold-ink mt-1 flex-shrink-0" />
+                  <span className="font-inter text-body-sm text-gray-500">Prefer email? Send your CV to <a href="mailto:info@mychef.ae" className="text-gold-ink hover:text-gold underline underline-offset-4">info@mychef.ae</a>.</span>
                 </div>
               </div>
             </div>
@@ -482,7 +482,9 @@ export default function BecomeAMyChef() {
                     src={svc.image}
                     alt={svc.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    loading="lazy" decoding="async"/>
+                    loading="lazy" decoding="async"
+                  width={1344}
+                  height={752}/>
                 </div>
                 <div className="p-6">
                   <h4 className="font-playfair text-h4 text-white mb-2">{svc.title}</h4>

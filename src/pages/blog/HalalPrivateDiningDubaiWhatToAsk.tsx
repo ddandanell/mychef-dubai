@@ -20,12 +20,13 @@ import KeyFactsBox from '../../components/KeyFactsBox'
 import SourcesBlock from '../../components/SourcesBlock'
 import ArticleToc from '../../components/ArticleToc'
 import BlogFigure from '../../components/BlogFigure'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I read your Halal Private Dining in Dubai blog and would like a custom quote (via mychef.ae/blog/halal-private-dining-dubai-what-to-ask)')
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`
 
-const CTA_HREF = '/inquiry'
+const CTA_HREF = inquiryHref('/blog/halal-private-dining-dubai-what-to-ask')
 const SLUG = 'halal-private-dining-dubai-what-to-ask'
 
 const faqs = [

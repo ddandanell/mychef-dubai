@@ -23,6 +23,7 @@ import TrustSignalStrip from '../components/TrustSignalStrip'
 import { breadcrumbSchema, faqPageSchema, serviceSchema } from '../utils/schema'
 import FaqAccordion from '../components/FaqAccordion'
 import { SectionLabel } from '../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I\'d like to learn about the loyalty programme (via mychef.ae/loyalty-programme)')
@@ -108,7 +109,7 @@ const faqs = [
   },
   {
     q: 'How do tiers work?',
-    a: 'Tiers are based on your lifetime spend with myCHEF Dubai. Silver starts from your first booking, while Gold and Platinum unlock as your lifetime spend crosses higher thresholds. Once reached, tiers are reviewed annually.',
+    a: 'Tiers are based on your lifetime spend with myCHEF Dubai. Silver starts from your first booking, while Gold and Platinum apply once your lifetime spend crosses higher thresholds. Once reached, tiers are reviewed annually.',
   },
   {
     q: 'Can I transfer points?',
@@ -215,7 +216,7 @@ export default function LoyaltyProgramme() {
         <div className="absolute inset-0 bg-black/50" />
 
         <div className="relative z-10 container-custom text-center max-w-[800px] py-20">
-          <nav className="mb-6 opacity-0 translate-y-4 lp-hero-h1">
+          <nav className="mb-6 lp-hero-h1">
             <ol className="flex items-center justify-center gap-2 font-inter text-body-sm">
               <li><Link to="/" className="text-gray-400 hover:text-gold transition-colors">Home</Link></li>
               <li className="text-gray-400">/</li>
@@ -223,19 +224,19 @@ export default function LoyaltyProgramme() {
             </ol>
           </nav>
 
-          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 opacity-0 translate-y-10 lp-hero-h1">
+          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 lp-hero-h1">
             myCHEF Loyalty Programme
           </h1>
-          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 lp-hero-sub">
+          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed lp-hero-sub">
             Earn points on completed bookings: Silver at 1x, Gold at 1.25x and Platinum at 1.5x. Eligible points can be redeemed as dining credit under the programme terms.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary opacity-0 translate-y-4 lp-hero-cta">Join the Loyalty Programme</Link>
+            <Link to={inquiryHref('/loyalty-programme')} className="btn-primary lp-hero-cta">Join the Loyalty Programme</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-secondary opacity-0 translate-y-4 lp-hero-cta"
+              className="btn-secondary lp-hero-cta"
             >
               <Phone size={16} className="mr-2" />
               Chat on WhatsApp
@@ -261,10 +262,10 @@ export default function LoyaltyProgramme() {
               Points convert to dining credit, or to an upgrade named in the booking. They stay active if you complete at least one qualifying booking every 24 months. They cannot be sold or transferred.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-              Also see the <Link to="/referral-programme" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">referral programme</Link> and <Link to="/mychef-membership" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">membership</Link>.
+              Also see the <Link to="/referral-programme" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">referral programme</Link> and <Link to="/mychef-membership" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">membership</Link>.
             </p>
             <p className="font-inter text-body-lg text-gray-500 leading-relaxed mt-5">
-              Points and dining credits sit with the other <Link to="/trust-and-programs" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">myCHEF trust and programmes</Link>.
+              Points and dining credits sit with the other <Link to="/trust-and-programs" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">myCHEF trust and programmes</Link>.
             </p>
           </div>
         </div>
@@ -285,7 +286,7 @@ export default function LoyaltyProgramme() {
               const Icon = item.icon
               return (
                 <div key={i} className="lp-inclusion-card bg-white p-8 opacity-0 translate-y-10">
-                  <Icon size={32} className="text-gold mb-4" />
+                  <Icon size={32} className="text-gold-ink mb-4" />
                   <h3 className="font-playfair text-h3 text-black mb-3">{item.title}</h3>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
                 </div>
@@ -373,7 +374,9 @@ export default function LoyaltyProgramme() {
                     src={svc.image}
                     alt={svc.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    loading="lazy" decoding="async"/>
+                    loading="lazy" decoding="async"
+                  width={1344}
+                  height={752}/>
                 </div>
                 <div className="p-6">
                   <h4 className="font-playfair text-h4 text-white mb-2">{svc.title}</h4>
@@ -399,7 +402,7 @@ export default function LoyaltyProgramme() {
             Book your next private chef or catering experience and join the myCHEF Dubai loyalty programme. The rewards begin with your first meal.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to={`/inquiry`} className="btn-primary">Join the Loyalty Programme</Link>
+            <Link to={inquiryHref('/loyalty-programme')} className="btn-primary">Join the Loyalty Programme</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

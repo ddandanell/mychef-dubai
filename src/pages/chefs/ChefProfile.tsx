@@ -236,6 +236,8 @@ export default function ChefProfile({ chef }: ChefProfileProps) {
               <ServiceImage
                 src={chef.image}
                 alt={chef.imageAlt}
+                width={chef.image.includes('layla') ? 900 : 848}
+                height={chef.image.includes('layla') ? 1200 : 1264}
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                 loading="lazy"
                 decoding="async"
@@ -243,19 +245,19 @@ export default function ChefProfile({ chef }: ChefProfileProps) {
             </div>
 
             <div className="overview-content">
-              <span className="font-inter text-caption uppercase tracking-wider text-gold mb-3 block">{chef.title}</span>
+              <span className="font-inter text-caption uppercase tracking-wider text-gold-ink mb-3 block">{chef.title}</span>
               <h2 className="font-playfair text-h2 text-black mb-2">
                 {chef.seoPhrase ? `${chef.seoPhrase}, matched to the night` : `How ${firstName} cooks`}
               </h2>
               {chef.partnerLabel && (
-                <p className="font-inter text-body-sm text-gold mb-4">{chef.partnerLabel}</p>
+                <p className="font-inter text-body-sm text-gold-ink mb-4">{chef.partnerLabel}</p>
               )}
 
               <div className="flex flex-wrap items-center gap-3 mb-6">
                 <span className="font-inter text-caption font-medium uppercase tracking-wider bg-charcoal text-gold px-3 py-1">
                   Independent partner chef
                 </span>
-                <span className="font-inter text-caption font-medium uppercase tracking-wider border border-gold/30 text-gold px-3 py-1">
+                <span className="font-inter text-caption font-medium uppercase tracking-wider border border-gold/30 text-gold-ink px-3 py-1">
                   {chef.cuisine}
                 </span>
               </div>
@@ -269,7 +271,7 @@ export default function ChefProfile({ chef }: ChefProfileProps) {
                 {chef.specialties.map((specialty) => (
                   <span
                     key={specialty}
-                    className="font-inter text-xs text-gold border px-3 py-1"
+                    className="font-inter text-xs text-gold-ink border px-3 py-1"
                     style={{ borderColor: 'rgba(200,164,92,0.3)' }}
                   >
                     {specialty}
@@ -321,12 +323,12 @@ export default function ChefProfile({ chef }: ChefProfileProps) {
         <div className="container-custom">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-16">
             <div className="details-block">
-              <Award size={40} className="text-gold mb-4" />
+              <Award size={40} className="text-gold-ink mb-4" />
               <h3 className="font-playfair text-h3 text-black mb-4">Certifications</h3>
               <ul className="space-y-3">
                 {chef.certifications.map((cert) => (
                   <li key={cert} className="flex items-start gap-3 font-inter text-body text-gray-500">
-                    <Check size={18} className="text-gold flex-shrink-0 mt-1" />
+                    <Check size={18} className="text-gold-ink flex-shrink-0 mt-1" />
                     {cert}
                   </li>
                 ))}
@@ -334,13 +336,13 @@ export default function ChefProfile({ chef }: ChefProfileProps) {
             </div>
 
             <div className="details-block">
-              <Calendar size={40} className="text-gold mb-4" />
+              <Calendar size={40} className="text-gold-ink mb-4" />
               <h3 className="font-playfair text-h3 text-black mb-4">Nights this kitchen fits</h3>
               <div className="flex flex-wrap gap-2">
                 {chef.eventTypes.map((eventType) => (
                   <span
                     key={eventType}
-                    className="font-inter text-xs text-gold border px-3 py-1"
+                    className="font-inter text-xs text-gold-ink border px-3 py-1"
                     style={{ borderColor: 'rgba(200,164,92,0.3)' }}
                   >
                     {eventType}

@@ -4,7 +4,7 @@ import EditorialHero from '@/components/private-chef/EditorialHero'
 import { isChefDesignPage } from '@/content/privateChefDesign'
 import type { ReactNode, ComponentType } from 'react'
 import { useRef } from 'react'
-import { Link } from 'react-router'
+import { Link, useLocation } from 'react-router'
 import { useGSAP } from '@gsap/react'
 import gsap from 'gsap'
 import { useScrollTrigger } from '@/hooks/useScrollTrigger'
@@ -20,6 +20,7 @@ import FaqAccordion from '../../components/FaqAccordion'
 import { useWhatsAppMessage } from '@/context/WhatsAppMessageContext'
 import { deferNonCritical } from '../../lib/deferNonCritical'
 import { SectionLabel, iconForSectionLabel } from '../../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 
 const WHATSAPP_NUMBER = '971551744849'
@@ -203,7 +204,8 @@ export default function ServiceLandingPage({ config }: Props) {
     { scope: containerRef }
   )
 
-  const inquiryLink = '/inquiry'
+  const { pathname } = useLocation()
+  const inquiryLink = inquiryHref(config.canonicalPath || pathname)
 
   return (
     <div ref={containerRef}>
@@ -334,7 +336,7 @@ export default function ServiceLandingPage({ config }: Props) {
           <div className="svc-inc-grid grid md:grid-cols-2 gap-6">
             {config.includedItems.map((item, i) => (
               <div key={i} className="svc-inc-item flex gap-3 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>

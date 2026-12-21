@@ -11,6 +11,7 @@ import TrustSignalStrip from '../../components/TrustSignalStrip'
 import { breadcrumbSchema } from '../../utils/schema'
 import { useWhatsAppMessage } from '@/context/WhatsAppMessageContext'
 import { SectionLabel } from '../../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 
 const WHATSAPP_NUMBER = '971551744849'
@@ -158,7 +159,7 @@ export default function PartnerPageTemplate({
           <div className="space-y-4">
             {howItWorks.map((step, i) => (
               <div key={i} className="partner-fade opacity-0 translate-y-8 flex items-start gap-4 p-6 bg-cream">
-                <span className="font-playfair text-2xl text-gold flex-shrink-0">{String(i + 1).padStart(2, '0')}</span>
+                <span className="font-playfair text-2xl text-gold-ink flex-shrink-0">{String(i + 1).padStart(2, '0')}</span>
                 <p className="font-inter text-body text-gray-600 leading-relaxed">{step}</p>
               </div>
             ))}
@@ -180,7 +181,7 @@ export default function PartnerPageTemplate({
               <Phone size={16} />
               {ctaText}
             </a>
-            <Link to={`/inquiry`} className="btn-secondary">
+            <Link to={inquiryHref(canonicalPath)} className="btn-secondary">
               Send an Inquiry <ArrowRight size={16} />
             </Link>
           </div>

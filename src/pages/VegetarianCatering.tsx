@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /vegetarian-catering-dubai
 //     primary:     "vegetarian catering dubai"
@@ -309,7 +310,7 @@ export default function VegetarianCatering() {
             Vegetarian catering in Dubai, with generous menus inspired by Indian, Mediterranean and contemporary cooking. Tell us whether your guests include eggs and dairy, or require a fully plant-based or Jain menu.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 veg-hero-cta">Request your quote</Link>
+            <Link to={inquiryHref('/vegetarian-catering-dubai')} className="btn-primary opacity-0 translate-y-4 veg-hero-cta">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -338,7 +339,7 @@ export default function VegetarianCatering() {
             Your proposal sets out the menu, guest count, service team and venue requirements. Review the inclusions, ingredient arrangements and final price before confirming your booking.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            For no animal products at all, see <Link to="/vegan-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">vegan catering Dubai</Link>. For no onion or garlic, see <Link to="/inquiry?from=jain-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Jain catering Dubai</Link>. Formats sit on <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering in Dubai</Link>.
+            For no animal products at all, see <Link to="/vegan-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">vegan catering Dubai</Link>. For no onion or garlic, see <Link to="/inquiry?from=jain-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">Jain catering Dubai</Link>. Formats sit on <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering in Dubai</Link>.
           </p>
         </div>
       </section>
@@ -408,7 +409,7 @@ export default function VegetarianCatering() {
           <div className="veg-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="veg-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -519,7 +520,7 @@ export default function VegetarianCatering() {
             Name Indian, mezze or mixed, and whether Jain rules apply. We put dietary notes on the first menu draft and quote the night as an itemised figure.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request your quote</Link>
+            <Link to={inquiryHref('/vegetarian-catering-dubai')} className="btn-primary">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

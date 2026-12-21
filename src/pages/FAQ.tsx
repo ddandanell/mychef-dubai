@@ -16,6 +16,7 @@ import PageHero from '@/components/PageHero'
 import TrustSignalStrip from '@/components/TrustSignalStrip'
 import { faqPageSchema, breadcrumbSchema } from '@/utils/schema'
 import { CANCELLATION_FAQ_ANSWER, DEPOSIT_FAQ_ANSWER } from '@/content/bookingTerms'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I\'d like to request a quote (via mychef.ae/faq)')
@@ -127,7 +128,7 @@ const relatedLinks = [
     { label: 'Leave a Review', href: '/review' },
     { label: 'Partner With Us', href: '/partner-with-us' },
     { label: 'Menus', href: '/menus' },
-    { label: 'Inquiry', href: '/inquiry' },
+    { label: 'Inquiry', href: inquiryHref('/faq') },
   ]},
   { title: 'Locations', links: [
     { label: 'JBR', href: '/locations/jbr' },
@@ -251,7 +252,7 @@ export default function FAQ() {
                         aria-expanded={isOpen}
                       >
                         <span className="font-inter text-body font-medium text-black pr-4">{item.q}</span>
-                        <span className="flex-shrink-0 text-gold transition-transform duration-300" style={{ transform: isOpen ? 'rotate(45deg)' : 'rotate(0deg)' }}>
+                        <span className="flex-shrink-0 text-gold-ink transition-transform duration-300" style={{ transform: isOpen ? 'rotate(45deg)' : 'rotate(0deg)' }}>
                           {isOpen ? <Minus size={20} /> : <Plus size={20} />}
                         </span>
                       </button>
@@ -318,7 +319,7 @@ export default function FAQ() {
             Date, guest count and area are enough. We send a written plan, not a brochure.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request your quote</Link>
+            <Link to={inquiryHref('/faq')} className="btn-primary">Request your quote</Link>
             <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="btn-secondary">Chat on WhatsApp</a>
           </div>
         </div>

@@ -3,10 +3,10 @@
   "reviewed_at": "2026-10-05",
   "url": "https://www.mychef.ae/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
   "path": "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
-  "role": "indexable page",
+  "role": "redirect",
   "page_type": "Blog post",
   "silo": null,
-  "purpose": "A household chef older adults meal brief starts with preferences and clear responsibilities. Plan menus, dietary instructions, serving and kitchen handovers.",
+  "purpose": "Redirect visitors to /blog/can-a-private-chef-prepare-meals-for-home-recovery-in-dubai",
   "keywords": {
     "primary": null,
     "secondary": [],
@@ -24,23 +24,27 @@
       "Cooking for older adults: what should a chef brief cover?"
     ]
   },
-  "metadata_source": "local production prerender",
+  "metadata_source": "SEO contract; alias or route not prerendered",
   "indexation": {
-    "canonical": "https://www.mychef.ae/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
-    "robots": "index, follow",
-    "in_sitemap": true,
-    "redirect_to": null
+    "canonical": "https://www.mychef.ae/blog/can-a-private-chef-prepare-meals-for-home-recovery-in-dubai",
+    "robots": {
+      "index": false,
+      "follow": true,
+      "googlebot": "noindex, follow"
+    },
+    "in_sitemap": false,
+    "redirect_to": "/blog/can-a-private-chef-prepare-meals-for-home-recovery-in-dubai"
   },
   "source_files": [
     "blog/data/private-chefs-for-elderly-care-in-dubai-complete-guide.json",
     "src/components/BlogRelated.tsx",
     "src/components/PageHero.tsx",
     "src/components/SEO.tsx",
-    "src/components/TrustSignalStrip.tsx",
     "src/components/blog/BlogProse.tsx",
     "src/components/blog/BlogReadingLink.tsx",
     "src/components/catering/CateringEditorial.tsx",
     "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
     "src/components/private-chef/EditorialHero.tsx",
     "src/components/private-chef/ServiceImage.tsx",
     "src/components/system/index.tsx",
@@ -55,8 +59,9 @@
     "src/content/pageAuthority.json",
     "src/content/pageAuthority.ts",
     "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
     "src/content/privateChefDesign.ts",
-    "src/content/ryze-pages/private-chefs-for-elderly-care-in-dubai-complete-guide.json",
     "src/content/serviceLinkRules.json",
     "src/content/siloMap.ts",
     "src/lib/blogEditorial.ts",
@@ -64,6 +69,8 @@
     "src/lib/blogPhotography.ts",
     "src/lib/deferNonCritical.ts",
     "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
     "src/lib/jsonld.ts",
     "src/lib/lazyPreloadable.tsx",
     "src/lib/organizationSchema.ts",
@@ -75,113 +82,8 @@
   "content_review": {
     "baseline_observed": false,
     "baseline_word_count": null,
-    "current_word_count": 2720,
-    "headings": [
-      {
-        "level": "h2",
-        "text": "Why a clear brief matters for older adults"
-      },
-      {
-        "level": "h2",
-        "text": "How to write the meal brief"
-      },
-      {
-        "level": "h3",
-        "text": "Record the person’s preferences"
-      },
-      {
-        "level": "h3",
-        "text": "Separate preferences from clinical instructions"
-      },
-      {
-        "level": "h3",
-        "text": "Choose the cooking and serving arrangement"
-      },
-      {
-        "level": "h3",
-        "text": "Map the weekly routine"
-      },
-      {
-        "level": "h3",
-        "text": "Brief the kitchen and access arrangements"
-      },
-      {
-        "level": "h3",
-        "text": "Agree the menu and proposal scope"
-      },
-      {
-        "level": "h3",
-        "text": "Establish the handover and review"
-      },
-      {
-        "level": "h2",
-        "text": "Which cooking arrangement fits your household?"
-      },
-      {
-        "level": "h2",
-        "text": "What should the finished brief look like?"
-      },
-      {
-        "level": "h2",
-        "text": "Common mistakes when briefing for an older adult"
-      },
-      {
-        "level": "h3",
-        "text": "Letting the family speak for the person"
-      },
-      {
-        "level": "h3",
-        "text": "Treating age as a dietary prescription"
-      },
-      {
-        "level": "h3",
-        "text": "Planning meals without planning service"
-      },
-      {
-        "level": "h3",
-        "text": "Leaving shopping and substitutions undefined"
-      },
-      {
-        "level": "h3",
-        "text": "Allowing different versions of the brief"
-      },
-      {
-        "level": "h2",
-        "text": "FAQ"
-      },
-      {
-        "level": "h2",
-        "text": "Related guides"
-      },
-      {
-        "level": "h2",
-        "text": "Turn the brief into a clear enquiry"
-      },
-      {
-        "level": "h2",
-        "text": "More from the myCHEF Dubai Blog"
-      },
-      {
-        "level": "h3",
-        "text": "Is a private chef worth it in Dubai in 2026?"
-      },
-      {
-        "level": "h3",
-        "text": "How do you manage groceries between weekly chef visits?"
-      },
-      {
-        "level": "h3",
-        "text": "How do you brief a meal-prep chef on a nutrition plan?"
-      },
-      {
-        "level": "h2",
-        "text": "Plan long-term household chef services in Dubai with myCHEF"
-      },
-      {
-        "level": "h2",
-        "text": "Client reviews"
-      }
-    ],
+    "current_word_count": null,
+    "headings": [],
     "baseline_findings": [],
     "log": "docs/editorial-audit/2026-10-05/README.md",
     "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
@@ -199,6 +101,54 @@
       "anchor": "long-term household chef services in Dubai",
       "alt_anchors": []
     },
-    "do_not_link": []
+    "do_not_link": [
+      "/apartment-private-dining-dubai",
+      "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
+      "/blog/best-catering-companies-for-schools-in-dubai",
+      "/blog/best-catering-companies-in-abu-dhabi",
+      "/blog/best-private-chefs-in-abu-dhabi",
+      "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
+      "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
+      "/blog/catering-for-facilities-management-firms-complete-guide",
+      "/blog/catering-for-international-schools-in-dubai-complete-guide",
+      "/blog/cateringdubai-ae-alternatives-in",
+      "/blog/cateringindubai-alternatives-in",
+      "/blog/cedar-tree-catering-alternatives-in",
+      "/blog/chef-maison-alternatives-in",
+      "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
+      "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
+      "/blog/dinner-party-menu-ideas-dubai",
+      "/blog/dish-ae-alternatives-in",
+      "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
+      "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
+      "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
+      "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
+      "/blog/how-to-choose-school-meals-catering-dubai",
+      "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
+      "/blog/monchef-alternatives-in",
+      "/blog/mychef-vs-cateringindubai-which-is-better-in",
+      "/blog/mychef-vs-chef-maison-which-is-better-in",
+      "/blog/mychef-vs-dish-ae-which-is-better-in",
+      "/blog/mychef-vs-monchef-which-is-better-in",
+      "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
+      "/blog/mychef-vs-taste-studio-which-is-better-in",
+      "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
+      "/blog/pinch-gourmet-alternatives-in",
+      "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
+      "/blog/smart-catering-alternatives-in",
+      "/blog/take-a-chef-alternatives-in",
+      "/blog/taste-studio-alternatives-in",
+      "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
+      "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
+      "/corporate-catering-checklist-dubai",
+      "/corporate-retainer-dubai",
+      "/festive-catering-dubai",
+      "/guide/private-dining-dubai",
+      "/how-to-choose-caterer-dubai",
+      "/iftar-catering-dubai",
+      "/ramadan-catering-guide-dubai",
+      "/wedding-catering-menu-planning-dubai",
+      "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in"
+    ]
   }
 }

@@ -66,7 +66,7 @@ export default function StarterPackagesSection({
               <p className="font-inter text-body-sm text-gray-500 mb-4">{pkg.guests}</p>
               <div className="mb-4">
                 <span className="font-inter text-caption text-gray-500 uppercase tracking-wider">From AED</span>
-                <p className="font-playfair text-3xl text-gold">
+                <p className="font-playfair text-3xl text-gold-ink">
                   {pkg.price}
                   {pkg.recurring && (
                     <span className="font-inter text-sm text-gray-500 ml-1">{pkg.period || '/ week'}</span>

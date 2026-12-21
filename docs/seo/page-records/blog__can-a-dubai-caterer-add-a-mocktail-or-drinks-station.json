@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/can-a-dubai-caterer-add-a-mocktail-or-drinks-station",
+  "path": "/blog/can-a-dubai-caterer-add-a-mocktail-or-drinks-station",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Planning mocktail bar catering Dubai? Confirm the menu, staff, ice, glassware and cleanup before booking, with a practical checklist for your event.",
+  "keywords": {
+    "primary": "mocktail bar catering dubai",
+    "secondary": [],
+    "primary_owner": "/blog/can-a-dubai-caterer-add-a-mocktail-or-drinks-station",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Mocktail Bar Catering Dubai: What to Confirm | myCHEF",
+    "description": "Planning mocktail bar catering Dubai? Confirm the menu, staff, ice, glassware and cleanup before booking, with a practical checklist for your event.",
+    "h1": [
+      "Can a Dubai caterer add a mocktail or drinks station?"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/can-a-dubai-caterer-add-a-mocktail-or-drinks-station",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/can-a-dubai-caterer-add-a-mocktail-or-drinks-station.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/can-a-dubai-caterer-add-a-mocktail-or-drinks-station.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 2512,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Can a Dubai caterer add a mocktail or drinks station?"
+      },
+      {
+        "level": "h2",
+        "text": "Why the drinks brief matters as much as the food brief"
+      },
+      {
+        "level": "h2",
+        "text": "Which drinks station format suits your event?"
+      },
+      {
+        "level": "h3",
+        "text": "Self-service: best for an informal, help-yourself setup"
+      },
+      {
+        "level": "h3",
+        "text": "Attended prepared drinks: best for managed pouring"
+      },
+      {
+        "level": "h3",
+        "text": "Made-to-order mocktails: best for individual finishing"
+      },
+      {
+        "level": "h2",
+        "text": "What should a drinks station proposal include?"
+      },
+      {
+        "level": "h2",
+        "text": "Why drinks station proposals vary"
+      },
+      {
+        "level": "h2",
+        "text": "How should you brief the caterer?"
+      },
+      {
+        "level": "h2",
+        "text": "Where should the station go?"
+      },
+      {
+        "level": "h2",
+        "text": "How do you agree a mocktail menu and dietary requirements?"
+      },
+      {
+        "level": "h2",
+        "text": "Who handles ice, glasses and clearing?"
+      },
+      {
+        "level": "h2",
+        "text": "Can you use separate food and drinks suppliers?"
+      },
+      {
+        "level": "h2",
+        "text": "FAQ"
+      },
+      {
+        "level": "h2",
+        "text": "One final check before you approve"
+      },
+      {
+        "level": "h2",
+        "text": "Related guides"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "How much does wedding catering cost per head in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does canapé catering cost per guest in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does a grazing table cost in Dubai?"
+      },
+      {
+        "level": "h2",
+        "text": "Plan catering services in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "Find the menu for your next event."
+      },
+      {
+        "level": "h3",
+        "text": "Corporate menus & prices"
+      },
+      {
+        "level": "h2",
+        "text": "See the details. Picture your occasion."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/topic/celebrations",
+        "anchor": "Weddings, Parties & Celebrations"
+      },
+      {
+        "url": "/blog/can-a-dubai-caterer-add-a-mocktail-or-drinks-station",
+        "anchor": "Can a Dubai caterer add a mocktail or drinks station?",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/catering-dubai",
+      "anchor": "catering services in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/catering-dubai",
+        "anchor": "catering services in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

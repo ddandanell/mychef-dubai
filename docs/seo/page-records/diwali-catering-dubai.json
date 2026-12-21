@@ -31,10 +31,10 @@
     "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
   },
   "metadata": {
-    "title": "Diwali Catering Dubai | Indian Menus | myCHEF",
-    "description": "Diwali catering in Dubai for homes and offices. Plan Indian vegetarian or mixed menus, chaat stations and mithai, with Jain requirements agreed in advance.",
+    "title": "Diwali Catering Dubai | Chaat, Buffets & Mithai | myCHEF",
+    "description": "Plan Diwali catering in Dubai for home or office celebrations: Indian buffets, chaat and mithai. Vegetarian and Jain requirements agreed before your quote.",
     "h1": [
-      "Diwali Catering Dubai"
+      "Diwali Catering Dubai: a menu for your celebration"
     ]
   },
   "metadata_source": "local production prerender",
@@ -64,6 +64,8 @@
     "src/content/pageAuthority.json",
     "src/content/pageAuthority.ts",
     "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
     "src/content/privateChefDesign.ts",
     "src/content/serviceLinkRules.json",
     "src/content/siloMap.ts",
@@ -73,6 +75,8 @@
     "src/lib/blogEditorial.ts",
     "src/lib/blogImages.ts",
     "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
     "src/lib/jsonld.ts",
     "src/lib/lazyPreloadable.tsx",
     "src/lib/organizationSchema.ts",
@@ -85,11 +89,15 @@
   "content_review": {
     "baseline_observed": true,
     "baseline_word_count": 918,
-    "current_word_count": 1804,
+    "current_word_count": 1902,
     "headings": [
       {
         "level": "h2",
         "text": "Diwali catering Dubai for homes and company celebrations"
+      },
+      {
+        "level": "h2",
+        "text": "Client reviews"
       },
       {
         "level": "h2",
@@ -197,7 +205,7 @@
       },
       {
         "level": "h2",
-        "text": "Let the family’s traditions lead the festive menu"
+        "text": "Diwali Catering Dubai: build your festive menu"
       },
       {
         "level": "h2",
@@ -205,11 +213,11 @@
       },
       {
         "level": "h2",
-        "text": "Choose a regional direction before expanding the selection"
+        "text": "Bring savouries, main dishes and mithai together"
       },
       {
         "level": "h2",
-        "text": "Make plant-based food a complete experience"
+        "text": "Confirm vegetarian and Jain requirements dish by dish"
       },
       {
         "level": "h2",
@@ -221,11 +229,19 @@
       },
       {
         "level": "h2",
-        "text": "Client reviews"
+        "text": "Find the menu for your next event."
+      },
+      {
+        "level": "h3",
+        "text": "Corporate menus & prices"
       },
       {
         "level": "h2",
         "text": "Helpful guides for your next booking"
+      },
+      {
+        "level": "h3",
+        "text": "How much does Diwali catering cost in Dubai?"
       },
       {
         "level": "h3",
@@ -234,6 +250,10 @@
       {
         "level": "h2",
         "text": "More in Seasonal and Occasions"
+      },
+      {
+        "level": "h2",
+        "text": "The chefs behind the stations."
       }
     ],
     "baseline_findings": [],
@@ -247,8 +267,8 @@
         "anchor": "Home"
       },
       {
-        "url": "/festive-catering-dubai",
-        "anchor": "Festive catering"
+        "url": "/christmas-catering-dubai",
+        "anchor": "Christmas catering"
       },
       {
         "url": "/diwali-catering-dubai",
@@ -315,13 +335,10 @@
     "do_not_link": [
       "/private-chef-dubai/our-chefs",
       "/chefs/sofia-pastry-chef",
-      "/staff-meals-catering-dubai",
-      "/private-party-catering-dubai",
       "/canape-catering-dubai",
       "/production-catering-dubai",
       "/corporate-catering-dubai",
       "/healthcare-catering-dubai",
-      "/school-catering-dubai",
       "/nursery-catering-dubai",
       "/university-catering-dubai",
       "/government-event-catering-dubai",
@@ -358,7 +375,55 @@
       "/event-catering-prices-2026",
       "/guides/event-catering-prices-2026",
       "/jbr",
-      "/luxury-catering-dubai"
+      "/luxury-catering-dubai",
+      "/apartment-private-dining-dubai",
+      "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
+      "/blog/best-catering-companies-for-schools-in-dubai",
+      "/blog/best-catering-companies-in-abu-dhabi",
+      "/blog/best-private-chefs-in-abu-dhabi",
+      "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
+      "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
+      "/blog/catering-for-facilities-management-firms-complete-guide",
+      "/blog/catering-for-international-schools-in-dubai-complete-guide",
+      "/blog/cateringdubai-ae-alternatives-in",
+      "/blog/cateringindubai-alternatives-in",
+      "/blog/cedar-tree-catering-alternatives-in",
+      "/blog/chef-maison-alternatives-in",
+      "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
+      "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
+      "/blog/dinner-party-menu-ideas-dubai",
+      "/blog/dish-ae-alternatives-in",
+      "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
+      "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
+      "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
+      "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
+      "/blog/how-to-choose-school-meals-catering-dubai",
+      "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
+      "/blog/monchef-alternatives-in",
+      "/blog/mychef-vs-cateringindubai-which-is-better-in",
+      "/blog/mychef-vs-chef-maison-which-is-better-in",
+      "/blog/mychef-vs-dish-ae-which-is-better-in",
+      "/blog/mychef-vs-monchef-which-is-better-in",
+      "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
+      "/blog/mychef-vs-taste-studio-which-is-better-in",
+      "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
+      "/blog/pinch-gourmet-alternatives-in",
+      "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
+      "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
+      "/blog/smart-catering-alternatives-in",
+      "/blog/take-a-chef-alternatives-in",
+      "/blog/taste-studio-alternatives-in",
+      "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
+      "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
+      "/corporate-catering-checklist-dubai",
+      "/corporate-retainer-dubai",
+      "/festive-catering-dubai",
+      "/guide/private-dining-dubai",
+      "/how-to-choose-caterer-dubai",
+      "/iftar-catering-dubai",
+      "/ramadan-catering-guide-dubai",
+      "/wedding-catering-menu-planning-dubai",
+      "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in"
     ]
   }
 }

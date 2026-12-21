@@ -3,10 +3,10 @@
   "reviewed_at": "2026-10-05",
   "url": "https://www.mychef.ae/blog/mychef-vs-monchef-which-is-better-in",
   "path": "/blog/mychef-vs-monchef-which-is-better-in",
-  "role": "indexable page",
+  "role": "redirect",
   "page_type": "Blog post",
   "silo": null,
-  "purpose": "Use this mychef vs monchef booking comparison to choose by written scope. Check menus, chef vetting, staffing, equipment and dietary needs before booking.",
+  "purpose": "Redirect visitors to /catering-dubai",
   "keywords": {
     "primary": null,
     "secondary": [],
@@ -24,23 +24,27 @@
       "myCHEF vs MonChef: questions to compare a Dubai booking"
     ]
   },
-  "metadata_source": "local production prerender",
+  "metadata_source": "SEO contract; alias or route not prerendered",
   "indexation": {
-    "canonical": "https://www.mychef.ae/blog/mychef-vs-monchef-which-is-better-in",
-    "robots": "index, follow",
-    "in_sitemap": true,
-    "redirect_to": null
+    "canonical": "https://www.mychef.ae/catering-dubai",
+    "robots": {
+      "index": false,
+      "follow": true,
+      "googlebot": "noindex, follow"
+    },
+    "in_sitemap": false,
+    "redirect_to": "/catering-dubai"
   },
   "source_files": [
     "blog/data/mychef-vs-monchef-which-is-better-in.json",
     "src/components/BlogRelated.tsx",
     "src/components/PageHero.tsx",
     "src/components/SEO.tsx",
-    "src/components/TrustSignalStrip.tsx",
     "src/components/blog/BlogProse.tsx",
     "src/components/blog/BlogReadingLink.tsx",
     "src/components/catering/CateringEditorial.tsx",
     "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
     "src/components/private-chef/EditorialHero.tsx",
     "src/components/private-chef/ServiceImage.tsx",
     "src/components/system/index.tsx",
@@ -55,8 +59,9 @@
     "src/content/pageAuthority.json",
     "src/content/pageAuthority.ts",
     "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
     "src/content/privateChefDesign.ts",
-    "src/content/ryze-pages/mychef-vs-monchef-which-is-better-in.json",
     "src/content/serviceLinkRules.json",
     "src/content/siloMap.ts",
     "src/lib/blogEditorial.ts",
@@ -64,6 +69,8 @@
     "src/lib/blogPhotography.ts",
     "src/lib/deferNonCritical.ts",
     "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
     "src/lib/jsonld.ts",
     "src/lib/lazyPreloadable.tsx",
     "src/lib/organizationSchema.ts",
@@ -75,97 +82,8 @@
   "content_review": {
     "baseline_observed": false,
     "baseline_word_count": null,
-    "current_word_count": 2660,
-    "headings": [
-      {
-        "level": "h2",
-        "text": "Why the booking matters more than the brand name"
-      },
-      {
-        "level": "h2",
-        "text": "At a glance: compare the scope, not assumed differences"
-      },
-      {
-        "level": "h2",
-        "text": "Service fit wins before menu detail"
-      },
-      {
-        "level": "h2",
-        "text": "Chef vetting favours myCHEF’s stated service"
-      },
-      {
-        "level": "h2",
-        "text": "Menu clarity is a tie until the proposals separate"
-      },
-      {
-        "level": "h2",
-        "text": "The clearer staffing proposal wins for hosted events"
-      },
-      {
-        "level": "h2",
-        "text": "Kitchen planning is a shared requirement, not a brand advantage"
-      },
-      {
-        "level": "h2",
-        "text": "Dietary handling wins on written confirmation"
-      },
-      {
-        "level": "h2",
-        "text": "Compare pricing models through inclusions and exclusions"
-      },
-      {
-        "level": "h2",
-        "text": "Timing and changes need one agreed record"
-      },
-      {
-        "level": "h2",
-        "text": "Final verdict: choose against your own booking brief"
-      },
-      {
-        "level": "h3",
-        "text": "Choose myCHEF for a defined household or event brief"
-      },
-      {
-        "level": "h3",
-        "text": "Choose MonChef when its proposal fits your priorities better"
-      },
-      {
-        "level": "h2",
-        "text": "FAQ"
-      },
-      {
-        "level": "h2",
-        "text": "Send the same brief to both providers"
-      },
-      {
-        "level": "h2",
-        "text": "Related guides"
-      },
-      {
-        "level": "h2",
-        "text": "More from the myCHEF Dubai Blog"
-      },
-      {
-        "level": "h3",
-        "text": "Co-working event catering: delivery and shared-space checklist"
-      },
-      {
-        "level": "h3",
-        "text": "Meal prep for busy executives: how to plan the cooking week"
-      },
-      {
-        "level": "h3",
-        "text": "Embassy event catering: access and service briefing checklist"
-      },
-      {
-        "level": "h2",
-        "text": "Plan private chef services in Dubai with myCHEF"
-      },
-      {
-        "level": "h2",
-        "text": "Client reviews"
-      }
-    ],
+    "current_word_count": null,
+    "headings": [],
     "baseline_findings": [],
     "log": "docs/editorial-audit/2026-10-05/README.md",
     "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
@@ -183,6 +101,54 @@
       "anchor": "private chef services in Dubai",
       "alt_anchors": []
     },
-    "do_not_link": []
+    "do_not_link": [
+      "/apartment-private-dining-dubai",
+      "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
+      "/blog/best-catering-companies-for-schools-in-dubai",
+      "/blog/best-catering-companies-in-abu-dhabi",
+      "/blog/best-private-chefs-in-abu-dhabi",
+      "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
+      "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
+      "/blog/catering-for-facilities-management-firms-complete-guide",
+      "/blog/catering-for-international-schools-in-dubai-complete-guide",
+      "/blog/cateringdubai-ae-alternatives-in",
+      "/blog/cateringindubai-alternatives-in",
+      "/blog/cedar-tree-catering-alternatives-in",
+      "/blog/chef-maison-alternatives-in",
+      "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
+      "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
+      "/blog/dinner-party-menu-ideas-dubai",
+      "/blog/dish-ae-alternatives-in",
+      "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
+      "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
+      "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
+      "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
+      "/blog/how-to-choose-school-meals-catering-dubai",
+      "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
+      "/blog/monchef-alternatives-in",
+      "/blog/mychef-vs-cateringindubai-which-is-better-in",
+      "/blog/mychef-vs-chef-maison-which-is-better-in",
+      "/blog/mychef-vs-dish-ae-which-is-better-in",
+      "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
+      "/blog/mychef-vs-taste-studio-which-is-better-in",
+      "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
+      "/blog/pinch-gourmet-alternatives-in",
+      "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
+      "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
+      "/blog/smart-catering-alternatives-in",
+      "/blog/take-a-chef-alternatives-in",
+      "/blog/taste-studio-alternatives-in",
+      "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
+      "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
+      "/corporate-catering-checklist-dubai",
+      "/corporate-retainer-dubai",
+      "/festive-catering-dubai",
+      "/guide/private-dining-dubai",
+      "/how-to-choose-caterer-dubai",
+      "/iftar-catering-dubai",
+      "/ramadan-catering-guide-dubai",
+      "/wedding-catering-menu-planning-dubai",
+      "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in"
+    ]
   }
 }

@@ -47,6 +47,12 @@ export const ORGANIZATION_SCHEMA = {
     addressCountry: 'AE',
   },
   areaServed: ALL_AREA_REFS,
+  openingHoursSpecification: {
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+    opens: '09:00',
+    closes: '21:00',
+  },
   contactPoint: {
     '@type': 'ContactPoint',
     contactType: 'customer service',
@@ -54,6 +60,12 @@ export const ORGANIZATION_SCHEMA = {
     email: 'info@mychef.ae',
     availableLanguage: ['English', 'Arabic'],
     areaServed: { '@id': `${SITE_URL}/#place-dubai` },
+    hoursAvailable: {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      opens: '09:00',
+      closes: '21:00',
+    },
   },
   sameAs: [
     'https://www.facebook.com/profile.php?id=61591681367227',
@@ -91,7 +103,7 @@ export function aboutGraph(breadcrumb: Record<string, unknown>) {
     '@graph': [
       ORGANIZATION_SCHEMA,
       {
-        '@type': 'WebPage',
+        '@type': 'AboutPage',
         '@id': `${SITE_URL}/about#webpage`,
         url: `${SITE_URL}/about`,
         name: 'Private Chef Company Dubai | Our Story | myCHEF',

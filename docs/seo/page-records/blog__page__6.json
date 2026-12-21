@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/page/6",
+  "path": "/blog/page/6",
+  "role": "indexable page",
+  "page_type": "Blog archive",
+  "silo": "Blog and Guides",
+  "purpose": "Page 6 of the myCHEF Dubai blog: private chef visits, catering guides, published AED prices, and how a dinner or office lunch in Dubai is planned.",
+  "keywords": {
+    "primary": null,
+    "secondary": [],
+    "primary_owner": null,
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Dubai Private Chef & Catering Blog, Page 6 | myCHEF",
+    "description": "Page 6 of the myCHEF Dubai blog: private chef visits, catering guides, published AED prices, and how a dinner or office lunch in Dubai is planned.",
+    "h1": [
+      "Blog – Page 6"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/page/6",
+    "robots": "index, follow",
+    "in_sitemap": false,
+    "redirect_to": null
+  },
+  "source_files": [],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 778,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Explore Our Guides by Theme"
+      },
+      {
+        "level": "h3",
+        "text": "Private Chef Guides"
+      },
+      {
+        "level": "h3",
+        "text": "Nurseries, Schools & Canteens"
+      },
+      {
+        "level": "h3",
+        "text": "Corporate & Team Catering"
+      },
+      {
+        "level": "h3",
+        "text": "Weddings, Parties & Celebrations"
+      },
+      {
+        "level": "h3",
+        "text": "Ramadan & Seasonal Dining"
+      },
+      {
+        "level": "h3",
+        "text": "Outdoor & Destination Dining"
+      },
+      {
+        "level": "h3",
+        "text": "Menus, Brunch & Dietary"
+      },
+      {
+        "level": "h2",
+        "text": "Insights for Dubai Hosts"
+      },
+      {
+        "level": "h3",
+        "text": "Weight loss meal prep in Dubai: chef or packaged meals?"
+      },
+      {
+        "level": "h3",
+        "text": "How do you plan an anniversary dinner at home in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "Can catering companies in Dubai provide serving staff and cleanup?"
+      },
+      {
+        "level": "h3",
+        "text": "Can meal prep portions be adjusted for kids?"
+      },
+      {
+        "level": "h3",
+        "text": "How do you plan catering for an office celebration without disrupting the workday?"
+      },
+      {
+        "level": "h3",
+        "text": "When should food be served on a sunset yacht trip in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "What happens to leftover food after a catered event in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "Full-time private chef day off: how to plan meals while they rest"
+      },
+      {
+        "level": "h3",
+        "text": "Private chef and household helper: who does what in the kitchen?"
+      },
+      {
+        "level": "h3",
+        "text": "How to plan seating and service flow for a private dinner at home"
+      },
+      {
+        "level": "h3",
+        "text": "What backup plan should a school or nursery ask its caterer for?"
+      },
+      {
+        "level": "h3",
+        "text": "Catering Access When There Is No Service Lift"
+      },
+      {
+        "level": "h2",
+        "text": "Want a Bespoke Menu?"
+      },
+      {
+        "level": "h2",
+        "text": "See the details. Picture your occasion."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/page/6",
+        "anchor": "Page 6",
+        "current": true
+      }
+    ]
+  }
+}

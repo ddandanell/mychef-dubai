@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /sushi-catering-dubai
 //     primary:     "sushi catering dubai"
@@ -322,7 +323,7 @@ export default function SushiCatering() {
             Sushi catering in Dubai, from beautifully arranged chilled platters to a live counter at your event. Preparation, chilled storage and replenishment are planned around the venue and service time.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 sush-hero-cta">Request your quote</Link>
+            <Link to={inquiryHref('/sushi-catering-dubai')} className="btn-primary opacity-0 translate-y-4 sush-hero-cta">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -351,7 +352,7 @@ export default function SushiCatering() {
             Your proposal sets out the menu, guest count, service team and venue requirements. Review the inclusions, ingredient arrangements and final price before confirming your booking.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Wok, dim sum and Thai plates sit on <Link to="/cuisines-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">Asian catering Dubai</Link>. A cooked fish table without a sushi counter sits with <Link to="/cuisines-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">pescatarian catering</Link>. Formats sit on <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering in Dubai</Link>. Halal fish is the default. Cooking alcohol stays off unless you ask in writing.
+            Wok, dim sum and Thai plates sit on <Link to="/cuisines-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">Asian catering Dubai</Link>. A cooked fish table without a sushi counter sits with <Link to="/cuisines-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">pescatarian catering</Link>. Formats sit on <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering in Dubai</Link>. Halal fish is the default. Cooking alcohol stays off unless you ask in writing.
           </p>
         </div>
       </section>
@@ -421,7 +422,7 @@ export default function SushiCatering() {
           <div className="sush-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="sush-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -532,7 +533,7 @@ export default function SushiCatering() {
             Name the headcount, villa or yacht, and any shellfish or soy notes. We put that on the first menu draft and quote the night as an itemised figure.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request your quote</Link>
+            <Link to={inquiryHref('/sushi-catering-dubai')} className="btn-primary">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

@@ -335,7 +335,7 @@ export default function CorporateMealPrep() {
             Corporate meal prep Dubai is portioned meals for a known team, delivered on days you already run. Headcount, office days and dietary notes go in the brief. We typically reply within 15 minutes during business hours. Recurring days are billed as they run.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            A household fridge plan is <Link to="/weekly-meal-prep-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">weekly meal prep</Link>. A nutrition-led account is <Link to="/wellness-meal-prep-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">wellness meal prep</Link>. The company hub is <Link to="/corporate" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate catering in Dubai</Link>. Halal is the default. Named dietary lines are labelled.
+            A household fridge plan is <Link to="/weekly-meal-prep-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">weekly meal prep</Link>. A nutrition-led account is <Link to="/wellness-meal-prep-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">wellness meal prep</Link>. The company hub is <Link to="/corporate" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">corporate catering in Dubai</Link>. Halal is the default. Named dietary lines are labelled.
           </p>
         </div>
       </section>
@@ -405,7 +405,7 @@ export default function CorporateMealPrep() {
           <div className="cmp-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="cmp-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>

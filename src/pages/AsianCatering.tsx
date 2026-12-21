@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /asian-catering-dubai
 //     primary:     "asian catering dubai"
@@ -331,7 +332,7 @@ export default function AsianCatering() {
             Asian catering in Dubai, from Thai curries and Cantonese dishes to dim sum, Vietnamese flavours and Korean-inspired menus. Choose a regional menu or a considered combination for your guests.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 asia-hero-cta">Request your quote</Link>
+            <Link to={inquiryHref('/asian-catering-dubai')} className="btn-primary opacity-0 translate-y-4 asia-hero-cta">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -354,13 +355,13 @@ export default function AsianCatering() {
             Regional menus with a clear culinary direction
           </h2>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
-            Asian catering in Dubai spans distinct culinary traditions, each with its own ingredients and techniques. We plan Thai curries, wok dishes, dim sum and regional favourites around your kitchen facilities and service style. For a dedicated raw fish counter or chilled platters, explore <Link to="/sushi-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">sushi catering Dubai</Link>.
+            Asian catering in Dubai spans distinct culinary traditions, each with its own ingredients and techniques. We plan Thai curries, wok dishes, dim sum and regional favourites around your kitchen facilities and service style. For a dedicated raw fish counter or chilled platters, explore <Link to="/sushi-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">sushi catering Dubai</Link>.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
             The quote moves with guest count, the menu, and how much of the work happens in the room. We start from a published format and adjust it to your date. What to check: the named chef, an itemised quote, and who buys the ingredients. Dietary notes go into the first menu draft.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Halal meat is the default. Pork is not assumed. Spice is written to the room, not guessed. Formats sit on <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering in Dubai</Link>. Indian kitchens have their own page.
+            Halal meat is the default. Pork is not assumed. Spice is written to the room, not guessed. Formats sit on <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering in Dubai</Link>. Indian kitchens have their own page.
           </p>
         </div>
       </section>
@@ -430,7 +431,7 @@ export default function AsianCatering() {
           <div className="asia-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="asia-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -541,7 +542,7 @@ export default function AsianCatering() {
             Name Thai, Chinese, mixed, and whether a wok station fits the room. Sushi is a separate brief. We put dietary notes on the first menu draft and quote the night as an itemised figure.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request your quote</Link>
+            <Link to={inquiryHref('/asian-catering-dubai')} className="btn-primary">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

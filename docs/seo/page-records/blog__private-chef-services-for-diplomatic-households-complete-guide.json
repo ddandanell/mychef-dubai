@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/private-chef-services-for-diplomatic-households-complete-guide",
+  "path": "/blog/private-chef-services-for-diplomatic-households-complete-guide",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Choosing a private chef for diplomatic households in Dubai? Compare service formats and brief your chef on access, menus, staffing and changes.",
+  "keywords": {
+    "primary": "private chef for diplomatic households dubai",
+    "secondary": [],
+    "primary_owner": "/blog/private-chef-services-for-diplomatic-households-complete-guide",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Private Chef for Diplomatic Homes in Dubai | myCHEF",
+    "description": "Choosing a private chef for diplomatic households in Dubai? Compare service formats and brief your chef on access, menus, staffing and changes.",
+    "h1": [
+      "Private chef services for diplomatic households: complete 2026 guide"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/private-chef-services-for-diplomatic-households-complete-guide",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/private-chef-services-for-diplomatic-households-complete-guide.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/private-chef-services-for-diplomatic-households-complete-guide.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 2469,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Why a written chef brief matters for diplomatic households"
+      },
+      {
+        "level": "h2",
+        "text": "How to brief a private chef for a diplomatic residence"
+      },
+      {
+        "level": "h3",
+        "text": "Separate household meals from hosted events"
+      },
+      {
+        "level": "h3",
+        "text": "Assign one point of contact"
+      },
+      {
+        "level": "h3",
+        "text": "Confirm access before the first visit"
+      },
+      {
+        "level": "h3",
+        "text": "Check the kitchen and divide the work"
+      },
+      {
+        "level": "h3",
+        "text": "Write a menu brief that travels well"
+      },
+      {
+        "level": "h3",
+        "text": "Compare proposals on the same scope"
+      },
+      {
+        "level": "h2",
+        "text": "Which service format suits the residence?"
+      },
+      {
+        "level": "h2",
+        "text": "Common mistakes when briefing a chef for a diplomatic household"
+      },
+      {
+        "level": "h2",
+        "text": "FAQ"
+      },
+      {
+        "level": "h2",
+        "text": "Related guides"
+      },
+      {
+        "level": "h2",
+        "text": "One last thing"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "How much does a private cooking class at home cost in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does weekly meal prep cost in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does a part-time private chef cost in Dubai?"
+      },
+      {
+        "level": "h2",
+        "text": "Plan a full-time household chef in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "A closer look at our previous tables."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/topic/private-chef",
+        "anchor": "Private Chef Guides"
+      },
+      {
+        "url": "/blog/private-chef-services-for-diplomatic-households-complete-guide",
+        "anchor": "Private chef services for diplomatic households: complete 2026 guide",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/full-time-private-chef-dubai",
+      "anchor": "a full-time household chef in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/full-time-private-chef-dubai",
+        "anchor": "a full-time household chef in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}

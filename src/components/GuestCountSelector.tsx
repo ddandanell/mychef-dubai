@@ -1,7 +1,8 @@
 import { useState } from 'react'
-import { Link } from 'react-router'
+import { Link, useLocation } from 'react-router'
 import { Phone, Users, ArrowRight, UtensilsCrossed, PartyPopper, ChefHat, Flame, GlassWater } from 'lucide-react'
 import { SectionLabel } from '@/components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 
 const WHATSAPP_NUMBER = '971551744849'
@@ -60,7 +61,7 @@ const recommendations: Record<RangeKey, Recommendation> = {
   },
   large: {
     title: 'Large Celebrations',
-    description: 'Scaled service with multiple stations, full front-of-house teams, and seamless coordination for big occasions.',
+    description: 'Scaled service with multiple stations, full front-of-house teams, and coordinated service for big occasions.',
     formats: [
       { icon: UtensilsCrossed, label: 'Buffet Catering', link: '/buffet-catering-dubai' },
       { icon: Flame, label: 'Live Cooking Stations', link: '/live-cooking-stations-dubai' },
@@ -84,6 +85,7 @@ const recommendations: Record<RangeKey, Recommendation> = {
 }
 
 export default function GuestCountSelector() {
+  const { pathname } = useLocation()
   const [selected, setSelected] = useState<RangeKey>('intimate')
   const rec = recommendations[selected]
   const guestLabel = ranges.find((r) => r.key === selected)?.guests ?? ''
@@ -145,7 +147,7 @@ export default function GuestCountSelector() {
                 Indicative pricing: <span className="text-gold">{rec.price}</span>
               </p>
               <div className="flex flex-col sm:flex-row gap-3">
-                <Link to={rec.ctaPath} className="btn-primary text-center text-sm">
+                <Link to={inquiryHref(pathname || '/catering-dubai', { guests: guestLabel })} className="btn-primary text-center text-sm">
                   Request your quote
                 </Link>
                 <a

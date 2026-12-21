@@ -12,13 +12,13 @@
     "secondary": [
       "personal chef dubai",
       "chef at home dubai",
-      "private chef service dubai",
+      "private chef in dubai",
       "book a private chef dubai",
       "private chef for dinner party dubai",
-      "private chef near me dubai",
+      "home chef dubai",
       "private chef",
       "private chef near me",
-      "french private chef dubai",
+      "chef near me",
       "private chef dubai daily",
       "private chefs dubai",
       "private chef dubai monthly"
@@ -31,10 +31,10 @@
     "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
   },
   "metadata": {
-    "title": "Private Chef Dubai | Single Visits & Member Plans | myCHEF",
-    "description": "Private chef Dubai: single visits from AED 1,350 or member visits from AED 900 with 4+ prepaid visits/month. VAT, groceries and transport extra.",
+    "title": "Private Chef Dubai | From AED 1,350 a Visit | myCHEF",
+    "description": "Private chef Dubai from AED 1,350 a visit, or AED 900 with four prepaid visits a month. A licensed chef cooks in your kitchen. Before 5% VAT.",
     "h1": [
-      "Private Chef Dubai. Made personal."
+      "Private Chef Dubai. Cooked around you."
     ]
   },
   "metadata_source": "local production prerender",
@@ -54,6 +54,7 @@
     "src/components/catering/CateringPlanningArticle.tsx",
     "src/components/household/HouseholdImage.tsx",
     "src/components/household/HouseholdSections.tsx",
+    "src/components/previous-work/WorkImage.tsx",
     "src/components/private-chef/ChefMenuInspiration.tsx",
     "src/components/private-chef/ChefSections.tsx",
     "src/components/private-chef/ClusterNav.tsx",
@@ -73,6 +74,8 @@
     "src/content/pageAuthority.json",
     "src/content/pageAuthority.ts",
     "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
     "src/content/privateChefCluster.ts",
     "src/content/privateChefDesign.ts",
     "src/content/privateChefPricing.ts",
@@ -85,6 +88,8 @@
     "src/lib/householdInquiry.ts",
     "src/lib/householdSchema.ts",
     "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
     "src/lib/jsonld.ts",
     "src/lib/lazyPreloadable.tsx",
     "src/lib/organizationSchema.ts",
@@ -99,7 +104,7 @@
   "content_review": {
     "baseline_observed": true,
     "baseline_word_count": 2793,
-    "current_word_count": 3132,
+    "current_word_count": 3235,
     "headings": [
       {
         "level": "h2",
@@ -115,7 +120,11 @@
       },
       {
         "level": "h2",
-        "text": "Private Chef Dubai: a plan for the way you live."
+        "text": "Client reviews"
+      },
+      {
+        "level": "h2",
+        "text": "A plan for the way you live."
       },
       {
         "level": "h3",
@@ -299,11 +308,11 @@
       },
       {
         "level": "h2",
-        "text": "Client reviews"
+        "text": "Find the menu for your private dinner."
       },
       {
-        "level": "h2",
-        "text": "See the dishes. See the prices."
+        "level": "h3",
+        "text": "Private dinner menus & prices"
       },
       {
         "level": "h2",
@@ -311,15 +320,19 @@
       },
       {
         "level": "h3",
-        "text": "Is a private chef worth it in Dubai in 2026?"
+        "text": "How much does a private cooking class at home cost in Dubai?"
       },
       {
         "level": "h3",
-        "text": "How do you manage groceries between weekly chef visits?"
+        "text": "How much does weekly meal prep cost in Dubai?"
       },
       {
         "level": "h3",
-        "text": "How do you brief a meal-prep chef on a nutrition plan?"
+        "text": "How much does a part-time private chef cost in Dubai?"
+      },
+      {
+        "level": "h2",
+        "text": "A closer look at our previous tables."
       }
     ],
     "baseline_findings": [
@@ -421,11 +434,6 @@
       {
         "url": "/wellness-meal-prep-dubai",
         "anchor": "Healthy meal prep",
-        "alt_anchors": []
-      },
-      {
-        "url": "/apartment-private-dining-dubai",
-        "anchor": "Private chef for apartment",
         "alt_anchors": []
       },
       {
@@ -556,13 +564,10 @@
     "do_not_link": [
       "/private-chef-dubai/our-chefs",
       "/chefs/sofia-pastry-chef",
-      "/staff-meals-catering-dubai",
-      "/private-party-catering-dubai",
       "/canape-catering-dubai",
       "/production-catering-dubai",
       "/corporate-catering-dubai",
       "/healthcare-catering-dubai",
-      "/school-catering-dubai",
       "/nursery-catering-dubai",
       "/university-catering-dubai",
       "/government-event-catering-dubai",
@@ -599,7 +604,55 @@
       "/event-catering-prices-2026",
       "/guides/event-catering-prices-2026",
       "/jbr",
-      "/luxury-catering-dubai"
+      "/luxury-catering-dubai",
+      "/apartment-private-dining-dubai",
+      "/blog/best-catering-companies-for-real-estate-open-houses-in-dubai",
+      "/blog/best-catering-companies-for-schools-in-dubai",
+      "/blog/best-catering-companies-in-abu-dhabi",
+      "/blog/best-private-chefs-in-abu-dhabi",
+      "/blog/booking-protection-insurance-claim-to-rescheduled-event-how-it-works",
+      "/blog/can-you-book-bachelor-or-bachelorette-party-catering-in-dubai",
+      "/blog/catering-for-facilities-management-firms-complete-guide",
+      "/blog/catering-for-international-schools-in-dubai-complete-guide",
+      "/blog/cateringdubai-ae-alternatives-in",
+      "/blog/cateringindubai-alternatives-in",
+      "/blog/cedar-tree-catering-alternatives-in",
+      "/blog/chef-maison-alternatives-in",
+      "/blog/chef-training-academy-to-kitchen-placement-how-mychef-vets-new-chefs",
+      "/blog/cuisine-preference-form-to-confirmed-menu-how-mychef-matches-chefs",
+      "/blog/dinner-party-menu-ideas-dubai",
+      "/blog/dish-ae-alternatives-in",
+      "/blog/event-planner-partnership-to-signed-proposal-how-it-works",
+      "/blog/how-do-you-choose-indoor-or-outdoor-catering-in-dubai",
+      "/blog/how-do-you-set-up-daily-staff-meal-catering-in-dubai",
+      "/blog/how-far-in-advance-should-you-book-corporate-catering-in-dubai",
+      "/blog/how-to-choose-school-meals-catering-dubai",
+      "/blog/influencer-request-to-styled-shoot-how-mychef-collaborations-work",
+      "/blog/monchef-alternatives-in",
+      "/blog/mychef-vs-cateringindubai-which-is-better-in",
+      "/blog/mychef-vs-chef-maison-which-is-better-in",
+      "/blog/mychef-vs-dish-ae-which-is-better-in",
+      "/blog/mychef-vs-monchef-which-is-better-in",
+      "/blog/mychef-vs-pinch-gourmet-which-is-better-in",
+      "/blog/mychef-vs-taste-studio-which-is-better-in",
+      "/blog/neighbourhood-enquiry-to-matched-chef-how-location-bookings-work",
+      "/blog/pinch-gourmet-alternatives-in",
+      "/blog/private-chefs-for-elderly-care-in-dubai-complete-guide",
+      "/blog/property-handover-to-first-chef-visit-household-onboarding-workflow",
+      "/blog/smart-catering-alternatives-in",
+      "/blog/take-a-chef-alternatives-in",
+      "/blog/taste-studio-alternatives-in",
+      "/blog/venue-partner-booking-to-on-site-chef-setup-dubai-event-workflow",
+      "/blog/weekly-meal-prep-vs-full-time-chef-dubai",
+      "/corporate-catering-checklist-dubai",
+      "/corporate-retainer-dubai",
+      "/festive-catering-dubai",
+      "/guide/private-dining-dubai",
+      "/how-to-choose-caterer-dubai",
+      "/iftar-catering-dubai",
+      "/ramadan-catering-guide-dubai",
+      "/wedding-catering-menu-planning-dubai",
+      "/blog/how-much-does-weekly-meal-prep-cost-in-dubai-in"
     ]
   }
 }

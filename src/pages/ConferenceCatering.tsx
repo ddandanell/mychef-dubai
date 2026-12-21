@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /conference-catering-dubai
 //     primary:     "conference catering dubai"
@@ -351,7 +352,7 @@ export default function ConferenceCatering() {
             Drop-off food starts from AED 90 per person. A staffed buffet starts from AED 120 per person. Live stations and canapés start from AED 150 per person. Half-day and full-day packages both use that staffed buffet starting price. The difference is the meal plan: a half day includes arrival coffee, one break and lunch; a full day includes two breaks and lunch. The quote lists the trays, hours and team. Room hire and presentation equipment stay with the venue.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            A closing reception is <Link to="/corporate-event-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate event catering</Link>. A repeating office week is <Link to="/office-catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">office catering</Link>. Explore the full range of <Link to="/corporate" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">corporate catering in Dubai</Link>.
+            A closing reception is <Link to="/corporate-event-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">corporate event catering</Link>. A repeating office week is <Link to="/office-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">office catering</Link>. Explore the full range of <Link to="/corporate" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">corporate catering in Dubai</Link>.
           </p>
         </div>
       </section>
@@ -484,7 +485,7 @@ export default function ConferenceCatering() {
           <div className="conf-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="conf-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -595,7 +596,7 @@ export default function ConferenceCatering() {
             Share your agenda, delegate numbers and venue. We will build a timed catering plan: coffee breaks, working lunches and multi-day menus that keep the conference on the agenda.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request a corporate catering quote</Link>
+            <Link to={inquiryHref('/conference-catering-dubai')} className="btn-primary">Request a corporate catering quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

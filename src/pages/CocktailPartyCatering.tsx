@@ -1,4 +1,5 @@
 import { NonCateringVisual } from '@/components/catering/CateringEditorial'
+import { inquiryHref } from '@/lib/inquiry'
 // KEYWORD LOCK — generated from docs/seo/myCHEF-AE-SEO-STANDARD.json (npm run seo:locks); the contract wins, edit it there.
 //   /cocktail-party-catering-dubai
 //     primary:     "cocktail party catering dubai"
@@ -377,7 +378,7 @@ export default function CocktailPartyCatering() {
             Cocktail party catering Dubai is a standing reception: passed canapés from AED {CANAPES.fromPerPerson}  per person, with bartenders, setup and clear-down quoted to your event. Alcohol service requires a permitted venue and written confirmation in the booking.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 cock-hero-cta">Plan My Cocktail Reception</Link>
+            <Link to={inquiryHref('/cocktail-party-catering-dubai')} className="btn-primary opacity-0 translate-y-4 cock-hero-cta">Plan My Cocktail Reception</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
@@ -407,7 +408,7 @@ export default function CocktailPartyCatering() {
             Alcohol is poured only where the venue is licensed, the operator allows it, or the quotation records a lawful private arrangement. Mocktails run either way. A cocktail-making class can sit in the brief if you want guests behind the bar; it is not a default.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Rooftop, yacht, villa or office: the format is the same. See <Link to="/catering-dubai" className="text-gold hover:text-gold-light underline underline-offset-4 transition-colors">catering in Dubai</Link> for the other formats when the room should sit.
+            Rooftop, yacht, villa or office: the format is the same. See <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering in Dubai</Link> for the other formats when the room should sit.
           </p>
         </div>
       </section>
@@ -477,7 +478,7 @@ export default function CocktailPartyCatering() {
           <div className="cock-inc-grid grid md:grid-cols-2 gap-6">
             {includedItems.map((item, i) => (
               <div key={i} className="cock-inc-item flex gap-3 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-inter text-base font-medium text-black mb-1">{item.title}</h4>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
@@ -588,7 +589,7 @@ export default function CocktailPartyCatering() {
             We typically reply within 15 minutes during business hours with the format that fits the room.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Plan My Cocktail Reception</Link>
+            <Link to={inquiryHref('/cocktail-party-catering-dubai')} className="btn-primary">Plan My Cocktail Reception</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

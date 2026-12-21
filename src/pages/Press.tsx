@@ -14,6 +14,7 @@ import SEO from '../components/SEO'
 import PageHero from '../components/PageHero'
 import TrustSignalStrip from '../components/TrustSignalStrip'
 import { organizationSchema } from '../utils/schema'
+import { inquiryHref } from '@/lib/inquiry'
 
 const WHATSAPP_NUMBER = '971551744849'
 const WHATSAPP_MESSAGE = encodeURIComponent('Hi myCHEF Dubai, I am reaching out from the press kit page')
@@ -245,7 +246,7 @@ export default function Press() {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
-              to="/inquiry"
+              to={inquiryHref('/press')}
               className="btn-primary inline-flex items-center gap-2"
             >
               Request your quote

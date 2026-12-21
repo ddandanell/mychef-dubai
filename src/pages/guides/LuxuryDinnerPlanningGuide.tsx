@@ -21,6 +21,7 @@ import SEO from '../../components/SEO'
 import TrustSignalStrip from '../../components/TrustSignalStrip'
 import FaqAccordion from '../../components/FaqAccordion'
 import { SectionLabel } from '../../components/system'
+import { inquiryHref } from '@/lib/inquiry'
 
 
 const WHATSAPP_NUMBER = '971551744849'
@@ -255,7 +256,7 @@ export default function LuxuryDinnerPlanningGuide() {
         <div className="absolute inset-0 bg-black/50" />
 
         <div className="relative z-10 container-custom text-center max-w-[800px] py-20">
-          <nav className="mb-6 opacity-0 translate-y-4 lux-hero-h1">
+          <nav className="mb-6 lux-hero-h1">
             <ol className="flex items-center justify-center gap-2 font-inter text-body-sm">
               <li><Link to="/" className="text-gray-400 hover:text-gold transition-colors">Home</Link></li>
               <li className="text-gray-400">/</li>
@@ -265,19 +266,19 @@ export default function LuxuryDinnerPlanningGuide() {
             </ol>
           </nav>
 
-          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 opacity-0 translate-y-10 lux-hero-h1">
+          <h1 className="font-playfair text-fluid-h1 font-semibold text-white leading-tight mb-6 lux-hero-h1">
             How to Plan a Luxury Dinner Dubai
           </h1>
-          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 lux-hero-sub">
+          <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed lux-hero-sub">
             How to plan a private dinner: menu, table, lighting, service and what you still do as host.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary opacity-0 translate-y-4 lux-hero-cta">Request your quote</Link>
+            <Link to={inquiryHref('/luxury-dinner-planning-guide-dubai')} className="btn-primary lux-hero-cta">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-secondary opacity-0 translate-y-4 lux-hero-cta"
+              className="btn-secondary lux-hero-cta"
             >
               <Phone size={16} className="mr-2" />
               Chat on WhatsApp
@@ -342,7 +343,7 @@ export default function LuxuryDinnerPlanningGuide() {
           <div className="lux-menu grid md:grid-cols-2 gap-6">
             {menuDesign.map((item, i) => (
               <div key={i} className="lux-menu-card bg-white p-8 opacity-0 translate-y-10">
-                <UtensilsCrossed size={28} className="text-gold mb-4" />
+                <UtensilsCrossed size={28} className="text-gold-ink mb-4" />
                 <h3 className="font-playfair text-h3 text-black mb-3">{item.title}</h3>
                 <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.description}</p>
               </div>
@@ -364,7 +365,7 @@ export default function LuxuryDinnerPlanningGuide() {
           <div className="lux-tablescape space-y-4">
             {tablescape.map((item, i) => (
               <div key={i} className="lux-table-row flex gap-3 bg-cream p-6 opacity-0 -translate-x-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <div>
                   <h3 className="font-playfair text-h3 text-black mb-1">{item.title}</h3>
                   <p className="font-inter text-body-sm text-gray-500 leading-relaxed">{item.note}</p>
@@ -439,7 +440,7 @@ export default function LuxuryDinnerPlanningGuide() {
           <div className="lux-tips space-y-4">
             {hostingTips.map((tip, i) => (
               <div key={i} className="lux-tip-item flex gap-3 p-5 border border-gray-200 opacity-0 translate-y-5">
-                <Check size={20} className="text-gold flex-shrink-0 mt-0.5" />
+                <Check size={20} className="text-gold-ink flex-shrink-0 mt-0.5" />
                 <p className="font-inter text-body text-black leading-relaxed">{tip}</p>
               </div>
             ))}
@@ -493,7 +494,7 @@ export default function LuxuryDinnerPlanningGuide() {
             Tell us the occasion and guest list. We send a menu and service plan for the room you already have.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/inquiry" className="btn-primary">Request your quote</Link>
+            <Link to={inquiryHref('/luxury-dinner-planning-guide-dubai')} className="btn-primary">Request your quote</Link>
             <a
               href={WHATSAPP_LINK}
               target="_blank"

@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-10-05",
+  "url": "https://www.mychef.ae/blog/can-a-dessert-table-be-added-to-a-catering-package-in-dubai",
+  "path": "/blog/can-a-dessert-table-be-added-to-a-catering-package-in-dubai",
+  "role": "indexable page",
+  "page_type": "Blog post",
+  "silo": "Blog and Guides",
+  "purpose": "Planning a dessert table catering add-on Dubai? Confirm menus, portions, staffing, setup and cake arrangements before adding it to your event quote.",
+  "keywords": {
+    "primary": "dessert table catering add-on dubai",
+    "secondary": [],
+    "primary_owner": "/blog/can-a-dessert-table-be-added-to-a-catering-package-in-dubai",
+    "authority": "docs/seo/myCHEF-AE-SEO-STANDARD.json",
+    "search_volume": null,
+    "volume_status": "Keyword research retained in the private audit; account metrics are not published",
+    "intent": "informational",
+    "placement": "Use naturally in relevant copy. Preserve one primary owner; do not force secondary phrases into headings."
+  },
+  "metadata": {
+    "title": "Add a Dessert Table to a Dubai Catering Plan | myCHEF",
+    "description": "Planning a dessert table catering add-on Dubai? Confirm menus, portions, staffing, setup and cake arrangements before adding it to your event quote.",
+    "h1": [
+      "Can a dessert table be added to a catering package in Dubai?"
+    ]
+  },
+  "metadata_source": "local production prerender",
+  "indexation": {
+    "canonical": "https://www.mychef.ae/blog/can-a-dessert-table-be-added-to-a-catering-package-in-dubai",
+    "robots": "index, follow",
+    "in_sitemap": true,
+    "redirect_to": null
+  },
+  "source_files": [
+    "blog/data/can-a-dessert-table-be-added-to-a-catering-package-in-dubai.json",
+    "src/components/BlogRelated.tsx",
+    "src/components/PageHero.tsx",
+    "src/components/SEO.tsx",
+    "src/components/blog/BlogProse.tsx",
+    "src/components/blog/BlogReadingLink.tsx",
+    "src/components/catering/CateringEditorial.tsx",
+    "src/components/catering/CateringPlanningArticle.tsx",
+    "src/components/previous-work/WorkImage.tsx",
+    "src/components/private-chef/EditorialHero.tsx",
+    "src/components/private-chef/ServiceImage.tsx",
+    "src/components/system/index.tsx",
+    "src/content/blogLinkRules.json",
+    "src/content/blogMedia.json",
+    "src/content/blogPhotography.json",
+    "src/content/blogReadingLinks.json",
+    "src/content/blogServiceTargets.ts",
+    "src/content/cateringDesign.json",
+    "src/content/cateringDesign.ts",
+    "src/content/cateringDesignIndex.json",
+    "src/content/pageAuthority.json",
+    "src/content/pageAuthority.ts",
+    "src/content/parkedUrls.ts",
+    "src/content/previousWork.ts",
+    "src/content/previousWorkPhotos.json",
+    "src/content/privateChefDesign.ts",
+    "src/content/ryze-pages/can-a-dessert-table-be-added-to-a-catering-package-in-dubai.json",
+    "src/content/serviceLinkRules.json",
+    "src/content/siloMap.ts",
+    "src/lib/blogEditorial.ts",
+    "src/lib/blogImages.ts",
+    "src/lib/blogPhotography.ts",
+    "src/lib/deferNonCritical.ts",
+    "src/lib/imageAssetUrl.ts",
+    "src/lib/inquiry.ts",
+    "src/lib/inquiryRel.ts",
+    "src/lib/jsonld.ts",
+    "src/lib/lazyPreloadable.tsx",
+    "src/lib/organizationSchema.ts",
+    "src/lib/serviceAreas.ts",
+    "src/lib/utils.ts",
+    "src/pages/blog/RyzeArticlePage.tsx",
+    "src/styles/catering-editorial.css"
+  ],
+  "content_review": {
+    "baseline_observed": false,
+    "baseline_word_count": null,
+    "current_word_count": 2502,
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Can a dessert table be added to a catering package in Dubai?"
+      },
+      {
+        "level": "h2",
+        "text": "Which dessert format fits your event?"
+      },
+      {
+        "level": "h2",
+        "text": "What should the dessert-table proposal include?"
+      },
+      {
+        "level": "h3",
+        "text": "The desserts and portion plan"
+      },
+      {
+        "level": "h3",
+        "text": "The display and tableware"
+      },
+      {
+        "level": "h3",
+        "text": "The people and service tasks"
+      },
+      {
+        "level": "h2",
+        "text": "Why does a dessert-table add-on vary between events?"
+      },
+      {
+        "level": "h2",
+        "text": "How should you plan portions alongside a birthday cake?"
+      },
+      {
+        "level": "h2",
+        "text": "How do you brief dietary requirements clearly?"
+      },
+      {
+        "level": "h2",
+        "text": "What needs checking at a Dubai venue?"
+      },
+      {
+        "level": "h2",
+        "text": "Can you supply your own cake or desserts?"
+      },
+      {
+        "level": "h2",
+        "text": "What should you send with your enquiry?"
+      },
+      {
+        "level": "h2",
+        "text": "FAQ"
+      },
+      {
+        "level": "h2",
+        "text": "Related guides"
+      },
+      {
+        "level": "h2",
+        "text": "Make the dessert handover explicit"
+      },
+      {
+        "level": "h2",
+        "text": "More from the myCHEF Dubai Blog"
+      },
+      {
+        "level": "h3",
+        "text": "How much does wedding catering cost per head in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does canapé catering cost per guest in Dubai?"
+      },
+      {
+        "level": "h3",
+        "text": "How much does a grazing table cost in Dubai?"
+      },
+      {
+        "level": "h2",
+        "text": "Plan event catering in Dubai with myCHEF"
+      },
+      {
+        "level": "h2",
+        "text": "Find the menu for your next event."
+      },
+      {
+        "level": "h3",
+        "text": "Corporate menus & prices"
+      },
+      {
+        "level": "h2",
+        "text": "From our dessert and afternoon tea tables."
+      }
+    ],
+    "baseline_findings": [],
+    "log": "docs/editorial-audit/2026-10-05/README.md",
+    "guidance": "Preserve published pricing and written booking terms. Confirm credentials, capacity and operational guarantees with the business before making stronger claims."
+  },
+  "internal_linking": {
+    "breadcrumb": [
+      {
+        "url": "/",
+        "anchor": "Home"
+      },
+      {
+        "url": "/blog",
+        "anchor": "Blog"
+      },
+      {
+        "url": "/blog/topic/celebrations",
+        "anchor": "Weddings, Parties & Celebrations"
+      },
+      {
+        "url": "/blog/can-a-dessert-table-be-added-to-a-catering-package-in-dubai",
+        "anchor": "Can a dessert table be added to a catering package in Dubai?",
+        "current": true
+      }
+    ],
+    "uplink_hub": {
+      "url": "/events",
+      "anchor": "event catering in Dubai",
+      "alt_anchors": []
+    },
+    "siblings": [],
+    "commercial_owners": [
+      {
+        "url": "/events",
+        "anchor": "event catering in Dubai",
+        "alt_anchors": []
+      }
+    ],
+    "supporting_guides": []
+  }
+}
