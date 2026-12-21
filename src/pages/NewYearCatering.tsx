@@ -281,7 +281,7 @@ export default function NewYearCatering() {
   return (
     <div ref={containerRef}>
       <SEO
-        title="New Year Catering Dubai | myCHEF"
+        title="New Year Catering Dubai | Custom Quote | myCHEF"
         description="New Year catering Dubai for villa, yacht and rooftop countdown nights: canapés, dinner or buffet, live stations, bar and midnight toast, then we clear down."
         canonicalPath="/new-year-catering-dubai"
         ogImage="/service-luxury-dining.webp"
