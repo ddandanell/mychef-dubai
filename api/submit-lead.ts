@@ -124,12 +124,6 @@ function guestEmailFrom(body: LeadFields): string | null {
   return null
 }
 
-function leadRecipients(teamTo: string, guest: string | null): string[] {
-  const list = [teamTo]
-  if (guest && guest.toLowerCase() !== teamTo.toLowerCase()) list.push(guest)
-  return list
-}
-
 function buildLeadEmail(body: LeadFields, formId: string) {
   const rows = collectLeadRows(body)
   const name = asText(body.name)
@@ -224,7 +218,7 @@ function buildLeadEmail(body: LeadFields, formId: string) {
             <td style="padding:20px 32px;background:${NAVY};">
               <p style="margin:0 0 6px;font-family:Georgia,'Times New Roman',serif;font-size:16px;color:#ffffff;">Reply from this email.</p>
               <p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.5;color:#F4F0E8;">
-                A copy also went to the guest if they left an email. WhatsApp
+                WhatsApp
                 <a href="https://wa.me/971551744849" style="color:${GOLD};text-decoration:none;">+971 55 174 4849</a>
                 · <a href="https://www.mychef.ae" style="color:${GOLD};text-decoration:none;">mychef.ae</a>
               </p>
@@ -319,7 +313,6 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     const teamTo = process.env.LEAD_EMAIL_TO || 'info@mychef.ae'
     const from = process.env.SMTP_FROM || user || 'myCHEF website <info@mychef.ae>'
     const guest = guestEmailFrom(body)
-    const recipients = leadRecipients(teamTo, guest)
 
     let emailSent = false
     if (host && user && pass) {
@@ -333,7 +326,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
         const { subject, text, html } = buildLeadEmail(body, formId)
         await transporter.sendMail({
           from,
-          to: recipients,
+          to: teamTo,
           replyTo: guest || teamTo,
           subject,
           text,
