@@ -28,6 +28,10 @@
 @keyframes mc-contact-enter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
 @media (max-width: 1023px) { .mc-contact--pricing { bottom: calc(170px + env(safe-area-inset-bottom)); } .mc-contact--pricing .mc-contact-panel { max-height: calc(100dvh - 268px); } }
 @media (max-width: 767px) { .mc-contact--yacht { bottom: calc(120px + env(safe-area-inset-bottom)); } .mc-contact--yacht .mc-contact-panel { max-height: calc(100dvh - 218px); } }
+@media (max-width: 767px) {
+  .mc-contact.mc-contact--form-clear { opacity: 0; visibility: hidden; pointer-events: none; }
+  #quote_request, #yacht-quote-form, #household-enquiry, #private-chef-plan { scroll-margin-bottom: 5.5rem; padding-bottom: 1.25rem; }
+}
 @media (max-width: 639px) { .mc-contact { right: 16px; } .mc-contact-launcher { min-height: 48px; padding: 0 15px; font-size: 12px; } }
 @media (prefers-reduced-motion: reduce) { .mc-contact-panel { animation: none; } }
 @media print { .mc-contact { display: none; } }

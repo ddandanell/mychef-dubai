@@ -65,8 +65,8 @@ export const SEO_AUDIT_OVERRIDES: Record<string, SeoAuditOverride> = {
     "title": "Wedding Catering Checklist Dubai | myCHEF"
   },
   "/new-year-catering-dubai": {
-    "title": "New Year Catering Dubai | From AED 90 | myCHEF",
-    "description": "New Year catering Dubai from AED 90 per person drop-off and AED 700 plated, before 5% VAT. New Year's Eve can add a 50% peak surcharge, confirmed in the quote."
+    "title": "New Year Catering Dubai | Custom Quote | myCHEF",
+    "description": "New Year catering Dubai for villa, yacht and rooftop countdown nights: canapés, dinner or buffet, live stations, bar and midnight toast, then we clear down."
   },
   "/italian-catering-dubai": {
     "title": "Italian Catering Dubai | Pasta & Antipasti | myCHEF",

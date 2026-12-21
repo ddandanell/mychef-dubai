@@ -35,15 +35,28 @@ export function lastServicePage(): string {
   try { return sessionStorage.getItem(LAST_SERVICE_PAGE_KEY) || '' } catch { return '' }
 }
 
+function decodeSource(from: string): string {
+  const raw = (from || '').trim()
+  if (!raw) return ''
+  try { return decodeURIComponent(raw).trim() } catch { return raw }
+}
+
+function sourceSlug(from: string): string {
+  const decoded = decodeSource(from)
+  if (!decoded) return ''
+  const path = decoded.startsWith('/') ? decoded : `/${decoded}`
+  return path.replace(/^\/+|\/+$/g, '')
+}
+
 export function serviceLabelFromSource(from: string, chef?: string | null): string {
   if (chef) return `Chef preference: ${chef.replace(/-/g, ' ')}`
-  const raw = (from || '').trim()
-  if (!raw) return 'Website enquiry'
+  const raw = decodeSource(from)
+  if (!raw || raw === '/') return 'Private chef and catering'
   if (FROM_LABELS[raw]) return FROM_LABELS[raw]
-  const path = raw.startsWith('/') ? raw : `/${raw}`
-  const slug = path.replace(/^\//, '')
+  const slug = sourceSlug(raw)
+  if (!slug) return 'Private chef and catering'
   if (FROM_LABELS[slug]) return FROM_LABELS[slug]
-  return titleFromSlug(slug)
+  return titleFromSlug(slug) || 'Private chef and catering'
 }
 
 export function inquiryHref(fromPath?: string, extra?: Record<string, string>): string {

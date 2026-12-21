@@ -115,6 +115,7 @@ function StandardQuoteRequestForm({ sourcePage }: Props) {
           eventDate: fields.date,
           guests: fields.guests,
           location: fields.area,
+          notes: fields.notes.trim(),
           chef: chef || '',
           package: params.get('package') || '',
           extras: params.get('extras') || '',
@@ -169,7 +170,7 @@ function StandardQuoteRequestForm({ sourcePage }: Props) {
     <form id="quote_request" onSubmit={onSubmit} onFocusCapture={onFormFocus} onInvalidCapture={onFormInvalid} className="grid sm:grid-cols-2 gap-4">
       {fromParam || (sourcePage && sourcePage !== '/inquiry') ? (
         <p className="sm:col-span-2 font-inter text-body-sm text-gray-600">
-          Your enquiry: <span className="text-[#1B2A4A]">{serviceType}</span>. No menu decision is needed yet.
+          Your enquiry: <span className="text-[#1B2A4A]">{serviceType || 'Private chef and catering'}</span>. No menu decision is needed yet.
         </p>
       ) : null}
       {chef ? (
@@ -195,12 +196,10 @@ function StandardQuoteRequestForm({ sourcePage }: Props) {
           </label>
         </div>
       </fieldset>
-      {!['/inquiry', '/contact'].includes(sourcePath) && (
-        <label className="block">
-          <span className="block font-inter text-caption uppercase tracking-[0.1em] text-gray-500 mb-2">{household.active ? 'Preferred start date' : 'Date or flexible'}</span>
-          <input name="eventDate" className={field} value={fields.date} onChange={update('date')} placeholder="e.g. 3 Oct or flexible" />
-        </label>
-      )}
+      <label className="block">
+        <span className="block font-inter text-caption uppercase tracking-[0.1em] text-gray-500 mb-2">{household.active ? 'Preferred start date' : 'Date or flexible'}</span>
+        <input name="eventDate" className={field} value={fields.date} onChange={update('date')} placeholder="e.g. 3 Oct or flexible" />
+      </label>
       <label className="block">
         <span className="block font-inter text-caption uppercase tracking-[0.1em] text-gray-500 mb-2">{household.active ? 'Adults & children (ages if useful)' : 'Guests or household size'}</span>
         <input name="guests" required className={field} inputMode={household.active ? 'text' : 'numeric'} value={fields.guests} onChange={update('guests')} placeholder={household.active ? 'e.g. 4 adults and 2 children' : 'e.g. 12'} />
@@ -226,7 +225,7 @@ function StandardQuoteRequestForm({ sourcePage }: Props) {
           <option value="Al Barsha" />
         </datalist>
       </label>
-      {!household.active && !['/inquiry', '/contact'].includes(sourcePath) && (
+      {!household.active && (
         <label className="block sm:col-span-2">
           <span className="block font-inter text-caption uppercase tracking-[0.1em] text-gray-500 mb-2">Anything else we should know? (optional)</span>
           <textarea

@@ -62,6 +62,82 @@ const FESTIVE_WHATSAPP = buildWhatsAppLink(
   { source: 'mychef.ae', medium: 'contact_chat', campaign: 'home_festive_concierge' }
 )
 
+const INQUIRY_FORM_SELECTOR = '#quote_request, #yacht-quote-form, #household-enquiry, #private-chef-plan, #contact-quote-form form'
+
+function formFieldFocused() {
+  const active = document.activeElement
+  return active instanceof HTMLElement
+    && !!active.closest('form')
+    && active.matches('input, textarea, select, [contenteditable="true"]')
+}
+
+function useMobileFormClearance(path: string) {
+  const [clear, setClear] = useState(false)
+
+  useEffect(() => {
+    const media = window.matchMedia('(max-width: 767px)')
+    const visible = new Set<Element>()
+    let observer: IntersectionObserver | null = null
+
+    const sync = () => {
+      setClear(media.matches && (visible.size > 0 || formFieldFocused()))
+    }
+
+    let observedKey = ''
+    const observeForms = () => {
+      if (!media.matches) {
+        observer?.disconnect()
+        visible.clear()
+        observedKey = ''
+        setClear(false)
+        return
+      }
+      const forms = [...document.querySelectorAll(INQUIRY_FORM_SELECTOR)]
+      const nextKey = forms.map((form) => form.id || form.tagName).join('|')
+      if (nextKey === observedKey && observer) {
+        sync()
+        return
+      }
+      observer?.disconnect()
+      visible.clear()
+      observedKey = nextKey
+      observer = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) visible.add(entry.target)
+          else visible.delete(entry.target)
+        }
+        sync()
+      }, { threshold: 0.01 })
+      forms.forEach((form) => observer?.observe(form))
+      sync()
+    }
+
+    observeForms()
+    const onMedia = () => observeForms()
+    const onFocusOut = () => window.setTimeout(sync, 0)
+    let mutationTimer = 0
+    const onMutation = () => {
+      window.clearTimeout(mutationTimer)
+      mutationTimer = window.setTimeout(observeForms, 50)
+    }
+    media.addEventListener('change', onMedia)
+    document.addEventListener('focusin', sync)
+    document.addEventListener('focusout', onFocusOut)
+    const mutation = new MutationObserver(onMutation)
+    mutation.observe(document.body, { childList: true, subtree: true })
+    return () => {
+      observer?.disconnect()
+      mutation.disconnect()
+      window.clearTimeout(mutationTimer)
+      media.removeEventListener('change', onMedia)
+      document.removeEventListener('focusin', sync)
+      document.removeEventListener('focusout', onFocusOut)
+    }
+  }, [path])
+
+  return clear
+}
+
 export default function FloatingChefChat() {
   const { pathname } = useLocation()
   const [bubbleOpen, setBubbleOpen] = useState(false)
@@ -72,6 +148,7 @@ export default function FloatingChefChat() {
   const householdPage = isChefServiceSource(path)
   const festiveHome = path === '/'
   const raised = path === '/private-chef-dubai/pricing' ? 'mc-contact--pricing' : path === '/yachts' ? 'mc-contact--yacht' : ''
+  const formClear = useMobileFormClearance(path)
   const quoteLink = inquiryHref(path === '/inquiry' ? undefined : path)
 
   useEffect(() => {
@@ -98,6 +175,10 @@ export default function FloatingChefChat() {
     }, 4500)
     return () => window.clearTimeout(timer)
   }, [path, householdPage, festiveHome])
+
+  useEffect(() => {
+    if (formClear) setBubbleOpen(false)
+  }, [formClear])
 
   const close = () => {
     interacted.current = true
@@ -203,7 +284,7 @@ export default function FloatingChefChat() {
     )
   }
 
-  return <aside data-floating-chef-chat className={`mc-contact ${raised}`} aria-label="Contact myCHEF">
+  return <aside data-floating-chef-chat className={`mc-contact ${raised}${formClear ? ' mc-contact--form-clear' : ''}`} aria-label="Contact myCHEF" aria-hidden={formClear || undefined}>
     {bubbleOpen && <section ref={panel} id="mychef-contact-panel" className="mc-contact-panel" aria-labelledby="mychef-contact-heading">
       <header className="mc-contact-header">
         <span className="mc-contact-mark"><MessageCircle size={22} aria-hidden="true" /></span>
