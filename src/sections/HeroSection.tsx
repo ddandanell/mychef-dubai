@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router'
 import gsap from 'gsap'
-import { ArrowUpRight, ChevronDown } from 'lucide-react'
+import { ArrowUpRight, Flame, Sparkles } from 'lucide-react'
 import { deferNonCritical } from '../lib/deferNonCritical'
 import { buildWhatsAppLink } from '../lib/whatsapp'
 import { inquiryHref } from '../lib/inquiry'
@@ -9,44 +9,67 @@ import MagneticButton from '../components/MagneticButton'
 import UnicornHeroBackground from '../components/UnicornHeroBackground'
 
 const WHATSAPP_LINK = buildWhatsAppLink(
-  "Hi myCHEF, I'd like a quote. My date, guest count and area are:",
-  { source: 'mychef.ae', medium: 'cta_button', campaign: 'home_whatsapp' }
+  "Hi myCHEF, I'd like a quote for New Year's Eve or Christmas catering in Dubai. My date, guest count and area are:",
+  { source: 'mychef.ae', medium: 'cta_button', campaign: 'home_festive_whatsapp' }
 )
 
-const FRAME_COUNT = 120
-const FRAME_PATH = (index: number) => `/frames/home/frame_${String(index).padStart(4, '0')}.webp`
+type FestiveSceneId = 'nye' | 'christmas'
 
-const HERO_ALT =
-  'Private chef preparing a bespoke dinner and luxury catering service inside a Dubai residence'
-
-const CHAPTERS = [
-  { id: '01', label: 'The Kitchen' },
-  { id: '02', label: 'The Table' },
-  { id: '03', label: 'Your Evening' },
-] as const
+const SCENES: Record<
+  FestiveSceneId,
+  {
+    id: FestiveSceneId
+    dateTag: string
+    label: string
+    priceTag: string
+    href: string
+    image: string
+    alt: string
+    accentGlow: string
+    scrimDesktop: string
+  }
+> = {
+  nye: {
+    id: 'nye',
+    dateTag: '31 DEC',
+    label: "New Year's Eve",
+    priceTag: 'Villas, yachts & rooftops · From AED 90/guest',
+    href: '/new-year-catering-dubai',
+    image: '/images/hero-nye-dubai-editorial.webp',
+    alt: 'Private chef plating seared wagyu and caviar canapes on a candlelit Dubai villa terrace overlooking Burj Khalifa New Year fireworks',
+    accentGlow: 'radial-gradient(60% 55% at 72% 42%, rgba(200,169,126,0.18), transparent 70%)',
+    scrimDesktop: 'from-[#0B0A09]/95 via-[#0B0A09]/68 to-transparent',
+  },
+  christmas: {
+    id: 'christmas',
+    dateTag: '24–25 DEC',
+    label: 'Christmas Catering',
+    priceTag: '4 staffed buffets & roast turkey · From AED 459/guest',
+    href: '/christmas-catering-dubai',
+    image: '/images/hero-christmas-dubai-editorial.webp',
+    alt: 'Candlelit Dubai villa Christmas dinner table with golden herb-crusted roast turkey, figs, pomegranate, brass candles and burgundy linen',
+    accentGlow: 'radial-gradient(60% 55% at 72% 45%, rgba(200,169,126,0.16), transparent 70%)',
+    scrimDesktop: 'from-[#0B0A09]/95 via-[#141210]/68 to-transparent',
+  },
+}
 
 const prefersReducedMotion = () =>
   typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
 export default function HeroSection() {
-  const trackRef = useRef<HTMLDivElement>(null)
-  const canvasRef = useRef<HTMLCanvasElement>(null)
+  const sectionRef = useRef<HTMLElement>(null)
+  const bgLayerRef = useRef<HTMLDivElement>(null)
   const eyebrowRef = useRef<HTMLParagraphElement>(null)
   const headlineRef = useRef<HTMLHeadingElement>(null)
   const subtextRef = useRef<HTMLParagraphElement>(null)
   const ctaRef = useRef<HTMLDivElement>(null)
-  const statsRef = useRef<HTMLDivElement>(null)
-  const copyLayerRef = useRef<HTMLDivElement>(null)
-  const progressBarRef = useRef<HTMLDivElement>(null)
-  const [activeChapter, setActiveChapter] = useState(0)
-  const [canvasReady, setCanvasReady] = useState(false)
+  const [activeScene, setActiveScene] = useState<FestiveSceneId>('nye')
+  const [userLocked, setUserLocked] = useState(false)
 
-  // Entrance micro-motion (transform only so prerendered LCP text is immediately visible at opacity: 1)
+  // Subtle entrance micro-motion (transform only so prerendered LCP text is immediately visible at opacity: 1)
   useEffect(() => {
     if (prefersReducedMotion()) {
-      gsap.set([eyebrowRef.current, headlineRef.current, subtextRef.current, ctaRef.current, statsRef.current], {
-        y: 0,
-      })
+      gsap.set([eyebrowRef.current, headlineRef.current, subtextRef.current, ctaRef.current], { y: 0 })
       return
     }
 
@@ -57,9 +80,8 @@ export default function HeroSection() {
         tl.fromTo(eyebrowRef.current, { y: 10 }, { y: 0, duration: 0.45 })
           .fromTo(headlineRef.current, { y: 16 }, { y: 0, duration: 0.6 }, '-=0.25')
           .fromTo(subtextRef.current, { y: 12 }, { y: 0, duration: 0.5 }, '-=0.35')
-          .fromTo(ctaRef.current?.children || [], { y: 8 }, { y: 0, duration: 0.4, stagger: 0.06 }, '-=0.25')
-          .fromTo(statsRef.current, { y: 10 }, { y: 0, duration: 0.45 }, '-=0.2')
-      }, trackRef)
+          .fromTo(ctaRef.current?.children || [], { y: 10 }, { y: 0, duration: 0.45, stagger: 0.06 }, '-=0.25')
+      }, sectionRef)
     })
 
     return () => {
@@ -67,341 +89,302 @@ export default function HeroSection() {
     }
   }, [])
 
-  // 3D Scroll-Scrubbing WebP Canvas Engine synced to scroll position & ResizeObserver
+  // Gentle auto-cycle between New Year's Eve & Christmas scenes until the user interacts
   useEffect(() => {
-    if (typeof window === 'undefined' || prefersReducedMotion()) return
-    const canvas = canvasRef.current
-    const track = trackRef.current
-    if (!canvas || !track) return
+    if (userLocked || prefersReducedMotion()) return
+    const timer = window.setInterval(() => {
+      setActiveScene((prev) => (prev === 'nye' ? 'christmas' : 'nye'))
+    }, 9500)
+    return () => window.clearInterval(timer)
+  }, [userLocked])
 
-    const ctx2d = canvas.getContext('2d', { alpha: false })
-    if (!ctx2d) return
+  // Subtle mouse-reactive parallax depth on desktop
+  useEffect(() => {
+    if (typeof window === 'undefined' || prefersReducedMotion() || window.innerWidth < 1024) return
+    const el = sectionRef.current
+    const bg = bgLayerRef.current
+    if (!el || !bg) return
 
-    let active = true
-    let currentFrame = 0
-    let targetFrame = 0
-    let rafId: number | null = null
-    const frames: (HTMLImageElement | null)[] = new Array(FRAME_COUNT).fill(null)
-
-    const drawFrame = (frameIndex: number) => {
-      if (!active || !canvas) return
-      const clamped = Math.max(0, Math.min(FRAME_COUNT - 1, Math.round(frameIndex)))
-      let img = frames[clamped]
-      if (!img || !img.complete || img.naturalWidth === 0) {
-        for (let offset = 1; offset < FRAME_COUNT; offset += 1) {
-          const prev = frames[clamped - offset]
-          if (prev && prev.complete && prev.naturalWidth > 0) {
-            img = prev
-            break
-          }
-          const next = frames[clamped + offset]
-          if (next && next.complete && next.naturalWidth > 0) {
-            img = next
-            break
-          }
-        }
-      }
-      if (!img || !img.complete || img.naturalWidth === 0) return
-
-      const dpr = Math.min(window.devicePixelRatio || 1, 2)
-      const rect = canvas.getBoundingClientRect()
-      const w = Math.round(rect.width || window.innerWidth)
-      const h = Math.round(rect.height || window.innerHeight)
-      if (w === 0 || h === 0) return
-
-      const targetW = Math.round(w * dpr)
-      const targetH = Math.round(h * dpr)
-      if (canvas.width !== targetW || canvas.height !== targetH) {
-        canvas.width = targetW
-        canvas.height = targetH
-      }
-
-      ctx2d.setTransform(dpr, 0, 0, dpr, 0, 0)
-      const imgRatio = img.naturalWidth / img.naturalHeight
-      const viewRatio = w / h
-      let drawW = w
-      let drawH = h
-      let dx = 0
-      let dy = 0
-
-      if (viewRatio > imgRatio) {
-        drawW = w
-        drawH = w / imgRatio
-        dy = (h - drawH) * 0.45
-      } else {
-        drawH = h
-        drawW = h * imgRatio
-        dx = (w - drawW) * 0.62
-      }
-
-      ctx2d.drawImage(img, dx, dy, drawW, drawH)
+    const onMove = (e: MouseEvent) => {
+      const rect = el.getBoundingClientRect()
+      const nx = (e.clientX - rect.left) / rect.width - 0.5
+      const ny = (e.clientY - rect.top) / rect.height - 0.5
+      bg.style.transform = `translate3d(${(-nx * 14).toFixed(1)}px, ${(-ny * 10).toFixed(1)}px, 0) scale(1.035)`
+    }
+    const onLeave = () => {
+      bg.style.transform = 'translate3d(0, 0, 0) scale(1.02)'
     }
 
-    const computeScrollProgress = () => {
-      if (window.innerWidth < 768) return 0
-      const rect = track.getBoundingClientRect()
-      const scrollable = Math.max(1, rect.height - window.innerHeight)
-      return Math.max(0, Math.min(1, -rect.top / scrollable))
-    }
-
-    const renderLoop = () => {
-      if (!active) return
-      const progress = computeScrollProgress()
-      targetFrame = progress * (FRAME_COUNT - 1)
-      currentFrame += (targetFrame - currentFrame) * 0.18
-      if (Math.abs(targetFrame - currentFrame) < 0.05) {
-        currentFrame = targetFrame
-      }
-      drawFrame(currentFrame)
-
-      if (progressBarRef.current) {
-        progressBarRef.current.style.transform = `scaleX(${progress})`
-      }
-      if (copyLayerRef.current && window.innerWidth >= 768) {
-        copyLayerRef.current.style.transform = `translate3d(0, ${(-28 * progress).toFixed(2)}px, 0)`
-      }
-      const nextChapter = progress < 0.34 ? 0 : progress < 0.72 ? 1 : 2
-      setActiveChapter((prev) => (prev === nextChapter ? prev : nextChapter))
-
-      if (Math.abs(targetFrame - currentFrame) > 0.05) {
-        rafId = requestAnimationFrame(renderLoop)
-      } else {
-        rafId = null
-      }
-    }
-
-    const kickLoop = () => {
-      if (!active || rafId !== null) return
-      rafId = requestAnimationFrame(renderLoop)
-    }
-
-    const loadFrame = (idx: number) => {
-      if (frames[idx]) return
-      const img = new Image()
-      img.decoding = 'async'
-      img.onload = () => {
-        if (!active) return
-        if (idx === 0) {
-          setCanvasReady(true)
-        }
-        if (Math.abs(idx - Math.round(currentFrame)) <= 4) {
-          drawFrame(currentFrame)
-        }
-      }
-      img.src = FRAME_PATH(idx + 1)
-      frames[idx] = img
-    }
-
-    // Load frame 0 immediately, then keyframe stride for instant scrub responsiveness, then fill all 120
-    loadFrame(0)
-    const preloadAll = () => {
-      if (!active) return
-      for (let i = 4; i < FRAME_COUNT; i += 4) loadFrame(i)
-      let cursor = 1
-      const loadBatch = () => {
-        if (!active || cursor >= FRAME_COUNT) return
-        const end = Math.min(FRAME_COUNT, cursor + 15)
-        for (; cursor < end; cursor += 1) loadFrame(cursor)
-        if (cursor < FRAME_COUNT) window.setTimeout(loadBatch, 60)
-      }
-      window.setTimeout(loadBatch, 100)
-    }
-
-    deferNonCritical(preloadAll)
-    window.addEventListener('scroll', kickLoop, { passive: true })
-    window.addEventListener('resize', kickLoop, { passive: true })
-    const ro = new ResizeObserver(() => drawFrame(currentFrame))
-    ro.observe(canvas)
-    kickLoop()
-
+    el.addEventListener('mousemove', onMove, { passive: true })
+    el.addEventListener('mouseleave', onLeave, { passive: true })
     return () => {
-      active = false
-      if (rafId !== null) cancelAnimationFrame(rafId)
-      window.removeEventListener('scroll', kickLoop)
-      window.removeEventListener('resize', kickLoop)
-      ro.disconnect()
+      el.removeEventListener('mousemove', onMove)
+      el.removeEventListener('mouseleave', onLeave)
     }
   }, [])
 
+  const previewScene = (scene: FestiveSceneId) => {
+    setUserLocked(true)
+    setActiveScene(scene)
+  }
+
+  const current = SCENES[activeScene]
+
   return (
     <section
-      ref={trackRef}
-      className="relative -mt-16 min-h-[100svh] md:min-h-[210vh] bg-black"
+      ref={sectionRef}
+      className="relative -mt-16 min-h-[100svh] w-full overflow-hidden bg-[#0B0A09] flex items-stretch"
     >
-      <div className="sticky top-0 flex h-[100svh] w-full items-stretch overflow-hidden">
-        {/* Instant-LCP base frame + DPR-scaled scroll-scrubbed canvas */}
-        <div className="absolute inset-0 overflow-hidden bg-black">
-          <img
-            src={FRAME_PATH(1)}
-            alt={HERO_ALT}
-            width={1280}
-            height={640}
-            loading="eager"
-            fetchPriority="high"
-            decoding="async"
-            className="absolute inset-0 h-full w-full object-cover object-[58%_46%] scale-[1.01]"
-          />
-          <canvas
-            ref={canvasRef}
-            aria-hidden="true"
-            className={`absolute inset-0 hidden md:block h-full w-full transition-opacity duration-500 ${
-              canvasReady ? 'opacity-100' : 'opacity-0'
-            }`}
-          />
-          <UnicornHeroBackground projectId="" />
+      {/* Dual-Scene Full-Bleed High-Resolution Editorial Photography Backdrop */}
+      <div
+        ref={bgLayerRef}
+        className="absolute inset-0 transition-transform duration-700 ease-out will-change-transform scale-[1.02]"
+      >
+        <img
+          src={SCENES.nye.image}
+          alt={SCENES.nye.alt}
+          width={1344}
+          height={756}
+          loading="eager"
+          fetchPriority="high"
+          decoding="async"
+          className={`absolute inset-0 h-full w-full object-cover object-[74%_45%] md:object-center transition-opacity duration-700 ease-out ${
+            activeScene === 'nye' ? 'opacity-100' : 'opacity-0'
+          }`}
+        />
+        <img
+          src={SCENES.christmas.image}
+          alt={SCENES.christmas.alt}
+          width={1344}
+          height={756}
+          loading="eager"
+          decoding="async"
+          className={`absolute inset-0 h-full w-full object-cover object-[72%_52%] md:object-center transition-opacity duration-700 ease-out ${
+            activeScene === 'christmas' ? 'opacity-100' : 'opacity-0'
+          }`}
+        />
+      </div>
 
-          {/* Subtle editorial film grain & architectural scrims for crisp WCAG AA contrast */}
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 opacity-[0.045] mix-blend-overlay"
-            style={{
-              backgroundImage:
-                'radial-gradient(rgba(255,255,255,0.6) 0.5px, transparent 0.5px)',
-              backgroundSize: '3px 3px',
-            }}
-          />
-          <div className="absolute inset-0 hidden md:block bg-gradient-to-r from-black/92 via-black/62 to-black/15" />
-          <div className="absolute inset-0 hidden md:block bg-gradient-to-t from-black/70 via-transparent to-black/45" />
-          <div className="absolute inset-0 md:hidden bg-gradient-to-b from-black/88 via-black/62 to-black/38" />
-          <div className="absolute inset-0 md:hidden bg-gradient-to-t from-black/70 via-transparent to-black/25" />
-        </div>
+      {/* Dynamic Ambient Candlelight & Scene Mood Tint */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 transition-all duration-700"
+        style={{ background: current.accentGlow }}
+      />
+      <UnicornHeroBackground projectId="" />
 
-        {/* Foreground editorial copy & conversion architecture */}
-        <div
-          ref={copyLayerRef}
-          className="relative z-10 container-custom flex h-[100svh] w-full flex-col justify-start md:justify-center will-change-transform"
-          style={{
-            paddingTop: 'calc(4.6rem + env(safe-area-inset-top))',
-            paddingBottom: 'calc(4.8rem + env(safe-area-inset-bottom))',
-          }}
-        >
+      {/* Subtle Editorial Film Grain */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 opacity-[0.04] mix-blend-overlay"
+        style={{
+          backgroundImage: 'radial-gradient(rgba(255,255,255,0.65) 0.5px, transparent 0.5px)',
+          backgroundSize: '3px 3px',
+        }}
+      />
+
+      {/* Architectural Scrims: Deep Obsidian Left for Effortless Readability, Clear Right for Photography */}
+      <div
+        aria-hidden="true"
+        className={`pointer-events-none absolute inset-0 hidden md:block bg-gradient-to-r ${current.scrimDesktop} transition-colors duration-700`}
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 hidden md:block bg-gradient-to-t from-[#0B0A09]/80 via-transparent to-[#0B0A09]/45"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 md:hidden bg-gradient-to-b from-[#0B0A09]/92 via-[#0B0A09]/76 to-[#0B0A09]/68"
+      />
+
+      {/* Foreground Editorial Stage */}
+      <div
+        className="relative z-10 container-custom flex min-h-[100svh] w-full flex-col justify-between"
+        style={{
+          paddingTop: 'calc(5.25rem + env(safe-area-inset-top))',
+          paddingBottom: 'calc(1.75rem + env(safe-area-inset-bottom))',
+        }}
+      >
+        <div className="my-auto max-w-[39rem] py-4 md:py-8">
+          {/* Live Festive Season Status Pill */}
           <p
             ref={eyebrowRef}
-            className="mb-3 md:mb-5 inline-flex max-w-full items-center gap-2 self-start border border-gold/45 bg-black/55 backdrop-blur-sm px-3.5 py-1.5 font-inter text-[10px] md:text-caption font-medium uppercase tracking-[0.14em] text-gold"
+            className="mb-4 md:mb-5 inline-flex max-w-full items-center gap-2.5 border border-[#C8A97E]/50 bg-[#0B0A09]/70 backdrop-blur-md px-3.5 py-1.5 font-inter text-[10px] md:text-[11px] font-medium uppercase tracking-[0.16em] text-[#E7CC93]"
           >
-            <span className="h-1.5 w-1.5 rounded-full bg-gold" aria-hidden="true" />
-            <span>myCHEF Dubai · Private Chefs &amp; Bespoke Catering</span>
+            <span className="relative flex h-2 w-2" aria-hidden="true">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#C8A97E] opacity-75" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-[#E7CC93]" />
+            </span>
+            <span>Dubai Festive Season · 24–25 Dec &amp; 31 Dec Slots Open</span>
           </p>
 
+          {/* Preserved Exact Headline */}
           <h1
             ref={headlineRef}
-            className="hero-title text-white max-w-[34rem] lg:max-w-[42rem] text-left text-[2rem] leading-[1.08] md:text-[length:var(--hero-title-size)] [text-shadow:0_2px_24px_rgba(0,0,0,0.72)]"
+            className="hero-title text-white max-w-[34rem] lg:max-w-[40rem] text-left text-[2.1rem] leading-[1.06] md:text-[length:var(--hero-title-size)] [text-shadow:0_2px_28px_rgba(0,0,0,0.75)]"
           >
             Catering and chefs at home in Dubai,{' '}
-            <em className="font-normal italic text-gold-light">designed around you.</em>
+            <em className="font-normal italic text-[#E7CC93]">designed around you.</em>
           </h1>
 
+          {/* Preserved Exact Description */}
           <p
             ref={subtextRef}
-            className="hero-copy mt-3 md:mt-5 text-white/95 max-w-[34rem] text-left text-[0.98rem] leading-snug md:text-[length:var(--hero-body-size)] md:leading-[var(--hero-body-line)] [text-shadow:0_1px_16px_rgba(0,0,0,0.7)]"
+            className="hero-copy mt-3.5 md:mt-5 text-white/92 max-w-[33rem] text-left text-[0.98rem] leading-snug md:text-[length:var(--hero-body-size)] md:leading-[var(--hero-body-line)] [text-shadow:0_1px_16px_rgba(0,0,0,0.72)]"
           >
             Licensed private chefs for your villa, penthouse or yacht, and full-service catering for Dubai gatherings. Menus, staff and prices agreed clearly before you book.
           </p>
 
-          <div ref={ctaRef} className="mt-4 md:mt-7 flex w-full flex-col items-start gap-2.5 md:gap-3.5">
-            <p className="font-inter text-body-sm text-white/90 [text-shadow:0_1px_12px_rgba(0,0,0,0.65)]">
-              <Link to="/private-chef-dubai" className="text-gold underline underline-offset-4 hover:text-gold-light transition-colors">
-                Private chef Dubai
-              </Link>
-              <span className="mx-2 text-white/40" aria-hidden="true">·</span>
-              <Link to="/catering-dubai" className="text-gold underline underline-offset-4 hover:text-gold-light transition-colors">
-                Catering Dubai
-              </Link>
-            </p>
-
-            <div className="grid w-full grid-cols-2 gap-2.5 sm:flex sm:w-auto sm:flex-row sm:flex-wrap sm:items-center">
-              <MagneticButton className="w-full sm:w-auto">
+          {/* Attention-Grabbing New Year & Christmas Primary Action Stage */}
+          <div ref={ctaRef} className="mt-6 md:mt-8 flex w-full flex-col items-start gap-4">
+            <div className="grid w-full grid-cols-1 gap-3 sm:grid-cols-2 sm:max-w-[35rem]">
+              <MagneticButton className="w-full" strength={0.14}>
                 <Link
-                  to="/menus"
-                  className="btn-primary group inline-flex w-full items-center justify-center gap-2 px-3 text-center text-[11px] sm:w-auto sm:px-8 sm:text-button transition-all duration-300"
+                  to="/new-year-catering-dubai"
+                  onMouseEnter={() => previewScene('nye')}
+                  onFocus={() => previewScene('nye')}
+                  className={`btn-primary group relative flex w-full items-center justify-between gap-3 overflow-hidden border px-5 py-4 text-left normal-case tracking-normal transition-all duration-300 ${
+                    activeScene === 'nye'
+                      ? 'border-[#F3DFB6] bg-gradient-to-r from-[#D4B47C] via-[#E5C992] to-[#C8A45C] text-[#0B0A09] shadow-[0_12px_36px_rgba(200,169,126,0.34)]'
+                      : 'border-[#C8A97E]/65 bg-[#C8A97E] text-[#0B0A09] hover:bg-[#DFC28C]'
+                  }`}
+                  data-cta-location="home_hero_nye"
                 >
-                  <span>Explore Menus &amp; Prices</span>
-                  <ArrowUpRight className="hidden sm:inline-block h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
+                  <span className="flex flex-col">
+                    <span className="inline-flex items-center gap-1.5 font-inter text-[10px] font-bold uppercase tracking-[0.16em] text-[#0B0A09]/80">
+                      <Sparkles className="h-3 w-3" aria-hidden="true" />
+                      31 December · Villas &amp; Yachts
+                    </span>
+                    <span className="mt-0.5 font-playfair text-[1.15rem] font-semibold leading-tight text-[#0B0A09]">
+                      New Year&apos;s Eve Catering
+                    </span>
+                    <span className="mt-0.5 font-inter text-[11px] font-medium text-[#0B0A09]/75 tabular-nums">
+                      From AED 90/guest · Countdown &amp; Bar
+                    </span>
+                  </span>
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#0B0A09]/12 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
+                    <ArrowUpRight className="h-4 w-4 text-[#0B0A09]" aria-hidden="true" />
+                  </span>
                 </Link>
               </MagneticButton>
-              <MagneticButton className="w-full sm:w-auto" strength={0.16}>
-                <a
-                  href={WHATSAPP_LINK}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-secondary inline-flex w-full items-center justify-center gap-2 bg-black/65 backdrop-blur-sm px-3 text-center text-[11px] sm:w-auto sm:px-8 sm:text-button hover:bg-black/85 transition-all duration-300"
-                  data-cta-location="home_hero"
+
+              <MagneticButton className="w-full" strength={0.14}>
+                <Link
+                  to="/christmas-catering-dubai"
+                  onMouseEnter={() => previewScene('christmas')}
+                  onFocus={() => previewScene('christmas')}
+                  className={`btn-festive group relative flex w-full items-center justify-between gap-3 overflow-hidden border px-5 py-4 text-left backdrop-blur-md transition-all duration-300 ${
+                    activeScene === 'christmas'
+                      ? 'border-[#E7CC93] bg-[#141210]/95 text-[#F6F3EE] shadow-[0_12px_36px_rgba(200,169,126,0.28)]'
+                      : 'border-[#C8A97E]/50 bg-[#0B0A09]/80 text-[#F6F3EE] hover:border-[#E7CC93] hover:bg-[#141210]/95'
+                  }`}
+                  data-cta-location="home_hero_christmas"
                 >
-                  <span>Enquire on WhatsApp</span>
-                </a>
+                  <span className="flex flex-col">
+                    <span className="inline-flex items-center gap-1.5 font-inter text-[10px] font-bold uppercase tracking-[0.16em] text-[#E7CC93]">
+                      <Flame className="h-3 w-3" aria-hidden="true" />
+                      24 &amp; 25 Dec · 4 Menus &amp; Turkey
+                    </span>
+                    <span className="mt-0.5 font-playfair text-[1.15rem] font-semibold leading-tight text-white">
+                      Christmas Catering
+                    </span>
+                    <span className="mt-0.5 font-inter text-[11px] font-medium text-[#FBF8F1]/80 tabular-nums">
+                      From AED 459/guest · Turkey AED 1,620
+                    </span>
+                  </span>
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#E7CC93]/18 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
+                    <ArrowUpRight className="h-4 w-4 text-[#E7CC93]" aria-hidden="true" />
+                  </span>
+                </Link>
               </MagneticButton>
+            </div>
+
+            {/* Secondary Concierge Actions + Core Hub Links */}
+            <nav
+              aria-label="Primary services and booking"
+              className="flex flex-wrap items-center gap-x-5 gap-y-2.5 pt-1 font-inter text-xs text-white/90"
+            >
+              <a
+                href={WHATSAPP_LINK}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cta-location="home_hero_whatsapp"
+                className="inline-flex items-center gap-2 border border-white/25 bg-[#0B0A09]/65 backdrop-blur-sm px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-white hover:border-[#C8A97E] hover:text-[#E7CC93] transition-colors"
+              >
+                <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" aria-hidden="true" />
+                <span>WhatsApp · 15-Min Quote</span>
+              </a>
+              <Link
+                to="/menus"
+                className="text-[11px] font-medium uppercase tracking-[0.12em] text-[#E7CC93] underline underline-offset-4 hover:text-white transition-colors"
+              >
+                All Menus &amp; Prices
+              </Link>
+              <Link
+                to="/private-chef-dubai"
+                className="text-[11px] font-medium uppercase tracking-[0.12em] text-white/85 underline underline-offset-4 hover:text-[#E7CC93] transition-colors"
+              >
+                Private Chef Dubai
+              </Link>
+              <Link
+                to="/catering-dubai"
+                className="text-[11px] font-medium uppercase tracking-[0.12em] text-white/85 underline underline-offset-4 hover:text-[#E7CC93] transition-colors"
+              >
+                Catering Dubai
+              </Link>
               <Link
                 to={inquiryHref('/')}
-                className="col-span-2 sm:col-span-1 font-inter text-[11px] md:text-caption uppercase tracking-[0.12em] text-white/85 underline underline-offset-4 hover:text-gold transition-colors sm:ml-2"
+                className="text-[11px] font-medium uppercase tracking-[0.12em] text-white/75 underline underline-offset-4 hover:text-[#E7CC93] transition-colors"
               >
-                Or request a tailored quote
+                Tailored Quote
               </Link>
-            </div>
-
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-0.5 font-inter text-[11px] md:text-caption uppercase tracking-[0.12em] text-white/90 [text-shadow:0_1px_12px_rgba(0,0,0,0.75)]">
-              <Link
-                to="/christmas-catering-dubai"
-                className="inline-flex min-h-9 items-center border-b border-gold/60 pb-0.5 hover:border-gold hover:text-gold transition-colors"
-              >
-                Christmas Menu
-              </Link>
-              <Link
-                to="/new-year-catering-dubai"
-                className="inline-flex min-h-9 items-center border-b border-gold/60 pb-0.5 hover:border-gold hover:text-gold transition-colors"
-              >
-                New Year&apos;s Eve Menu
-              </Link>
-            </div>
-          </div>
-
-          <p className="mt-2.5 flex md:mt-3.5 font-inter text-[12px] md:text-body-sm text-white/85 items-center gap-2 justify-start [text-shadow:0_1px_12px_rgba(0,0,0,0.65)]">
-            <span className="inline-block w-1.5 h-1.5 shrink-0 rounded-full bg-gold" aria-hidden="true" />
-            <span>Typical reply within 15 min, 9am–9pm Dubai time · No obligation</span>
-          </p>
-
-          <div ref={statsRef} className="mt-3 md:mt-9">
-            <dl className="grid grid-cols-3 gap-2.5 sm:gap-0 max-w-[38rem] border-t border-white/15 pt-4 sm:divide-x sm:divide-white/15">
-              <div className="text-left sm:px-6 sm:first:pl-0">
-                <dt className="font-inter text-[10px] md:text-caption text-white/70 uppercase tracking-wider">Where we cook</dt>
-                <dd className="stat-number font-playfair text-[13px] sm:text-base md:text-2xl text-white mt-0.5 md:mt-1 leading-tight [text-shadow:0_1px_12px_rgba(0,0,0,0.65)]">Villas, yachts &amp; homes</dd>
-              </div>
-              <div className="text-left sm:px-6">
-                <dt className="font-inter text-[10px] md:text-caption text-white/70 uppercase tracking-wider">Guests</dt>
-                <dd className="stat-number font-playfair text-[13px] sm:text-base md:text-2xl text-white mt-0.5 md:mt-1 leading-tight [text-shadow:0_1px_12px_rgba(0,0,0,0.65)]">2 to 500+</dd>
-              </div>
-              <div className="text-left sm:px-6">
-                <dt className="font-inter text-[10px] md:text-caption text-white/70 uppercase tracking-wider">Kitchen</dt>
-                <dd className="stat-number font-playfair text-[13px] sm:text-base md:text-2xl text-white mt-0.5 md:mt-1 leading-tight [text-shadow:0_1px_12px_rgba(0,0,0,0.65)]">Halal-first</dd>
-              </div>
-            </dl>
+            </nav>
           </div>
         </div>
 
-        {/* Desktop Scroll-Scrub Chapter Rail + Progress Bar (centered to avoid floating concierge overlap) */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute bottom-6 left-1/2 -translate-x-1/2 z-20 hidden md:flex items-center gap-5 border border-white/10 bg-black/55 backdrop-blur-md px-5 py-2.5 text-white/75"
+        {/* Bottom Architectural Rail: Desktop Interactive Scene Switcher + Trust Facts (hidden on mobile to prevent chat pill overlap) */}
+        <nav
+          aria-label="Switch festive hero preview"
+          className="mt-4 hidden md:flex items-center justify-between border-t border-white/15 pt-4 pr-44"
         >
-          <div className="flex items-center gap-4 font-inter text-[11px] uppercase tracking-[0.16em]">
-            {CHAPTERS.map((ch, idx) => (
-              <span
-                key={ch.id}
-                className={`transition-colors duration-300 ${
-                  idx === activeChapter ? 'text-gold font-medium' : 'text-white/40'
-                }`}
-              >
-                {ch.id} · {ch.label}
-              </span>
-            ))}
+          <div className="flex flex-wrap items-center gap-2">
+            {(['nye', 'christmas'] as const).map((id, idx) => {
+              const scene = SCENES[id]
+              const isActive = activeScene === id
+              return (
+                <button
+                  key={id}
+                  type="button"
+                  onClick={() => previewScene(id)}
+                  onMouseEnter={() => previewScene(id)}
+                  className={`inline-flex items-center gap-2.5 border px-3.5 py-2 text-left transition-all duration-300 backdrop-blur-md ${
+                    isActive
+                      ? 'border-[#C8A97E] bg-[#0B0A09]/85 text-white'
+                      : 'border-white/15 bg-[#0B0A09]/45 text-white/65 hover:border-white/35 hover:text-white'
+                  }`}
+                >
+                  <span className="font-inter text-[10px] font-semibold tracking-[0.14em] text-[#C8A97E]">
+                    0{idx + 1}
+                  </span>
+                  <span className="font-inter text-[11px] font-medium uppercase tracking-[0.12em]">
+                    {scene.label}
+                  </span>
+                  <span className="hidden sm:inline font-inter text-[10px] text-white/55">
+                    · {scene.dateTag}
+                  </span>
+                </button>
+              )
+            })}
           </div>
-          <div className="h-[1px] w-24 overflow-hidden bg-white/20">
-            <div
-              ref={progressBarRef}
-              className="h-full w-full origin-left scale-x-0 bg-gold will-change-transform"
-            />
+
+          <div className="hidden lg:flex items-center gap-5 font-inter text-[11px] uppercase tracking-[0.13em] text-white/75">
+            <span>Villas, Yachts &amp; Homes</span>
+            <span className="text-white/30" aria-hidden="true">·</span>
+            <span>2 to 500+ Guests</span>
+            <span className="text-white/30" aria-hidden="true">·</span>
+            <span>Halal-First Kitchens</span>
           </div>
-          <ChevronDown className="h-4 w-4 text-gold/80 animate-bounce" />
-        </div>
+        </nav>
       </div>
     </section>
   )

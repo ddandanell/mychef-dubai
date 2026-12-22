@@ -208,13 +208,30 @@ export default function ChristmasCatering() {
       />
 
       <header className="christmas-hero" data-catering-hero>
-        <div className="christmas-container christmas-split">
-          <div>
+        <div className="christmas-hero-bg" aria-hidden="true">
+          <img
+            src="/images/christmas-coming-dubai-hero.webp"
+            alt=""
+            width={1344}
+            height={756}
+            loading="eager"
+            fetchPriority="high"
+            decoding="async"
+          />
+        </div>
+        <div className="christmas-hero-scrim" aria-hidden="true" />
+        <div className="christmas-hero-grain" aria-hidden="true" />
+        <div className="christmas-container">
+          <div className="christmas-hero-content">
             <nav className="christmas-breadcrumb" aria-label="Breadcrumb">
               <Link to="/">Home</Link><span aria-hidden>/</span><Link to="/catering-dubai">Catering</Link><span aria-hidden>/</span><span aria-current="page">Christmas catering</span>
             </nav>
+            <p className="christmas-kicker">
+              <span className="christmas-kicker-dot" aria-hidden="true" />
+              <span>Christmas Is Coming · 24 &amp; 25 December Dubai</span>
+            </p>
             <h1>Christmas Catering Dubai</h1>
-            <p>Host Christmas Eve dinner or Christmas Day lunch in Dubai without spending the day in the kitchen. Staffed buffets start from AED 459 per guest with waiters, plates, cutlery, glasses and festive setup included, and whole 6 kg roast turkey delivery starts at AED 1,620.</p>
+            <p className="christmas-hero-lead">Host Christmas Eve dinner or Christmas Day lunch in Dubai without spending the day in the kitchen. Staffed buffets start from AED 459 per guest with waiters, plates, cutlery, glasses and festive setup included, and whole 6 kg roast turkey delivery starts at AED 1,620.</p>
             <ContactButtons topic="Christmas catering" placement="christmas_intro" dark />
             <div className="christmas-trust-strip" aria-label="Service highlights">
               <span>Written quote in 15 mins</span>
@@ -224,7 +241,6 @@ export default function ChristmasCatering() {
             </div>
             <a className="christmas-text-link" href="#choose-your-christmas-menu">Compare all 4 menus &amp; prices <ArrowDown size={17} aria-hidden /></a>
           </div>
-          <figure><ChristmasPhoto id={HERO} eager /></figure>
         </div>
       </header>
 
@@ -297,7 +313,7 @@ export default function ChristmasCatering() {
           <p>Comparing Christmas catering cost per person Dubai options for a home lunch or corporate Christmas party? All four Christmas catering packages Dubai hosts book can be adjusted for guest count, dietary notes and venue access in Palm Jumeirah, Emirates Hills, Dubai Hills, Downtown or DIFC.</p>
           <div className="christmas-cro-bar">
             <p><strong>Not sure which menu fits your headcount?</strong> Message your date, guest count and area on WhatsApp for a written recommendation in 15 minutes.</p>
-            <ContactButtons topic="choosing a Christmas menu" placement="christmas_compare_bar" />
+            <ContactButtons topic="choosing a Christmas menu" placement="christmas_compare_bar" dark />
           </div>
           <div className="christmas-comparison">
             {christmasMenus.map(menu => (
