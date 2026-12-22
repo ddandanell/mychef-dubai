@@ -9,7 +9,7 @@ import { Link } from 'react-router'
 import { isParked } from '@/content/parkedUrls'
 import { ArrowRight, ArrowUpRight, MessageCircle } from 'lucide-react'
 import SEO from '../components/SEO'
-import PageHero from '../components/PageHero'
+import LuxuryEditorialHero from '../components/LuxuryEditorialHero'
 import TrustSignalStrip from '../components/TrustSignalStrip'
 import LocationStrip from '../components/LocationStrip'
 import FaqAccordion from '../components/FaqAccordion'
@@ -44,12 +44,23 @@ import {
   type ProseSection,
 } from '@/content/luxuryDiningPage'
 
-const HERO_IMAGE = '/images/private-chef-2026/chefs-table-1200.webp'
+const HERO_IMAGE = '/images/hero-flagship-dinner.webp'
 
 const schema = {
   '@context': 'https://schema.org',
   '@graph': [
-    serviceSchema(experiencesHubSeo.h1, experiencesHubSeo.description, 'Private dining experience'),
+    {
+      ...serviceSchema(experiencesHubSeo.h1, experiencesHubSeo.description, 'Private dining experience'),
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog',
+        name: 'Private Dining Experience Dubai Formats & Starting Prices',
+        itemListElement: [
+          { '@type': 'Offer', name: 'Private Villa Dinner Party (Chef-Led)', priceCurrency: 'AED', price: '2400', description: 'Starting from AED 2,400 per intimate private dinner before 5% VAT. Menu, shopping, on-site cooking, plating and kitchen cleanup.' },
+          { '@type': 'Offer', name: "Chef's Tasting Menu & Omakase", priceCurrency: 'AED', price: '700', description: 'Starting from AED 700 per guest before 5% VAT. Multi-course plated dining experience in your villa, penthouse or yacht.' },
+          { '@type': 'Offer', name: 'Single Private Chef Dinner Visit', priceCurrency: 'AED', price: '1350', description: 'Single 4-hour chef visit starting from AED 1,350 before 5% VAT, groceries and transport.' },
+        ],
+      },
+    },
     {
       '@type': 'WebPage',
       name: experiencesHubSeo.h1,
@@ -154,22 +165,24 @@ export default function LuxuryDining() {
         schema={schema}
       />
 
-      <PageHero
-        variant="quiet"
-        eyebrow={hero.eyebrow}
-        title={hero.h1}
-        subtitle={hero.subtitle}
+      <LuxuryEditorialHero
         image={HERO_IMAGE}
-        imageAlt="Guests seated at a private chef-led dinner in a Dubai villa while the chef finishes a plate. Experience concept shown."
-        imageWidth={1683}
-        imageHeight={935}
-        cta={{ label: hero.primaryCta, href: '#experience-finder' }}
-        secondaryCta={{ label: hero.secondaryCta, href: '#custom' }}
-        breadcrumb={[{ label: 'Home', href: '/' }, { label: 'Dining Experiences' }]}
-        minHeight="tall"
-        overlay="left"
-        align="left"
-        imagePosition="center 45%"
+        imageAlt="Intimate candlelit private dining dinner with seared sea bass and wine glasses on a Dubai terrace overlooking Burj Khalifa at sunset"
+        imagePosition="68% 50%"
+        kicker="myCHEF Dubai · Chef's Table, Tasting & Villa Dinners"
+        title={<>Private dining experience Dubai,{' '}<br /><em className="font-normal italic text-[#E7CC93]">designed around the moment</em></>}
+        subtitle={hero.subtitle}
+        priceHighlight="Intimate private dinners from AED 2,400 · Multi-course tasting menus from AED 700/guest · Excl. 5% VAT"
+        breadcrumbs={[{ label: 'Home', href: '/' }, { label: 'Dining Experiences' }]}
+        primaryCta={{ label: hero.primaryCta, href: '#experience-finder', ctaLocation: 'luxury_dining_hero' }}
+        secondaryCta={{ label: hero.secondaryCta, href: '#custom', ctaLocation: 'luxury_dining_hero' }}
+        whatsappHref={EXPERIENCES_WHATSAPP_LINK}
+        trustItems={['Chef shops, cooks & clears', 'Written proposal in 15 mins', 'Halal-first tasting menus']}
+        quickLinks={[
+          { label: 'Christmas Dinners', href: '/christmas-catering-dubai' },
+          { label: "New Year's Eve Gala", href: '/new-year-catering-dubai' },
+          { label: 'Menus & Prices', href: '/menus' },
+        ]}
       />
 
       <TrustSignalStrip />
@@ -200,7 +213,7 @@ export default function LuxuryDining() {
       {/* Experience finder */}
       <Section tone="white" rhythm="chapter" id="experience-finder">
         <Container>
-          <div className="max-w-[720px] mb-12 lg:mb-16">
+          <div className="max-w-[720px] mb-10 lg:mb-12">
             <SectionLabel>Choose a direction</SectionLabel>
             <DisplayHeading size="h2" className="text-black mb-5">
               What Would You Like to Experience?
@@ -210,6 +223,50 @@ export default function LuxuryDining() {
               about what the evening actually needs.
             </BodyCopy>
           </div>
+
+          <div className="mb-12 overflow-x-auto border border-[#0B0A09]/15 bg-[#F6F3EE]/50">
+            <table className="w-full min-w-[660px] text-left font-inter text-sm border-collapse tabular-nums">
+              <caption className="sr-only">Private dining experience Dubai formats, guest counts and starting rates</caption>
+              <thead>
+                <tr className="bg-[#0B0A09] text-[#E7CC93] text-xs uppercase tracking-wider">
+                  <th scope="col" className="py-3.5 px-5 font-semibold">Dining Experience</th>
+                  <th scope="col" className="py-3.5 px-5 font-semibold">Typical Guests</th>
+                  <th scope="col" className="py-3.5 px-5 font-semibold">Starting Rate</th>
+                  <th scope="col" className="py-3.5 px-5 font-semibold">What Is Included</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#0B0A09]/10 bg-white text-[#3F3A35]">
+                <tr>
+                  <th scope="row" className="py-3.5 px-5 font-semibold text-[#0B0A09]"><Link to="/romantic-dinner-dubai" className="underline underline-offset-4">Romantic Private Dinner</Link></th>
+                  <td className="py-3.5 px-5">2 guests</td>
+                  <td className="py-3.5 px-5 font-semibold text-[#0B0A09]">From AED 2,400</td>
+                  <td className="py-3.5 px-5">Multi-course bespoke menu, chef cooking on-site, table service &amp; cleanup</td>
+                </tr>
+                <tr className="bg-[#FAF5EB]">
+                  <th scope="row" className="py-3.5 px-5 font-semibold text-[#0B0A09]"><Link to="/chefs-table-dubai" className="underline underline-offset-4">Chef&apos;s Table &amp; Tasting Menu</Link></th>
+                  <td className="py-3.5 px-5">4–16 guests</td>
+                  <td className="py-3.5 px-5 font-semibold text-[#0B0A09]">From AED 700 / guest</td>
+                  <td className="py-3.5 px-5">5 to 7 plated courses, live plating theatre, pairing notes &amp; spotless clear-down</td>
+                </tr>
+                <tr>
+                  <th scope="row" className="py-3.5 px-5 font-semibold text-[#0B0A09]"><Link to="/private-dinner-party-dubai" className="underline underline-offset-4">Villa Dinner Party</Link></th>
+                  <td className="py-3.5 px-5">6–30 guests</td>
+                  <td className="py-3.5 px-5 font-semibold text-[#0B0A09]">From AED 700 / guest</td>
+                  <td className="py-3.5 px-5">Plated or sharing courses, optional waiters &amp; tableware, full kitchen cleanup</td>
+                </tr>
+                <tr>
+                  <th scope="row" className="py-3.5 px-5 font-semibold text-[#0B0A09]"><Link to="/new-year-catering-dubai" className="underline underline-offset-4">Festive &amp; New Year Gala Dinner</Link></th>
+                  <td className="py-3.5 px-5">6–60+ guests</td>
+                  <td className="py-3.5 px-5 font-semibold text-[#0B0A09]">From AED 459–700 / guest</td>
+                  <td className="py-3.5 px-5">Christmas menus (24–25 Dec) or 31 Dec plated countdown dinner &amp; bar service</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p className="mb-10 font-inter text-body-sm text-gray-600 max-w-[78ch] leading-relaxed">
+            Every luxury dining experience Dubai hosts book through myCHEF is quoted in writing so you can compare luxury dining experiences Dubai price tiers and luxury dining experience cost per person Dubai options clearly before confirming. Whether you want the best luxury dining experiences Dubai villas host, unique dining experiences Dubai rooftops set up for anniversaries, or curated luxury dining experiences packages Dubai chefs tailor around a seasonal luxury dining menu Dubai guests remember, our private dinner in Dubai service brings restaurant theatre straight to your table. Clients comparing Dubai fine dining offers for the best fine dining experience Dubai can deliver choose an in-home private chef for complete privacy, personal pacing and zero cleanup.
+          </p>
 
           <div className="grid gap-8 md:grid-cols-2 lg:gap-10">
             {experienceFinder.map((item, i) => (

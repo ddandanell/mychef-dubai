@@ -8,7 +8,7 @@ import { NonCateringVisual } from '@/components/catering/CateringEditorial'
 import { Link } from 'react-router'
 import { ArrowRight } from 'lucide-react'
 import SEO from '../components/SEO'
-import PageHero from '../components/PageHero'
+import LuxuryEditorialHero from '../components/LuxuryEditorialHero'
 import TrustSignalStrip from '../components/TrustSignalStrip'
 import CorporateTrustStrip from '../components/CorporateTrustStrip'
 import FaqAccordion from '../components/FaqAccordion'
@@ -39,7 +39,6 @@ import {
   boundaries,
   corePathways,
   corporateFaqs,
-  corporateHero,
   dietaryAtScale,
   hubWorkedExamples,
   meetingRouting,
@@ -120,31 +119,31 @@ export default function Corporate() {
         title={CORPORATE_KEYWORD_LOCK.title}
         description={CORPORATE_KEYWORD_LOCK.description}
         canonicalPath={CORPORATE_ROOT}
-        ogImage={corporateHero.src}
+        ogImage="/images/hero-flagship-corporate.webp"
         hideSiteName
-        preloadHero={corporateHero.src}
+        preloadHero="/images/hero-flagship-corporate.webp"
         schema={schema}
       />
 
-      <NonCateringVisual><PageHero
-        eyebrow="Corporate Catering Dubai"
-        title="Corporate Catering Dubai for Workplaces and Events"
-        subtitle={"Corporate catering in Dubai for offices, meetings and company occasions, with menus and service planned around your working day. Drop-off starts from AED 90 per person, and each proposal itemises the food, staffing and other requirements for clear approval."}
-        image={corporateHero.src}
-        imageAlt={corporateHero.alt}
-        imageWidth={corporateHero.width}
-        imageHeight={corporateHero.height}
-        align="left"
-        cta={{ label: 'Request an itemised corporate quote', href: CORPORATE_INQUIRY_HREF }}
-        secondaryCta={{ label: 'Send the brief on WhatsApp', href: CORPORATE_WHATSAPP_LINK, external: true }}
-        breadcrumb={[{ label: 'Home', href: '/' }, { label: 'Corporate dining' }]}
-        minHeight="full"
-        overlay="dark"
-      >
-        <p className="mt-5 font-inter text-body-sm text-white/70 max-w-[58ch]">
-          Share your date, office or venue, guest count and preferred level of service.
-        </p>
-      </PageHero></NonCateringVisual>
+      <LuxuryEditorialHero
+        image="/images/hero-flagship-corporate.webp"
+        imageAlt="Executive corporate catering buffet of gourmet sliders, salads and glass water carafes inside a DIFC Dubai boardroom overlooking Burj Khalifa"
+        imagePosition="68% 48%"
+        kicker="myCHEF Dubai · DIFC, Downtown & Business Bay"
+        title={<>Corporate Catering Dubai for{' '}<br /><em className="font-normal italic text-[#E7CC93]">Workplaces and Events</em></>}
+        subtitle="Corporate catering in Dubai for executive meetings, office lunches, product launches and client dinners. Every proposal itemises food, staffing, setup and VAT for rapid internal approval."
+        priceHighlight="Drop-off lunches from AED 90/person · Staffed buffets from AED 120/person · Excl. 5% VAT"
+        breadcrumbs={[{ label: 'Home', href: '/' }, { label: 'Corporate Catering' }]}
+        primaryCta={{ label: 'Request Corporate Quote', href: CORPORATE_INQUIRY_HREF, ctaLocation: 'corporate_hero' }}
+        secondaryCta={{ label: 'Browse Corporate Menus', href: '/corporate/menus-prices', ctaLocation: 'corporate_hero' }}
+        whatsappHref={CORPORATE_WHATSAPP_LINK}
+        trustItems={['TRN VAT invoices & PO-ready', 'Written quote in 15 mins', 'Halal-first corporate menus']}
+        quickLinks={[
+          { label: 'Office Catering', href: '/office-catering-dubai' },
+          { label: 'Christmas Office Parties', href: '/christmas-catering-dubai' },
+          { label: "New Year Galas", href: '/new-year-catering-dubai' },
+        ]}
+      />
       <TrustSignalStrip />
       <div className="bg-black">
         <CorporateTrustStrip />

@@ -13,10 +13,10 @@ import gsap from 'gsap'
 import { useScrollTrigger } from '@/hooks/useScrollTrigger'
 import { Check, ChevronRight, Wine, GlassWater, Users } from 'lucide-react'
 import SEO from '@/components/SEO'
-import PageHero from '@/components/PageHero'
+import LuxuryEditorialHero from '@/components/LuxuryEditorialHero'
 import TrustSignalStrip from '@/components/TrustSignalStrip'
 import StarterPackagesSection from '@/sections/StarterPackagesSection'
-import { breadcrumbSchema } from '@/utils/schema'
+import { breadcrumbSchema, serviceSchema } from '@/utils/schema'
 import { SectionLabel } from '../components/system'
 import {
   CATERING_FORMAT_BY_ID,
@@ -34,6 +34,31 @@ const breadcrumbs = [
   { name: 'Home', path: '/' },
   { name: 'Menus', path: '/menus' },
 ]
+
+const menusSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      ...serviceSchema(
+        'Catering Menus Dubai',
+        'Published catering menus and starting per-person prices in Dubai for drop-off delivery, staffed buffets, passed canapes, plated chef dinners and seasonal celebrations.',
+        'Catering Menus'
+      ),
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog',
+        name: 'myCHEF Dubai Catering Menus & Starting Prices',
+        itemListElement: [
+          { '@type': 'Offer', name: 'Drop-Off Catering Menu', priceCurrency: 'AED', price: '90', description: 'Starting from AED 90 per person before 5% VAT (10-guest minimum).' },
+          { '@type': 'Offer', name: 'Staffed Buffet Catering Menu', priceCurrency: 'AED', price: '120', description: 'Starting from AED 120 per person before 5% VAT (20-guest minimum).' },
+          { '@type': 'Offer', name: 'Canape & Cocktail Reception Menu', priceCurrency: 'AED', price: '150', description: 'Starting from AED 150 per person before 5% VAT.' },
+          { '@type': 'Offer', name: 'Christmas Buffet Menus', priceCurrency: 'AED', price: '459', description: 'Four published Christmas menus starting from AED 459 per guest (15-guest minimum).' },
+          { '@type': 'Offer', name: 'Plated Private Chef Tasting Menu', priceCurrency: 'AED', price: '700', description: 'Starting from AED 700 per person before 5% VAT.' },
+        ],
+      },
+    },
+    breadcrumbSchema(breadcrumbs),
+  ],
+}
 
 const filters = ['All', 'European', 'Mediterranean', 'Middle Eastern', 'Asian', 'Seafood', 'Desserts']
 
@@ -254,22 +279,34 @@ export default function Menus() {
   return (
     <>
       <SEO
-        title="Catering Menus Dubai | myCHEF"
-        description="Catering Menus Dubai with a vetted myCHEF team. Menus, service and clear-down handled so you stay a guest at your own table."
+        title="Catering Menus Dubai | Dishes & Service | myCHEF"
+        description="Compare catering menus in Dubai with published starting prices from AED 90/person for drop-off, AED 120 buffets, AED 150 canapés and AED 700 plated dinners."
         canonicalPath="/menus"
-        ogImage="/images/catering-dubai-hero.webp"
-        schema={breadcrumbSchema(breadcrumbs) as unknown as Record<string, unknown>}
+        ogImage="/images/hero-flagship-menus.webp"
+        preloadHero="/images/hero-flagship-menus.webp"
+        schema={menusSchema}
       />
 
-      {/* Section 1: Page Hero */}
-      <NonCateringVisual><PageHero
-        eyebrow="CULINARY OFFERINGS"
-        title="Catering Menus Dubai"
-        subtitle={"Explore catering menus in Dubai, from private dinners to larger celebrations. These sample menus are a starting point: we tailor the dishes, chef and service to your occasion, guests and venue."}
-        breadcrumb={[{ label: 'Home', href: '/' }, { label: 'Menus' }]}
-        minHeight="medium"
-        overlay="dark"
-      /></NonCateringVisual>
+      {/* Section 1: Luxury Editorial Hero */}
+      <LuxuryEditorialHero
+        image="/images/hero-flagship-menus.webp"
+        imageAlt="Editorial Dubai catering menu spread featuring herb-crusted rack of lamb, grilled sea bass, pomegranate hummus, roasted carrots and brushed gold cutlery"
+        imagePosition="64% 50%"
+        kicker="myCHEF Dubai · Transparent Menus & AED Pricing"
+        title={<>Catering Menus Dubai{' '}<br /><em className="font-normal italic text-[#E7CC93]">built around your table.</em></>}
+        subtitle="Explore published catering menus in Dubai with clear per-person starting prices — from drop-off platters and staffed buffets to chef-led plated dinners tailored to your guests."
+        priceHighlight="Drop-off from AED 90/person · Buffets from AED 120 · Canapés from AED 150 · Plated from AED 700 · Excl. 5% VAT"
+        breadcrumbs={[{ label: 'Home', href: '/' }, { label: 'Menus & Prices' }]}
+        primaryCta={{ label: 'Request Custom Menu Quote', href: inquiryHref('/menus'), ctaLocation: 'menus_hero' }}
+        secondaryCta={{ label: 'Compare Starting Rates', href: '#starting-rates', ctaLocation: 'menus_hero' }}
+        whatsappHref={WHATSAPP_LINK}
+        trustItems={['Written quote in 15 mins', 'Halal-sourced by default', 'Zero hidden service fees']}
+        quickLinks={[
+          { label: 'Christmas Menus (From AED 459)', href: '/christmas-catering-dubai' },
+          { label: "New Year's Eve (From AED 90)", href: '/new-year-catering-dubai' },
+          { label: 'Private Chef Prices', href: '/private-chef-dubai/pricing' },
+        ]}
+      />
 
       <TrustSignalStrip />
 
@@ -277,14 +314,63 @@ export default function Menus() {
       <StarterPackagesSection campaign="menus" />
 
       {/* Section 3: Service Format Pricing */}
-      <section ref={pricingRef} className="bg-white section-padding">
+      <section id="starting-rates" ref={pricingRef} className="bg-white section-padding">
         <div className="container-custom">
-          <div className="text-center mb-12">
+          <div className="text-center mb-10">
             <SectionLabel align="center">PER-PERSON STARTING RATES</SectionLabel>
             <h2 className="font-playfair text-h2 text-black mb-4">Catering starting prices by service format</h2>
-            <p className="font-inter text-body text-gray-500 max-w-[640px] mx-auto">
-              Compare the myCHEF starting price for each service format below. Indicative market ranges offer wider planning context. For everyday meals, explore a <Link to="/private-chef-dubai" className="text-gold-ink underline underline-offset-4">private chef for your home</Link>; household arrangements have separate pricing. Compare <Link to="/catering-dubai#options" className="text-gold-ink underline underline-offset-4">food delivery and staffed catering in Dubai</Link> to choose the support that suits your menu, or check our <Link to="/christmas-catering-dubai" className="text-gold-ink underline underline-offset-4">published Christmas menus and prices</Link> and <Link to="/new-year-catering-dubai" className="text-gold-ink underline underline-offset-4">New Year's Eve countdown packages</Link>.
+            <p className="font-inter text-body text-gray-600 max-w-[760px] mx-auto mb-4">
+              Compare every sample catering menu Dubai hosts book with us before requesting a quote. Whether you need catering menu ideas Dubai villas use for family catering menus Dubai wide, small catering menus Dubai apartments fit easily, or broader food catering menus Dubai offices order for launches, every catering menu description below lists real starting rates before 5% VAT.
             </p>
+            <p className="font-inter text-body-sm text-gray-500 max-w-[740px] mx-auto">
+              Guests comparing bakery trays like a Paul catering menu Dubai search against full chef-cooked spreads often ask what is a good catering menu and which foods to cater or finger foods to cater travel best in Dubai heat. Our kitchen balances hot mains, cold salads and passed bites around your venue. For everyday home cooking, see <Link to="/private-chef-dubai" className="text-gold-ink underline underline-offset-4">private chef services in Dubai</Link>, compare <Link to="/catering-dubai#options" className="text-gold-ink underline underline-offset-4">food delivery and staffed catering in Dubai</Link>, or check our <Link to="/christmas-catering-dubai" className="text-gold-ink underline underline-offset-4">published Christmas menus and prices</Link> and <Link to="/new-year-catering-dubai" className="text-gold-ink underline underline-offset-4">New Year&apos;s Eve countdown packages</Link>.
+            </p>
+          </div>
+
+          <div className="mb-12 overflow-x-auto border border-[#0B0A09]/15 bg-[#F6F3EE]/40">
+            <table className="w-full min-w-[680px] text-left font-inter text-sm border-collapse tabular-nums">
+              <caption className="sr-only">Catering menus Dubai starting prices, typical minimums and best occasions</caption>
+              <thead>
+                <tr className="bg-[#0B0A09] text-[#E7CC93] text-xs uppercase tracking-wider">
+                  <th scope="col" className="py-3.5 px-5 font-semibold">Menu Format</th>
+                  <th scope="col" className="py-3.5 px-5 font-semibold">Starting Rate (Excl. VAT)</th>
+                  <th scope="col" className="py-3.5 px-5 font-semibold">Best For</th>
+                  <th scope="col" className="py-3.5 px-5 font-semibold">Explore Details</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#0B0A09]/10 bg-white text-[#3F3A35]">
+                <tr>
+                  <th scope="row" className="py-3.5 px-5 font-semibold text-[#0B0A09]">Drop-Off &amp; Small Gathering Platters</th>
+                  <td className="py-3.5 px-5 font-semibold text-[#0B0A09]">From AED 90 / person</td>
+                  <td className="py-3.5 px-5">10+ guests · Office lunches, apartments &amp; casual dinners</td>
+                  <td className="py-3.5 px-5"><Link to="/drop-off-catering-dubai" className="text-gold-ink underline underline-offset-4">Drop-off menus</Link></td>
+                </tr>
+                <tr className="bg-[#FAF5EB]">
+                  <th scope="row" className="py-3.5 px-5 font-semibold text-[#0B0A09]">Staffed Buffets &amp; Live BBQ</th>
+                  <td className="py-3.5 px-5 font-semibold text-[#0B0A09]">From AED 120 / person</td>
+                  <td className="py-3.5 px-5">20+ guests · Villas, family celebrations &amp; company events</td>
+                  <td className="py-3.5 px-5"><Link to="/buffet-catering-dubai" className="text-gold-ink underline underline-offset-4">Buffet menus</Link></td>
+                </tr>
+                <tr>
+                  <th scope="row" className="py-3.5 px-5 font-semibold text-[#0B0A09]">Passed Canapés &amp; Finger Food</th>
+                  <td className="py-3.5 px-5 font-semibold text-[#0B0A09]">From AED 150 / person</td>
+                  <td className="py-3.5 px-5">Standing receptions, brand launches &amp; rooftops</td>
+                  <td className="py-3.5 px-5"><Link to="/cocktail-party-catering-dubai" className="text-gold-ink underline underline-offset-4">Cocktail receptions</Link></td>
+                </tr>
+                <tr>
+                  <th scope="row" className="py-3.5 px-5 font-semibold text-[#0B0A09]">Chef-Led Plated Dining</th>
+                  <td className="py-3.5 px-5 font-semibold text-[#0B0A09]">From AED 700 / person</td>
+                  <td className="py-3.5 px-5">Seated villa dinners, tastings &amp; VIP tables</td>
+                  <td className="py-3.5 px-5"><Link to="/luxury-dining-experiences" className="text-gold-ink underline underline-offset-4">Private dining</Link></td>
+                </tr>
+                <tr>
+                  <th scope="row" className="py-3.5 px-5 font-semibold text-[#0B0A09]">Christmas &amp; New Year Festive Menus</th>
+                  <td className="py-3.5 px-5 font-semibold text-[#0B0A09]">AED 90–1,200 / person</td>
+                  <td className="py-3.5 px-5">24–25 Dec buffets/turkey &amp; 31 Dec countdowns</td>
+                  <td className="py-3.5 px-5"><Link to="/christmas-catering-dubai" className="text-gold-ink underline underline-offset-4">Christmas</Link> · <Link to="/new-year-catering-dubai" className="text-gold-ink underline underline-offset-4">New Year</Link></td>
+                </tr>
+              </tbody>
+            </table>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">

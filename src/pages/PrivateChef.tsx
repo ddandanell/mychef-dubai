@@ -6,7 +6,7 @@
 // END KEYWORD LOCK
 import { ChefServiceChoice } from '@/components/household/HouseholdSections'
 import SEO from '@/components/SEO'
-import PageHero from '@/components/PageHero'
+import LuxuryEditorialHero from '@/components/LuxuryEditorialHero'
 import { Link } from 'react-router'
 import ClusterNav from '@/components/private-chef/ClusterNav'
 import ServiceImage from '@/components/private-chef/ServiceImage'
@@ -14,14 +14,38 @@ import { ChefSection, Inclusions, ChefJourney, PricePreview, ChefEnquiry, Schedu
 import ChefMenuInspiration from '@/components/private-chef/ChefMenuInspiration'
 import FaqAccordion from '@/components/FaqAccordion'
 import { parentFaqs } from '@/content/privateChefCluster'
-import { householdSchema } from '@/lib/householdSchema'
+import { chefVisitSchema } from '@/lib/householdSchema'
 import { useWhatsAppMessage } from '@/context/WhatsAppMessageContext'
+import { buildWhatsAppLink } from '@/lib/whatsapp'
+
+const PRIVATE_CHEF_WHATSAPP = buildWhatsAppLink(
+  'Hi myCHEF Dubai, I would like a private chef for my home. Location: __. Days per week: __. Household size: __. (via mychef.ae/private-chef-dubai)',
+  { medium: 'hero_cta', campaign: 'private_chef_dubai' }
+)
 
 export default function PrivateChef() {
   useWhatsAppMessage('Hi myCHEF Dubai, I would like a private chef for my home. Location: __. Days per week: __. Household size: __. (via mychef.ae/private-chef-dubai)')
   return <div>
-    <SEO title="Private Chef Dubai | From AED 1,350 a Visit | myCHEF" description="Private chef Dubai from AED 1,350 a visit, or AED 900 with four prepaid visits a month. A licensed chef cooks in your kitchen. Before 5% VAT." canonicalPath="/private-chef-dubai" schema={householdSchema('Private chef in Dubai', 'Recurring cooking visits, meal preparation and dedicated household chef arrangements, with menus, schedule and costs agreed in writing.', parentFaqs)}/>
-    <PageHero eyebrow="MYCHEF · AT HOME IN DUBAI" title={<>Private Chef Dubai.{' '}<br/><em>Cooked around you.</em></>} subtitle="Private chef Dubai, cooked in your kitchen. Choose one visit, weekly meal preparation or regular household cooking. Visits start at four hours. Single visits from AED 1,350; member visits from AED 900 with 4+ prepaid visits per month. Before 5% VAT, groceries and transport. We confirm your menu, chef and complete price before booking." cta={{label:'Choose my chef service',href:'#chef-service-choice'}} secondaryCta={{label:'Explore plans & prices',href:'/private-chef-dubai/pricing'}}/>
+    <SEO title="Private Chef Dubai | From AED 1,350 a Visit | myCHEF" description="Private chef Dubai from AED 1,350 a visit, or AED 900 with four prepaid visits a month. A licensed chef cooks in your kitchen. Before 5% VAT." canonicalPath="/private-chef-dubai" ogImage="/images/hero-flagship-private-chef.webp" preloadHero="/images/hero-flagship-private-chef.webp" schema={chefVisitSchema('Private chef in Dubai', 'Recurring cooking visits, meal preparation and dedicated household chef arrangements, with menus, schedule and costs agreed in writing.', parentFaqs, true)}/>
+    <LuxuryEditorialHero
+      image="/images/hero-flagship-private-chef.webp"
+      imageAlt="Licensed private chef plating fine dining courses under warm brass pendants inside a Dubai residence overlooking the night skyline"
+      imagePosition="74% 45%"
+      kicker="myCHEF Dubai · Licensed In-Home Chefs"
+      title={<>Private Chef Dubai.{' '}<br/><em className="font-normal italic text-[#E7CC93]">Cooked around you.</em></>}
+      subtitle="A licensed private chef cooks in your Dubai kitchen — single visits, weekly meal prep or a dedicated household chef. We confirm your menu, chef and full price in writing before booking."
+      priceHighlight="Single visits from AED 1,350 · Member visits from AED 900 (4+ visits/mo) · Excl. 5% VAT"
+      breadcrumbs={[{ label: 'Home', href: '/' }, { label: 'Private Chef Dubai' }]}
+      primaryCta={{ label: 'Choose My Chef Service', href: '#chef-service-choice', ctaLocation: 'private_chef_hero' }}
+      secondaryCta={{ label: 'Explore Plans & Prices', href: '/private-chef-dubai/pricing', ctaLocation: 'private_chef_hero' }}
+      whatsappHref={PRIVATE_CHEF_WHATSAPP}
+      trustItems={['Written quote in 15 mins', 'Groceries at actual cost', 'Halal-first kitchens', 'Spotless kitchen cleanup']}
+      quickLinks={[
+        { label: 'Christmas Chef', href: '/christmas-catering-dubai' },
+        { label: "New Year's Eve", href: '/new-year-catering-dubai' },
+        { label: 'All Menus', href: '/menus' },
+      ]}
+    />
     <ClusterNav/>
     <nav className="pc-page-nav" aria-label="On this page">
       <a href="#chef-service-choice">Services</a>

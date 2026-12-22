@@ -8,7 +8,7 @@ import { NonCateringVisual } from '@/components/catering/CateringEditorial'
 import { Link } from 'react-router'
 import { ArrowRight } from 'lucide-react'
 import SEO from '../components/SEO'
-import PageHero from '../components/PageHero'
+import LuxuryEditorialHero from '../components/LuxuryEditorialHero'
 import TrustSignalStrip from '../components/TrustSignalStrip'
 import FaqAccordion from '../components/FaqAccordion'
 import {
@@ -66,10 +66,10 @@ const SIBLING_LINKS = [
 ] as const
 
 const HERO = {
-  src: '/images/cuisines-hub-dubai-hero.webp',
-  alt: 'A mixed dining table in a Dubai villa, service in the background. Experience concept shown.',
+  src: '/images/hero-flagship-cuisines.webp',
+  alt: 'Charred whole sea bass, Levant mezze, burrata, warm flatbread and roasted baby potatoes styled for multi-cuisine catering in Dubai',
   width: 1344,
-  height: 752,
+  height: 756,
 } as const
 
 const jumpNav = [
@@ -216,25 +216,25 @@ export default function Cuisines() {
         schema={schema}
       />
 
-      <NonCateringVisual><PageHero
-        eyebrow="Cuisines"
-        title="Multi Cuisine Catering Dubai"
-        subtitle={"Multi cuisine catering in Dubai brings different culinary traditions together in one considered menu. Combine the dishes your guests enjoy, with chefs, presentation and service coordinated for your occasion."}
+      <LuxuryEditorialHero
         image={HERO.src}
         imageAlt={HERO.alt}
-        imageWidth={HERO.width}
-        imageHeight={HERO.height}
-        align="left"
-        cta={{ label: 'Get an itemised quote', href: CATERING_INQUIRY_HREF }}
-        secondaryCta={{ label: 'Chat on WhatsApp', href: WHATSAPP_LINK, external: true }}
-        breadcrumb={[{ label: 'Home', href: '/' }, { label: 'Cuisines' }]}
-        minHeight="full"
-        overlay="dark"
-      >
-        <p className="mt-5 font-inter text-body-sm text-white/70 max-w-[58ch]">
-          Share your date, guest count and preferred cuisines. We typically reply within 15 minutes during our published business hours.
-        </p>
-      </PageHero></NonCateringVisual>
+        imagePosition="65% 50%"
+        kicker="myCHEF Dubai · Arabic, Italian, Indian, Asian & Mediterranean"
+        title={<>Multi Cuisine Catering Dubai{' '}<br /><em className="font-normal italic text-[#E7CC93]">cooked by specialists.</em></>}
+        subtitle="Combine Arabic grills, Italian pasta, Indian spice, Asian sashimi and Mediterranean sharing plates in one balanced Dubai menu — run by specialist chefs on one clear timeline."
+        priceHighlight="Drop-off from AED 90/person · Multi-cuisine buffets from AED 120/person · Plated from AED 700/person · Excl. 5% VAT"
+        breadcrumbs={[{ label: 'Home', href: '/' }, { label: 'Cuisines' }]}
+        primaryCta={{ label: 'Get a Multi-Cuisine Quote', href: CATERING_INQUIRY_HREF, ctaLocation: 'cuisines_hero' }}
+        secondaryCta={{ label: 'Explore Kitchens', href: '#kitchens', ctaLocation: 'cuisines_hero' }}
+        whatsappHref={WHATSAPP_LINK}
+        trustItems={['One team, multiple kitchens', 'Halal-sourced by default', 'Written quote in 15 mins']}
+        quickLinks={[
+          { label: 'Christmas Menus', href: '/christmas-catering-dubai' },
+          { label: "New Year's Eve", href: '/new-year-catering-dubai' },
+          { label: 'Menus & Prices', href: '/menus' },
+        ]}
+      />
       <TrustSignalStrip />
 
       <nav aria-label="On this page" className="border-b border-gray-200 bg-white">
@@ -289,10 +289,10 @@ export default function Cuisines() {
           <SectionLabel>CUISINES FOR YOUR OCCASION</SectionLabel>
           <DisplayHeading className="text-black mb-6">Multi cuisine catering Dubai with a balanced menu</DisplayHeading>
           <BodyCopy className="mb-4">
-            A mixed menu can bring Arabic grills, Italian pasta and a sushi station together without losing the character of each cuisine. We help you select a balanced combination that suits your guests and service style.
+            A mixed menu can bring Arabic grills, Italian pasta and a sushi station together without losing the character of each cuisine. Hosts looking for international catering Dubai guests actually enjoy — rather than a stretched buffet trying to cover every flag — choose multi cuisine catering packages Dubai chefs time around one clear menu.
           </BodyCopy>
           <BodyCopy className="mb-4">
-            International catering in Dubai usually means that guest list — not a buffet of every flag. We write the menus around who is eating, then match chefs who actually cook those kitchens.
+            When comparing catering companies in UAE or researching the largest catering companies in UAE, the biggest catering companies in UAE and top 10 catering companies in UAE lists often focus on industrial canteens rather than private villas and executive tables. Clients shortlisting top rated catering services in Dubai, top catering providers in Dubai and the best food catering in Dubai choose cuisines Dubai catering teams like myCHEF because specialist chefs cook each tradition fresh and quote every item transparently before deposit.
           </BodyCopy>
           <BodyCopy>
             Chefs are licensed culinary partners employed on a proper visa. Identity, right-to-work, a cooking assessment and references are checked before anyone is sent into a home. Read{' '}
@@ -309,7 +309,7 @@ export default function Cuisines() {
           <SectionLabel>THE MIXED TABLE</SectionLabel>
           <DisplayHeading className="text-black mb-6">Different culinary traditions, one considered occasion</DisplayHeading>
           <BodyCopy className="mb-4">
-            Fusion catering in Dubai is often one confused plate. Mixed cuisine here is two proper menus, timed as one service, with one clear-down.
+            True fusion catering Dubai hosts book works best when two distinct culinary traditions complement each other on one unified timeline rather than muddling spices on the same plate.
           </BodyCopy>
           <BodyCopy className="mb-4">
             We do not send two competing caterers into your villa kitchen. We match the chefs, then run them as one team: one briefing, one timeline, one person you talk to.
@@ -328,9 +328,49 @@ export default function Cuisines() {
         <Container>
           <SectionLabel>THE KITCHENS</SectionLabel>
           <DisplayHeading className="text-black mb-4">Explore the cuisines your guests enjoy</DisplayHeading>
-          <BodyCopy className="mb-12">
+          <BodyCopy className="mb-8">
             Open the cuisine you already know you want. Stay here only if the table needs more than one.
           </BodyCopy>
+
+          <div className="mb-12 overflow-x-auto border border-[#0B0A09]/15 bg-[#F6F3EE]/40">
+            <table className="w-full min-w-[660px] text-left font-inter text-sm border-collapse tabular-nums">
+              <caption className="sr-only">Multi cuisine catering Dubai kitchens, signature formats and starting rates</caption>
+              <thead>
+                <tr className="bg-[#0B0A09] text-[#E7CC93] text-xs uppercase tracking-wider">
+                  <th scope="col" className="py-3.5 px-5 font-semibold">Cuisine Kitchen</th>
+                  <th scope="col" className="py-3.5 px-5 font-semibold">Popular Format</th>
+                  <th scope="col" className="py-3.5 px-5 font-semibold">Starting Rate</th>
+                  <th scope="col" className="py-3.5 px-5 font-semibold">Dietary Readiness</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#0B0A09]/10 bg-white text-[#3F3A35]">
+                <tr>
+                  <th scope="row" className="py-3.5 px-5 font-semibold text-[#0B0A09]"><Link to="/arabic-catering-dubai" className="underline underline-offset-4">Arabic &amp; Levantine</Link></th>
+                  <td className="py-3.5 px-5">Mezze tables, charcoal grills &amp; ouzi</td>
+                  <td className="py-3.5 px-5 font-semibold text-[#0B0A09]">From AED 90–120 / person</td>
+                  <td className="py-3.5 px-5">100% halal-sourced, vegan mezze options</td>
+                </tr>
+                <tr className="bg-[#FAF5EB]">
+                  <th scope="row" className="py-3.5 px-5 font-semibold text-[#0B0A09]"><Link to="/mediterranean-catering-dubai" className="underline underline-offset-4">Mediterranean &amp; Italian</Link></th>
+                  <td className="py-3.5 px-5">Grilled sea bass, burrata &amp; live pasta</td>
+                  <td className="py-3.5 px-5 font-semibold text-[#0B0A09]">From AED 120–150 / person</td>
+                  <td className="py-3.5 px-5">Halal, vegetarian &amp; gluten-free adaptable</td>
+                </tr>
+                <tr>
+                  <th scope="row" className="py-3.5 px-5 font-semibold text-[#0B0A09]"><Link to="/indian-catering-dubai" className="underline underline-offset-4">Regional Indian</Link></th>
+                  <td className="py-3.5 px-5">Live chaat/dosa stations &amp; buffets</td>
+                  <td className="py-3.5 px-5 font-semibold text-[#0B0A09]">From AED 120 / person</td>
+                  <td className="py-3.5 px-5">Halal, vegetarian, vegan &amp; Jain options</td>
+                </tr>
+                <tr>
+                  <th scope="row" className="py-3.5 px-5 font-semibold text-[#0B0A09]"><Link to="/asian-catering-dubai" className="underline underline-offset-4">Pan-Asian &amp; Sushi</Link></th>
+                  <td className="py-3.5 px-5">Live sushi chef, robata &amp; dim sum</td>
+                  <td className="py-3.5 px-5 font-semibold text-[#0B0A09]">From AED 150 / person</td>
+                  <td className="py-3.5 px-5">Halal-sourced, pescatarian &amp; allergy-labelled</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {cuisineKitchens.map((item) => (
               <article key={item.href} className="border border-gray-200">

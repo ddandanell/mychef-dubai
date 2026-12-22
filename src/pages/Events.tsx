@@ -8,7 +8,7 @@ import { NonCateringVisual } from '@/components/catering/CateringEditorial'
 import { Link } from 'react-router'
 import { ArrowRight } from 'lucide-react'
 import SEO from '../components/SEO'
-import PageHero from '../components/PageHero'
+import LuxuryEditorialHero from '../components/LuxuryEditorialHero'
 import TrustSignalStrip from '../components/TrustSignalStrip'
 import FaqAccordion from '../components/FaqAccordion'
 import LocationStrip from '../components/LocationStrip'
@@ -32,7 +32,6 @@ import {
   coreEvents,
   decisionModule,
   eventFaqs,
-  eventsHero,
   eventsHeroCopy,
   exampleEvents,
   includedItems,
@@ -98,34 +97,31 @@ export default function Events() {
         title={EVENTS_KEYWORD_LOCK.title}
         description={EVENTS_KEYWORD_LOCK.description}
         canonicalPath={EVENTS_ROOT}
-        ogImage={eventsHero.src}
+        ogImage="/images/hero-flagship-events.webp"
         hideSiteName
-        preloadHero={eventsHero.src}
+        preloadHero="/images/hero-flagship-events.webp"
         schema={schema}
       />
 
-      <NonCateringVisual><PageHero
-        eyebrow={eventsHeroCopy.eyebrow}
-        title={eventsHeroCopy.title}
-        subtitle={"Event catering in Dubai for birthdays, weddings and company celebrations. Choose delivered menus, buffets from AED 120 per person, canapés, live stations or a private plated dinner, with staffing and setup planned around your chosen venue."}
-        image={eventsHero.src}
-        imageAlt={eventsHero.alt}
-        imageWidth={eventsHero.width}
-        imageHeight={eventsHero.height}
-        align="left"
-        cta={{ label: 'Get an itemised event-catering quote', href: '/inquiry?from=/events' }}
-        secondaryCta={{ label: 'Chat on WhatsApp', href: EVENTS_WHATSAPP_LINK, external: true }}
-        breadcrumb={[{ label: 'Home', href: '/' }, { label: 'Events' }]}
-        minHeight="full"
-        overlay="dark"
-      >
-        <p className="mt-5 font-inter text-body-sm text-white/90 max-w-[58ch]">
-          {eventsHeroCopy.priceLine}
-        </p>
-        <p className="mt-3 font-inter text-body-sm text-white/70 max-w-[58ch]">
-          {eventsHeroCopy.replyLine}
-        </p>
-      </PageHero></NonCateringVisual>
+      <LuxuryEditorialHero
+        image="/images/hero-flagship-events.webp"
+        imageAlt="Candlelit luxury Dubai villa garden dining table dressed with fine ivory linen, crystal stemware and palms at twilight"
+        imagePosition="64% 52%"
+        kicker="myCHEF Dubai · Weddings, Galas & Private Parties"
+        title={<>Event Catering Dubai for{' '}<br /><em className="font-normal italic text-[#E7CC93]">Weddings and Parties</em></>}
+        subtitle="Event catering in Dubai for weddings, milestone birthdays, villa parties and galas. Choose delivered platters, staffed buffets, live stations or plated dinners tailored to your venue."
+        priceHighlight={eventsHeroCopy.priceLine}
+        breadcrumbs={[{ label: 'Home', href: '/' }, { label: 'Events' }]}
+        primaryCta={{ label: 'Get an Event Quote', href: '/inquiry?from=/events', ctaLocation: 'events_hero' }}
+        secondaryCta={{ label: 'Explore Event Formats', href: '#event-types', ctaLocation: 'events_hero' }}
+        whatsappHref={EVENTS_WHATSAPP_LINK}
+        trustItems={['15-min written proposal', 'Chefs, waiters & clear-down', 'Villas, yachts & venues']}
+        quickLinks={[
+          { label: 'Christmas Catering', href: '/christmas-catering-dubai' },
+          { label: "New Year's Eve", href: '/new-year-catering-dubai' },
+          { label: 'Menus & Prices', href: '/menus' },
+        ]}
+      />
       <TrustSignalStrip />
 
       <nav aria-label="On this page" className="border-b border-gray-200 bg-white">
@@ -194,7 +190,7 @@ export default function Events() {
             . Private event catering in Dubai here is one brief for that night: food, chefs and service sized to the
             room you already have.
           </p>
-          <p className="font-inter text-body text-gray-500 leading-relaxed mt-5">Feeding the team behind the event? Our <Link to="/production-catering-dubai" className="text-gold-ink underline underline-offset-4">production and crew catering</Link> follows call times and meal breaks for working crews.</p>
+          <p className="font-inter text-body text-gray-500 leading-relaxed mt-5">Feeding a corporate audience or production crew behind the event? Our <Link to="/corporate" className="text-gold-ink underline underline-offset-4">corporate catering in Dubai</Link> follows strict call times, meal breaks and loading-dock schedules.</p>
         </Container>
       </Section>
 
