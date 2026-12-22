@@ -10,6 +10,8 @@ import {
   Users,
   House,
   CalendarDays,
+  MapPin,
+  UtensilsCrossed,
 } from 'lucide-react'
 import { NavigationMenuLink } from '@/components/ui/navigation-menu'
 import { GLOBAL_CLUSTER_NAV, CLUSTER_PATHS } from '@/content/privateChefCluster'
@@ -26,6 +28,8 @@ export const CLUSTER_ICONS: Record<string, LucideIcon> = {
   [CLUSTER_PATHS.howItWorks]: ListChecks,
   '/our-chefs': Users,
   [CLUSTER_PATHS.pricing]: Banknote,
+  '/weekly-meal-prep-dubai': UtensilsCrossed,
+  '/locations': MapPin,
   '/luxury-dining-experiences/menus-prices': Banknote,
 } as const
 
@@ -44,7 +48,7 @@ function MegaColumn({
       </p>
       <div className="flex flex-col">
         {items.map((item) => {
-          const Icon = CLUSTER_ICONS[item.href]
+          const Icon = CLUSTER_ICONS[item.href] ?? ChefHat
           return (
             <NavigationMenuLink key={item.href} asChild className="hover:bg-transparent focus:bg-transparent data-[active=true]:bg-transparent">
               <Link to={item.href} className="pc-mega-item">
