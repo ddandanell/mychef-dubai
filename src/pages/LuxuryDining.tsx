@@ -249,7 +249,7 @@ export default function LuxuryDining() {
                   <td className="py-3.5 px-5">5 to 7 plated courses, live plating theatre, pairing notes &amp; spotless clear-down</td>
                 </tr>
                 <tr>
-                  <th scope="row" className="py-3.5 px-5 font-semibold text-[#0B0A09]"><Link to="/private-dinner-party-dubai" className="underline underline-offset-4">Villa Dinner Party</Link></th>
+                  <th scope="row" className="py-3.5 px-5 font-semibold text-[#0B0A09]"><Link to="/villas-private-residences" className="underline underline-offset-4">Villa Dinner Party</Link></th>
                   <td className="py-3.5 px-5">6–30 guests</td>
                   <td className="py-3.5 px-5 font-semibold text-[#0B0A09]">From AED 700 / guest</td>
                   <td className="py-3.5 px-5">Plated or sharing courses, optional waiters &amp; tableware, full kitchen cleanup</td>
