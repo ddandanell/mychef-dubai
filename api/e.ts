@@ -460,7 +460,10 @@ function channelClass(referrer: string | null, utmSource: string | null, utmMedi
   const source = (utmSource || '').toLowerCase()
   if (/cpc|ppc|paid|ads|paidsearch|display/.test(medium) || /cpc|ppc|paid/.test(source)) return 'paid'
   const host = (referrer || '').toLowerCase()
-  if (/chatgpt|openai|perplexity|claude\.ai|gemini\.google|copilot\.microsoft|you\.com|phind|poe\.com/.test(host)) {
+  if (
+    /chatgpt|openai|perplexity|claude\.ai|gemini\.google|copilot\.microsoft|you\.com|phind|poe\.com/.test(host) ||
+    /chatgpt|openai|perplexity|claude|gemini|copilot/.test(source)
+  ) {
     return 'llm'
   }
   if (/facebook|instagram|linkedin|t\.co$|twitter|x\.com|tiktok|pinterest|whatsapp/.test(host)) return 'social'

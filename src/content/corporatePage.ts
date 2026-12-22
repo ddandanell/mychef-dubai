@@ -70,7 +70,7 @@ export const routing = {
     "Workplace catering covers recurring office lunches, meetings and staff meals, with consistent menus and delivery windows agreed around your schedule.",
     "Company events include launches, awards, receptions and staff celebrations, with catering and service quoted for each occasion.",
     "Production catering supports film, photography and event crews, with meal breaks and delivery adapted to the call sheet.",
-    "Tell us how the day will run, and we will recommend a suitable menu and service format. Company lunch catering, boardroom catering and a corporate catering price per head are quoted before 5% VAT. Corporate catering companies often hide the staff line; our corporate catering services show it. Small corporate catering, VIP corporate catering, Diwali corporate catering and recurring corporate catering use the same brief. Corporate catering is halal by default, and corporate lunch packages start from the published floors.",
+    "Tell us how the day will run, and we will recommend a suitable menu and service format. Company lunch catering Dubai, boardroom catering Dubai and a corporate catering price per head Dubai quote are always shown before 5% VAT. Corporate catering companies Dubai wide often hide the staff line; our corporate catering services Dubai team lists food, staff and delivery clearly. Small corporate catering Dubai, VIP corporate catering Dubai, Diwali corporate catering Dubai and recurring corporate catering Dubai all start with one clear brief. Our corporate catering halal standard is default, and corporate lunch packages Dubai wide start from our published floors.",
   ],
 }
 

@@ -41,7 +41,7 @@ export const YACHT_FULL_SERVICE = {
   label: 'What you get',
   h2: 'Yacht Catering Dubai — one team for the food experience',
   intro:
-    'A successful catered charter brings the menu, preparation and service together. Boat catering, yacht party catering and yacht catering packages start from AED 280 per person, before 5% VAT. A small yacht and a Dubai Harbour loading window are planned with the captain, Mediterranean menus are a common brief, and food to bring on a yacht party is finished onboard when the galley allows. myCHEF does not supply the boat; your proposal sets out the food, equipment, service and clear-down responsibilities.',
+    'A successful catered charter brings the menu, preparation and service together. Our boat catering Dubai, yacht party catering Dubai and yacht catering packages Dubai options start from AED 280 per person, before 5% VAT. Whether you need a chef for yacht charter Dubai trips, small yacht catering Dubai gatherings, yacht catering Dubai Harbour loading, or new year yacht catering Dubai menus, we coordinate directly with your captain and finish food to bring on a yacht party onboard when the galley allows. myCHEF does not supply the boat; your proposal sets out the food, equipment, service and clear-down responsibilities.',
   items: [
     {
       title: 'Food',

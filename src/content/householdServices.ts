@@ -44,10 +44,10 @@ export const householdServices = {
     "path": "/weekly-meal-prep-dubai",
     "primary": "Meal Prep Dubai",
     "h1": "Meal Prep Dubai. A well-prepared week.",
-    "intro": "Meal prep in Dubai, cooked in your own kitchen. Choose a Fridge Reset for about 20–25 portions, or a pack of 15, 30 or 45 meals priced by the dish. Everyday meals start at AED 60 single or AED 45 on a member plan, before 5% VAT, groceries and transport.",
+    "intro": "Meal prep Dubai, cooked fresh in your own kitchen. Choose a 4-hour Fridge Reset for about 20–25 portions, or a weekly meal pack of 15, 30 or 45 meals from AED 45 per meal on a member plan, before 5% VAT, groceries and transport.",
     "image": "meal-prep",
-    "heading": "Meal prep in Dubai, made in your own kitchen.",
-    "body": "Tell us how many people you are feeding, the meals you want covered and your storage space. We agree a realistic menu for the session, prepare the food, and discuss labelling, storage and reheating for each dish.",
+    "heading": "Meal prep Dubai: cooked fresh in your own kitchen.",
+    "body": "Our weekly meal prep Dubai service puts a vetted meal prep chef Dubai households trust directly in your kitchen. Unlike boxed delivery, this private chef meal prep Dubai and batch cooking service Dubai cooks your weekly meal plan Dubai fresh from scratch using your chosen ingredients. Whether you need family meal prep Dubai for busy weekdays or a personal chef meal prep Dubai routine, compare meal prep vs private chef Dubai options with us: we agree the menu, cook every dish, label each container and leave your kitchen clean. Everyday meal prep Dubai starts from AED 60 single or AED 45 per meal on a 4+ visit monthly member plan.",
     "details": [
       [
         "A menu for your week",

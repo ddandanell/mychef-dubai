@@ -215,7 +215,7 @@ export default function ChristmasCatering() {
       <nav className="christmas-jumps" aria-label="Christmas catering options">
         <div className="christmas-container">
           <a href="#choose-your-christmas-menu">Menus &amp; prices</a>
-          <a href="#private-chef-christmas">Private chef</a>
+          <a href="#private-chef-christmas">Christmas chef</a>
           <a href="#turkey-delivery">Turkey delivery</a>
           <a href="#christmas-previous-work">Photo gallery</a>
           <a href="#christmas-extras">Extras</a>

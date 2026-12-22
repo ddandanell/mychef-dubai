@@ -34,7 +34,7 @@ export const eventsHeroCopy = {
   eyebrow: 'Event Catering Dubai',
   title: 'Event Catering Dubai for Weddings and Parties',
   subtitle:
-    "Event catering in Dubai for weddings, birthdays and company celebrations. Private event catering, event caterers and event catering packages cover a small event, an outdoor event, a wedding, a birthday, a brand event or a business event. Delivery, a live station or a seated dinner is chosen with the brief. Buffets from AED 120 per person, before 5% VAT.",
+    "Event catering Dubai for weddings, birthdays and company celebrations. Our private event catering Dubai team and event caterers Dubai wide offer clear event catering packages Dubai hosts can tailor for small event catering Dubai, outdoor event catering Dubai, wedding event catering Dubai, birthday event catering Dubai, brand event catering Dubai, business event catering Dubai, launch event catering Dubai, networking event catering Dubai or official event catering Dubai. Buffets start from AED 120 per person, before 5% VAT.",
   priceLine: 'Event buffets from AED 120 per person.',
   replyLine: 'Share your date, venue and guest count. We typically reply within 15 minutes during business hours.',
 } as const
