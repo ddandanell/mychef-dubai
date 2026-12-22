@@ -20,6 +20,7 @@ import LocationsSection from '@/sections/LocationsSection'
 import TeamSection from '@/sections/TeamSection'
 import CTASection from '@/sections/CTASection'
 import StarterPackagesSection from '@/sections/StarterPackagesSection'
+import MenusPricesShowcase from '@/sections/MenusPricesShowcase'
 import GuidesTeaserSection from '@/sections/GuidesTeaserSection'
 import LeadMagnetModal from '@/sections/LeadMagnetModal'
 import { homepageGraph } from '@/lib/organizationSchema'
@@ -42,16 +43,7 @@ export default function Home() {
           rel="preload"
           as="image"
           type="image/webp"
-          href="/images/home-festive-hero-christmas-2026-mobile.webp"
-          media="(max-width: 767px)"
-          fetchPriority="high"
-        />
-        <link
-          rel="preload"
-          as="image"
-          type="image/webp"
-          href="/images/home-festive-hero-christmas-2026.webp"
-          media="(min-width: 768px)"
+          href="/frames/home/frame_0001.webp"
           fetchPriority="high"
         />
       </Helmet>
@@ -60,6 +52,7 @@ export default function Home() {
       <TrustSignalStrip />
       <ServicesSection />
       <ClientReviews inline />
+      <MenusPricesShowcase />
       <FestivePlanningSection />
       <HouseholdCallout/>
       <StarterPackagesSection

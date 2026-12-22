@@ -4,6 +4,8 @@ import gsap from 'gsap'
 import { useScrollTrigger } from '@/hooks/useScrollTrigger'
 import { buildWhatsAppLink } from '@/lib/whatsapp'
 import { inquiryHref } from '@/lib/inquiry'
+import MagneticButton from '@/components/MagneticButton'
+import { ArrowUpRight } from 'lucide-react'
 
 const WHATSAPP_LINK = buildWhatsAppLink(
   "Hi myCHEF, I'd like a quote. My date, guest count and area are:",
@@ -57,17 +59,22 @@ export default function CTASection() {
 
           <div className="lg:col-span-5 lg:pl-16 lg:border-l lg:border-white/10">
             <div className="flex flex-col sm:flex-row lg:flex-col gap-4">
-              <Link to={inquiryHref('/')} className="btn-primary focus-visible:ring-offset-[#1A1A1A]">
-                Request your quote
-              </Link>
-              <a
-                href={WHATSAPP_LINK}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-secondary focus-visible:ring-offset-[#1A1A1A]"
-              >
-                Chat on WhatsApp
-              </a>
+              <MagneticButton className="w-full">
+                <Link to={inquiryHref('/')} className="btn-primary group inline-flex w-full items-center justify-center gap-2 focus-visible:ring-offset-[#1A1A1A]">
+                  <span>Request your quote</span>
+                  <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
+                </Link>
+              </MagneticButton>
+              <MagneticButton className="w-full" strength={0.15}>
+                <a
+                  href={WHATSAPP_LINK}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-secondary inline-flex w-full items-center justify-center focus-visible:ring-offset-[#1A1A1A]"
+                >
+                  Chat on WhatsApp
+                </a>
+              </MagneticButton>
             </div>
             <p className="mt-5 font-inter text-body-sm text-gray-400 flex items-center gap-2">
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-gold" aria-hidden="true" />

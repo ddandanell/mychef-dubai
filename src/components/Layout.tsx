@@ -3,6 +3,7 @@ import { useEffect, type ReactNode } from 'react'
 import { useLocation } from 'react-router'
 import { rememberServicePage } from '@/lib/inquiry'
 import Navbar from './Navbar'
+import SmoothScrollProvider from './SmoothScrollProvider'
 import SiloTrail from './SiloTrail'
 import SiloChildren from './SiloChildren'
 import Footer from './Footer'
@@ -53,6 +54,7 @@ export default function Layout({ children }: LayoutProps) {
   return (
     <div className={`${pathname === '/gallery' ? 'previous-work-page' : ''} flex min-h-[100dvh] flex-col bg-black text-white ${pathname.endsWith('/menus-prices') ? 'menu-catalogue-page' : ''} ${isCanape ? 'canape-design' : ''} ${isChefDesignPage(pathname) ? 'pc-design' : ''} ${isCateringDesignPage(pathname) ? 'ct-design' : ''} ${pathname.startsWith('/blog/') && !pathname.startsWith('/blog/topic/') && !pathname.startsWith('/blog/page/') ? 'blog-page' : ''}`}>
       <Navbar />
+      <SmoothScrollProvider />
       <WhatsAppMessageProvider>
         <main id="main-content" tabIndex={-1} key={pathname} className="relative flex min-h-[calc(100dvh-4rem)] flex-1 flex-col overflow-x-clip focus:outline-none">
           {pathname !== '/gallery' && !isChefDesignPage(pathname) && !isCateringDesignPage(pathname) && <SiloTrail />}

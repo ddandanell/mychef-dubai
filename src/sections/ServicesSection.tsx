@@ -174,7 +174,7 @@ export default function ServicesSection() {
                   to={service.link}
                   className="service-card group flex flex-col bg-black p-6 lg:p-7 transition-colors duration-300 hover:bg-charcoal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-gold"
                 >
-                  <span className="mb-5 flex h-10 w-10 items-center justify-center border border-gold/35 text-gold">
+                  <span className="mb-5 flex h-10 w-10 items-center justify-center border border-gold/35 text-gold transition-all duration-300 group-hover:border-gold group-hover:bg-gold/10">
                     <Icon size={18} strokeWidth={1.5} aria-hidden="true" />
                   </span>
                   <h3 className="font-playfair text-h4 text-white mb-2 group-hover:text-gold transition-colors duration-300">
