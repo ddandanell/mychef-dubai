@@ -115,6 +115,90 @@
 .christmas-pagination button:disabled { opacity: .5; cursor: default; }
 
 .christmas-narrow { max-width: 760px; }
+.christmas-trust-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.4rem;
+  margin-top: 1.35rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid rgba(231, 204, 147, 0.28);
+  font-size: .86rem;
+  color: var(--christmas-gold);
+  font-weight: 500;
+}
+.christmas-compare-wrap {
+  overflow-x: auto;
+  margin-block: 1.65rem 1.4rem;
+  border: 1px solid var(--christmas-border);
+  background: #fff;
+}
+.christmas-compare-table {
+  width: 100%;
+  min-width: 680px;
+  text-align: left;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.christmas-compare-table thead {
+  background: var(--christmas-wine);
+  color: var(--christmas-paper);
+}
+.christmas-compare-table th,
+.christmas-compare-table td {
+  padding: .9rem 1rem;
+  vertical-align: top;
+  border-bottom: 1px solid var(--christmas-border);
+  font-size: .92rem;
+}
+.christmas-compare-table thead th {
+  font-size: .78rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.christmas-compare-table tbody th {
+  font-weight: 650;
+  color: var(--christmas-ink);
+  white-space: nowrap;
+}
+.christmas-compare-table tbody th a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.christmas-compare-table tbody tr.is-popular {
+  background: #fcf6ea;
+}
+.christmas-badge {
+  display: inline-block;
+  margin-left: .45rem;
+  padding: .12rem .45rem;
+  background: var(--christmas-wine);
+  color: var(--christmas-gold);
+  font-size: .7rem;
+  font-weight: 650;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+.christmas-cro-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.15rem 1.35rem;
+  margin-block: 1.25rem 1.75rem;
+  background: #f5ecdc;
+  border-left: 3px solid var(--christmas-wine);
+}
+.christmas-cro-bar p {
+  margin: 0;
+  font-size: .95rem;
+}
+.christmas-cro-bar .christmas-actions {
+  margin-top: 0;
+}
 .christmas-extras { width: 100%; text-align: left; border-collapse: collapse; margin-block: 1.3rem .85rem; }
 .christmas-extras th, .christmas-extras td { padding: .72rem .55rem; vertical-align: top; border-bottom: 1px solid var(--christmas-border); }
 .christmas-extras tbody th { font-weight: 500; }

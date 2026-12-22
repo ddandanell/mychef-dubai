@@ -408,7 +408,7 @@ export default function CocktailPartyCatering() {
             Alcohol is poured only where the venue is licensed, the operator allows it, or the quotation records a lawful private arrangement. Mocktails run either way. A cocktail-making class can sit in the brief if you want guests behind the bar; it is not a default.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Rooftop, yacht, villa or office: the format is the same. See <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering in Dubai</Link> for the other formats when the room should sit.
+            Rooftop, yacht, villa or office: the format is the same. See <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering in Dubai</Link> for the other formats when the room should sit, or plan <Link to="/christmas-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">festive office and home Christmas parties</Link> and <Link to="/new-year-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">New Year's Eve cocktail countdowns</Link>.
           </p>
         </div>
       </section>

@@ -248,6 +248,10 @@ export default function CorporateEventCatering() {
             <Link to="/christmas-catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">
               corporate Christmas catering
             </Link>
+            {' '}and{' '}
+            <Link to="/new-year-catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">
+              New Year catering in Dubai
+            </Link>
             .
           </p>
         </Container>

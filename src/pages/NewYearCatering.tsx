@@ -48,7 +48,7 @@ const nyeFormats = [
     icon: PartyPopper,
     title: 'Canapé Countdown Party',
     description: 'Circulating canapés, bowl food, and lively stations for cocktail-style parties where guests mingle until midnight.',
-    link: '/canape-catering-dubai',
+    link: '/cocktail-party-catering-dubai',
   },
   {
     icon: Flame,
@@ -192,7 +192,7 @@ const faqSchema = {
 
 const serviceSchema = {
   '@type': 'Service',
-  name: 'New Year\'s Eve Catering Dubai',
+  name: "New Year's Eve Catering Dubai",
   serviceType: 'Catering Service',
   provider: {
     '@type': 'Organization',
@@ -203,6 +203,15 @@ const serviceSchema = {
     areaServed: 'Dubai, UAE',
   },
   areaServed: 'Dubai, UAE',
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'New Year Catering Dubai Formats & Starting Rates',
+    itemListElement: [
+      { '@type': 'Offer', name: 'Drop-Off New Year Party Food & Canapés', priceCurrency: 'AED', price: '90', description: 'Starting from AED 90 per person before 5% VAT. Ready-to-serve savoury and sweet platters delivered across Dubai.' },
+      { '@type': 'Offer', name: 'Staffed New Year Buffet or Live BBQ', priceCurrency: 'AED', price: '120', description: 'Starting from AED 120–150 per person before 5% VAT. Chefs, live grill or carving stations, service staff and full clear-down.' },
+      { '@type': 'Offer', name: 'Chef-Led Plated New Year Gala Dinner', priceCurrency: 'AED', price: '700', description: 'Starting from AED 700 per person before 5% VAT. Multi-course on-site cooking, plating, midnight toast and spotless kitchen cleanup.' },
+    ],
+  },
 }
 
 const breadcrumbSchema = {
@@ -312,7 +321,7 @@ export default function NewYearCatering() {
             New Year Catering Dubai
           </h1>
           <p className="font-inter text-lg text-white/90 max-w-[640px] mx-auto mb-8 leading-relaxed opacity-0 translate-y-5 nye-hero-sub">
-            New Year catering in Dubai, from villa dinners to a yacht you have already booked and rooftop receptions. Drop-off food starts from AED 90 per person and chef-led plated dining from AED 700 per person, before 5% VAT. New Year's Eve can carry a 50% peak surcharge, confirmed in the quotation.
+            Skip restaurant queues and minimum-spend markups. Book New Years Eve catering Dubai hosts rely on for Palm Jumeirah villas, chartered yachts and Downtown rooftops. Drop-off New Year party food starts from AED 90 per person and chef-led plated dinners from AED 700 per person (before 5% VAT; 31 December peak surcharge up to 50%, confirmed upfront). We cook, pour the midnight toast and leave your kitchen spotless.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link to="/inquiry?from=/new-year-catering-dubai" className="btn-primary opacity-0 translate-y-4 nye-hero-cta">Get a New Year Quote</Link>
@@ -340,22 +349,86 @@ export default function NewYearCatering() {
         </div>
       </section>
 
-      {/* ═══════════════ Section 2: Opening ═══════════════ */}
-      <section className="bg-white section-padding">
-        <div className="container-custom max-w-[820px] text-center">
-          <SectionLabel align="center">Dubai's Biggest Night</SectionLabel>
-          <h2 className="font-playfair text-h2 text-black mb-6">
-            New Year catering Dubai, planned around the countdown
-          </h2>
-          <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
-            New Year’s Eve catering brings the meal, service and countdown together. We coordinate kitchen preparation, guest service and the agreed midnight toast with your venue or yacht operator, so the evening follows a clear plan.
+      {/* ═══════════════ Section 2: Opening + Pricing Table ═══════════════ */}
+      <section className="bg-[#F6F3EE] section-padding">
+        <div className="container-custom max-w-[960px]">
+          <div className="text-center max-w-[780px] mx-auto">
+            <SectionLabel align="center">Dubai's Biggest Night</SectionLabel>
+            <h2 className="font-playfair text-h2 text-[#0B0A09] mb-5">
+              New Year catering Dubai, planned around the countdown
+            </h2>
+            <p className="font-inter text-body-lg text-[#4A433D] leading-relaxed mb-4">
+              Watch the Burj Khalifa or Palm Jumeirah fireworks from your own terrace or chartered yacht instead of queuing for a fixed hotel set menu. Every New Year catering Dubai price is confirmed in writing before you pay a deposit, so you can compare New Year catering cost per person Dubai options across drop-off platters, live BBQ buffets and seated dinners.
+            </p>
+            <p className="font-inter text-body-lg text-[#4A433D] leading-relaxed mb-9">
+              Share your venue, headcount and timing on WhatsApp and our team replies within 15 minutes with a clear menu and staffing plan. See how this connects with our <Link to="/events" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">event catering in Dubai</Link>, <Link to="/private-chef-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">private chef in Dubai</Link> and <Link to="/christmas-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">Christmas catering in Dubai</Link>.
+            </p>
+          </div>
+
+          <div className="overflow-x-auto border border-[#0B0A09]/15 bg-white shadow-sm">
+            <table className="w-full min-w-[680px] text-left font-inter text-sm border-collapse tabular-nums">
+              <caption className="sr-only">New Year catering Dubai formats, starting prices per person and inclusions</caption>
+              <thead>
+                <tr className="bg-[#0B0A09] text-[#F6F3EE] text-xs uppercase tracking-wider">
+                  <th scope="col" className="py-4 px-5 font-semibold">Format</th>
+                  <th scope="col" className="py-4 px-5 font-semibold">Starting Rate</th>
+                  <th scope="col" className="py-4 px-5 font-semibold">Best For</th>
+                  <th scope="col" className="py-4 px-5 font-semibold">What Is Included</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#0B0A09]/10 text-[#3F3A35]">
+                <tr>
+                  <th scope="row" className="py-4 px-5 font-semibold text-[#0B0A09]">Drop-Off Party Food &amp; Canapés</th>
+                  <td className="py-4 px-5 font-semibold text-[#0B0A09] whitespace-nowrap">From AED 90 / guest</td>
+                  <td className="py-4 px-5">Apartments, rooftops &amp; casual house parties</td>
+                  <td className="py-4 px-5">Ready-to-serve savoury &amp; sweet New Year party food Dubai platters delivered on time</td>
+                </tr>
+                <tr className="bg-[#FAF5EB]">
+                  <th scope="row" className="py-4 px-5 font-semibold text-[#0B0A09]">
+                    Staffed Buffet or Live BBQ
+                    <span className="ml-2 inline-block px-2 py-0.5 text-[10px] uppercase tracking-wider bg-[#0B0A09] text-[#C8A97E] font-semibold align-middle">Most Booked</span>
+                  </th>
+                  <td className="py-4 px-5 font-semibold text-[#0B0A09] whitespace-nowrap">From AED 120–150 / guest</td>
+                  <td className="py-4 px-5">Villa gardens (20–200+ guests) &amp; terraces</td>
+                  <td className="py-4 px-5">Chefs, live grill/carving stations, buffet setup, service staff &amp; full clear-down</td>
+                </tr>
+                <tr>
+                  <th scope="row" className="py-4 px-5 font-semibold text-[#0B0A09]">Chef-Led Plated Gala Dinner</th>
+                  <td className="py-4 px-5 font-semibold text-[#0B0A09] whitespace-nowrap">From AED 700 / guest</td>
+                  <td className="py-4 px-5">Seated villa dinners, penthouses &amp; VIP tables</td>
+                  <td className="py-4 px-5">Multi-course on-site cooking, table plating, midnight toast &amp; spotless kitchen cleanup</td>
+                </tr>
+                <tr>
+                  <th scope="row" className="py-4 px-5 font-semibold text-[#0B0A09]">Yacht Countdown Catering</th>
+                  <td className="py-4 px-5 font-semibold text-[#0B0A09] whitespace-nowrap">Custom quote</td>
+                  <td className="py-4 px-5">Chartered yachts in Dubai Marina &amp; Palm</td>
+                  <td className="py-4 px-5">Galley-ready menu, marine-safe plating, bar staff &amp; fireworks service timing</td>
+                </tr>
+                <tr>
+                  <th scope="row" className="py-4 px-5 font-semibold text-[#0B0A09]">Chinese New Year Buffet &amp; Set Menu</th>
+                  <td className="py-4 px-5 font-semibold text-[#0B0A09] whitespace-nowrap">Custom quote</td>
+                  <td className="py-4 px-5">Lunar New Year family dinners &amp; corporate events</td>
+                  <td className="py-4 px-5">Prosperity dishes, sharing platters or plated courses, halal-ready by default</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="font-inter text-xs text-[#5E554D] mt-3 text-center">
+            Rates exclude 5% VAT. 31 December bookings can carry up to a 50% peak-date surcharge, shown clearly in your written proposal before deposit. Compare <Link to="/menus" className="text-gold-ink underline underline-offset-4">catering menus in Dubai</Link> or <Link to="/private-chef-dubai/pricing" className="text-gold-ink underline underline-offset-4">private chef prices in Dubai</Link>.
           </p>
-          <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
-            The quote moves with guest count, the menu, and how much of the work happens in the room. We start from a published format and adjust it to your date. What to check: the named chef, an itemised quote, and who buys the ingredients. Dietary notes go into the first menu draft.
-          </p>
-          <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Chefs in our network and the event team write menus from a plated gala dinner to canapés and live stations, with staffing, bar service and a structured midnight toast. You share the brief; we send the plan. See how this sits with our wider <Link to="/events" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">event catering in Dubai</Link>.
-          </p>
+
+          <div className="mt-8 p-6 bg-[#141210] text-[#F6F3EE] border border-[#C8A97E]/30 flex flex-col md:flex-row items-start md:items-center justify-between gap-5">
+            <div>
+              <p className="font-playfair text-xl text-white mb-1">Not sure which format fits your venue or headcount?</p>
+              <p className="font-inter text-sm text-white/75">Send your date, guest count and Dubai area. We reply in 15 minutes with a clear written quote.</p>
+            </div>
+            <div className="flex flex-wrap gap-3 shrink-0">
+              <Link to="/inquiry?from=/new-year-catering-dubai" className="btn-primary text-sm">Get a Written Quote</Link>
+              <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="btn-secondary text-sm">
+                <Phone size={15} className="mr-1.5" /> WhatsApp Now
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -373,13 +446,16 @@ export default function NewYearCatering() {
       </section>
 
       {/* ═══════════════ Section 4: Formats / Menu Options ═══════════════ */}
-      <section className="bg-black section-padding">
+      <section className="bg-[#0B0A09] section-padding">
         <div className="container-custom">
-          <div className="text-center mb-12">
-            <SectionLabel align="center" tone="dark">New Year's Eve Menus & Formats</SectionLabel>
-            <h2 className="font-playfair text-h2 text-white">
+          <div className="text-center mb-12 max-w-[740px] mx-auto">
+            <SectionLabel align="center" tone="dark">New Year's Eve Menus &amp; Formats</SectionLabel>
+            <h2 className="font-playfair text-h2 text-white mb-4">
               Catering Styles for the Countdown
             </h2>
+            <p className="font-inter text-body text-white/70 leading-relaxed">
+              Every New Year catering menu Dubai chefs prepare is built around your room and guest count. Hosts looking for the best New Year catering Dubai offers pick from these six New Year catering packages Dubai villas, yachts and offices book most often — and every option is available as halal New Year catering Dubai by default.
+            </p>
           </div>
 
           <div className="nye-fmt-grid grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -389,15 +465,15 @@ export default function NewYearCatering() {
                 <Link
                   key={i}
                   to={fmt.link}
-                  className="nye-fmt-card group bg-charcoal p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_12px_40px_rgba(0,0,0,0.4)] opacity-0 translate-y-12"
+                  className="nye-fmt-card group bg-[#141210] border border-[#C8A97E]/15 hover:border-[#C8A97E]/45 p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_12px_40px_rgba(0,0,0,0.45)] opacity-0 translate-y-12"
                 >
-                  <Icon size={36} className="text-gold mb-4" />
+                  <Icon size={32} className="text-[#C8A97E] mb-4" />
                   <h3 className="font-playfair text-h3 text-white mb-3">{fmt.title}</h3>
-                  <p className="font-inter text-body-sm text-gray-400 leading-relaxed mb-4">
+                  <p className="font-inter text-body-sm text-white/70 leading-relaxed mb-4">
                     {fmt.description}
                   </p>
-                  <span className="inline-flex items-center gap-1 font-inter text-body-sm uppercase tracking-wider text-gold group-hover:text-gold-light transition-colors">
-                    Learn More <ArrowRight size={14} />
+                  <span className="inline-flex items-center gap-1 font-inter text-body-sm uppercase tracking-wider text-[#C8A97E] group-hover:text-white transition-colors">
+                    Explore format <ArrowRight size={14} />
                   </span>
                 </Link>
               )
@@ -459,8 +535,11 @@ export default function NewYearCatering() {
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
             New Year's Eve is a timing job. We plan guest arrival, the main service, the midnight toast and the clear-down. Teams cook in private villas, homes, offices, yachts and event spaces. The menu follows the venue you have, who is eating and how formal the night is.
           </p>
-          <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
+          <p className="font-inter text-body-lg text-gray-500 leading-relaxed mb-5">
             We do not sell a single off-the-shelf NYE package. You get a written proposal covering food, drinks, staffing and timing. Guest count, dietary notes and format go into that draft before you confirm.
+          </p>
+          <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
+            Hosting a Lunar New Year gathering in January or February? We also arrange a Chinese New Year catering Dubai buffet for offices and larger villa celebrations, as well as a private Chinese New Year dinner at home Dubai families book with a custom Chinese New Year set menu Dubai chefs prepare fresh in your kitchen. Hosting friends again on 1 January? Pair your countdown with our <Link to="/brunch-catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">New Year's Day brunch catering in Dubai</Link>.
           </p>
         </div>
       </section>
@@ -501,10 +580,13 @@ export default function NewYearCatering() {
             <Link to="/catering-dubai" className="px-5 py-2.5 border border-gold/30 text-gold font-inter text-sm hover:bg-gold hover:text-black transition-colors rounded-sm">Catering Dubai</Link>
             <Link to="/private-party-catering-dubai" className="px-5 py-2.5 border border-gold/30 text-gold font-inter text-sm hover:bg-gold hover:text-black transition-colors rounded-sm">Party Catering</Link>
             <Link to="/yachts" className="px-5 py-2.5 border border-gold/30 text-gold font-inter text-sm hover:bg-gold hover:text-black transition-colors rounded-sm">Yacht Catering</Link>
+            <Link to="/corporate" className="px-5 py-2.5 border border-gold/30 text-gold font-inter text-sm hover:bg-gold hover:text-black transition-colors rounded-sm">Corporate Catering</Link>
+            <Link to="/villas-private-residences" className="px-5 py-2.5 border border-gold/30 text-gold font-inter text-sm hover:bg-gold hover:text-black transition-colors rounded-sm">Villa Catering</Link>
             <Link to="/luxury-dining-experiences" className="px-5 py-2.5 border border-gold/30 text-gold font-inter text-sm hover:bg-gold hover:text-black transition-colors rounded-sm">Luxury Dining</Link>
-            <Link to="/canape-catering-dubai" className="px-5 py-2.5 border border-gold/30 text-gold font-inter text-sm hover:bg-gold hover:text-black transition-colors rounded-sm">Canapé Catering</Link>
-            Palm Jumeirah
-            Dubai Marina
+            <Link to="/bbq-catering-dubai" className="px-5 py-2.5 border border-gold/30 text-gold font-inter text-sm hover:bg-gold hover:text-black transition-colors rounded-sm">Live BBQ Catering</Link>
+            <Link to="/locations/palm-jumeirah" className="px-5 py-2.5 border border-gold/30 text-gold font-inter text-sm hover:bg-gold hover:text-black transition-colors rounded-sm">Palm Jumeirah</Link>
+            <Link to="/locations/dubai-marina" className="px-5 py-2.5 border border-gold/30 text-gold font-inter text-sm hover:bg-gold hover:text-black transition-colors rounded-sm">Dubai Marina</Link>
+            <Link to="/locations/downtown-dubai" className="px-5 py-2.5 border border-gold/30 text-gold font-inter text-sm hover:bg-gold hover:text-black transition-colors rounded-sm">Downtown Dubai</Link>
           </div>
         </div>
       </section>
@@ -577,10 +659,10 @@ export default function NewYearCatering() {
       <section className="bg-gradient-to-b from-charcoal to-black py-20">
         <div className="container-custom text-center nye-cta opacity-0 translate-y-8">
           <h2 className="font-playfair text-h2 text-white mb-4">
-            Send the date, the headcount and the address
+            Lock in your 31 December chef &amp; catering team
           </h2>
           <p className="font-inter text-body-lg text-gray-400 max-w-[600px] mx-auto mb-8">
-            Tell us the venue, guest count and how you want midnight to run. We will send a menu and service plan, including the toast and the clear-down.
+            Send your venue, guest count and preferred format on WhatsApp. We reply within 15 minutes with a clear menu, transparent quote, midnight toast timeline and full clear-down plan.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link to="/inquiry?from=/new-year-catering-dubai" className="btn-primary">Get a New Year Quote</Link>

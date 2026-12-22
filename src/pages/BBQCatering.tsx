@@ -414,7 +414,7 @@ export default function BBQCatering() {
             Independent licensed partners cook. The quote names the chef once the night is scoped, lists the proteins, says who buys the ingredients, and shows 5% VAT on its own line. Dietary notes go into the first menu draft. Apartment balconies are not an open-flame site; we will say so.
           </p>
           <p className="font-inter text-body-lg text-gray-500 leading-relaxed">
-            Sides sit next to the grill: mezze, salads, breads and sauces. Waiters are added when the table needs them. See how this sits inside <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering in Dubai</Link>, or send the date, headcount and outdoor space.
+            Sides sit next to the grill: mezze, salads, breads and sauces. Waiters are added when the table needs them. See how this sits inside <Link to="/catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">catering in Dubai</Link>, explore <Link to="/christmas-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">December roast and turkey buffets</Link> or <Link to="/new-year-catering-dubai" className="text-gold-ink hover:text-gold underline underline-offset-4 transition-colors">New Year's Eve outdoor BBQ catering</Link>, or send the date, headcount and outdoor space.
           </p>
         </div>
       </section>

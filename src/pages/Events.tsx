@@ -177,19 +177,19 @@ export default function Events() {
             >
               UAE National Day catering
             </Link>
-            {' '}sit on{' '}
+            {' '}sit on our seasonal calendar — a Christmas Eve or Christmas Day table has its own menus and published prices on{' '}
             <Link
               to="/christmas-catering-dubai"
               className="text-gold-ink underline underline-offset-4 hover:text-gold"
             >
-              festive catering Dubai
+              Christmas catering in Dubai
             </Link>
-            ; a Christmas Eve or Christmas Day table cooked at home has its own page,{' '}
+            , while 31 December countdowns and Lunar New Year feasts sit on{' '}
             <Link
-              to="/christmas-catering-dubai"
+              to="/new-year-catering-dubai"
               className="text-gold-ink underline underline-offset-4 hover:text-gold"
             >
-              Christmas dinner catering
+              New Year catering in Dubai
             </Link>
             . Private event catering in Dubai here is one brief for that night: food, chefs and service sized to the
             room you already have.

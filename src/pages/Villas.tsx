@@ -260,6 +260,10 @@ export default function Villas() {
             <Link to="/christmas-catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">
               Christmas catering in Dubai
             </Link>
+            , and 31 December fireworks parties at home sit on{' '}
+            <Link to="/new-year-catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">
+              New Year catering in Dubai
+            </Link>
             .
           </BodyCopy>
           <SequenceRail steps={howItRuns} />

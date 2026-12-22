@@ -280,6 +280,10 @@ export default function Yachts() {
             <Link to="/christmas-catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">
               festive Christmas catering
             </Link>
+            , and 31 December fireworks charters sit on{' '}
+            <Link to="/new-year-catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">
+              New Year catering in Dubai
+            </Link>
             . For land-based menus and service formats, compare{' '}
             <Link to="/catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-gold">
               catering services in Dubai

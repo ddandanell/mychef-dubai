@@ -129,7 +129,7 @@ export default function PrivatePartyCatering() {
       <div className="border-b border-gray-200 bg-cream">
         <div className="container-custom py-5 font-inter text-body-sm text-gray-700">
           Hosting a birthday? See the birthday menus, service options and quote route on{' '}
-          <Link to="/birthday-catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-black">Birthday Catering Dubai</Link>.
+          <Link to="/birthday-catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-black">Birthday Catering Dubai</Link>. For December celebrations, compare our <Link to="/christmas-catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-black">Christmas dinner buffets and turkey delivery</Link> and <Link to="/new-year-catering-dubai" className="text-gold-ink underline underline-offset-4 hover:text-black">New Year villa and yacht parties</Link>.
           For other private gatherings, explore the party service below. Bachelor and bachelorette groups can also read{' '}
           <Link to="/blog/can-you-book-bachelor-party-catering-in-dubai" className="text-gold-ink underline underline-offset-4 hover:text-black">whether that catering can be booked</Link>.
         </div>

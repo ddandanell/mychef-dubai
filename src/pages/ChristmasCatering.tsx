@@ -33,7 +33,7 @@ const faq = [
   { q: 'What is included in the Christmas buffets?', a: 'Classic, Deluxe and Premium include skilled waiters, plates, cutlery, glasses and a Christmas-themed buffet setup. Seating, bar service and other extras can be booked with catering. Staffing, equipment and décor for the Traditional menu are agreed separately.' },
   { q: 'Can a private chef cook Christmas dinner at our home or villa?', a: 'Yes, subject to availability and the kitchen facilities. Choose any of the four menus and call us for a custom quote. We confirm ingredients, staffing, equipment, setup and hours for your location.' },
   { q: 'Can you deliver a roast turkey for Christmas?', a: 'Yes. Roast turkey delivery starts at AED 1,620 for a 6 kg bird, which serves approximately 12. It comes with gravy, cranberry sauce and a choice of rice or roast baby potatoes with steamed baby vegetables. Delivery charges depend on the Dubai address.' },
-  { q: 'Can you accommodate vegetarian guests or halal requirements?', a: 'Traditional Christmas includes one separately prepared vegetarian portion. Its shared menu contains ham, cured meats and pigs in blankets. Share halal requirements, allergies and other dietary needs when you enquire so we can confirm suitable dishes and preparation arrangements.' },
+  { q: 'Can you accommodate vegetarian guests or halal requirements?', a: 'Yes. Classic, Deluxe and Premium buffets are halal-sourced by default for halal Christmas catering Dubai bookings. Traditional Christmas includes ham, cured meats, pigs in blankets and one separately prepared vegetarian portion. Share halal requirements, allergies and dietary needs when you enquire so we confirm every dish in writing.' },
   { q: 'Can I book Christmas Eve or Christmas Day?', a: 'Enquire for Christmas Eve, Christmas Day lunch or dinner, or another festive date in Dubai. Share your date and approximate guest count so we can check availability.' },
 ]
 
@@ -45,6 +45,17 @@ const schema = {
       serviceType: 'Christmas buffet catering, private-chef Christmas dinners and roast turkey delivery',
       provider: { '@id': 'https://www.mychef.ae/#organization' },
       areaServed: { '@type': 'City', name: 'Dubai' },
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog',
+        name: 'Christmas Catering Dubai Menus & Packages',
+        itemListElement: [
+          { '@type': 'Offer', name: 'Classic Christmas Buffet', priceCurrency: 'AED', price: '459', description: 'AED 459 per guest (20–45 guests) or AED 493 per guest (up to 19 guests). 15-guest minimum. Waiters, tableware, glasses and festive setup included.' },
+          { '@type': 'Offer', name: 'Deluxe Christmas Buffet', priceCurrency: 'AED', price: '510', description: 'AED 510 per guest (20–45 guests) or AED 595 per guest (up to 19 guests). 15-guest minimum. Roast turkey, beef tenderloin, salmon, waiters and festive setup included.' },
+          { '@type': 'Offer', name: 'Premium Christmas Buffet', priceCurrency: 'AED', price: '850', description: 'AED 850 per guest (20–45 guests) or AED 1,020 per guest (up to 19 guests). 15-guest minimum. Chilled seafood bar, live chef carving, waiters and setup included.' },
+          { '@type': 'Offer', name: 'Traditional Christmas Menu', priceCurrency: 'AED', price: '1200', description: 'AED 1,200 per guest, 10-guest minimum. Family-style turkey, glazed ham, Beef Wellington and one separate vegetarian Wellington.' },
+          { '@type': 'Offer', name: 'Christmas Roast Turkey Delivery (6 kg)', priceCurrency: 'AED', price: '1620', description: 'AED 270 per kg, minimum 6 kg bird (AED 1,620, serves ~12) with cranberry sauce, gravy and sides.' },
+        ],
+      },
     },
     {
       '@type': 'FAQPage',
@@ -56,7 +67,7 @@ const schema = {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.mychef.ae/' },
-        { '@type': 'ListItem', position: 2, name: 'Festive catering', item: 'https://www.mychef.ae/christmas-catering-dubai' },
+        { '@type': 'ListItem', position: 2, name: 'Catering Dubai', item: 'https://www.mychef.ae/catering-dubai' },
         { '@type': 'ListItem', position: 3, name: 'Christmas catering', item: URL },
       ],
     },
@@ -189,8 +200,8 @@ export default function ChristmasCatering() {
   return (
     <article className="christmas-page">
       <SEO
-        title="Christmas Catering Dubai | Dinner & Turkey | myCHEF"
-        description="Compare four Christmas menus in Dubai, book a staffed buffet, request a private-chef quote or order roast turkey delivery. See prices, minimums and extras."
+        title="Christmas Catering Dubai | Menus & Turkey | myCHEF"
+        description="Compare 4 Christmas catering menus in Dubai from AED 459/guest, private chef dinners, or 6 kg roast turkey delivery (AED 1,620). Written quote in 15 mins."
         canonicalPath={PATH}
         ogImage={`${IMAGE_PATH}/${HERO}-960.webp`}
         schema={schema}
@@ -200,13 +211,18 @@ export default function ChristmasCatering() {
         <div className="christmas-container christmas-split">
           <div>
             <nav className="christmas-breadcrumb" aria-label="Breadcrumb">
-              <Link to="/">Home</Link><span aria-hidden>/</span><Link to="/christmas-catering-dubai">Festive catering</Link><span aria-hidden>/</span><span aria-current="page">Christmas catering</span>
+              <Link to="/">Home</Link><span aria-hidden>/</span><Link to="/catering-dubai">Catering</Link><span aria-hidden>/</span><span aria-current="page">Christmas catering</span>
             </nav>
             <h1>Christmas Catering Dubai</h1>
-            <p>Bring Christmas dinner to your home, office or venue in Dubai. Choose a staffed buffet, a Traditional Christmas dinner, a private chef or roast turkey delivery.</p>
+            <p>Host Christmas Eve dinner or Christmas Day lunch in Dubai without spending the day in the kitchen. Staffed buffets start from AED 459 per guest with waiters, plates, cutlery, glasses and festive setup included, and whole 6 kg roast turkey delivery starts at AED 1,620.</p>
             <ContactButtons topic="Christmas catering" placement="christmas_intro" dark />
-            <p className="christmas-number">WhatsApp +971 55 174 4849</p>
-            <a className="christmas-text-link" href="#choose-your-christmas-menu">Compare menus and prices <ArrowDown size={17} aria-hidden /></a>
+            <div className="christmas-trust-strip" aria-label="Service highlights">
+              <span>Written quote in 15 mins</span>
+              <span>Waiters &amp; tableware included</span>
+              <span>Halal buffets available</span>
+              <span>24 &amp; 25 Dec slots fill first</span>
+            </div>
+            <a className="christmas-text-link" href="#choose-your-christmas-menu">Compare all 4 menus &amp; prices <ArrowDown size={17} aria-hidden /></a>
           </div>
           <figure><ChristmasPhoto id={HERO} eager /></figure>
         </div>
@@ -227,7 +243,62 @@ export default function ChristmasCatering() {
         <div className="christmas-container">
           <span id="catering-planning" className="christmas-anchor" />
           <h2>Christmas Catering Dubai Menus &amp; Prices</h2>
-          <p>The three buffets include skilled waiters, plates, cutlery, glasses and a Christmas-themed buffet setup. The family-style Traditional menu has its own minimum and service arrangements. For other hosted celebrations through the year, see <Link to="/events">private event catering in Dubai</Link>.</p>
+          <p>Every Christmas catering Dubai price is published below so you can compare menus before you enquire. Classic, Deluxe and Premium buffets include skilled waiters, plates, cutlery, glasses and a Christmas-themed buffet setup, while Traditional is a seated family-style roast. For other hosted celebrations, see our <Link to="/events">event catering in Dubai</Link> or <Link to="/corporate">corporate catering in Dubai</Link>.</p>
+          <div className="christmas-compare-wrap">
+            <table className="christmas-compare-table">
+              <caption className="sr-only">Christmas catering Dubai menus, prices per person and minimums</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Menu / Format</th>
+                  <th scope="col">Up to 19 guests</th>
+                  <th scope="col">20–45 guests</th>
+                  <th scope="col">Minimum</th>
+                  <th scope="col">Included service</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a href="#classic-christmas-menu">Classic Buffet</a></th>
+                  <td>AED 493 / guest</td>
+                  <td>AED 459 / guest</td>
+                  <td>15 guests</td>
+                  <td>Waiters, plates, cutlery, glasses &amp; festive setup (halal-sourced)</td>
+                </tr>
+                <tr className="is-popular">
+                  <th scope="row"><a href="#deluxe-christmas-menu">Deluxe Buffet</a> <span className="christmas-badge">Most booked</span></th>
+                  <td>AED 595 / guest</td>
+                  <td>AED 510 / guest</td>
+                  <td>15 guests</td>
+                  <td>Turkey, beef tenderloin, salmon, waiters, tableware &amp; punch (halal)</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="#premium-christmas-menu">Premium Buffet</a></th>
+                  <td>AED 1,020 / guest</td>
+                  <td>AED 850 / guest</td>
+                  <td>15 guests</td>
+                  <td>Chilled seafood bar, live chef carving, waiters, tableware &amp; setup</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="#traditional-christmas-menu">Traditional Menu</a></th>
+                  <td>AED 1,200 / guest</td>
+                  <td>AED 1,200 / guest</td>
+                  <td>10 guests</td>
+                  <td>Family-style 3 centrepieces + 1 vegetarian Wellington; staffing quoted</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="#turkey-delivery">Roast Turkey Delivery</a></th>
+                  <td colSpan={2}>AED 270 / kg (from AED 1,620 for 6 kg · ~12 people)</td>
+                  <td>6 kg bird</td>
+                  <td>Cranberry sauce, turkey gravy &amp; sides delivered to your Dubai address</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Comparing Christmas catering cost per person Dubai options for a home lunch or corporate Christmas party? All four Christmas catering packages Dubai hosts book can be adjusted for guest count, dietary notes and venue access in Palm Jumeirah, Emirates Hills, Dubai Hills, Downtown or DIFC.</p>
+          <div className="christmas-cro-bar">
+            <p><strong>Not sure which menu fits your headcount?</strong> Message your date, guest count and area on WhatsApp for a written recommendation in 15 minutes.</p>
+            <ContactButtons topic="choosing a Christmas menu" placement="christmas_compare_bar" />
+          </div>
           <div className="christmas-comparison">
             {christmasMenus.map(menu => (
               <div key={menu.id}>
@@ -246,7 +317,7 @@ export default function ChristmasCatering() {
       <section id="private-chef-christmas" className="christmas-section christmas-dark">
         <div className="christmas-container christmas-narrow">
           <h2>Private chef for Christmas dinner</h2>
-          <p>Choose Classic, Deluxe, Premium or Traditional as the starting menu for your private-chef Christmas dinner. We’ll confirm availability and prepare a custom quotation for the chef, assistant, waiters, hours, equipment, setup and ingredients your location and service require.</p>
+          <p>For seated Christmas dinner catering Dubai families want cooked fresh in their own villa kitchen, use any Christmas catering menu Dubai option above as your starting point with a <Link to="/private-chef-dubai">private chef in Dubai</Link>. Your chef brings the ingredients, cooks and plates each course on your schedule, and leaves the kitchen clean. Hosts looking for the best Christmas catering Dubai offers for smaller tables or yachts also book our <Link to="/yachts">yacht catering in Dubai</Link> and <Link to="/villas-private-residences">villa catering in Dubai</Link> for Christmas Eve and Christmas Day Christmas meals Dubai guests remember.</p>
           <a className="christmas-text-link christmas-phone" href={CALL} data-cta-location="christmas_private_chef"><Phone size={19} aria-hidden /> Call myCHEF on +971 55 174 4849 for a custom quotation</a>
           <ContactButtons topic="a private-chef Christmas quotation" placement="christmas_private_chef" dark />
         </div>
@@ -256,9 +327,9 @@ export default function ChristmasCatering() {
         <div className="christmas-container christmas-split">
           <div>
             <h2>Christmas roast turkey delivery</h2>
-            <p>Roast turkey comes with cranberry sauce and turkey gravy. Choose either rice or roast baby potatoes and steamed baby vegetables.</p>
+            <p>Need fast Christmas dinner delivery Dubai hosts can put straight on the table? Our Christmas turkey catering Dubai service delivers a slow-roasted whole turkey with house-made cranberry sauce and rich turkey gravy, plus your choice of festive rice or crispy roast baby potatoes and steamed baby vegetables.</p>
             <p className="christmas-rates"><strong>AED 270 per kg</strong><br />Minimum 6 kg · AED 1,620 · Approximately 12 people</p>
-            <p>Delivery charges depend on the address in Dubai.</p>
+            <p>Delivery charges depend on your Dubai address. Message us on WhatsApp with your date, weight and location to lock in a delivery slot before 24 and 25 December fill up.</p>
             <ContactButtons topic="Christmas roast turkey delivery" placement="christmas_turkey" />
           </div>
           <figure className="christmas-turkey-photo"><ChristmasPhoto id="3657" /><figcaption>Roast presentation from a previous Christmas event.</figcaption></figure>
@@ -312,7 +383,13 @@ export default function ChristmasCatering() {
         <div className="christmas-container christmas-narrow">
           <h2>Christmas catering questions</h2>
           <FaqAccordion items={faq} />
-          <p className="christmas-related"><Link to="/blog/christmas-lunch-at-home-planning-dubai">Plan Christmas lunch at home</Link> · <Link to="/catering-dubai">Explore catering services in Dubai</Link> · <Link to="/christmas-catering-dubai">See other festive menus</Link></p>
+          <p className="christmas-related">
+            <Link to="/new-year-catering-dubai">New Year catering in Dubai</Link> ·{' '}
+            <Link to="/blog/how-much-does-christmas-catering-cost-in-dubai">Christmas catering cost guide</Link> ·{' '}
+            <Link to="/blog/christmas-lunch-at-home-planning-dubai">Plan Christmas lunch at home</Link> ·{' '}
+            <Link to="/private-chef-dubai">Private chef in Dubai</Link> ·{' '}
+            <Link to="/catering-dubai">Explore catering services in Dubai</Link>
+          </p>
         </div>
       </section>
 
@@ -320,10 +397,10 @@ export default function ChristmasCatering() {
 
       <section id="christmas-contact" className="christmas-section christmas-dark christmas-close">
         <div className="christmas-container">
-          <h2>Plan your Christmas dinner</h2>
-          <p>Send your date, guest count, Dubai address and preferred menu. We’ll check availability and confirm the service and extras for your celebration. myCHEF coordinates the booking and licensed culinary partners prepare the food.</p>
+          <h2>Lock in your Christmas dinner date</h2>
+          <p>Send your date, guest count, Dubai address and preferred menu — buffet, private chef or roast turkey delivery. You get a clear written quote within 15 minutes during business hours with zero hidden fees for your festive catering in Dubai. myCHEF coordinates the booking and licensed culinary partners prepare the food.</p>
           <ContactButtons topic="your Christmas dinner" placement="christmas_contact" dark />
-          <p className="christmas-number">WhatsApp +971 55 174 4849</p>
+          <p className="christmas-number">WhatsApp +971 55 174 4849 · Also hosting on 31 December? See <Link to="/new-year-catering-dubai" style={{ color: 'var(--christmas-gold)', textDecoration: 'underline' }}>New Year catering in Dubai</Link>.</p>
           <p className="christmas-brand">myCHEF is a brand of Numini FZC.</p>
         </div>
       </section>
